@@ -1,0 +1,49 @@
+# 9B23D0B6.bin JP BC21229A.bin
+0	#19	None	素敵よ……素晴らしいわっ！　想像以上の身体能力ね！	Bravo! Absolutely marvelous! Why, your physical prowess\nis simply staggering!
+1	#19	None	何者だ……？	Who are you...?
+2	#19	None	あなたは……生き別れの姉さん！	Whoa! Is it really her? My estranged big sister?!
+3	#19	None	こいつぁ、上玉だぜ！	Holy crap, she's purdy!
+4	Shizuku	3785	まさか、組織の関係者……！	One of the organization's executives, I fear.
+5	Shizuku	3786	……お姉さんもいるの？	...You have an older sister as well?
+6	Shizuku	3787	……だまってて……ね？	...I'll...do the talking.
+7	Shizuku	3788	あなた達は……何者ですか？	Who are you?
+8	#19	2001	その質問に答える前に。	Before I answer that...
+9	#19	2002	まずは非礼を詫びるわ。\nあなた達が脱がせた男たちは、私の部下よ。	...Please accept my apologies. The men you...stripped just\nnow are my subordinates.
+10	#19	2003	驚かせちゃってごめんなさいね。	I'm very sorry if they took you by surprise.
+11	Shizuku	3789	……	...
+12	#19	2004	私は、霞会 志遠（かすがい しおん）\n大師本製薬のＣＥＯ。……要は社長さん。	My name is Shion Kasugai. I'm the CEO...the president...of\nDaishihon Pharmaceuticals.
+13	Shizuku	3790	……製薬会社の社長？　……私たちに何の用が……？	The...president of a drug conglomerate? What could you\npossibly want with us?
+14	Shion	2005	この街……アキバで、なんだかおかしなことが\n次々と起こってるわよね？	This town...Akiba...has hosted many strange happenings of\nlate, wouldn't you agree?
+15	Shion	2006	何者かに襲われた人たちが、無気力状態になる事件の多発。	So many reports of random attacks, their victims left in\ninexplicable lethargy.
+16	Shion	2007	人々を襲ってるのは、何者なのか？ \n変質者か、それとも……？　私は、それを調べてたの。	But who are these attackers? Is there a roving gang of\ndegenerates on the loose, or is there something more to\nthis? I simply must know.
+17	Shizuku	3791	魔骸者を……？	So you're investigating the Synthisters...?
+18	Shion	2008	……あら、噂のバケモノは、そんな名前で呼ばれてるの？	Oho! Synthisters, you say? Is that what the perpetrators\nare calling themselves?
+19	Shizuku	3792	しまっ……	...Damn...
+20	Shion	None	正しい名前を知ってる……ってことは、あなたたちって、ねぇ？\nやっぱり関係者！？	If you know the proper term for them...well, how to put\nthis delicately? You're clearly involved.
+21	Shion	None	……俺たちは何も知らない。	...We know nothing. Nothing, I tell you!
+22	Shion	None	その名前は、「ぽつり。」で見た。	We read about it on Pitter.
+23	Shion	None	いいえ。ただのゆとり世代です。	No, we're just your average Gen Y-ers.
+24	Shion	2010	あらそう～？　\nさっきの立ち回りを見た感じ、ちょっと人間離れしてたわよ。	Really, now? You took to that scuffle rather well for a pair\nof oblivious children. And your moves, hmm, I've never\nseen anything like them. Never once.
+25	Shion	2011	おかしいわね、私も細かく見てるけど、\n「魔骸者」って言葉には気づかなかったわ。	How odd. I've dug through Pitter rather extensively myself,\nand never once did the term "Synthister" appear anywhere...
+26	Shion	2012	ふーん、ゆとり世代は、嘘があまり得意じゃない、のかしら？	Hmph. Is that the best you could come up with? Don't be\na discredit to your generation.
+27	Shizuku	3793	貴女は、一体……？	What is it you want?
+28	Shion	2013	私たちもね、独自に調査してたんだけど、もうぜんっぜん！\n手がかりが掴めなくて。	I've been looking into these incidents privately for some\ntime, but I've always come back empty-handed...until\njust recently.
+29	Shion	2014	でもね、偶然聞いたのよ。	You see, by pure chance, I happened to catch wind of some\nlocal gossip.
+30	Shion	2015	最近、アキバで人を襲って服を剥ぐ、\nちょっとアブノーマルな男女二人組がいる……ってね。	Would you believe a strange boy-girl duo has been running\naround Akiba...tearing people's clothes off? In broad\ndaylight! Such perversion.
+31	Shizuku	3794	わ、私たちは別に、趣味や性癖でやっているわけじゃ……！	W-We're not perverts. And we're not doing this for our own\namusement, either.
+32	Shion	2016	あぁ、慌てないでね。\n私が興味をもったのは、そこじゃないわ。	Oh, please don't misunderstand! It's not what you do that\nintrigues me.
+33	Shion	2017	服を剥がれたほうは、\nまるで大ヤケドでもしたようになってしまう……ってトコ。	It's the results. You see, when these two people expose\ntheir victims' flesh, witnesses claim that flesh suffers some\nkind of massive sunburn. All at once. Strange, isn't it?
+34	Shion	2018	オゾンホールが少々開いてるからって、\nこんなに気持ちのいい「陽の光」を浴びてすぐにそうなるって、\nそうそうありえないわよね？	Now, of course, one might lay the blame on global warming\nor some such...but how could the same sunlight we're\nstanding in now burn a man so quickly?
+35	Shion	2019	ひょっとして貴方たち……	And that, in turn, leads me to ask...
+36	Shion	2020	その「魔骸者」とか言うのと、\n何か理由があって戦ってるんじゃないの？	...What reason might you have for fighting these so-called\n"Synthisters" in the first place?
+37	Shizuku	3795	……	...
+38	Shion	2021	で、失礼とは思ったけど、今、確認させてもらったわけ。	First things first, of course. I had to confirm your\ninvolvement. Hence my little test, uncouth as it was.
+39	Shion	2022	貴方たちの身体能力、フツウの人間じゃ……ないわよね？	And now I've seen your strength, your speed, your\nendurance. Simply put, you can't possibly be human.
+40	Shizuku	3796	……っ！	...!
+41	Shion	2023	あらあら、そんな怖い顔しないでよ。	Ha! Your panic is adorable, but entirely unnecessary.
+42	Shion	2024	貴方たちと事を構えるつもりはないの、\nむしろ、協力してほしいのよ。	I'm not here to stand against you, but rather...to offer my\nhelp.
+43	Shion	2025	私たちはなんとかして、その「魔骸者」のサンプルが欲しいの。	In short, I want a sample. A specimen of these "Synthisters."
+44	Shion	2026	サンプルがあれば解析ができる。\n彼らの体構造がわかったら……	If I can get my hands on one, I can analyze its composition\nand learn what makes it tick.
+45	Shion	2027	いろいろと、貴方たちの力になってあげることができるかもしれないし。	And who knows? That sort of information could be of use\nto you as well.
+46	Shion	2028	これ、私の名刺。\n何か知りたいことがあれば、連絡して頂戴。	Here's my card. If there's anything you'd like to discuss,\nplease don't hesitate to contact me.
+47	Shion	2029	じゃ、また会いましょう。\n特に少年、キミちょっとカワイイしね、ふふふ……	...I do look forward to meeting you both again. Particularly\nyou, little boy. You're quite the handsome little devil. Hee\nhee!

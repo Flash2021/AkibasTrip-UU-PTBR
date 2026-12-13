@@ -1,0 +1,45 @@
+# FAB04341.bin JP 4FF0886D.bin
+0	Sakaguchi	3259	う、うう……重い……	Oof, this is...really heavy...
+1	Sakaguchi	3260	なんで私がこんな目に……	Why do I have to do this?
+2	Shion	2574	つべこべ言わずに手を動かしなさい！	Stop whining and get back to work!
+3	Shion	None	……あら？　目が覚めたみたいね。	Well, good morning!
+4	Shion	None	何をやっているんだ？	What are you doing?
+5	Shion	None	夢でもこんな男にはなりたくない……	Got the smarmy dude working for you again, huh?
+6	Shion	None	哀れな男の哀愁を感じる	I sense the sorrow of a pitiful man nearby...
+7	Sakaguchi	3261	余計なおせわだ！	Why don't you mind your own business?!
+8	Shion	2576	坂口くんにはね、\n手術用の医療器具をここまで持ってきてもらったのよ。	Sakaguchi's harmless, don't worry. I simply had him bring\nme some medical implements.
+9	Sakaguchi	3262	これで全部だと思いますが……大体、人手ならもっといるでしょう？\nなんで私が荷物運びを……	This should be all of them, but...there are plenty of other\npeople to choose from at the company, you know! Why\nmust I do all the heavy lifting here?!
+10	Shion	2577	あら、そんなの……\nこのシステムが起動したら、普通の人は無事では済まないわ。	My, my, such hostility! You realize if this system were to be\nactivated, everyone in town would be in danger, right?
+11	Shion	2579	手伝ってもらった人に何かあったら大変じゃない！	And I'd hate to see anything happen to someone who's\nbeen so very helpful to me...
+12	Sakaguchi	3263	わ、私は嫌ですよ！　巻き添えは！	I-I would too! Please don't get me involved!
+13	Shion	2580	あら！\nこれくらい罪滅ぼしにはちょうどいいんじゃない？	Glad to see we're in agreement. We can just call this an act\nof atonement on your part. Seems only fitting, don't you\nthink?
+14	Shion	2581	私がＣＥＯを辞めた原因はなんだったかしら……	After all, I did recently step down as CEO. Can't imagine why\nI would've ever done such a thing...can you?
+15	Sakaguchi	3264	ああ、もう、わかりましたよ！\n手伝えばいいんでしょう！　手伝えば！	Fine, fine, you've made your point! I'll help!
+16	Shion	None	そうそう！　黙って働く！	That's a good boy. Quietly, now, please!
+17	Shion	None	やっぱり何か弱みを握っているのか？	I take it you've got something on him?
+18	Shion	None	……なんで坂口がいう事をきくんだ？	How come Sakaguchi is taking orders from you?
+19	Shion	None	何がどうなればこういう事態になるんだ？	So...how did this arrangement come about?
+20	Shion	2583	あー、実を言うとね……	Oh, well, actually...
+21	Shion	None	本家に頼んで大師本製薬の会長職を譲ってもらったの。	I spoke to the head of the family and got my job back as\npresident.
+22	Shion	None	……はい？	...Uh...seriously?
+23	Shion	None	……へ？	...Excusez-moi?
+24	Shion	None	……えぇ～！	...Whaaaaat?!
+25	Shion	2585	元々、株式の６割くらいを霞会と大師本家が押さえてるのよね、あの会社。	Well, naturally, the Kasugai and Daishihon families are\nmajority shareholders, controlling around 60% of the\ncompany's stock.
+26	Shion	2586	つまり……	Which means...
+27	Sakaguchi	3265	せっかく追い出したのに上司として戻ってきちゃったんですよ！\nこのヒト！	Which means she was able to buy her way back to the top\ndespite my best efforts to drive her out, the little shrew!
+28	Shion	2587	そう！　その通り！\nけどダメよ～坂口くん、会長をこのヒト呼ばわりしちゃ！	You're damned right I was! But Sakaguchi, you really should\nwatch your mouth. Calling your company president a shrew\ndoes you no favors!
+29	Sakaguchi	3266	はっはひ！　すみませんです！	Y-Yes, Ma'am! Sorry, Ma'am!
+30	Shion	2588	……っと、どうやら厄介なお客が来るみたいよ。	...So, it seems we have some uninvited guests on the way.
+31	Shion	2589	さすがは自警団のみんなね……どうしたものかしら……	Those Freedom Fighters are a clever lot, I must say.
+32	Shion	2590	<player>……まだ体は動くかしら？	<player>, can you move yet?
+33	Shion	None	お願い。もう少しだけ、私に時間を頂戴……	I need just a little more time...so if you could...
+34	Shion	None	……わかった。	...All right.
+35	Shion	None	やってみる。	I'll see what I can do.
+36	Shion	None	返り討ちにしてくれる！	I'll take them by surprise for sure!
+37	Shion	2592	ごめんなさい……みんなと戦うのは辛いと思うけど。	I'm so sorry. I know you'd rather do anything else than\nfight your friends.
+38	Shion	2593	坂口くんも一緒に戦ってくれるから……	But, for what it's worth, Sakaguchi's going to fight by your\nside to make things easier.
+39	Sakaguchi	3267	……って、なんで私が！！	What? Why me?!
+40	Shion	2594	だって、私は手が離せないし、傷もひどいし……ねぇ？	I'm busy, that's why! And I'm injured. Or have you\nforgotten?
+41	Shion	2595	準備が整うまで時間を稼いできて……	Just buy me some time until everything's ready.
+42	Shion	2596	彼らは……中央通りにいるみたいだから。	They're on Main Street, apparently.
+43	Shion	2597	無理はしないでね……	Be careful. And...go easy on them.

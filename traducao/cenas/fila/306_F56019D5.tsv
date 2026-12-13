@@ -1,0 +1,43 @@
+# F56019D5.bin JP 4AA05F01.bin
+0	Shion	2262	こんにちわー。あ、いたいた。	Hello? Ah, good, you're here!
+1	Shion	2263	今、時間あるかしら？	Could I have a moment of your time?
+2	Shion	2264	ちょーっと、お願いがあるんだけど……	I have a small favor to ask, you see.
+3	Shion	None	少しだけ、<player>君の血が欲しいのよ。	I don't know how to say this, but...could I impose upon you\nto give me a small amount of your blood, <player>?
+4	Shion	None	何に使うんだ？	What do you need it for?
+5	Shion	None	飲むのか？	Are you going to drink it?
+6	Shion	None	新手のプロポーズですか？	Is this some new-age marriage proposal?
+7	Shion	2266	別に怪しいことには使わないわよ。\nこれから説明するわ。	Oh, nothing untoward, I assure you. Allow me to explain.
+8	Shion	2267	えーっと……突っ込んだ方が良いのかしら？	Ummmm...perhaps I should explain.
+9	Shion	2268	いやいや、ないから。	No, nonono, nothing of the sort!
+10	Shion	2269	前に、<player>君の遺伝子情報を調べたでしょ？	As you might recall, I began studying your genetic profile\nnot long after we met.
+11	Shion	2270	あれから時間もたったから、\n経過観察も兼ねて再検査しとこうと思って……	Well, it's been quite some time since I last examined the\nsample I took from you, so I thought a followup might be in\norder.
+12	Shion	2271	<player>君は魔骸者と夜咬の眷属、\nふたつの血を併せた希有な存在だからね。	You are, after all, a rather unique case, existing as both\na Synthister and a Nighteater at the same time.
+13	Shion	2272	<player>君を人間に戻す手がかりも、\nなんとか見つけないといけないしね～。	And I do feel obligated to help find some means of\nreturning you to human form.
+14	Shion	2273	じゃ、左手を出してね。\nすぐに終わるから。	So, if you'd please give me your left hand, this will only take\na moment.
+15	Shion	2274	はい、これでオッケー。	There we are!
+16	Shion	2275	さっそく持ち帰って、私のラボで調べてみることにするわ。	I'll take this back to the lab at once and see what I can\nuncover.
+17	Shion	2276	そういえば……	But before I go...
+18	Shion	2277	<player>君も雰囲気がずいぶん変わったわよね～。	I thought I should tell you, you seem like a new man these\ndays.
+19	Shion	2278	もちろん、いい方向にね。	And I mean that in the best possible way, of course!
+20	Shion	2279	前は……何だか頼りなくて、\n状況に流されるまま動いてる感じだったけど。	The first time we spoke, you seemed...unreliable. As if\nyou'd fallen into a stream and were just allowing the\ncurrent to carry you where it may.
+21	Shion	2280	今の<player>君は自分の意思で……、目的を持って行動してる。	But now, you act of your own volition, with your own goals\nand desires at the forefront of your mind.
+22	Shion	None	この街を……自警団のみんなを、大切にしてる気持ちが伝わってくるのよ。	It's clear just how much you care for this town...and for your\nFreedom Fighter companions.
+23	Shion	None	おわかりいただけただろうか……	So, now you know my true heart.
+24	Shion	None	さすが社長！  お目が高い！	Way to go, Prez! You got me all figured out.
+25	Shion	None	霞会さんも大切な一人ですよ。	And for you, Ms. Kasugai.
+26	Shion	2282	ふふ……何言ってんだか。\nお姉さんをからかっちゃダメよ。	Hee hee. Good to see your sense of humor hasn't changed.\nBut you mustn't tease your big sister so!
+27	Shion	2283	血液検査のほう、何か面白い結果が出たらすぐに教えるわね。	If I learn anything interesting from the blood test, I'll be\nsure to let you know.
+28	Shion	2284	それじゃ、またね。	Until we meet again, mon ami!
+29	Rin	4880	……ん？　そこにいるのは……	Huh? Wait, was that...?
+30	Rin	4881	<player>と……霞会 志遠……何をやってるんですの……？	Shion Kasugai...? What did she want with you, <player>?
+31	Kati	None	霞会サン、何だかウキウキしてましたヨ。	She certainly seemed cheerful!
+32	Kati	None	ふたりだけの秘密だ。	Oh, I'll never tell.
+33	Kati	None	気のせいじゃないか？	That's just how she is. Think nothing of it.
+34	Kati	None	……初めてを奪われた……	It was my first time...and she took it away...
+35	Rin	4882	ふんっ、そう……	Hmph. Fine, be that way.
+36	Kati	1544	んー、気のせいには見えませんでしたケド。\nニヨニヨ……	Mmm, she looked much happier than usual to me, if you\nunderstand! Wink, wink!
+37	Rin	4883	は、初めて！？　何をしてたんですの！？	Y-Your first time? First time for what?!
+38	Rin	4884	……それはともかく、<player>はパトロールの時間ですわよ。	Anyway, isn't it about time for you to go on patrol, <player>?
+39	Kati	1545	今日はワタシもご一緒しますネ。	I'll go with you today.
+40	Rin	4885	ねえさまばかりに苦労をかけるわけにはいきませんから。	As will I. You've been working my sister ragged. It's about\ntime you give someone else a chance.
+41	Kati	1546	じゃあ、ジャンク通りにレッツゴーですヨ！	Let's go, then, to Junk Street. We're off!

@@ -1,0 +1,44 @@
+# B8DB6682.bin JP 0E1BABAE.bin
+0	Yuto	444	急に呼び出してすまないね。でも、早く知らせた方がいいと思って。	Sorry to have called you back so suddenly, but I thought you\nshould know about this as soon as possible.
+1	Yuto	445	この地図を見てほしいんだ。	Take a look at this map.
+2	Kati	1601	これは……アキバマップですネ。マップの上の点はなんデス？	This is...a map of Akiba. But what are the points you placed\non it?
+3	Yuto	446	その点は、魔骸者事件が起こった場所だよ。	Those are the locations of all known Synthister incidents\nthus far.
+4	Master	1977	おお～、よく作ったな。	Wow. Nice work!
+5	Master	1978	さすが悠斗だな。\nこういう気の利いたもんは、戒斗じゃ無理だからな。	This is why you're the dependable one. Your brother never\ncould've put that together.
+6	Kaito	270	ぬうううう！　俺だって本気を出せばそれぐらい……	Oh, come on! I totally could have! Just 'cause I don't always\nwork hard doesn't mean I can't...
+7	Tohko	823	……で？　それがどうしたの？	...So, what did you find out?
+8	Yuto	447	秋葉原駅を中心として、ちょうど円形。	The incidents are all contained within a near-perfect circle\naround Akihabara Station.
+9	Yuto	448	半径四百メートルの範囲内に、すべての事件が収まっているんだ。	Every single attack has taken place within a 400-meter\nradius of that one spot.
+10	Kaito	271	わかった！　つまり…………	Oh, whoa! So what you're saying is...
+11	Kaito	272	……どういうことだ？	...What are you saying, exactly?
+12	Tohko	824	………。	...
+13	Yuto	449	何がどうって事は言えないけど……、\nやっぱりアキバである理由があるんだと思う……この事件。	Well, I'm still not entirely certain about anything, of course,\nbut a distinct pattern like this may be the smoking gun that\ntells us why Akiba was targeted.
+14	Master	1979	ふむ。ただ人が多い場所を選ぶなら、新宿や池袋、\n何だったら、お隣の東京でもいいはずだからな。	Hmm. You got a point. If all that mattered was havin' lots of\npeople around, they coulda picked Shinjuku, or Ikebukuro,\nor...hell, downtown Tokyo.
+15	Yuto	453	だから、その理由がわかれば、事件解決にも繋がると思うんだ！	Exactly. And if we can determine the reason Akiba was\nchosen, we might have an easier time figuring out how to\nput a stop to all this.
+16	Tohko	826	なんだろうねー。\nアキバにしかないもの……メイドとか同人誌とか？	Right, so what it is about Akiba that you can't find anywhere\nelse? Um...maids, or fan comics, maybe?
+17	Rin	5076	そういった意味では、特殊すぎる街ですから……\n特定は容易じゃないと思いますわ……	There's a lot around here you can't find anywhere else.\nIf that's all we have to go on, we're not much better off\nthan before...\n
+18	Kati	1602	あれ？　霞会サンからメールですね。	Hmm? I received a mail from Ms. Kasugai.
+19	Tohko	827	え？　何の用だろ。	Oh? What about?
+20	Kati	1603	えーっと、「助けて！中央通りのスーツ専門店近くの路地」\nって、書いてありますねー。	Let's see. It says, "Help! In alley near suit shop on Main\nStreet."
+21	Yuto	454	……なんだって！	What?!
+22	Tohko	828	霞会さんに何かあったんじゃ……助けに行かないと……！ 	If Ms. Kasugai is in trouble, we have to go save her!
+23	Rin	5077	ちょっと待ちなさい！\nあたし達をおびき寄せる罠かもしれませんわ。	Hold it! How do we know this isn't a trap?
+24	Shizuku	4111	確かに……	That is a distinct possibility.
+25	Tohko	829	で、でも！　ほっとくわけにはいかないでしょ？	B-But...she's specifically asking for our help. We can't just\nignore her!
+26	Rin	4736	じゃあ、<player>にでも様子を見に行かせてはどうでしょう、\nねえさま？	<player>, we could send you to scope things out. What do\nyou think, Sis, would that work?
+27	Shizuku	4112	彼一人で、ということ？	You mean, by himself?
+28	Rin	None	ええ。それならたとえ罠だとしても、ねえさまは安全ですもの。	Yeah. That way, even if it is a trap, he can probably deal\nwith it.
+29	Rin	None	わかった、俺が行こう。	All right. I'll get going.
+30	Rin	None	指図は受けない。	You don't own me. I don't have to go anywhere.
+31	Rin	None	ひとりでじゅうぶんですよ。	I can do this. I'm a one-man army.
+32	Tohko	830	いいの？　あんた一人で請け負っちゃって……	You sure you're willing to take this on all by yourself?
+33	Rin	4738	こういう時に活躍するのが、下僕の役目ですわ。	It's a lowly minion's duty to throw himself into harm's way\nin times like these.
+34	Rin	4739	口答えなんて生意気ですわ。いいから行くんですの！	I don't remember giving you permission to backtalk. Get moving!
+35	Master	1881	案外危機感ねえなあ、オマエさんも。	Man, ain't you worried at all? Even a little? Seems like\ny'oughtta be.
+36	Kati	1372	実力者のヨユーですかねー？	Could it be he simply has too much self-confidence?
+37	Tohko	831	ちょっとまちなさいよ！	Okay, just stop right there!
+38	Tohko	832	あたしも一緒に行くわ！　二人なら何かあっても安心でしょ！	I'm going with you. That way, you've got someone watching\nyour back if anything happens!
+39	Master	1882	二人なら何かあっても……なぁ（ニヤニヤ）	If the two o' you go out there together, I'm bettin'\nsomething's gonna happen, all right! Heh...
+40	Tohko	833	ん？　ちょ……！？　ち、ちがうわよ！？	Huh? Wh...N-No! What the hell, Pops?!
+41	Master	1883	冗談冗談！　まあ、罠だと思ったらすぐに帰ってくることだ。\n気を引き締めて行ってこい！	I'm just messin' with you, don't worry! Anyway, if you get\nthe feelin' you're walkin' into a trap, come on back right\naway. And be careful, okay?
+42	Tohko	834	なんなのよ！　もう！	Dammit, that was not funny! Come on, <player>, let's go!

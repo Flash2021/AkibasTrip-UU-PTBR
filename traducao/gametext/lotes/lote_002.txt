@@ -1,0 +1,150 @@
+300	真空管を手に入れた！\n妹に届けよう。	You have acquired a vacuum tube. Now deliver it to your\nlittle sister.
+301	オネエの髪の毛を探してこよう。\n~cffd700ff「空中闘技場」~cffffffffにいる「アントワネット」に\nお願いしてみるか……	The last thing your sister needs is...a lock of an older woman's\nhair?! You should ask Antoinette at the ~cffd700ff[Outdoor Battle Arena]~cffffffff.
+302	オネエの髪の毛を手に入れた！\n妹に届けよう。	You got a lock of hair from Antoinette! Your little sister will\nbe...erm...happy?
+303	作家の情報を集めよう。\nまずは作家の同人誌を売っている~cffd700ff「とらのあな」~cffffffffへ\n行ってみよう。\n\n~cffd700ff「とらのあな」~cffffffffは~cffd700ff「中央通り北東」~cffffffffにあるらしい。	Gather information on the author. The first place you should\ncheck is ~cffd700ff[Toranoana]~cffffffff, where the author's fan comics\nare available for purchase.\n\n~cffd700ff[Toranoana]~cffffffff is located on ~cffd700ff[Main Street Northeast]~cffffffff.
+304	店員の情報によると、「ジョイナス高林」は\n~cffd700ff「めいどりーみん」~cffffffffでよくネームを切っていたようだ。\n~cffd700ff「めいどりーみん」~cffffffffへ行って情報を集めよう。\n\n~cffd700ff「めいどりーみん」~cffffffffは、~cffd700ff「ラジオ会館周辺」~cffffffffの\nカレーショップ向かいにあるらしい。	According to the clerk, Joinus Takabayashi is a regular at the\n~cffd700ff[maidreamin]~cffffffff maid café. Seems like a good place to check.\n\n~cffd700ff[maidreamin]~cffffffff is located across from the curry\nshop in the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+305	メイドさんの情報によると、「ジョイナス高林」は、\n~cffd700ff「秋葉原公園」~cffffffffで気分転換をすることが多いらしい。\n\n~cffd700ff「秋葉原公園」~cffffffffへ向かってみよう。	According to the maid, Joinus Takabayashi often goes to\n~cffd700ff[Akihabara Park]~cffffffff to relax. New destination, GET!
+306	「ジョイナス高林」を助けよう！	Save Joinus Takabayashi!
+307	「ジョイナス高林」を説得しよう！	Persuade Joinus Takabayashi to continue his work.
+308	「ジョイナス高林」がやる気を出してくれた。\n結果を妹に報告しよう。	Joinus Takabayashi is motivated anew. Your sister will be\nmost pleased!
+309	「ジョイナス高林」をフルぼっこしてしまった。\n結果を妹に報告しよう。	You broke Joinus Takabayashi's fragile spirit. Your sister will\nbe...uhh...maybe you shouldn't mention that part?
+310	妹の目的は達成された。\n妹は明日への希望を見つけたようだ。	Your little sister's request has been successfully completed.\nShe has regained her hope for the future.
+311	信じていたのに裏切られたの……\n妹の目的は達成されなかった。	Your little sister's request could not be completed.\nShe feels betrayed. You've let her down, and it seems\nlikely she won't ever let you forget it.
+312	マスターからミッションを受けた。	You've accepted a mission from Pops.
+313	電球を買いに~cffd700ff「ソフマップ　本館」~cffffffffへ行こう。	Go to the ~cffd700ff[sofmap Hon-kan]~cffffffff and buy a lightbulb.
+314	妹を助けよう！	Save your sister!
+315	マスターに電球を届けよう。	Deliver the lightbulb to Pops.
+316	マスターの目的は達成された。	Pops' request has been completed successfully.
+317	マスターの目的は達成されなかった。	Pops' request could not be completed.
+318	妹を~cffd700ff「ヨドバシアキバ」~cffffffffまで連れて行こう。	Take your sister to ~cffd700ff[YODOBASHI AKIBA]~cffffffff.
+319	妹をいじめる二人組を懲らしめよう！	Beat up the two people who are teasing your sister.
+320	なんにせよ、兄として妹を救うことが\nできたに違いない！\n……はずだよな。	As <sister>'s big brother, you absolutely should've been able\nto save her. Seriously...
+321	妹を懲らしめよう！	Beat up your little sister!
+322	妹を泣かせてしまった……。\nいくらなんでもやりすぎたかな。	You made your sister cry. That...was going too far.
+323	喧嘩両成敗！\n3人とも懲らしめよう！	No one is blameless in an all-out brawl. Beat up everyone!
+324	いくら両成敗とはいっても、\nさすがに本気でやりすぎたか。\n反省、反省。	Everybody may have been at fault, but you definitely crossed\nthe line. Bad brother, bad!
+325	妹の目的は達成された。\n妹は大切なものを取り戻すことができた。	Your little sister's request has been successfully completed\nin full. She was able to regain what's important to her.
+326	依頼主のアクワイアスタッフに会う。\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffの\nファーストフード店の前にいる。\n\n今度発売されるアキ通の記事１ページをかけて\n脱衣競技大会が開かれるらしい。\nその大会で優勝し、記事１ページを手に入れてほしい\nという依頼。	Your client is a member of the development staff at a humble\ngame studio called ACQUIRE. (I hear they make good stuff!)\nHe's waiting by the fast food place in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nAkitsu magazine is holding a strip battle tournament, and the\nprize is a one-page spread in the next issue. Your task is\nsimple: enter the tournament and win ACQUIRE that page!
+327	脱衣競技大会は~cffd700ff「空中闘技場」~cffffffffで行われるらしい。\n会場に向かおう。	The strip battle tournament will be held at the\n~cffd700ff[Outdoor Battle Arena]~cffffffff. Better get moving!
+328	周りは全員敵だ。\n大会参加者の服を剥ぎとり、最後の一人になれ。	Everyone's an enemy! Remove the other participants'\nclothing and be the last one (un)exposed.
+329	アキ通の記事１ページを手に入れた。\n依頼主に結果を報告しよう。	You've secured the one-page spread in Akitsu magazine.\nReport your results to the client.
+330	脱がしの境地	State of Stripping
+331	依頼主の目的は達成された。	The client's request has been completed, and the world is\na less mysterious place now because of it (but in a good way!).
+332	依頼主は元エージェント\n依頼主は~cffd700ff「ジャンク通り」~cffffffffにいる。\n\n最近、街の魔骸者が多くなっているらしい。\n街の魔骸者を減らしてほしいという依頼。	Your client is a former agent. He's on ~cffd700ff[Junk Street]~cffffffff.\n\nRecently, there's been a notable increase in Synthister\nactivity, and he wants you to help slim their numbers.
+333	秋葉原にいる人々の中から魔骸者を見つけ出し、討伐しろ。\n一般人と間違えないよう、必ずカメラで確認すること。\n今回の依頼は２人の討伐だ。	Search for Synthisters posing as regular Akihabara residents\nand defeat them. Make sure to use the smartphone app so you\ndon't mistakenly attack any "normies." This request requires\nyou to defeat two Synthisters.
+334	魔骸者を討伐した。\n依頼主に報告しよう。	Synthisters defeated! Report back to the client.
+335	依頼主の目的は達成された。	The client's request has been completed successfully.\nYou showed good form out there!
+336	依頼主のアキバ防犯協会員に会う。\n依頼主は~cffd700ff「中央通り南東」~cffffffffにいる。\n\n最近、秋葉原でマナーの悪い一団が増えているらしい。\n安全に楽しくこの街を観光するために、\n力づくでもマナー違反者を取り締まってほしいという依頼。	Your client is a member of the Akiba Crime Prevention\nCommittee. Meet him on ~cffd700ff[Main Street Southeast]~cffffffff.\n\nIll-mannered groups have been on the rise in Akihabara lately,\nand the client wants you to help set them on the right track\nthrough brute force in order to make the city safer and more\nenjoyable for tourists.
+337	秋葉原をパトロールし、\nマナー違反者を取り締まろう。\n重点的に見回りをして欲しい場所は以下の通り。\n・~cffd700ff「ラジオ会館周辺」~cffffffff\n・~cffd700ff「電気街口広場」~cffffffff\n・~cffd700ff「ジャンク通り」~cffffffff\n・~cffd700ff「ＵＤ＋」~cffffffff\n\nマナー違反者を３組懲らしめたら、戻って報告しよう。	Patrol Akihabara in search of ill-mannered ruffians.\n\nFocus your attention on the following areas:\n- ~cffd700ff[Radio Kaikan Area]~cffffffff\n- ~cffd700ff[Electric Town Plaza]~cffffffff\n- ~cffd700ff[Junk Street]~cffffffff\n- ~cffd700ff[UD+]~cffffffff\n\nAfter you've taken out three groups of ill-mannered\nindividuals, return and report.
+338	マナー違反者を取り締まった。\n依頼主に報告しに行こう。	You've conquered the ill-mannered. Go to the client and\nmake your report.
+339	依頼主の目的は達成された。	The client's request has been completed...for now.
+340	依頼主のチンピラに会う。\n依頼主は~cffd700ff「電気街改札口」~cffffffffにいる。\n音楽に興味があり、自分に似合う\n楽器を持ってきてほしいという依頼。	Your client is a common street thug. He's waiting for you at\nthe station's ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHe has an interest in music and wants to find an instrument\nto suit his specific tastes.
+341	どんな楽器が似合うかな？	What Does a Simple Thug Play?
+342	依頼主に似合いそうな楽器を探して\n依頼主に渡そう。	Find an instrument that suits the client and deliver\nit to him.
+343	お似合いの楽器	A Suitable Instrument
+344	依頼主の目的は達成された。	The client's request has been completed successfully.\nThat thug is now ready to shock the world!
+345	スポーツのすすめ	Sports Jacket
+346	依頼主のサラリーマンに会う。\n依頼主は~cffd700ff「電気街改札口」~cffffffffにいる。\n最近運動不足で、何かスポーツを始めたいという。\nお勧めのスポーツの道具を持ってきて欲しいという依頼。	Your client is an office worker. He's waiting for you at the\nstation's ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHe says he needs to exercise more often, so he wants to\ntry playing a sport. He doesn't know which sport to play,\nhowever, so he wants you to bring him some sports\nequipment that you think might suit him.
+347	どんなスポーツがいいだろう？	Play What?!
+348	依頼主にお勧めのスポーツの道具を探して\n依頼主に渡そう。	Find a piece of sports equipment that suits the client\nand deliver it to him.
+349	健康のために	To Your Health
+350	依頼主の目的は達成された。	The client's request has been completed successfully.\nUhh... How 'bout that local sports team, huh?
+351	モニターがつかない！	My Monitor Died On Me!
+352	依頼主の男子高校生に会う。\n依頼主は~cffd700ff「中央通り南西」~cffffffffにいる。\n今まで使っていたモニターが壊れたため\n新しいモニターが欲しいという依頼。	Your client is a male high school student. He says he'll be\nwaiting for you on ~cffd700ff[Main Street Southwest]~cffffffff.\n\nThe monitor he was using with his computer broke, so he's\nin the market for a new one.
+353	いまどきブラウン管……？	A CRT, In This Day and Age?!
+354	モニターを手に入れて依頼主に渡そう。	Obtain a monitor and deliver it to the client.
+355	念願の薄型モニター	Flat Screen, Big Smile
+356	依頼主の目的は達成された。	The client's request has been completed successfully.\nWelcome to the modern age, my friend!
+357	仕事に打ち込む情熱	Struck By the Upgrade Bug
+358	依頼主のサラリーマンに会う。\n依頼主は~cffd700ff「昭和通り改札口」~cffffffffにいる。\n仕事のためにノートPCが欲しいという依頼。	Your client is an office worker. He says he'll be waiting for\nyou at the ~cffd700ff[Showa Street Exit]~cffffffff from the station.\n\nHe's requesting a laptop for work. But not just any laptop\nwill do!
+359	いつでもどこでもお仕事	Work Anywhere, Anytime
+360	ノートPCを手に入れて依頼主に渡そう。	Obtain a laptop and deliver it to the client.
+361	２４時間働けますか	Can He Work 24 Hours Straight?
+362	依頼主の目的は達成された。	The client's request has been completed successfully.\nHe is now portable and proud!
+363	オシャレへの目覚め	Wake Up to the Hipness
+364	依頼主のアキバ女子に会う。\n依頼主は~cffd700ff「中央通り北東」~cffffffffにいる。\n最近オシャレに興味があり、色々な服を集めているが\nなかなか手に入らない服があるので集めて欲しいという依頼。	Your client is a girl from Akiba. She's waiting for you on\n~cffd700ff[Main Street Northeast]~cffffffff.\n\nShe's recently started getting into popular fashion and\nhas been collecting all manner of outfits. This particular\nrequest is for you to find her some hard-to-get clothing.
+365	男ものもあるよ……？	There Are Men's Outfits in Here...?
+366	「安手のウインドブレーカー」\n「黒の反抗的ジャケット」\n「ケミカルウォッシュジーンズ」\n「レディースデニムパンツ」\nを集めて依頼主に渡そう。	Gather the following items and deliver them to the client:\n- Cheap Windbreaker\n- Rebel's Black Jacket\n- Acid-Washed Jeans\n- Ladies' Denim Pants
+367	衣装コレクター	Presenting: The New You
+368	依頼主の目的は達成された。	The client's request has been completed successfully.\nAnd man, she is gonna look awesome in that getup!
+369	生命の危機	Hazardous to Your Life
+370	依頼主の自由人に会う。\n依頼主は~cffd700ff「秋葉原公園」~cffffffffにいる。\nどうしてもケバブが食べたいという依頼。	Your client is a homeless man at ~cffd700ff[Akihabara Park]~cffffffff.\n\nHis request states that he just really wants to eat a kebab.
+371	食べきれるのか？	Can You Finish It?
+372	ケバブ棒を手に入れて依頼主に渡そう。	Obtain a kebab and deliver it to the client.
+373	本当に食べきった……	Down the Hatch
+374	依頼主の目的は達成された。	The client's request has been completed successfully.\nOm nom nom!
+375	選択⑥ 	Select ⑥ 
+376	依頼：「不幸なアキバの恋人」についての確認	Status update: [Starman-Crossed Lovers]
+377	マスター	Kihachi Sugiyama
+378	お前が受けている依頼の「不幸なアキバの恋人」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Starman-Crossed Lovers"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+379	依頼：「アイドル活動はプライスレス」についての確認	Status update: [iDOL dIS@STER]
+380	お前が受けている依頼の「アイドル活動はプライスレス」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "iDOL dIS@STER" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+381	依頼：「公園に集う「不」のオーラ」についての確認	Status update: [Uneasy Aura in the Park]
+382	お前が受けている依頼の「公園に集う「不」のオーラ」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Uneasy Aura in the Park"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+383	依頼：「代理名所観光」についての確認	Status update: [Proxy Attractions]
+384	お前が受けている依頼の「代理名所観光」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Proxy Attractions"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+385	依頼：「インドアーズＸＰ争奪戦」についての確認	Status update: [The InDoors XP Challenge]
+386	お前が受けている依頼の「インドアーズＸＰ争奪戦」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "The InDoors XP Challenge"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+387	依頼：「つぶやきにはご注意を」についての確認	Status update: [Beware the Power of the Plip]
+388	お前が受けている依頼の「つぶやきにはご注意を」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Beware the Power of the Plip"\nrequest, the client sent a reminder. If you don't\nfinish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+389	依頼：「メイドカフェオープニングスタッフ募集！」についての確認	Status update: [Maid Café Help Wanted]
+390	お前が受けている依頼の「メイドカフェオープニングスタッフ募集！」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Maid Café Help Wanted"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+391	依頼：「等身大のアンリアル」についての確認	Status update: [The Realest Unreal]
+392	お前が受けている依頼の「等身大のアンリアル」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "The Realest Unreal" request,\nthe client sent a reminder. If you don't finish it\nsoon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+393	依頼：「大事なのは見た目」についての確認	Status update: [Look But Don't Touch]
+394	お前が受けている依頼の「大事なのは見た目」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Look But Don't Touch"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+395	依頼：「それなんてエロゲ」についての確認	Status update: [Like the Start of a Hentai Game]
+396	お前が受けている依頼の「それなんてエロゲ」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Like the Start of a Hentai\nGame" request, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+397	依頼：「アキバナビゲーター」についての確認	Status update: [Akiba Navigator]
+398	お前が受けている依頼の「アキバナビゲーター」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Akiba Navigator" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+399	依頼：「オタク、ビフォーアフター」についての確認	Status update: [Otaku: Before and After]
+400	お前が受けている依頼の「オタク、ビフォーアフター」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Otaku: Before and After"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+401	依頼：「マギの秘密研究   」についての確認	Status update: [Magi's Secret Experiment]
+402	お前が受けている依頼の「マギの秘密研究   」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Magi's Secret Experiment"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+403	依頼：「公衆マナーは守って」についての確認	Status update: [Common Courtesy]
+404	お前が受けている依頼の「公衆マナーは守って」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Common Courtesy"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+405	依頼：「記念撮影カメラマン」についての確認	Status update: [Akiba In a Good Light]
+406	お前が受けている依頼の「記念撮影カメラマン」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Akiba In a Good Light"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+407	依頼：「エウリアン・ウォーズ」についての確認	Status update: [Artlien Wars]
+408	お前が受けている依頼の「エウリアン・ウォーズ」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Artlien Wars" request, the\nclient sent a reminder. If you don't finish it\nsoon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+409	依頼：「アイドル活動はプライスレス２」についての確認	Status update: [iDOL dIS@STER 2]
+410	お前が受けている依頼の「アイドル活動はプライスレス２」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "iDOL dIS@STER 2" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+411	依頼：「大事なのは見た目２」についての確認	Status update: [Look But Don't Touch 2]
+412	お前が受けている依頼の「大事なのは見た目２」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Look But Don't Touch 2"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+413	依頼：「アキバナビゲーター２」についての確認	Status update: [Akiba Navigator 2]
+414	お前が受けている依頼の「アキバナビゲーター２」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Akiba Navigator 2" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+415	依頼：「マギの秘密研究 ２」についての確認	Status update: [Magi's Secret Experiment 2]
+416	お前が受けている依頼の「マギの秘密研究 ２」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Magi's Secret Experiment 2"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+417	依頼：「マギの秘密研究 ３」についての確認	Status update: [Magi's Secret Experiment 3]
+418	お前が受けている依頼の「マギの秘密研究 ３」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Magi's Secret Experiment 3"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+419	依頼：「ミッション：シスターズウィッシュ」についての確認	Status update: [Mission: Sister's Wish]
+420	<sister>	<sister>
+421	にぃににお願いしている「ミッション：シスターズウィッシュ」なんだけど、\nまだ終わらない？\nもう待てないから、あと少ししたら依頼を取り消しちゃうよ。\n\n妹の好感度を上げたいなら、必死に依頼を終わらせるべし！	This is in regards to "Mission: Sister's Wish."\nAren't you done yet? I can't wait much longer.\nI'm gonna cancel soon.\n\nIf you want your little sister's affection for you\nto shoot up in the rankings, you'd better get to\nit, brother! I'm counting on you!
+422	依頼：「ミッション：シスターズウィッシュ２」についての確認	Status update: [Mission: Sister's Wish 2]
+423	にぃににお願いしている「ミッション：シスターズウィッシュ２」なんだけど、\nまだ終わらない？\nもう待てないから、あと少ししたら依頼を取り消しちゃうよ。\n\n妹の好感度を上げたいなら、必死に依頼を終わらせるべし！	This is in regards to "Mission: Sister's Wish 2."\nAren't you done yet? I can't wait much longer.\nI'm gonna cancel soon.\n\nIf you want your little sister's affection for you\nto shoot up in the rankings, you'd better get to\nit, brother! I'm counting on you!
+424	依頼：「ミッション：シスターズウィッシュ３」についての確認	Status update: [Mission: Sister's Wish 3]
+425	にぃににお願いしている「ミッション：シスターズウィッシュ３」なんだけど、\nまだ終わらない？\nもう待てないから、あと少ししたら依頼を取り消しちゃうよ。\n\n妹の好感度を上げたいなら、必死に依頼を終わらせるべし！	This is in regards to "Mission: Sister's Wish 3."\nAren't you done yet? I can't wait much longer.\nI'm gonna cancel soon.\n\nIf you want your little sister's affection for you\nto shoot up in the rankings, you'd better get to\nit, brother! I'm counting on you!
+426	依頼：「ミッション：シスターズウィッシュ４」についての確認	Status update: [Mission: Sister's Wish 4]
+427	にぃににお願いしている「ミッション：シスターズウィッシュ４」なんだけど、\nまだ終わらない？\nもう待てないから、あと少ししたら依頼を取り消しちゃうよ。\n\n妹の好感度を上げたいなら、必死に依頼を終わらせるべし！	This is in regards to "Mission: Sister's Wish 4."\nAren't you done yet? I can't wait much longer.\nI'm gonna cancel soon.\n\nIf you want your little sister's affection for you\nto shoot up in the rankings, you'd better get to\nit, brother! I'm counting on you!
+428	依頼：「マスターからの呼び出し」についての確認	Status update: [Favor For Pops]
+429	お前に頼んだ「マスターからの呼び出し」だけど、まだ終らないか？\nいいかげん、お使いの電球を買って帰ってきて欲しいんだが。\n\nこのまま買って帰ってこないようならお駄賃はあげないぞ。\n最速で買ってきてくれよな、頼むぜ。	Hey, I really need that light bulb. If you don't\ncome back with it soon, you aren't getting\nany tip, so hurry it up already, okay?
+430	依頼：「妹のボディーガード」についての確認	Status update: [Sister's Bodyguard]
+431	にぃににお願いしている「妹のボディーガード」なんだけど、\nまだ終わらない？\nもう待てないから、あと少ししたら依頼を取り消しちゃうよ。\n\n妹の好感度を上げたいなら、必死に依頼を終わらせるべし！	This is in regards to "Sister's Bodyguard."\nAren't you done yet? I can't wait much longer.\nI'm gonna cancel soon.\n\nIf you want your little sister's affection for you\nto shoot up in the rankings, you'd better get to\nit, brother! I'm counting on you!
+432	依頼：「脱衣戦争　～アキ通杯～」についての確認	Status update: [Strip Wars: Akitsu Cup]
+433	お前が受けている依頼の「脱衣戦争　～アキ通杯～」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Strip Wars: Akitsu Cup"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+434	依頼：「魔骸狩り」についての確認	Status update: [Synthister Hunter]
+435	お前が受けている依頼の「魔骸狩り」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Synthister Hunter" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+436	依頼：「マナーモード」についての確認	Status update: [Silent Mode]
+437	お前が受けている依頼の「マナーモード」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Silent Mode" request, the\nclient sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+438	依頼：「衝撃ポニーステーション大人買い」についての確認	Status update: [Such Shougeki PonyStation!]
+439	お前が受けている依頼の「衝撃ポニーステーション大人買い」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Such Shougeki PonyStation!"\nrequest, Kati says you're taking way too long.\nIf you don't finish it soon, she's gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it for Kati, man! Don't leave\nher hanging!
+440	依頼：「魔骸狩り２」についての確認	Status update: [Synthister Hunter 2]
+441	お前が受けている依頼の「魔骸狩り２」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Synthister Hunter 2" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+442	依頼：「魔骸狩り３」についての確認	Status update: [Synthister Hunter 3]
+443	お前が受けている依頼の「魔骸狩り３」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Synthister Hunter 3" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+444	依頼：「メイドへの一歩」についての確認	Status update: [A Step Toward Maid(en)hood]
+445	お前が受けている依頼の「メイドへの一歩」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "A Step Toward Maid(en)hood"\nrequest, the client sent a reminder. If you don't\nfinish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+446	依頼：「代理グルメ観光」についての確認	Status update: [Proxy Gourmet]
+447	お前が受けている依頼の「代理グルメ観光」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Proxy Gourmet" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+448	依頼：「代理看板観光」についての確認	Status update: [Proxy Animu]
+449	お前が受けている依頼の「代理看板観光」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Proxy Animu" request, the\nclient sent a reminder. If you don't finish it\nsoon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.

@@ -1,0 +1,150 @@
+4050	<n> Strip	<n>
+4051	<n> 通り	<n>
+4052	<n> 種	<n>
+4053	<n> 個	<n>
+4054	<string>	<string>
+4055	ダミー	Dummy
+4056	アキバマップへ	Exit to Map
+4057	電気街改札口	Electric Town Exit
+4058	電気街口広場	Electric Town Plaza
+4059	ラジオ会館周辺	Radio Kaikan Area
+4060	中央通り	Main Street
+4061	中央通り北西	Main Street NW
+4062	中央通り北東	Main Street NE
+4063	中央通り南西	Main Street SW
+4064	中央通り南東	Main Street SE
+4065	裏通り	Side Streets
+4066	ジャンク通り	Junk Street
+4067	ＵＤ＋	UD+
+4068	秋葉原東口	Akihabara Stn. East Exit
+4069	昭和通り改札口	Showa Street Exit
+4070	ヨドバシカメラ周辺	Yodobashi Area
+4071	秋葉原公園	Akihabara Park
+4072	空中闘技場	Battle Arena
+4073	ラジオ会館	Radio Kaikan
+4074	組織アジト	Organization's Hideout
+4075	秋葉原警察	Akihabara Police Station
+4076	秋森神社	Akimori Shrine
+4077	自宅	Residence
+4078	セーブ	Save
+4079	ラジ館アジト	Radikan Base
+4080	ラジオ会館アジト	Radio Kaikan Base
+4081	秋葉原の外に続く電車に乗ろう。\n向かうはいずこか……。	Here, you can board a train bound for somewhere (anywhere!) that's\nnot Akiba. The question is, where will you go, and what will you do?
+4082	ＵＲ秋葉原駅の電気街口。\n昔ながらの電気屋さん、パーツ屋さん巡り、\nゲーム、アニメグッズなど、萌えを求めるときも、\nこちらの改札から。	Electric Town exit from UR Akihabara Station. If you ever have a need\nfor electronics, spare parts, games, anime goods or just a healthy dose\nof "moe" subculture, this is your stop.
+4083	近年整備された、電気街口の玄関となる広場。\n正面には、ＵＤ＋やトイビルなどがあり、\nアイドルカフェなどもあり、入ってすぐ新しさを感じる場所。	Recently built, this is the main plaza and gate to Electric Town. Towered\nover by the massive UD+ and Toi buildings and featuring a popular idol\ncafé, this is an area that truly represents modern Akiba in all its glory.
+4084	ヨドバシカメラ周辺	Yodobashi Camera Area
+4085	自警団アジト	Freedom Fighters' Base
+4086	研究所	Laboratory
+4087	<player>	<player>
+4088	刻風 雫	Shizuku Tokikaze
+4089	刻風 霖	Rin Tokikaze
+4090	鷺坂 登子	Tohko Sagisaka
+4091	カティ・ライコネン	Kati Räikkönen
+4092	霞会 志遠	Shion Kasugai
+4093	立花 戒斗	Kaito Tachibana
+4094	立花 悠斗	Yuto Tachibana
+4095	Rin	Rin
+4096	ハイパー禅夜	Hyper Zenya
+4097	天羽 禅夜？	Zenya Amo?
+4098	アントワネット	Antoinette
+4099	アルバイター	Part-Timer
+4100	自宅警備員	Home Security Officer
+4101	報告に来た魔骸者	Reporting Synthister
+4102	そばに立つ魔骸者	Nearby Synthister
+4103	新手の魔骸者	New Synthister
+4104	一般人っぽい魔骸者	Normal-Looking Synthister
+4105	オタクっぽい魔骸者	Otaku-Like Synthister
+4106	熱狂的なＲｉｎのファン	Passionate Rin Fan
+4107	情報通のＲｉｎのファン	Well-Informed Rin Fan
+4108	叫び続けるＲｉｎのファン	Screaming Rin Fan
+4109	魔骸者戦闘員１	Synthister Soldier #1
+4110	魔骸者戦闘員２	Synthister Soldier #2
+4111	魔骸者戦闘員３	Synthister Soldier #3
+4112	黒ずくめの男性１	Man in Black #1
+4113	黒ずくめの男性２	Man in Black #2
+4114	たむろする魔骸者	Mobbing Synthister
+4115	ヤタベＪｒ．	Yatabe, Jr.
+4116	コスプレカメラ小僧	Cosplay Photographer
+4117	ベテランカメラ小僧	Veteran Photographer
+4118	魔骸者戦闘員	Synthister Soldier
+4119	黒ずくめの男性	Man in Black
+4120	グレースーツの女性	Gray-Suited Woman
+4121	遊びにきていた魔骸者	Anxious Synthister
+4122	ワゴンを物色中の魔骸者	Deal-Seeking Synthister
+4123	男性エージェント	Agent
+4124	キリっとしたイケメンRinファン	Cool-Looking Rin Fan
+4125	頭のよさそうなRinファン	Smart-Looking Rin Fan
+4126	基板をあさりに来た男	Man Seeking Guidance
+4127	坂口の側近	Associate of Sakaguchi's
+4128	グッズショップの店員	Shop Employee
+4129	コスプレした魔骸者	Not-Sure-if-Cosplaying Synthister
+4130	アウトローな魔骸者	Mean-Looking Synthister
+4131	チンピラな魔骸者	Punk Synthister
+4132	フィギュアを愛してやまない青年	Young Man Obsessed with Figurines
+4133	あばれ狂う壮年魔骸者	Synthister Suffering a Violent Mid-Life Crisis
+4134	弱気なオタク魔骸者	Timid Otaku Synthister
+4135	切り込み気質の青年魔骸者	Synthister Who Has a Habit of Butting In
+4136	女性エージェント	Agent
+4137	愛想のいいメイド	Amiable Maid
+4138	荒れ狂うオタク魔骸者	Raging Otaku Synthister
+4139	意識のない青年魔骸者	Unconscious Synthister
+4140	頭の悪そうなＲｉｎファン	None-Too-Bright Rin Fan
+4141	アウトローなＲｉｎファン	Street Punk-ish Rin Fan
+4142	危ないＲｉｎファン	Dangerous Rin Fan
+4143	新手の青年魔骸者	Fresh New Synthister
+4144	世紀末なオタク魔骸者	Turn-of-the-Century Otaku Synthister
+4145	荒ぶる女魔骸者	Raging Female Synthister
+4146	歯止めのきかない女魔骸者	Hard to Handle Synthister
+4147	一般人	Unremarkable Schmoe
+4148	ライトオタク	Light Otaku
+4149	買い物客	Shopper
+4150	目つきの悪いおとこ	Mean-Looking Man
+4151	アキバ好き	Akiba Lover
+4152	ナンパ男	Playboy
+4153	エージェント	Agent
+4154	戦闘員	Soldier
+4155	戦闘員グレート	Soldier First Class
+4156	ファン	Fan
+4157	謎の男	Mysterious Man
+4158	謎の女	Mysterious Woman
+4159	脱衣戦士	Strip Warrior
+4160	強化魔骸者	Enhanced Synthister
+4161	ミュージシャン	Musician
+4162	ナンパ師	Playboy++
+4163	コスプレ女	Cosplayer
+4164	酔っ払い	Drunk
+4165	勧誘員	Solicitor
+4166	アキバ防犯協会員	Community Watchdog
+4167	マスターのツレ	Pops' Old Buddy
+4168	コスプレイヤー	Cosplayer
+4169	献血嬢	Nurse
+4170	献血員	Male Nurse
+4171	街頭ムービー音量	Street Movie Volume
+4172	街頭ムービーの音量の設定を行います	Adjust the volume of ad movies on in-game public monitors.
+4173	言語	Language Settings
+4174	入力	Control Settings
+4175	言語を切りかえます。	Switch languages for in-game voice and/or text.
+4176	入力設定を行います。	Customize button settings.
+4177	ボイス切りかえ	Voice Language
+4178	テキスト切りかえ	Text Language
+4179	ボイスを切りかえます。	Choose the language to be used for in-game voices.
+4180	テキストを切りかえます。	Choose the language to be used for in-game text.
+4181	英語	English
+4182	日本語	Japanese
+4183	ボイスを英語に切りかえます。	Set the language for all in-game voices (sans street ambiance) to English.
+4184	ボイスを日本語に切りかえます。	Set the language for all in-game voices to Japanese.
+4185	テキストを英語に切りかえます。	Set the language for all in-game text to English.
+4186	テキストを日本語に切りかえます。	Set the language for all in-game text to Japanese.
+4187	コントローラー設定	Control Settings
+4188	コントローラー設定を行います。	Alter in-game button settings.
+4189	戒斗　ストリップカットイン	Kaito's Strip Scene Cut-In
+4190	悠斗　ストリップカットイン	Yuto's Strip Scene Cut-In
+4191	マスター　ストリップカットイン	Pops' Strip Scene Cut-In
+4192	坂口　ストリップカットイン	Sakaguchi's Strip Scene Cut-In
+4193	禅夜　ストリップカットイン	Zenya's Strip Scene Cut-In
+4194	宗牙　ストリップカットイン	Soga's Strip Scene Cut-In
+4195	アキバマップ	Akiba Map
+4196	操作ヘルプ変更④ 	Change Control Help ④ 
+4197	名前のテキスト入力で、表示サイズをオーバーしてしまいました。\n一部を削除しました。	The name you've chosen uses too many large characters or\n is too long to display. Please pick something shorter.
+4198	実況	TOYBOX
+4199	タイプＡ	Type A

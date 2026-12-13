@@ -1,0 +1,250 @@
+3000	東京に住んだら秋葉原に\n毎週来られるのか……\n関東に住んでる人が羨ましいです。	If you live in Tokyo, you can come to Akihabara every week...\nI'm so jealous of people living in Kanto.
+3001	今は自由行動時間なんですけど\n東京ディスティニーランドよりも\n秋葉原に来てよかったです！	We've got some free time during our school trip. Man, am I sure glad I\ncame here instead of Tokyo Disneyland!
+3002	あ！　貴方アキバ自警団の人ですか？\nぽつりで知りました！\n人の服を剥ぐＨＥＮＴＡＩなんですよね？	Oh! You're an Akiba Freedom Fighter? I learned about them from Pitter!\nSo you must be that pervert who tears off everyone's clothes, right?
+3003	秋葉原に長期滞在なんかしてませんよ？\n以前貴方が会ったのは\nよく似た別の修学旅行生です。	I'm totally not prolonging my stay in Akihabara. The person you met\nlast time was someone who looked similar to me and also happened to\nbe on a school trip.
+3004	ニュースや新聞には載ってないけど\n秋葉原には怖いバケモノがいるんですよね？\n早く平和になるといいんですけど。	It's not on the news or the net, but there are these terrifying monsters\nin Akihabara, right? I hope things calm down soon. 
+3005	お土産何を買って帰るか迷いますね。\nまさかフィギュアを買って\n帰るわけにはいきませんし……	I always have trouble finding the right souvenir to get. I mean, it's not like\nI can buy a figure and take it home with me...
+3006	キャッチャーゲームでついついお金を\n使ってしまった……\nお土産のお金足りるかなあ？	I spent too much on UFO catchers... I wonder if I'll have enough money\nto buy souvenirs...
+3007	洗濯機を買いに来たはずが\n４Kテレビを買ってしまった……\nまいったなどうしよう……	Shit. I came here to buy a washing machine and came out with a 4K TV...\nWhat should I do?
+3008	いやー秋葉原って\n「電気街」と「昭和通り」では\nぜんぜん風景が違うよねえ。	Akihabara's atmosphere completely changes from Electric Town to\nShowa Street.
+3009	「中央通り」はまだわかるけど\n裏道に入った瞬間迷っちゃうよ。\n複雑だよねえこの街……	I get Main Street, but once you get into the side streets, it becomes a\ntotal maze. This city is so...intricate. 
+3010	秋葉原には半年に一回くらい\n遊びにきちゃうんだ。\n他にはない独特の雰囲気がいいよね。	I come to Akihabara once every six months. Everything here is so\nunique, so it's nice to take a breather here once in a while. 
+3011	最初に秋葉原に来た時うっかり\n価値ある絵の販売員に捕まっちゃってさ\n１時間くらい説明聞いちゃったよ。	When I first came to Akihabara, I was caught by some persistent art\ndealer and had to listen to this stupid presentation for an hour.
+3012	この街にヘンなバケモノがいる？\nおっかしいなあ新聞やニュースには\nそんな話出てないけど……	Are there weird monsters lurking about this city? That's weird. I didn't\nhear about this on the news or in the paper...
+3013	電化製品だけじゃなくて\nラーメン屋とかもおいしい店が\n多いんだよな秋葉原って。	Akihabara just doesn't have electronics; they also have great ramen\nshops too.
+3014	ネットの価格よりも高いところもあれば\n安いところもあったり……\n結局足で探すしかないのかな……	The prices on the internet have skyrocketed. It's much cheaper here,\nbut the challenge is you have to actually FIND what you're looking for.\nGuess I better starting looking. 
+3015	アキバ自警団って連中がバケモノと\n戦ってるらしいな。　どこの誰かは知らないが\n頑張って欲しいよな	It looks like the Akiba Freedom Fighters are fighting against the\nmonsters. I don't know who they are, but I hope things work out for them. 
+3016	この前アキバの牛丼屋でケータイ使ってたら\n店のおばちゃんに凄い目で睨まれたよ。\nあれは一体なんだったんだ……	I was using my phone at a beef bowl shop the other day and the shop\nlady gave me the coldest glare. What was that all about?
+3017	メイド服を着ている子が歩いてると思ったら\n女装してた男性だったことがあるよ。\nほんとにたまげたなあ……	I thought I saw a girl wearing a maid uniform, but then I realized it was\nsome guy cross-dressing. That sure took me by surprise. 
+3018	最初はこの街の雰囲気に戸惑ったけど\n慣れれば居心地いいよね。\n懐の深い街だと思うよ。	At first, I was uncomfortable with this city's environment, but once you\nget used to it, it's quite nice. It feels nostalgic, in a weird way. 
+3019	ふう……　そこの喫茶店のソファー\nあまりにフカフカすぎて\nついつい居眠りしちゃったよ……	*whew* The sofa at that café over there was so soft that I passed out.
+3020	本日中の営業回りがあと五件……\nはぁこのままじゃ\n残業は確定だなあ……	I got five more business runs today... *sigh*\nAt this rate, today'll definitely go into overtime...
+3021	外回りの最中だってのについつい\n店先の最新ガジェットを触っちゃって\n余計な時間を食うんだよね。	I keep getting distracted by all the new and fancy gadgets displayed in\nfront of the stores here. I end up wasting the whole day. 
+3022	プリンターの営業やってるんだけど\n最近はどこも不景気でねえ……\nなかなか売り上げは伸びないよ。	I'm in the printing business, but everyone's falling on hard times recently,\nwhich makes US fall on hard times too. Sales haven't gone up one bit...
+3023	怪しい連中？　いや特に見てないね。\nそんなことより打ち合わせの時間に\n遅れちゃってヤバイんだよこれが。	A strange group? No, I haven't seen anything like that.\nBut forget that! I'm already running late to a meeting, and if I'm any later,\nI am SO screwed. 
+3024	時々仕事を放り出して\nパーッっと暴れたくなるような時もあるよ。\nでも実際は課金しまくりで憂さを晴らすくらいさ。	There are times where I just want to flip the bird to the higher ups,\nquit my job and then...I don't know...go crazy, or something. But the most\nI ever do is spend all my money on some short-term piece of happiness. 
+3025	今月はまだ契約成立が一件だけ……\nあーあこれじゃ\n次のボーナス査定に響くなあ……	There's only one contract approval this month... Oh man, at this rate,\nit's gonna hurt my bonus assessment...
+3026	仕事で忙しい時なんか\nオデン缶だけで昼飯を済ますこともあるよ。\n結構お腹に溜まるんだこれが。	When I'm busy at work, I serve myself some canned oden for lunch.\nIt really does fill you up, surprisingly.
+3027	バケモノ騒動の話？　聞いたことあるよ。\n会社の中でも時々ウワサになってるし\n真偽のほどはともかく早く解決してほしいよね。	The monster cases? I've heard about them. The are rumors are floating\nabout in the office. I hope it all gets solved sooner rather than later. 
+3028	サラリーマンになる前は僕も\n一オタクとしてこの街に通ってたんだ。\nだからここは昔から馴染み深い場所さ。	Before I became a businessman, I was a normal otaku commuting\nhere. I guess you could say this place is and always will be a source of\ncomfort for me. 
+3029	君アキバ自警団のメンバーなんだって？\nプリンターのリースとか予定ない？\nお安くしときますよ。	You're an Akiba Freedom Fighter? You want to lease a printer?\nI'll do it for cheap!
+3030	今日の営業が終わったら\n久しぶりに馴染みのＰＣショップに\n寄っていこうかな。	Once I'm done with work, I should stop by my local PC shop for a\nsurprise visit.
+3031	さっきチラチラ見てただろ！？\nいーや見てたね！\n見物料として一発殴らせろ！	You were just looking at me, weren't you? No, you were looking at me!\nThat ain't free, you know!
+3032	オウ？　チンピラが秋葉にいて悪いのかよ？\n文句があるならかかってこいやぁ。\nボッコボコにしてやんぜ！	Huh? Is it so wrong for a street punk to be in Akiba? If you got a\nproblem with that, then let's go. I'll beat the ever-loving shit outta you!
+3033	あん？　俺の顔に何かついてるか？\n……怖そうなのは生まれつきだ！\n喧嘩売ってんのかテメェ！	Huh? Is there somethin' on my face? I was born with this look!\nYou tryin' to start somethin'?!
+3034	ケバブ買って来い。\nもちろん金はお前が出すんだよ。\nおう早くしろよ。	Go buy some kebabs. You're payin'. C'mon, hurry the hell up!
+3035	怪しいヤツを見なかっただァ？\nそれはアレか俺に向かって\n怪しいって言ってんのか！？	Did I see anybody suspicious? What, are you tryin' to say I look funny?!\nHUH?!
+3036	ケンカが強くなりてえだァ？\nなら簡単よ俺と手合わせすれば\nちったぁ強くなれるぜ……	You wanna get stronger? Then the answer's easy. Just fight me. I'm the\nstrongest punk around. 
+3037	アキバ自警団だァ？　何を守ってるかは\n知らねえがケンカするんなら\nいつでも相手になるぞオラ！	An Akiba Freedom Fighter? I dunno what you're protectin', but if you\nneed someone to fight, come at me anytime!
+3038	一昔前にオタク狩りとか流行ったけどよ\n弱いものを狙うのはクズのやり方だな。\nどうせなら強そうなヤツを狙えよ！	It used to be popular to beat the shit outta otaku, but it's I think it's\nreal dirty to target people who're weaker than you. You might as well\naim high and fight the strongest bastards around!
+3039	お前ヘンなバケモノと戦ってるんだってな。\nやるからには負けんじゃねえぞ！\nお前の敗北は秋葉の敗北だからな。	You're fightin' those weird monsters, huh? You better not lose to those\nthings. You lose, Akiba loses. 
+3040	秋葉の平和とかは関係ねえんだよ！\n俺以外のヤツがデカイ顔して\n歩いているのが気に入らねえんだ！	Th-this has nothin' to do with makin' peace in Akiba! It just pisses me\noff that there's someone who's tryin' to surpass me here!
+3041	バケモノだか何だか知らねえけどよ\nあんまり派手に跳ねまわってやがると\n俺が承知しねえぜ。	I don't know about these damned monsters, but if they think they're hot\nshit, they got another thing comin'. 
+3042	こう見えても昔はアイドル目指してた\nこともあったんだぜ……\nオイテメェ何笑ってやがる！	I may look like a scary fucker, but to tell you the truth, I used to want\nto be an idol. ... ... ... ...The hell you laughin' at?!
+3043	秋葉原は拙者の撮影モチベーションを\nかきたてる被写体が揃ってるでゴザル。\nイイゾ～コレ。	Akihabara is the place from whence mine photo shoots shalt be\ninfluenced by models of high repute. 'Tis a land of plenty, to be sure!
+3044	拙者は接写が好きでゴザル！\n特にローアングルからのね！\n……え？　ギャグがつまんない？	For 'tis nothing better than close-up photography! Low angle shots,\nin particular, doth raise mine internal temperature like little else...\n...Or is that joke a tad inappropriate, perchance?
+3045	ムムッ！　見たところ君からも\nローアングラー魂を感じるでゴザル。\nいずれ手合わせ願いたいでゴザルのぅ……	Mm! I sense a low angler spirit emanating from thee as well. Thus do\nI challenge thee!
+3046	銀塩フィルム時代からカメコをやってるけど\n今は現像代がかからないので\nいい時代になったでゴザルなあ……	I've been a photographer e'er since the analog days, and with nary\na development fee to be found now, this truly doth be a golden age.
+3047	最近はコンデジの性能も上がってきて\nなかなか侮れないでゴザル……\nそれでも拙者は一眼を使うけどな！	Digital cameras hath become true forces within this great land,\nformidable to the end...yet do I continue to use mine own eyes\nas lenses, for no digital sorcery can compare to that of the brain!
+3048	街中のメイドさん、実は勝手に撮影したら\n怒られるでゴザル。　撮影する時は\nちゃんと許可を貰うでゴザルよ。	If thou shouldst try to take pictures of maids unsolicited, thou shalt be\npunished from on high. Be certain thou dost ask them 'ere snapping.
+3049	キャラクターを理解してない\n衣装を着ただけのレイヤーには\n世間の評価も低いでゴザルなあ……	The views of this modern age doth be low indeed to allow cosplayers\nthe will to dress as characters without properly understanding them.
+3050	アイドルレースクイーンと流れて\n今はコスプレ専門カメラマンに\n落ち着いたでゴザルよ。	I once took pictures for idol race queens, but I am anon much more\ncomforted as an indentured servant to cosplay.
+3051	怪しい連中がいたんでカメラを向けたら\n凄い表情で睨まれたでゴザル！\nクッソ次は盗撮してネットで晒す！	I saw some strange individuals and aimed mine camera toward them. \nBut alas, I was met with only glares! If thou art to be such a knave,\nthen thou shalt have thy picture snapped and bequeathed to the net!
+3052	アキバ自警団ってアイドルクラスの\n美人が揃っているとのウワサ！\n今度撮影させるでゴザル！　ゴザルぅうう！	Rumour hath it the Akiba Freedom Fighters art full of beautiful girls,\non par with idols! I do hereby decree that I shalt take pictures of them\nnext time they are spotted. I swear to it!
+3053	バケモノがウロウロするアキバでは\n落ちついて撮影もできないでゴザル。\n早く騒動が収まってほしいでゴザル……	I cannot calmly take mine pictures with monsters lurking about Akiba.\nI doth wish for this ordeal to conclude!
+3054	本当は大きなレフ板を使って撮影したいけど\n街中では流石に迷惑なので\n自粛してるでゴザルよ。	I wish to procure a reflector board for mine photo shoots, but such\na device wouldst surely be a nuisance on these streets. Thus do\nI acquiesce.
+3055	いらっしゃいませいらっしゃいませ！\n他店よりも１円でも高い場合は\nお値引きいたしますよ！	Welcome, welcome! If our price is even a single yen higher than our\ncompetitors', we'll match their price. Guaranteed!
+3056	さどうぞどうぞ見ていくだけでも大歓迎！\nわからないことがありましたら\n何でも聞いて下さいね！	Now, come one, come all! If you have any questions, please don't\nhesitate to ask!
+3057	新商品から特価掘り出し物まで\nオススメ商品をズラリと入荷！\nさあさあ見て行って下さいよ！	From new releases to special bargain items, all recommended items will\nbe conveniently displayed for your wandering eyes! Come, take a look!
+3058	何かお探し物があったら\n遠慮なくご申しつけ下さい。\n価格交渉もオッケーですよ。	If you are looking for something, please don't hesitate to ask. We can\nalways compare prices as well.
+3059	怪しいお客さんはいなかったかって？\nうーんいまのところ\nヘンなお客さんは来てませんねえ。	What's that? Looking for suspicious individuals? In Akihabara?!\nImpossible! Everyone here is COMPLETELY NORMAL, I assure you!
+3060	秋葉原には電化ショップが固まってて\n便利だけど、そのぶん店舗側は\n競合店も多くて大変なんですよね。	Akihabara has a lot of electronic stores lined up, which really brings in\nthe target demographic, but the competition's rough. Hard to stand out.
+3061	なんか変なバケモノが人を襲ってるって話\nあれは本当なんですかねぇ……\n客足に響いたら困るなあ……	I wonder if the story of strange monsters assaulting humans are true...\nI hope our customers are stay safe. 
+3062	秋葉原に勤めて５年経ちましたが\nこの街の熱気にはまだまだ\n驚かされることが多いですね。	I've been coming to Akihabara for the better part of five years,\nand this city's level of passion still surprises me to this day.
+3063	君ってアキバ自警団の人だったんだ。\n秋葉原の治安維持頼りにしてますよ。\nお客様には安心して買い物してほしいですから。	You were an Akiba Freedom Fighter all along? I'm counting on you\nto keep Akihabara safe. I want our customers to shop with no worries.
+3064	バケモノ騒動で客足が鈍るかと\n思いましたけど実はそうでもないんですよ。\n何だかむしろ増えてる感じですかね？	I thought the monsters would slow down business, but that doesn't seem\nto be the case. If anything, business is booming. 
+3065	バケモノ騒動が終わったら\n記念セールでも開こうかと思ってます。\nアキバ自警団の頑張りに期待してますよ。	When this whole monster panic is over, I'm planning on doing a 'monster'\nof a sale. I'm counting on you Akiba Freedom Fighters. 
+3066	給料は安いですけど\n社員割引で店の商品を買えるのが\n唯一の特権ですよ。	The pay isn't that great, but the employee discounts are where it's at.
+3067	秋葉原は再開発が進んでるからな。\n俺ら建設業界の人間にとっては\n一番熱い街のひとつなのさ。	Akihabara is under redevelopment right now. I love that this place is\nconstantly growing and changing... It's part of what makes this city so\ngreat, if you ask me. 
+3068	俺たちガテン系は身体鍛えるのが仕事さ。\nその点から言えば秋葉原の雰囲気には\nちょっと馴染めない感じかもな。	Us construction guys always have to stay in shape as part of our job.\nMakes it kind of hard to blend in here in Akiba. 
+3069	俺は近くの工事現場で働いてんだ。\n秋葉原はうまいメシ屋が多いからな\nちょくちょく寄ってるのさ。	I'm working at a nearby construction site. Akihabara has some good\nfood, so I like to stop by from time to time.
+3070	秋葉原にも高層マンションが増えたよなあ……\nま俺も一作業員として\n建設に関わってるんだけどよ。	Looks like a few high-rise apartments have started popping up in\nAkihabara... That's good for business, I guess. 
+3071	妙に厚着をした奴らが\n工事現場近くをウロウロしてたけど\nあいつらは一体何者なんだ？	I saw a couple of guys wearing some pretty heavy clothing for this kind\nof weather out by the construction site. I wonder who they are. 
+3072	最近はガテン系の中にもマンガや\nゲームにハマってるヤツも多くてな。\nあの海賊マンガとか超流行ってるぞ。	There are a lot of guys in our industry who're into manga and games.\nI mean, everybody's into that one pirate manga.
+3073	力仕事するならちゃんとメシ食わねえとな。\nその点俺はきっちり三食\nガッツリ食ってるから大丈夫だぜ！	If you're doin' physical labor, you gotta eat right. I eat three meals a day,\nso I'm always ready to go!
+3074	仕事が終わった後駅前で一杯やるのが\nたまらねえんだよ。\n力仕事が終わった後は特にな！	After a rough day on the job, that first sip of ice-cold beer is like heaven. 
+3075	駅前でずっと工事中のビルがあるだろ？\n新しい「ラジオ会館」が建つんだけど\nどこが建設を請け負ってんだろうなー	You know that building in front of the station that always under\nconstruction? They're supposed to be building a new Radio Kaikan,\nbut I wonder where they're having trouble.
+3076	ヘンなバケモノが店壊したりするから\n最近俺らガテン系も大忙しよ！\nでも店にとってはいい迷惑だよな。	Those weird monsters keep breaking up the shops, so we're got plenty\nof work to do! Must suck for the shops themselves, though...
+3077	おや？　アンタ以前見かけたときより\n体つきが良くなってるな？\nどうだいウチの現場にバイトにこないか？	Oh? Did you put on some muscle from the last time we met? \nHow about it? You wanna do some part-time work at our place?
+3078	早くバケモノ騒動が終わってくれねえかな……\n現場の近くも警察官が\nウロウロしてて落ちつかねえんだよな……	Can't this whole monster panic thing end already? Cops're wandering\naround the site. Makes it hard to relax and get our work done. 
+3079	初めてアキバにきたけど\n駅の出入り口がたくさんあって\n外に出るまでに迷ったよ。	When I first came to Akiba, I thought about how many exits there were\nin the station... I got lost! My head was spinning!
+3080	昔遊んだゲームが欲しいんだけど\nレトロゲームがたくさん置いてある店って\nどの辺りにあるのかな？	I want some old-school games to play, like the kind I used to play when\nI was younger. You know where I can find a shop that has those?
+3081	秋葉原に来たら食べておけ！　という\nものってあるのかな？\nオデン缶ってのは聞いたことあるけど。	Is there anything that I MUST eat if I'm in Akihabara?\nI'd heard about canned oden. 
+3082	地元から飛行機で来たんだ。\n前から秋葉原には\n観光で来てみたかったからね。	I flew in to see this place. I've always wanted to check out Akihabara!
+3083	「中央通り」って\n５０メートルおきにゲーセンがあるよね。\nすごい密集率だなあ。	Main Street has an arcade every at, like, every other store.\nThis is crazy, man. 
+3084	人の生命力を吸うバケモノがいるって\nにわかには信じられないなあ……\nアトラクションとかじゃないの？	It's hard to believe there are monsters that suck out human energy...\nAre you sure it's not some sort of touristy gimmick?
+3085	怪しいヤツを見なかったかって？\nごめんな俺観光客なんで\nあんまりよくわかんないや。	Did I see anybody suspicious? Sorry, I'm just a tourist, so I wouldn't\nactually know any better. Hard to tell what's suspicious and what's\nnormal around here. 
+3086	メイド喫茶にも入ってみようと思ったけど\n数が多すぎて迷った挙句\n普通の喫茶店に入っちゃった。	I thought about going to a maid café, but there were so many to choose\nfrom that I just ended up going to a regular café.
+3087	アキバ自警団って連中がバケモノと\n戦ってるらしいね。\nボランティアなのに凄いよな。	It seems the Akiba Freedom Fighters are battling the monsters.\nThey're just a group of volunteers, right? It's impressive how far they're\nwilling to go for this city. 
+3088	家族に配っても大丈夫そうな\n秋葉原みやげってないのかな…？\nなんかどれも凄い見た目だよね。	Aren't there any souvenirs in Akihabara that are safe to send to my\nfamily? So many are so...inappropriate. 
+3089	人間の生命力を吸い取るバケモノ……\nそんなのが本当に秋葉原にいるのかねぇ？\n会ってみたいような会いたくないような……	Monsters that suck out human energy... Do those really exist in Akiba?\nI kind of want to meet one, but at the same time I really DON'T want to\nmeet one...
+3090	もうすぐ観光旅行も終わって\n地元に帰るんだ。\nいやー秋葉原観光楽しかったなー。	I'm almost done with my tour, so I'll have to head back home soon.\nMan, Akihabara was a blast!
+3091	ヨーロッパにもいろんな街はあるけど\nアキハバラみたいなユニークな街は\n見たことがないな。	Europe has a lot of unique cities, but Akihabara's in a league all its own. 
+3092	単身赴任で日本に来たんだ。\n近くの大学に勤めてるんで\nアキハバラにはちょくちょく足を運ぶよ。	I'm here in Japan on my own for school, so I commute to Akihabara\nwhenever I have free time. 
+3093	ストリートアーティストの\nＲｉｎっているだろ？　カノジョは\nネット経由で海外でも人気急上昇なんだ！	You know that street performer, Rin? Her popularity is skyrocketing even\noutside the country thanks to the internet!
+3094	マンガやアニメゲームだけじゃなく\n貴重な電子パーツも手に入るのが\nアキハバラのいいところダネ！	Akihabara's not only useful for anime, manga and games, but also for\nrare electronic parts.
+3095	しばらく日本に滞在していろいろなところを\n回ってるけど、何故かアキハバラに\n何度も足を運んでしまう……　不思議だ。	I've visited a lot of places during my stay in Japan, but for some reason,\nI always come back to Akihabara... This place is magical, in a way.
+3096	アキハバラは毎日ハロウィンパーティーを\nやってるような街だな。\nこの賑やかさがクセになるというかな。	Akihabara is a city that looks like it's holding a Halloween party every\nday. It's so festive here! I'm practically addicted to the atmosphere at\nthis point. 
+3097	僕の国でもジャパニメーションは\n大人気さ。　視聴率１００パーセントの番組が\nあったって信じるかい？	Anime's very popular in my country. Would you believe me if I said\nthere used to be an anime that had a 100% viewer rating?
+3098	母国の料理ももちろんいいけど\nラーメンにギュウドンオデン\nアキバのフードも最高だね。	The food in my country is great and all, but the ramen, beef bowl, oden,\nand all the other foods Akiba has to offer are the best. 
+3099	聞いたぞ。　君はアキハバラを荒らす\nモンスターと戦ってるんだって？\nリアルＲＰＧの勇者だな！	I heard that you're fighting the monsters that have been ravaging\nAkihabara. You're like some kinda hero in an RPG!
+3100	今アキハバラに集う人々の習性を\n研究しているんだ。\nジツに興味深い研究結果が出そうさ。	I'm currently researching the various behaviors of those who\ngather in Akihabara. I'm certain the results of this observation will be\nquite interesting indeed. 
+3101	アキハバラに人間を襲うモンスターが\n出るなんてネ……\nまさに神秘の国といったところか。	Monsters that attack humans in Akihabara? This country has so many\nfascinating mysteries just waiting to be discovered!
+3102	やっぱり日本の女の子はカワイイね。\n日本人のオヨメサン貰って\n僕の国に連れて帰ろうかな……	I knew that Japanese girls were cute, but this is really exceeding my\nexpectations. Maybe I should marry a cute Japanese girl, take her back\nto my country or something. 
+3103	街中の活気が凄いネ！\n故郷のカーニバルを思い出して\n思わず踊りだしたくなるよー！	This city's got such a festive atmosphere! It's just like the festivals\nback in my own country. I just want to get up and...and...dance!!
+3104	オデンカンという店はどこですか？\n……え？　オデンカンは店じゃなくて\nカンヅメのこと？　オウフ！	Where is this store called 'Canned Oden' that everyone's talking about?\n...Huh? Canned oden isn't a store but a canned food? Whoa!
+3105	街の中をコスプレイヤーがウロウロしてる……\n毎日がカーニバルなんて\nカルチャーショックデース！	There are bunch of cosplayers wandering the city... Feels like some sort\nof carnival or convention every day here! Talk about culture shock. 
+3106	右を向いても左を向いても\nゲームやアニメマンガのカンバン……\nコレがジャパンクールのシンズイね！	I look to the left, there's ads for a new anime. To the right, ads for a new\ngame plastered on a billboard. This must be the coolest place in Japan!
+3107	さっきゲームセンターでタイセンしたけど\nレバーの形がボクの国と違ったんで\n操作ムズかしかったよ……	I went to the arcade, but when I tried to play against someone,\nthe shape of the stick was different from how they make them back at\nhome. It was pretty hard to control. 
+3108	僕の国に　こんな街はないからね。\n前から一度\nサイトシーングに来てみたかったんダ。	My country doesn't have a city that's anything like this.\nI've always wanted to go sightseeing here.
+3109	ネットに流れてるアキハバラに現れる\nバケモノの話はトゥルーなのですか？\nアンビリーバボー！	Is that story that's been going viral on the net about monsters appearing\nin Akihabara true? Unbelievable!
+3110	ＨＥＹ！　ＨＥＹ！　ＨＥＹ！　\n記念撮影はサイコーです！\n可愛い女の子もバッチリ撮りました。	HEY! HEY! HEY! I've been taking a ton of photos ever since I got here.\nThey look awesome! Even got some shots of the cute girls here. 
+3111	ＷＯＷ！　キミこの間バケモノと\nファイトしてたよね？\nキミはアキバを護るヒーローかい！？	Whoa, hey! You were fighting monsters the other day, right? Are you\nsome lone hero that protects Akiba?
+3112	サイトシーイングに来たつもりが\nこの街に住みたくなりマーシタ。\n移住をケントウしてみようか……ＵＭＭＭ	I came here to sightsee, but I gotta say, I kind of want to live here\nnow. Might not be easy, but I'm sure I can get a green card with a\nlittle effort, right?
+3113	ミーもアキバ自警団の力になりたいデース！\n困ったことがあったら\n遠慮なく相談してクーダサイ！	I want to join the Akiba Freedom Fighters! If you're ever looking for new\nrecruits, you can count on me!
+3114	今度来る時はナカノやイケブクロの\nオタクスポットも廻ってみたいデース。\nあとオオサカのニッポンバシ！	Next time I visit, I'd like to go to Nakano and Ikebukuro's otaku spots.\nOh, and Osaka's Nihombashi!
+3115	免税店の場所知りたいヨ。\n案内してもらえると嬉しいネー。\n頼むヨ優しい人。	I want to know location of duty-free shop. I'll be happy if you can\ntake me one. Please, nice person.
+3116	記念撮影を頼みたいネ。\nここシャッター押すだけ。\n男前に撮るよろし。	I want to ask you take commemoration photo. Push shutter right here.\nPlease get cool, manly picture!
+3117	ワタシの国には民族服のコが\n街中にたくさんいるケド\nさすがにメイド服のコはいないヨ。	In my country, we have lot of people to wear normal clothing in city,\nbut no maid clothes.
+3118	店がたくさんありすぎて\n何処に何が売ってるのか\nチンプンカンプンヨ。	There are too many stores that I don't know what they are to sell.\nI so confused.
+3119	私の国のラーメンと日本のラーメンは\n全然チガウねと。\n日本ラーメンは種類が豊富でオイシイネ。	My country's ramen different from Japanese ramen. Japanese ramen\nhas lot of variety. Tastes very good!
+3120	怪しいバケモノの噂アレはホントか？\n旅先に来てまで余計な心配は\nしたくないネ。	Is strange monster rumor true? I no want worry after coming out here. 
+3121	ワタシも実は赤心少林拳の使い手ネ。\nワタシより強い奴に会いに来たヨ。\nいつでも手合わせしてやんヨ！	I actually practitioner for Sekishin Shaolin Kung Fu. I come here to find\nsomeone stronger than me. I will fight you! Any time!
+3122	やっぱりネット通販で買うより\n実際に商品を見ながら買うのが\n何倍も楽しい　楽しいヨ。	Buying products on the spot much more fun than buying online.
+3123	アキバにバケモノ出るって\n本当のことだったアルか！\n実はスリリングな街だったネ！	Monsters appearing in Akiba is true? What a thrilling town!
+3124	ヒョトしてアンタバケモノと戦ってるヒトか？\nすごい勇者ネ！\nワタシと記念写真撮るヨ！	Are you actually fighting against monsters? You impressive warrior!\nTake selfie with me!
+3125	お土産買いすぎてトランクに\n入らなかったヨー！\n国際便で先に送っちゃったネー。	I bought too many gifts and it no fit into my suitcase. So I ship.\nBye bye, suitcase. 
+3126	初めて秋葉原に観光にきたけど\nとても楽しかったヨー！\n次は一族で秋葉原に来るヨー！	This was my first time visiting Akihabara! Was very fun!\nNext time, I come here with my family!
+3127	オイルマネーで秋葉原の電化製品\n買占めに来まシタ。\nさて何から買おうかな……	I came to Akihabara to buy electronics with oil money.\nWhat should I buy first?
+3128	さっきアニメの女の子が描かれた\nクルマを見ました！　あれは\nどこに行けば買えマスカ！？	I just saw car with anime girl drawn on it! Where can go buy that car?!
+3129	メイド喫茶は貸切にできませんカ？\nマネーならいくらでもあるんデネ。\nフホホホホホ。	Can I rent entire maid café? I have lot of money. Oh ho ho ho ho!
+3130	この街一日でどれくらいの\n電気代を使ってるのか……\nとても気になりまシタ。	How much energy used for this city in one day? Very curious.
+3131	最近秋葉原でヘンな事件が\n起こってるそうじゃないカ。\nこの国は治安がいいんじゃなかったのカ？	Strange incident going on in Akihabara lately. Was not this country's\npeace good?
+3132	砂漠の太陽は苛烈ですガ\n日本の日差しはとても柔らかくて\nジツに過ごしやすい！	Desert sun very strong, but Japan's sunlight very warm and nice.\nVery easy to live here!
+3133	さっきソコのショップでケータイ買おうと\nしましたがクニでは使えないと言われた。\nデザインが良かっただけにザンネン……	I just bought phone from that shop, but I am told I can't use in my\ncountry. That's too bad. I liked design. Very cute...
+3134	電化製品だけじゃなく秋葉原は\n食べ物もおいしいじゃないカ！\nフホホホホホ	Not just electronics, but food great at Akihabara! Oh ho ho ho ho!
+3135	むむっ！　キミがバケモノを\nやっつけてるっていう噂のヒーロー？\n凄いじゃないカ！　聖戦士だな！	Mm! You the hero fighting the monsters? How wonderful! Holy warrior!
+3136	バケモノ騒動早く収まるといいな。\nどこの国も平和がイチバン。\nフホホホホ。	It would be nice if monster case gets solved quickly. Peace is best for\nany country. Oh ho ho ho ho!
+3137	秋葉原とても気に入ったヨ。\nクニに帰ったらオアシスにも\n同じような街を作ろうかな？	I really like Akihabara. When I go back to country, I should make same\ncity in oasis.
+3138	メイド喫茶を店ごと買おうとしたケド\n土地代の高さにビックリしまシタ。\n出せない額じゃないんデスがザンネン…	I tried buy maid café, but I was shocked by price of property.\nI can pay, but I think more.
+3139	アキバは発売日に\n週刊誌を拾い集めるのに\nもってこいの場所なのさ。　クヒヒヒッ。	It's awesome how you're always guaranteed that all the weekly\nmagazines'll come out on their release date. No delays or nothin'.\nHeh heh heh heh.
+3140	ん？　いらない本とかあったらくれよ。\n路上販売でメシの種にするからさ。\nクヒヒヒッ。	Hm? If you got a book you don't want, let me have it. Even selling\nsomething on the cheap is the key to a decent meal.
+3141	昔はまっとうなサラリーマンだったけど\n今じゃしがない路上暮らしさぁ。\nま気楽でいいけどな。	I used to be a straight-laced businessman, but now, I live on the streets.\nIt's not as bad as you might think. Nice and laid back. 
+3142	時々大量のＣＤが捨ててあるんだけどさ\nあれって店に持っていっても\n買い取ってくれねえんだよなあ……	Every once in a while, you'll find a whole batch of good CDs someone\nthrew out. You can't take those and resell them at the shops, can you?
+3143	ああ？　おかしな連中見なかったって？\n俺に言わせりゃこの街の連中は\nみんな俺よりヘンに見えるな。	Huh? Did I see anybody weird? I think I'm weirder than any of the other\nguys out here. 
+3144	暇な時はよ～「万世橋」から「神田川」を\nボーっとみてるんだ結構楽しいぜ。\nクヒヒヒッ。	When I'm bored, I'll sometimes go to Mansei Bridge and gaze out into\nthe Kanda River. It's nice and relaxin', heh heh heh.
+3145	ゴミ箱を覗くとカードが結構捨ててあるんだ。\n多分ダブリのカードを捨ててるんだろうな。\nもったいない話ぞなもし。	You can find a lot of trading cards in trash cans. I guess they're common\nduplicates or somethin', but still! What a waste. 
+3146	最近ぐったりして倒れてる人が\n秋葉で増えてるぞなもし。\n何が起こってるのやら……	A lot of people in Akiba have just been up and collapsin' lately.\nWhat the hell is goin' on?
+3147	仲間に聞いたぜアンタ。\n街のためにバケモノと戦ってんだろ？\n負けんじゃねえぞ。　クヒヒッ。	I heard from my friends, kid. You fightin' the monsters for the sake of\nthe city? Keep up the good fight, heh heh heh. 
+3148	さっきまた救急車が駅前に来てたぞな。\n街が物騒になっちまうと\nこのくらしも厳しくなるなァ。	I saw an ambulance in front of the station a little earlier today.\nIf the city starts to get this dangerous, then living here's only gonna\nget harder.
+3149	何でもアリってのがこの街のいいところさね。\nだからワシみたいな自由人も\nのんびり暮らせるってワケぞなもし。	A good point of this city is that everything that's normally not normal\nin other places is, you know, normal here. That's why homeless guys like\nme can live peacefully. 
+3150	俺……　実はな貯金ならたんまりあるんだよ。\nだけどよこういうクラシが気に入ってるから\n秋葉で気ままに暮らしているんぞなもし。	I... The truth is, I'm in a lot of debt. But I really like this way of living,\nso I'd like to keep living the carefree life out here, if I can. 
+3151	カノジョとのデートでアキバを\n選んでみたんだけど……\nひょっとしてミスチョイスだった？	I decided to take my girlfriend to Akiba for our date... You think that\nwas a mistake on my part?
+3152	あっ向こうにもカワイイメイドが……！\nってヤバイヤバイ！　よそ見してたら\nカノジョの２時間説教コースだ……	Wow, that maid over there's pretty sure... Oh, shit. SHIT. If I get even a\nlittle distracted, BOOM. Two hour lecture from my girl. 
+3153	どこかスイーツがおいしい店はないかな？\nカノジョが甘いもの好きだから\n連れて行ってやりたいんだよ。	Is there a shop that serves great dessert? My girlfriend loves sweet\nthings, so I want to take her to one that'll really wow her. 
+3154	アキバのデートスポットっていったら\nやっぱりカラオケとか？\nパーツ屋めぐりとかはネーよなぁ。	The ideal kind of date in Akiba has to be a karaoke joint, right? I mean,\nlooking around parts shops doesn't sound romantic at all.
+3155	カノジョさアキバに来るのは初めてだってさ。\n新鮮だって結構楽しんでくれてさ。\nよかったよ。	My girlfriend told me it's her first time here. Looks like she's having a\nlot of fun since it's all so new to her. Thank goodness...
+3156	ぽつりで見たんだけど、今アキバで\nヘンなバケモノが暴れてるんだって？\n俺たちの前には出ないでほしいなあ……	I saw on Pitter that there's some monsters terrorizing Akiba right now?\nI hope they don't do anything to me or my girlfriend...
+3157	ゲーセンのクレーンゲームでカノジョに\nいいところ見せようとしたら\n盛大にお金を使ってしまったよ……	I was trying to show off a little to my girlfriend and get her a cute\nplush from the UFO catcher, but I ended up losing a ton of money\ninstead...
+3158	秋葉原にはカップルっていないのかと\n思ってたけどさ、注意して見てると\n結構いるんだよね……	I figured a place like Akiba wouldn't have a lot of couples, but now that\nI get a good look around, they're everywhere, huh?
+3159	今日もカノジョのリクエストで\nアキバに来たんだ。\nなんかもう毎週のように来てるな。	We're back in Akiba again because my girlfriend want to come. Feels\nlike we're coming just about every week now...
+3160	ヤバイ……　どうしよう。\nカノジョがアキバにハマっちゃってさ\n特撮とアニメとラノベ三昧なんだよ……	Damn... What should I do? My girlfriend's really into this place now. \nShe's gotten into live-action heroes, anime, and light novels... We've got\na real triple threat going on here!
+3161	アンタひょっとしてバケモノと戦ってる人？\n凄いなあ！　あんなワケのわかんない奴らと\nよく戦えるよね。	Are you the one fighting all those monsters? Wow! I'm surprised you're\nable to fight against those things. I'd be scared stiff.
+3162	正直意外な展開だけど、カノジョの影響で\n俺もアニメとか見るようになっちゃった……\nこっちの世界……！　楽しいな！	Kind of a weird turn of events, but thanks to my girlfriend, I'm starting\nto watch anime with her. It's like a whole new world! It's so cool!
+3163	欲しかったドールの衣装が\nショップに入荷してたのよね……\n思いきって買っちゃおうかしら。	The newest season's clothes for dolls just came into the shop.\nI might as well get it for my doll while it's still available. 
+3164	うわびっくりした！\n追っかけやってる声優に声が似てたから\nちょっと焦っちゃったじゃない。	Oh my goodness! Your voice is so similar to this voice actor I'm\nfollowing on Pitter. Got a little excited for a sec there. 
+3165	アキバで女の子のアイドルは\nたくさん活躍してるけど、男性アイドルは\nあんまりいないのよねー。　なんでだろ？	There's a ton of female idols in Akiba, but not so many male ones...\nI wonder why that is?
+3166	お姉ちゃんがオタクだったんで\n影響されてアキバに通い始めたんだけど\n今では私のほうが濃くなっちゃったわ。	My sister was an otaku, so I started coming to Akiba thanks to her.\nBut I think I'm even more of an otaku than her now.
+3167	え？　バケモノ騒動？　それって\nぽつりのデマじゃないの？\n私は見たことないけどなあ。	Huh? Monster riot? Isn't that just some story someone's writing on\nPitter? I haven't seen a single one. 
+3168	友達の中にラジオ製作に\nハマってる子がいるの。\n女の子なのに趣味がマニアックよね。	One of my friends is REALLY into Radio Kaikan. Her tastes are even\nmore out there than mine, and that's saying something.
+3169	最近はトレカゲームにハマってるの。\n女の子プレイヤーも結構増えてるのよ。	I'm really into this trading card game right now. Female players are\non the rise, too!
+3170	実はシューティングゲームが好きなんだけど\n少し前までアキバに凄腕女性シューターが\nいたって話をきいたことあるわ。	I like FPS games, but I heard there used to be this incredible girl who\nwas amazing with shooters in Akiba. 
+3171	前にも秋葉原で吸血鬼が暴れるって\nラノベがあったよね？\n「ＡＫＩＢＡ’Ｓ　ＴＲＩＰ」だっけ？	Wasn't there a light novel making waves that had vampires terrorizing\nAkihabara? AKIBA'S TRIP, or some such?
+3172	例のバケモノって人間のバイタリティを\n奪うんでしょ？　オタクの生命力……\nそれって栄養になるのかしら？	The monsters we're talking about steal human vitality, yes?\nAn otaku's life force... I don't see that being the healthiest of meals. 
+3173	キミ噂になってるバケモノと\n戦ってるって人？　くれぐれも\n無茶しちゃ駄目だよ。	You must be the one from the rumors, the one fighting those monsters.\nDon't push yourself too hard, hero. 
+3174	地元の本屋でも同じものが買えるのに\n何故かアキハバラにきてしまうのよね。\n不思議な習性よねえ。	I can buy the same thing at my local bookstore but, for some reason, I\nlike to come to Akiba to pick it up instead. I wonder why. 
+3175	ちょちょっと！　妄想の邪魔しないでよ！\nそこの通行人Aと通行人Bで\n掛け算してる最中なんだから！	H-hey! How dare you interrupt my fantasy! Building the hot, steamy \nromance of two complete strangers who both happen to be male and\ngood looking takes a lot of mental concentration, I'll have you know!
+3176	カンダは鬼畜系の攻め。\nアキハバラは誘い受けって感じ。\nうん間違いないわ！	Kanda is the brutal, sadistic top, while Akihabara is the easy bottom\nwho cries out in pleasure in bed. Yes! There's no doubt about it!
+3177	やっぱりＢＬ系の品揃えは\n池袋と渋谷に一歩劣るのよねえ……\nもっと秋葉も本気出してほしいわ。	The easiest places to find BL products are Ikebukuro and Shibuya.\nAkihabara really has to step up its game.
+3178	さっきすれ違ったサラリーマン二人……\n絶対にデキてるわ…間違いない。\n私レベルになると雰囲気でわかるもの。	The two businessmen that just walked by... They've done it at least\nonce. You can just tell these things after reading enough BL manga. 
+3179	男同士で子供が作れる世界なら\nもっとカップルが生まれるはずなのに……\n貴方もそう思わない？	If two men could have kids, there would be a lot more loving families in\nthis world...don't you think?
+3180	戦う男は確かに美しいわ。\nだけどそこに男同士の友情があれば\nもっと美しくなるのよ！	Men who fight with all they have are already beautiful, but think about\nit! Isn't it a hundred --no, a THOUSAND-- times more beautiful if it's\na fight between two male rivals full of passion? 
+3181	最近シルバーフレーム派とリムレス派で\n激しい討論がなされてるのよ。\nもちろん執事にかけさせる眼鏡の話よ。	There's a heated debate going on right now regarding butler preferences.\nTell me, would you prefer your butler to wear glasses or no? 
+3182	怪しい連中？　さあ知らないわね。\n私の目ってばノンケは映らないような\n仕組みになっているの。	A weird group? Who knows. If I can't ship it, I don't care enough to\npay attention. ... ... ... ... But wait. Are there any two in that group that\nlook like they hate each other? Are they hot?
+3183	ア…アキバ自警団の双子男子って\nデキてんでしょ？　ねえっ！？\nどっちが攻めなのか教えなさいよ！	Th-the two twins in the Akiba Freedom Fighters are together, right?\nRIGHT? Tell me who tops!
+3184	自警団のマスターってちょっと妖しい\n感じよね。　彼を主役した薄い本を\n作っちゃおうかしらうふふふふ……	The Freedom Fighters' leader has this mysterious aura going on.\nMaybe I should draw a fan comic with him as the lead... Hee hee hee.
+3185	最近アキバも物騒になって\n落ち着いてＢＬ談義もできやしない！\n早くバケモノ騒動には収まってほしいわね。	Akiba's getting so dangerous that I can't think up any of my BL\nfantasies in peace! Argh, I hope all this monster crap ends soon...
+3186	若い男ふたりが汗を流して組あい\n服を脱がしあう……　そういうゲームが\nあってもいいと思わない？	Two young, hot, sweaty guys tearing off each other's clothes in a\nfervor... Don't you think this should be a game? 
+3187	ていうかさーメイドマジやばくね？\nチョーカワイイ服着てんだけどー。\nマルジューでも売ってくれないかなー。	Don't you, like, think maids are SO cool? I mean, they wear like\nthe cutest outfits. I wish they would serve us MARUJU stuff.
+3188	なにこの街アニメのカンバンだらけで\nチョーウケるんだけど。\nしかも全部知らないアニメばっか。	Like, what is this place? This city's full of, like, anime signs.\nThat's SOOOO weird. On top of that, I've never even, like, heard of\nthese shows.
+3189	シブヤとかシモキタ飽きたんで\nアキバに来てみたっていうかー\nキブンテンカンってヤツ？	I dunno. I was, like, bored of Shibuya and Shimokita, so I came to\nAkiba. Change of scenery, you know?
+3190	マジ最悪！　このヘンに財布落としたし！\nチョー困っててヤバイからさ\n探すの手伝ってよー。	Wow, this TOTALLY sucks! I just dropped my wallet around here!\nI'm, like, totally in deep trouble so, like, help me find it.
+3191	「おっかえりなさいませご主人様ー」っての\nアタシも言ってみたいっ…ていうかー\nチョー恥ずかしいんですけど！	I totally wanna say, "Welcome home, Master." Just once, you know?\nBut it's SOOOOO embarrassing!
+3192	人間襲って生命力を吸うバケモノって\nありえなくね？　どーして\nテレビでニュースやってないわけ？	Monsters that attack humans and steal their energy? That's totally\nnot possible. I mean, like, why isn't it on the news?
+3193	この前初めて知ったんだけどー\n夜中すげー数！　アニメやってるのね。\nオタクは全部観てんでしょ？　ソンケー！	I just seriously learned this the other day but, like, late night shows are\nSO crazy! They air all this anime at that time. Otaku watch ALL of it,\nright? I have to TOTALLY respect that!
+3194	最近アキバの路上で売ってる\nケバブにハマってるっていうかー\nあれチョー美味いよね。	I'm totally into the kebabs that are, like, sold on the streets of\nAkiba. It's SOOOO good.
+3195	アンタバケモノと戦ってるってマジ？\n凄くね？　ヤバくね？　\n恐い目に会うとかアタシ絶対ムリムリ！	Is it true you're fighting the monsters? Like, seriously? That is\nliterally the craziest and most dangerous thing I've ever heard. If it's anything scary, I TOTALLY can't handle it.
+3196	アキバ自警団の双子ってさー\n結構イケてる顔してるよね。\n兄のほうは性格キモイらしいけど。	The twins in the Akiba Freedom Fighters, they totally got the looks.\nBut, like, the older one is kind of a creeper, right?
+3197	シブヤとかシンジュク歩いてると\nスカウトがチョーウザイけどアキバは\nチャラいキャッチがいなくていいよね。	In Shibuya and Shinjuku, it's SOOOO annoying to have scouts or\nother dudes come and, like, try to pick you up. You don't have that\nhere in Akiba, which is TOTALLY cool.
+3198	最近アタシがアキバにハマってるって\n言ったらカレシがドン引きしててー\nムカついたから別れちゃった。	My boyfriend freaked out when I, like, told him I was totally into Akiba.\nIt pissed me off! So I dumped him.
+3199	受験勉強の息抜きに\n秋葉原に遊びに来たんです。\nいい気分転換になりますね。	I come to Akihabara to relax sometimes. It feels so far away from the\nstressful things in life, like studying and exams. 
+3200	アニメとかゲームとかあんまり\nわからないんですけど……\nこの街の雰囲気は好きなんですよね。	I don't know too much about anime or games but...\nI love the atmosphere of this city.
+3201	秋葉原は独特の活気があっていいですよね。\nお金を使わなくてもいろいろな\nお店をのぞいてるだけでも楽しいです。	Akihabara always feels so alive. You don't have to spend money to just\nlook around and have fun.
+3202	家は浅草のほうにあるんです。\n秋葉原まで歩いて\n十五分くらしで着けるんですよね。	My home's in Asakusa. I can walk to Akihabara in fifteen minutes or so.
+3203	噂で聞いたんですけど秋葉原に\nヘンなバケモノが出るとか……\n何が目的なんでしょう……	It's just a rumor, but I heard there are strange monsters lurking about\nAkihabara... I wonder what their purpose is?
+3204	メイドのバイトに誘われたんですけど\n適正がないと無理ですよね？\n私には向いてない気がします……	I was asked to work as a maid, but don't you need some kind of\nexperience? I don't know what kind exactly, but it doesn't feel very\n"me," I guess. 
+3205	この前 秋葉原で財布を落としたんですけど\n１円も減らないままちゃんと戻ってきました。\n秋葉原の人って親切ですよね。	I dropped my wallet in Akihabara the other day, but it somehow\nmade its way back to me without a single yen missing. The people of Akihabara are incredibly nice. 
+3206	さっき路上で歌ってる女の子をみました。\n自分と同じくらいの年齢なのに\nみんなの前で歌えるなんて凄いですよね。	I just saw a girl singing on the street. She was probably the same\nage as me, but she sang with so much gusto. To sing with no fear like\nthat, it's...kind of amazing at our age, don't you think?
+3207	アキバ自警団の人ですよね？\nバケモノと戦ってるってホントですか？\nボランティアなのに……　尊敬します。	Are you an Akiba Freedom Fighter? Is it true you're fighting the\nmonsters? And purely on a voluntary basis, to boot... You're pretty\ninspiring, you know that?
+3208	学校でも秋葉原に出るバケモノの噂\n広まってるんですよね……\nこれ以上犠牲者がでないといいのですが……	Even at school, the rumor about monsters appearing in Akihabara is\nspreading... I hope there aren't any more victims...
+3209	今日もパトロールしてるんですか？\n一日も早く平和な秋葉原が\n戻ってくるといいですね。	Are you patrolling today as well? I'm hoping that those peaceful days in\nAkihabara come back to us once again. 
+3210	秋葉原が好きなんで受験は\nこの近くにある大学を選ぼうと思ってます。\nどこも偏差値が高いんですけど頑張ります。	I like Akihabara, so I've decided to take the entrance exam at a\nuniversity close by. It's not an easy place to get into, but I'll do my best!
+3211	さっき無理やり絵を売りつけられそうに\nなったわ。　必要ないって言ってんのに\nしつこいんだから！	I was almost forced into buying one stupid-looking piece of art. I keep\ntelling them, "I don't need it! I don't need it!" but they keep insisting!\nIt's so annoying. 
+3212	コインロッカーの場所知らない？\n駅前のロッカーなぜか全部\n埋まってるのよ～。	You know where the coin lockers are? All the ones at the station are\nfull for some reason. 
+3213	半年前秋葉原近くの高層マンションに\n引っ越してきたのよ。\n今は千代田区区民ってわけ。	Six months ago, I moved into a pretty sizable apartment near Akihabara.\nI'm a Chiyoda Ward Resident now. 
+3214	なんだってこの街は\nこんなに入り組んでいるのかしらね？\n君もそう思わない？	How'd this city get to be so complex and intricate? You ever think about\nthat?
+3215	最近秋葉原で倒れてる人がたくさんいるって\nホントなの？　一体この街で\n何が起こってるのかしら？	Is it true that a lot of people have been collapsing all around Akihabara?\nWhat's going on in this city?
+3216	買い物してたらお腹すいちゃったわ。\n女性でも入れるような\nランチのお店どこかにないかしらね。	I started getting hungry while I was out shopping. Do you know any\nshops where women can go in by themselves?
+3217	この前テレビで秋葉原の美味しい店\n特集をやってたの。\nやっぱり有名店はどこも並ぶのかしら。	They had this special on TV the other day on delicious shops in\nAkihabara. Guess you can find good food anywhere, huh?
+3218	駅前には生鮮食品を売ってる店は\n少ないのよね。　隣駅のアメ横まで行けば\nお店もたくさんあるんだけど……	There's not many fresh food shops in front of stations, but it's not like\nit's a long walk from there to get some. 
+3219	いわゆる“アキバ”って「中央通り」のことを\n指すんだと思ってたけど「昭和通り」のほうも\n面白いお店がたくさんあるのね。	When you say 'Akiba', most think of Main Street, but Showa Street's got\na lot of interesting shops as well.
+3220	この前服を脱がしあってるヘンな\n人たちを見たのよねえ……\nって貴方！　よく観たら本人じゃ……	The other day, I saw a group of weird people stripping clothes off one\nanother... Hey! Now that I get a good look at you...
+3221	アキバ自警団という人たちの話を聞いたわ。\n今街を騒がせているバケモノが\nそうなんだよね？　って違うの？	I heard all about the Akiba Freedom Fighters. You're doing something\nwith the monsters that are terrorizing this city, right? Or am I wrong?
+3222	メイドさんたちにも最初は驚いたけど\n今はいないと寂しく感じるわね。\n慣れって恐ろしいわ……	At first the whole maid thing here threw me off, but I think I'd feel lonely\nif they were here at this point. I'm starting to feel like a total creep...
+3223	今日はケータイを買いに来たの。\nアキバなら最新のいい機種が\n安く買えちゃうんでしょ？	I came here today to buy a phone. Akiba's got the latest models for\ncheap, right?
+3224	んもうこれだけ店があるのに\nどうして化粧品を売ってる店が\nぜんぜん見当たらないのよ！	You have all these shops, but there's not ONE store that sells\ncosmetics. What is this?!
+3225	駅から出るだけで３０分かかっちゃったわ。\n「昭和通り口」と「電気街口」を間違えたら\nぜんぜん風景が違うんだもの。	It took me FOREVER to leave the station. The Showa Street entrance\nand the Electric Town entrance both look the same so I just picked one,\nbut next thing I knew, I was definitely not where I wanted to be!
+3226	今年でＯＬ５年目なんだけど\nまだ新人扱いされちゃうのよね。\n童顔だからかしら。	This year will be my fifth year working at the office, but they still\ntreat me like I'm some kind of intern in training. Is it because I have\na baby face?
+3227	ケータイを買いに来ただけなんだけど\n気がつくとドライヤーや電動歯ブラシを\n買っちゃってたのよねえ……	I came here to buy a phone, but then I bought a hair dryer instead.\nAnd...a toothbrush. 
+3228	ゲームセンターを覗いたらクレーンゲームに\nカワイイぬいぐるみがあったんだけど\n１時間粘っても結局取れなかったわ！　	I looked into an arcade and saw a cute plush in the UFO catcher.\nAn hour later, I still couldn't get the damned thing!
+3229	アキバにバケモノが出るって\n単なるウワサよねえ……\nテレビや新聞には載ってないし。	The whole monsters appearing in Akiba deal is all just a rumor, right?\nI mean, it's not on the news or anything.
+3230	本社は大手町にあるんだけど\nアキバにも支社があるのよね。\nこっちに配属にならないかしら。	The main headquarters is located the Otemachi, but there's a branch\noffice in Akiba. Can I just be transferred here already?
+3231	今度は会社の後輩と一緒に\n遊びにこようと思うの。\n二人いたほうがアキバも楽しめそうだしね。	I'm going to come here with my co-worker next time, I think.\nAkiba seems like it'd be a lot more fun with two people. 
+3232	アキバ自警団って連中が\nこの街を自主的に護ってるんでしょ？\nケーサツでもないのに凄いよね。	The Akiba Freedom Fighters are protecting this city on their own, right?\nThey're not even cops, but they'll do anything for this city... Gotta admire\nthat level of dedication.
+3233	ドラマのボックス一気買いしようかしら……\nでも持って帰るのは重いし\n通販にしたほうがいいのかしらね。	Soooo tempted to pick up that drama box set I want...but it's going to be\nheavy to carry around. Maybe I'll order online. But it's RIGHT THERE...
+3234	学生の頃に　この街のことを知ってたら\n今頃は同人作家とかに\nなってたかもしれないわね。	If I knew about this city back when I was still in school, I might've\nconsidered drawing fan comics for a living, or something.
+3235	……スカウトならお断りよ。\n私は悪意に満ちた俗世と関わりたくないの。\n向こうへ行ってくれるかしら。	...If you're trying to pick me up, forget about it. I don't want to get caught\nup in some shady industry. Go away. 
+3236	……何か用？\n貴方からは運命の糸を感じない……\n私の前から消えて。	...What is it? I do not sense the wheel of fate turning from our chance\nencounter. I must ask that you turn around, get out of my sight, and \nnever speak to me again. 
+3237	サダメに抗いし者が集う魔都……\nこの街に貸された宿命を\n貴方は知ることになる……	...You are but one of many in this swirl of malice; one of many who\nfights to overcome their fate. It will be fascinating to see what destiny\nhas in store for those in this city...
+3238	惰性でこの街に集うものたちには\nアキハバラの真の姿を\n見ることは叶わないわ……	Those who wander the streets of Akihabara through sheer force of habit\nwill neither learn nor appreciate what lies beneath the surface. 
+3239	貴方さっき私の影を踏んだわね……\n忠告するわ！　きっと三日連続で\n悪夢を見ることになるでしょう。	You stepped on my shadow just now... I must warn you! For three days,\nyou will succumb to unholy nightmares. 
+3240	さまよえる魂たちが私を呼ぶ……\nアキハバラには大いなる\n意思たちが渦巻いている……	Lost souls call to me, cry to me... I sense the wheels turning for our\nAkihabara. 
+3241	闇と対峙するものは同時に闇から\n魅入られる可能性を有する……\n貴方はどうかしらね。	Those who fight against the darkness may soon know of nothing but\ndarkness. It will swallow them, consume them, until they have forgotten\nwhat it is they once fought for. What will the fates decide for you? 
+3242	この服には意味があるのよ。\n淀みし現世と戦うための\n選ばれた者だけがまとう…聖なる衣なの。	This clothing has great meaning. It is a symbol of those with the will\nto fight against the tainted ways of today. Only those fit for this never-\nending battle may wear this sacred cloth.
+3243	アキハバラは私にとっての聖地……\nこの地を害することは\n断じて許さないわ……	For myself, Akihabara is a holy ground. Those who violate it will not be\nforgiven.
+3244	淀みし者たちを討てし聖なる剣……\n貴方の魂はどこまで闇に\n抵抗できるのかしら？	The sword has chosen you. Will it be you who conquers the darkness?\nOr will the darkness swallow you?
+3245	ふぁぁ……　深夜アニメの実況で眠……\nうっ……！　先ほどの発言は私ではない！\n悪魔が私の身体を乗っ取って呟いたのよ！	*yaaaawn*... Staying up that late just for some anime... So tired, man...\n...! It was not I who spoke! A demon merely...possessed me!
+3246	この街ではどんな格好をしていても\n咎められることはないわ。\nまさに魂を開放できる場所ね。	No matter what you wear, no one will ever say anything bad about it in\nthis city. This, truly, is a place of freedom. 
+3247	新しくできたメイド喫茶でーす！\n現在オープンを記念して\nドリンク割引券配布中でーす！	We're a newly-opened maid café! In celebration of our grand opening,\nwe're giving out drink discount coupons!
+3248	ご主人様？　お疲れじゃありませんか？\n是非とも私たちのお店に立ち寄って\n癒されていってくださいね。	Master? Are you not tired? Please stop by our shop and take a break.
+3249	メイド喫茶が初体験のお客様も大歓迎！\n店内にあふれる癒しのオーラで\n楽しい時間をお約束しますよー。	We welcome first-timers! We promise a warm, welcoming environment\nwhere you may relax to your heart's content. 

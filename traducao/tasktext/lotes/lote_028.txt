@@ -1,0 +1,250 @@
+7000	そういう事なら、私も協力させてもらうよ。\nアニメ文化を愛する者としてね。	If that's the case, as another lover of anime culture, let me join you.
+7001	それじゃ、ヤミーとヨミーの待つ\n公園に向かおう。	Now, let's head to the park where Yamee and Yomee are waiting.
+7002	確かに、そうかもしれないわね。\n今度から気を付けるよ～ん…。	I suppose you are right. We'll do better next time.
+7003	私の招待に応じてくれて、たいへんうれしく思う。 \n早速だが、依頼内容を説明しようと思う。	I'm pleased that you decided to respond to my request. Let's get \nright into it, then.
+7004	このサイバー都市、秋葉原のどこかに在ると噂される\nレトロパソコン「IPM5100」を探し出してもらいたい！	I need you to hunt down an elusive retro PC, the IPM5100! It's hidden\nwithin the winding depths of this cyber city of Akihabara!
+7005	機関が監視している可能性がある為、詳細は省くが、\n我々の敵は世界転覆を目指す「セレソ」！	As there's a chance they might be watching us, I'll be brief: our\nenemy is CERESO, and their end goal is the downfall of society!
+7006	正直に言うと、たいへん遺憾ながら\n完全に手詰まりの状態だ。	I've hit a dead end, I'm afraid. The trail is cold and I have no leads.
+7007	これも、シュレディンガーゲートの導き…！\n神は、数十億もの世界線を越えろというのか…。	This is also another guide to Schrödinger's Gate...! Is god telling\nus to surpass the billions of world lines...?
+7008	さあゆくぞ！　働き如何によっては、貴様らも\n現代ガジェット研究会の一員にしてやろう！	Let's go! Oh, if you do well, this may serve as your induction as a\nmember of the Modern Gadget Workshop!
+7009	ああ、酢味噌が入ってるからADMなんていう、\nヨワヨワなCPUがスキだったりするんですね～！	Oh, since you have miso for brains, now it makes sense why you'd\nprefer some weak-ass CPU like an ADM!
+7010	その分、熱対策されてるから問題ねぇんだよ！\nそれよか、ADMなんて強いのはベンチマークだけだろ！	Well, that's just a bonus feature as it deals with heat like a dream.\nBut ADM is only strong with its benchmark!
+7011	ADMで最高のベンチ体験！	ADM is the ultimate benchmark experience!
+7012	ほらみろ、やっぱりイントルが最高なんじゃねぇか！\nADMなんて、ロマン石でしかないんだよ～ん。	See? He gets it! Just goes to show that Intol is superior! ADM only\nwishes it could be as good!
+7013	あはは、ADMこそ、ベンチマークだけ最高だよな。\nこれからも、ベンチマークだけがんばれよ！	Hahaha, ADM is only the best at benchmarks. Keep being the best\nat only that!
+7014	そうも言ってられん様だ！\n仕方ないADMラバー、ここは共闘するぞ！	I think we're way past that at this point. Listen up, ADM Lover. We've\ngotta work together here!
+7015	いやぁ、ADMのCPUは最高だなぁ。\nロマンだけは溢れているもんな！	Man, ADM's CPU is seriously great. It's the very definition of "in your\ndreams."
+7016	お前は頭カチコチだから、ADMのロマンが\n解んねぇんだよ！　男ならロマンだろうが！	You're so stubborn that you just don't understand the dream of\nan ADM! A real man would understand dreams!
+7017	何でケンカになったかって、そんなのイントル派の\nこいつがADMをバカにしてきたからですよ！	Gah, we're fighting because this Intol bozo started trash talking\nADM!
+7018	いやいや、こいつにこそ言ってやってくださいよ。\nADMはロマン！　ロマンを追う男のCPUだって！	No, no. Tell this man the right answer. ADM is about the dream!\nIt's the CPU for men who chase their dreams!
+7019	ほらみろ、ADMのロマンが解る人が居るだろ！\nイントルなんて、石焼きビビンバの器なんだよ！	See? He gets it! Just goes to show that Intol is superior! ADM only\nwishes it could be as good!
+7020	そうだよな、イントルとADMは互いに\nライバルとして切磋琢磨しあったから今があるんだ。	Well, I suppose it is true we're here now because we work well\ntogether and friendly rivalry leads to innovation.
+7021	うううっ、負けてしまった…\n俺のADMへの愛は間違っていたのか…。	Urk, we lost. A sudden fight is just too cruel...
+7022	まあ、そういう事もありますよ。元気出して。	Rejection happens to the best of us. Cheer up.
+7023	悲しかったら、俺の胸で泣きな。	You're welcome to cry on my shoulder...
+7024	明日っていう字は、明るい日って書くんだぜ！	Write "tomorrow" in kanji for a brighter day!
+7025	きゅんっ！！	*gasp*
+7026	もしかして、あなたは私の事…好きなんですか？ \nだからそんなに優しくしてくれるんですよね？	Don’t tell me, you've...fallen for me? Is that why you're being so\nnice?
+7027	愛は突然の嵐の様に吹き荒れるもの…。\n私、あなたに運命を感じてしまいましたっ！	They say love suddenly comes in like a storm... I feel our fates are\nintertwined here!
+7028	（ヤバイ！　早く逃げなくちゃっ！）	(Shit, I gotta get outta here!)
+7029	こんな私を慰めてくれるんですか？ \n優しい…	You're offering to comfort me? You're so kind...
+7030	抱いて抱いて、私を強く抱きしめて。\nプリーズ ホールド ミー タイトッ！	Hold me... Hold me! Hold me real tight! PLEASE HOLD ME TONIGHT!
+7031	もう絶対に放さない…絶対に逃がさない… \n一生、あなたの事を追いかけ続けちゃうんだから…	I'll never let you go... Never ever... I'll continue to be with you for\nthe rest of my life...
+7032	え、ヤンデレ？　安心してください、違いますよ。\n私は決してデレませんから！	Huh? Yandere? Oh, of course I'm not one of those! Don't worry!
+7033	（ヤバイ、ヤバすぎる！　早く逃げなくちゃっ！）	(Crap, I'm in trouble! I gotta get outta here, pronto!)
+7034	あなたって自分の世界に入って、自分の世界に酔って \n夢語っちゃうタイプの人ですか？	Are you the type to zone out into your own world and spout\nrandom gobbledy-gook out of nowhere?
+7035	うわっ、ムリッ！ \n私、そういうタイプの人だけは全然ダメなんです。	Ewww, no way! I just can't deal with those kind of people.
+7036	何が言いたいか解りませんけど、私はあなたに\n興味なんてありません！　さよならっ！	I don't know what you're trying to say, but I have no interest in\nyou! Good-bye!
+7037	（なんでだろう、切ない気持ちになった…。）	(For some reason, I feel depressed...)
+7038	ついに、ついにこの時が来たのネ！	Finally... This day has finally arrived!
+7039	アタシが100人目よ、もう次は無いわ。\nあなたの全てをアタシに出してちょうだい！	I shall be the 100th opponent. There's no one after me.\nShow me everything that you've got!
+7040	全力と全力、蕩けあいましょう⑭	Let us melt away with full force ⑭
+7041	まずは4人と戦ってもらうわネ。	First, I'd like you to take on four people.
+7042	1人倒すと次が現れ、常に4人と戦う状況が続くから\n上手く立ち回り、生き残る術を身に付けなさい⑭	Once you defeat someone, the next opponent will come in. It will be a\nconsistent flow of four at a time, so we're testing your survival skills ⑭
+7043	30人倒した！	You've defeated 30 opponents!
+7044	さすが<first>君ネ。\n4人くらいなら余裕、とでも言ったところかしら。	Not bad, <first>. Maybe four at a time was a bit too easy for you.
+7045	それじゃ、人数を5人に増やすわネ。	Then let's increase it to 5 opponents.
+7046	50人倒した！	You've defeated 50 opponents!
+7047	ウフフ……いいわァ。\nさすが<first>君にかかれば、5人でも平気なのネ。	Hee hee hee... Splendid. It seems 5 at a time is nothing for the\nlikes of you, <first>.
+7048	アタシ、こういう商売していると\nいろいろと知り合いができるのよネ。	You know, when it comes to my line of work, you get to know a lot\nof interesting people.
+7049	そこで、ちょっと偉い人にお願いしたら\n快く何人か借してくれたの。	So when I asked a fairly important person, they gladly offered to\nsend over a group of people.
+7050	今度はタフな人達と戦ってみてネ。\nどんなに暴れても今日は大丈夫。	Now, it's time to face up against some tough players.\nGo all out as much as you want today.
+7051	さぁ、アタシに熱い戦いを見せてちょうだい⑭	Show me an intense battle ⑭\n
+7052	70人倒した！	You've defeated 70 opponents!
+7053	訓練された警察官を相手に\nここまでやるとは、さすが<first>君ネ。	Being able to take on trained police officers is quite\nimpressive, <first>.
+7054	あなたの実力はアタシの期待通り。\nただ、今のところはまだ「期待通り」なの。	But I expected nothing less. You still haven't surprised me.
+7055	だからここからは……\nアタシの期待を超えてもらうわネ。	So that's why... You'll now be surpassing my expectations.\n
+7056	蛇の道は蛇って言葉、知ってるわよネ。	You know the saying, "It takes a thief to catch a thief?"
+7057	綺麗な模様の知り合いに頼んで\n人数集めてもらったから	I asked an acquaintance who is quite taken by beautiful patterns.\nThey were able to send over some people.
+7058	アタシの期待、超えてネ⑭	Don't let me down ⑭
+7059	80人倒した！	You've defeated 80 opponents!
+7060	6人を同時に相手にしても\nまだ余裕の色が見えるわネ。	You took on 6 opponents at once and still show no signs of\nfatigue.
+7061	次は、量より質だよ！	Next up, it's quality over quantity!
+7062	96人倒した！	You've defeated 96 opponents!
+7063	アハハ！流石ネ！\nアタシの期待を超えてきたわ⑭	Ha ha ha! Yes! You're starting to surpass my expecations ⑭
+7064	でも、あなたの実力……\nまだまだなんでしょ？	But... Your skills... You still can keep going, yes?
+7065	あぁ……　素晴らしいわ。	Oh... How wonderful.
+7066	こんな戦いを見せ続けられて\nアタシも熱くなっちゃったじゃない。	Continuing to spectate these battles is making me warm.
+7067	もう、ずっと、おあずけ状態なのよ？	I know you've been wanting.
+7068	でもまだダメ、もうちょっと我慢してから。\nその方が、最高に蕩けるでしょ⑭	But, you still have to wait. That'll make it more hot and\nexciting ⑭
+7069	さぁ、アタシを……\n最高に熱くさせてちょうだい！	Now... Show me everything and make me sweat!
+7070	99人倒した！	You've defeated 99 opponents!
+7071	すっごい……\n今までで最高に蕩けたわァ⑭	Amazing... I've never been sweating this hard ⑭
+7072	あなたの全力、体の芯まで響いたわ……\n他では満足できない体になっちゃいそう⑭	Your full potential has shaken my very core...\nI feel nothing else will satisfy me like this ⑭
+7073	それにしても……	At any rate...
+7074	そんな、怪訝そうな顔をするなって。\nあんたも自警団にいたなら俺の顔は見たことあるだろ。	Now, now, don't look at me all suspicious. As you're part of the\nFreedom Fighters, then you've surely seen me before.
+7075	俺はこの界隈で借金の回収の仕事をしている、\n貸田金 戒収（かしたかね かいしゅう）ってケチなモンだ。	Name's Kaishu Kashitakane. Got a bit of a rep as a debt collector\naround here. I just keep the purse strings tight, if you get my drift.
+7076	ああ、解った。任せろ。	Talk to girls? Don't mind if I do.
+7077	報酬は弾んでくれるんだろうな。	This better be a paying gig.
+7078	そんな話に乗れるか、バカ！	Just who is gonna help you out with that, you bum?!
+7079	くっくっく、お前ならそう言ってくれると思っていたぜ。\nお前も、なかなか、ワルが板についてきたじゃねぇか。	Hehehe, I knew we'd see eye-to-eye. Looks like you don't mind\ngetting your feet wet on these sorts of shady deals.
+7080	それじゃ、ジャンク通りに行って、\n女を引っ掛けて来てくれ。任せたぞ。	Now, head on over to Junk Street and ask around. I'm countin' on ya.
+7081	お前、一見真面目に見えて、よく分かってるじゃねぇか。	You look straight and narrow, but you know how things work.
+7082	あ、ああ、報酬は任せろ。\n世の中、一番信用できるのは、何と言っても金だからな。	S-Sure, leave the payment to me. I mean, money is the only thing\nyou can trust in this world.
+7083	あぁん？　てめぇ、今、俺に向かってバカって言ったのか？\n俺は依頼主だぞわかってんのか？	Huh? My ears hearin' things or something? You callin' me a bum?\nI am the client, don't forget.
+7084	ふうん、解ったぞ。\n依頼を受けるフリをして、俺をハメようって魂胆だな。	Oh, I get it. You pretended to accept my request, but it was all a con\nto stab me in the back.
+7085	てめぇ。今すぐ、ぶっころがしてやる！　覚悟しやがれっ！	I'm just gonna kick your ass right here! Get ready!
+7086	ぼったくりメイド喫茶の事を説明した。	I explained the clip joint maid café.
+7087	センパイ呼びの魅力を伝えつつ説得を試みた。	I thoroughly explained how calling me "senpai" is charming.
+7088	JKの制服の魅力について語りつつ説得を試みた。	I went into great detail about the charm of school uniforms.
+7089	真面目なOLの魅力を語った。	I explained that sweet office lady appeal.
+7090	真面目なOLでないとダメだと説得を試みた。	I explained why it has to be an earnest office lady.
+7091	客には特殊な好みの人も居るから大丈夫。	Explained that there are customers with special tastes.
+7092	年上女性の魅力を語った。	I explained the charm of an older woman.
+7093	自らの性癖を語り説得を試みた。	I explained that my interests are rather specific.
+7094	メイドの魅力を語り説得を試みた。	I explain the draw of maids.
+7095	乗り気なので、ぼったくりメイド喫茶の説明をした。	I explained the clip joint maid café while her interest is piqued.
+7096	婦人警官の魅力を語った。	I explained that female officers have a certain charm.
+7097	もっと叱ってほしいとおねだりした。	I begged urgently for more harsh words.
+7098	貸田金 戒収からの依頼のことを説明した。	I explained about Kaishu Kashitakane's request.
+7099	なるほど、事情は理解したわ。\nアナタを裏で操っていたのは貸田金 戒収だったのね。	Ah, so that's the situation. It was all because of Kashitakane. He's\nthe boss pulling the strings.
+7100	そいつを逮捕するから、\n私を貸田金 戒収のところへ連れて行きなさい。	He needs the book thrown at him. Lead the way.
+7101	ずっと捕まえる事のできなかった\n借金取り、貸田金 戒収を逮捕したわ！	We've been after Kashitakane for a while now, but we finally took\nhim down.
+7102	借金取りを逮捕するわ！\n<first>も、協力しなさい！	You're under arrest, Kaishu Kashitakane! Back me up, <first>!
+7103	ともかく、お前は俺と一緒に行くんだ！\nまずは、中央通り北東のホンキホーテ前まで行くぞ！	Anyway, We're going together! First up, we're heading to Hon\nQuixote on Main Street Northeast!
+7104	フフフ、ホンキホーテ前までやって来たな。	Hehehe, we've arrived at Hon Quixote.
+7105	と、ともかく、ゆくぞ。\n今度は、ジャンク通りだ！	A-Anyway, we're off. Next up, Junk Street!
+7106	5人を同時に相手にしても\nまだ余裕の色が見えるわネ。	You took on 5 opponents at once and still show no signs of\nfatigue.
+7107	おお、あそこにいるのは、ゆりＣではないか。\nよお、バイトの時間か？	Oh, is that YuriC over there? Yo, working right now?
+7108	あ、たむりん。うん、バイトなの～。	Oh, Tamurin. Yup, working as usual.
+7109	ぬぬぬぬぬぬぬ………。ちっがあああぁぁうっ！！	Nnnnnngh...WROOONNNGGG!
+7110	私の名は、鳳凰ＩＮ客間！\n世界に迫りくるセレソの魔の手から世界を…	It's Kyakuma IN Houou! Remember? I'm protecting the world from\nthe incoming threat of CERESO and--
+7111	もう、そういうのいいじゃん。\n私にとって、たむりんはたむりんなんだから。	C'mon, cut that out. You're always going to be Tamurin to me.
+7112	確かにたむりんではあるが、それは世を忍ぶ姿で\n私には設定という物があってだな…。	Okay, yes it's true I'm Tamurin, but that's simply my disguise to\nblend in with society...
+7113	もうしつこいな…そんな設定どうでもいいよ。\nそんな事より、今日はお買い物に来たの？	Not this again... Who cares about that plot. Besides that, did you\ncome today to shop?
+7114	なんだっけ、古いパソコンだよね？\nICBMだか、アムラームだか…。	What was it again? Some old PC, right? ICBM or AMRAAM...
+7115	そうそう、たむりんは、\nそれで世界秩序を守る為に戦うんだよね～。	Ah, right. And with that, you'll maintain the world's order.
+7116	は？　ゆりＣ？　いったい何を言って…？	Huh? YuriC? What are you talking abo--
+7117	待ってくれ！　それではセレソは！\nゲル・トマトは？　世界線はいったいどうなる？	Hold on! Then what about CERESO?! Gel Tomato? What would\nhappen to the world line?!
+7118	わかります、ゆりＣの気持ちが。	I understand why YuriC is pulling her hair out over you.
+7119	おお、解ってくれるか…\nって、解ったのは ゆりＣ の気持ちの方か！	Wait, not me? You understand her?!
+7120	無理してたむりんに付き合う必要は無いんだよ。\nどうせ、依頼を受けたってだけの関係でしょ？	Why are you playing along with him? You only know him because he\nsent in a request, right?
+7121	ええぃ、キミ達！こうなったら協力してゆりＣを\n倒すぞ！　共に勝利を勝ち取ろうではないか！	Augh! Dammit! Hey, why don't we work together as a team and take\ndown YuriC?
+7122	まったくごめんね…。\nたむりんが迷惑をかけちゃったみたいで。	Geez. I'm terribly sorry... Seems like Tamurin really caused some\ntrouble.
+7123	二人きりで話がしたいのよ。\n誰も連れず一人で来てくれるかな？	I'd like to talk about something in private. Mind coming alone?
+7124	カティの好感度は……	Looks like Kati...
+7125	その中でもカティと\n一番親しい感じに見えるな。	For the moment, it seems Kati likes you the most. 
+7126	宗牙サンの目的が解らないと\n何も動きようがないですね。	It'd be hard to pin Soga down if we don't know what he's after.
+7127	センパイ、\nお買い物に付き合ってくださいネ	Please come shopping with me.
+7128	センパイ、宗牙サンの事は、\nもう少し状況が解ってから\nミンナに話しましょうネ。	Let's learn more about Soga before we discuss this with everyone.
+7129	センパイ、お使いにゴーですよ。	Let's go take care of some errands.
+7130	センパイ、\nそんなに心配しないで下さい。\nワタシは大丈夫ですヨ。	Please don't worry. I'm doing just fine.
+7131	センパイ、少し体調がよくなりました。\n宗牙サンに言われた事、\n気にし過ぎてたんですかネ？	I'm feeling a bit better now. I  think you're worrying too much\nabout what Soga said.
+7132	センパイ。心配しないで下サイ。\nワタシはヘイキですから。	Don't worry. I'm doing all right.
+7133	センパイに心配を\nかけてしまってゴメンなさい…。	I'm sorry if I made you worry...
+7134	謎は深まるばかり、\n真相は闇の中か……。\n解決は遠そうだなぁ。	There are more questions, but the answers are still buried in the dark...\nSeems like it might be awhile before this can be solved.
+7135	お使いの方、頼んだぞ。	I'm counting on you to take care of the errands.
+7136	おう、どうした？\nお使いはもう済んだのか？	Oh, what's up? Are you all done with those errands?
+7137	何かあったのか？\n後でもいいから、\n詳しい事を教えてくれよな。	Did something happen? You can fill me on the details later.
+7138	カティちゃんの具合、\n少し良くなったみたいだな。\nホント、心配したよ。	Looks like Kati's feeling a bit better. I was really worried for a\nwhile there.
+7139	なあ、カティちゃん、\nどうしちまったんだろうな。\n何か知らないか？	Hey, Kati. What happened? Do you know anything?
+7140	せめて、宗牙が\n何を考えているのかが解れば……。	If only we knew what Soga was thinking...
+7141	カティさん、大丈夫かしら……。	I hope Kati is all right...
+7142	カティさんの体調、\n少し良くなったみたいね。	Looks like Kati's perked up a bit.
+7143	ねえ、何か隠し事をしていない？\n何かあるなら、話して欲しい。	Hey. Are you hiding something? If you are, I want you to tell me.
+7144	結局、何も分からずじまいか！\nくぅ、もどかしいぜ。	We still don't know anything! Damn, this is a pain.
+7145	なぁ、カティは大丈夫なのか？\n薬とか食い物とか買ってこようか？	Hey, is Kati all right? Should I go buy some medicine? Or maybe food?
+7146	カティの具合\n良くなったみたいで安心したぜ。	I'm glad Kati's looking better.
+7147	カティ、どうしちまったんだろう？\n心配だよな……。	I wonder what happened to Kati? I'm really worried about her...
+7148	秋葉原で何が起こっているの？\n解らないことだらけで\nイライラして来た……。	What's going on in Akihabara? Everything's being called into question,\nbut we have no answers. It's so frustrating...
+7149	浮かない顔してどうしたの？\n何か心配事があるなら相談しなさいよ！	What's with the concerned look? If you're worried about something,\nyou better speak up!
+7150	カティ、調子が悪そうね。\n大丈夫なのかしら？	Kati's not looking too good. I hope she's okay.
+7151	カティの体調、良くなったみたい。\n事件の疲れが出てたのかな？	Seems like Kati's feeling better. Maybe all of these incidents are\njust tiring her out.
+7152	カティ、だいぶ具合が悪そうだけど。\nあんた、何か隠しごととかしてない？	Kati's not looking great. Do you know something that we don't?
+7153	地道にパトロールを繰り返す\n今はそれしかないみたいだな。	Seems like all we can do right now is to continue patrolling the streets.
+7154	カティの身に何かあったのか？\nこんな時だからこそ心配だな……。	Did something happen to Kati? This situation's not great, and I'm\nworried about her...
+7155	事件に進展なしか……。\n何か裏で大きな動きが\nあるのかもしれないな。	We made no progress on this case...? There might be something big\ngoing on behind the scenes.
+7156	明らかにカティの様子が\nおかしい気がする……。\n何か知ってるんじゃないか？	It's clear that there's something wrong with Kati... Do you know anything?
+7157	兄さまは、いったい\n何を考えているのかしら？	I wonder what my brother is planning?
+7158	ねえ下僕。\n何か隠し事とかしてるんじゃない？	Hey minion. I hope you're not hiding anything from us.
+7159	何か腑に落ちないわ。\nまさか下僕、ねえさまに隠し事とか\nしてないわよね？	I just don't understand what's going on. Hey. You better not be hiding \nanything from Sis.
+7160	カティさん、だいぶ具合が悪そうね。\n下僕が何か悪い事でもしたのかしら。	Kati's not looking very well. You didn't do anything suspicious...did you?
+7161	センパイ、\n何か気になる事があったら、\n何でも言ってくださいネ	If there's something on your mind, please don't hesitate to ask.
+7162	センパイ、\n無事に帰ってきてくだサイ。\n約束ですヨ。	Please, come back safe. Promise me.
+7163	我々の目的達成の為、\n十分に気を付けて行動してください。	For our purpose, please proceed with extreme caution.
+7164	データは十分にそろいました。\n膨大なデータなので\n解析には骨が折れそうですがね。	We have enough data now. An overabundance, in fact. It's going\nto take some time to analyze it.
+7165	データが膨大過ぎて、\nどこから手を付ければいいのか……。	There's so much data that I don't know where to begin...
+7166	まずは表層的なデータを……\nあ、すみません、今、考え事をしているので……。	Let's first go through the general data... Oh, I'm sorry. I was\njust thinking out loud...
+7167	私も出来る限りの事はします。\n一緒に作戦を成功させましょう。	I'll do what I can. Let's make this plan a success.
+7168	アークのデータを盗む……。\n恐ろしい事ですが、\nここでひるむわけにはゆきません。	Stealing data from the Ark... Just the thought terrifies me, but\nI cannot back down here.
+7169	Cherry Perishing Uniform といったら例のニットだが\nPCのCPUかぁ……	When I hear Cherry Perishing Uniform, I always wonder if it's the\nknit I'm looking for or a PC processor...?
+7170	一人で行動する	I'll go alone.
+7171	解った。また声をかけてくれよな。	Got it. Talk to me when you need something again.
+7172	そうか、くれぐれも軽はずみな事はするなよ。	All right. Just don't do anything careless.
+7173	しかたない、一緒に行ってやるか。	All right, I guess I can tag along.
+7174	禅夜と一緒に行動することにした	I decided to go with Zenya.
+7175	自警団の方ですか？　フィンランドからいらした女性と\n来ていただけると聞いていたのですが？	Oh, are you from the Freedom Fighters? I heard there's supposed\nto be a Finnish woman coming with you?
+7176	カティと一緒に来ないとダメみたいだ。	Seems like I need to bring Kati along.
+7177	確かに、自分を信じる事は大事だ。\nでも、できればわだすは、あけみに認められたい。	Ah understand neeo that it's important tuh believe in yersel'.\nBut, if possible, I'd leek Akemi tuh understand, an' aaal.
+7178	何だか、煮え切らない態度ですネ！\nでも、No Problem！　よろしくお願いします！	Strange. You either are, or you aren't! But no matter! It's\na pleasure working with you today!
+7179	アナタが自警団？ ホントに？ Oh No！！\nワタシ、フィンランド女性と一緒に来るって聞いてるヨ？	You're Freedom Fighters? Really? Oh no, no! It's just I heard that\na Finnish woman would be showing up.
+7180	金髪メイドが来るって聞いてたんだけど、\nあんた、本当に自警団の人なの？	I heard a blonde maid would be coming. Are you really a member\nof the Freedom Fighters?
+7181	自警団の方ですか？　フィンランドからいらした女性と\n来ていただけると聞いていたのですが？	Are you from the Freedom Fighters? I heard that a Finnish woman\nwould be coming with you?
+7182	フィンランドからいらした女性と\n来ていただけると聞いていたのですが？	I heard that a Finnish woman would accompany you.
+7183	オルゴール？それだけじゃちょっと分からないな。\nもう少し詳しい人を連れてきてくれないか。	A music box? Hm, I'll need a bit more information than that. Do you\nhappen to have someone more familiar with them you could bring?
+7184	そいつは、ディスプレイの中だけで探しな。\nくれぐれも、道だけは踏み外すんじゃないよ。	The display screen will have what you want. Just...don't bring too\nmuch of that to the real world, k?
+7185	金髪の女性が探してる、ってバイヤーが言うから\n取り置きしてるんだ。　悪いが絵本は売れないよ。	The buyer told me that a blonde woman is searching for it, so it's\non hold. Apologies, but the book is unavailable for sale.
+7186	アナタが自警団？ ホントに？ Oh No！！\nワタシ、フィンランド女性と一緒に来るって聞いてるヨ？	You're Freedom Fighters? Really? Oh no, no! I heard that a Finnish\nwoman will be coming along.
+7187	フィンランドの森のフェアリーが描かれた古い絵本…。\nフィンランドの女性が探してくれるのでは？	An old picture book that talks about the forest fairies of Finland...\nHmm, would that catch the eye of a Finnish woman, do you think?
+7188	おう、何か探してるのかい？\n絵本？　薄いのから厚いのまで何でもあるぜ？	Hey. Can I help you with anything? A picture book? Well, we got\nsmall ones, big ones, you name it.
+7189	金髪メイドが来るって聞いてたんだけども、\nあんだ、本当に自警団の人なの？	I heard a blonde maid will be coming. Are you really a member\nfrom the Freedom Fighters?
+7190	瞳は金髪のメイドさんと来るって、電話で言ってたのよ？\n本当に自警団の人なの？	They told me on the phone that a blonde maid will be coming as well.\nAre you really a Freedom Fighter?
+7191	確かに、自分を信じる事は大事だ。\nでも、出来ればわだすは、みのりに認められたい。	Ah understand neeo that it's important tuh believe in yersel'.\nBut, if possible, I'd leek Minori tuh understand, an' aaal.
+7192	おかえりなさいませ、ご主人様、お嬢様。\nどなたかの御紹介でしょうか？	Welcome, Master and Milady. May I ask who has introduced you\nto our service?
+7193	適当なこと言ってんじゃねえぞ？\nちゃんと連れてきてくれよ、頼んだぜ。	Stop spewing nonsense. Hurry up and bring her. I'm counting on you.
+7194	フフフ、我がホームグラウンド。心が躍る。	Hehehe... My home field. It makes my heart race.
+7195	愚民どもがゴチャゴチャと群れおって……。	Those pitiful fools swarming together like bugs...
+7196	この街の魔性に人々は引き寄せられるのだ。	The evil aura from this city is drawing the people in.
+7197	いつも騒がしい街だな。	As usual, this is a noisy town.
+7198	ふん、いい陽気だ。悪くない。	Hmph, you got guts. Not bad.
+7199	敵がどこに潜んでいるか解らん。油断するな。	We don't know where the enemies are hiding. Stay on your guard.
+7200	秋葉原は私にとって庭の様な物だ	Akihabara is like my backyard.
+7201	やる事が解らないならTODOを見るがいい。	If you don't know what to do, make sure to check your TO DO app.
+7202	友がいたらこんな気分に…いや何でもない。	If I had a friend, then I wouldn't feel... Never mind. It's nothing.
+7203	お前と一緒に歩くのは何だか不思議な気分だ。	Walking alongside you is such a strange feeling.
+7204	ほう、興味深い場所だな。	Oh, what an interesting place.
+7205	どうした、俺に何か用でもあるのか？	What's wrong? You need something?
+7206	なんだ、どうして私をそんなに見ている？	What? Why are you looking at me like that?
+7207	おい、やめろ。お前、近いぞ。	Hey, cut it out. You're getting awfully close.
+7208	安心しろ。同じ過ちは繰り返さぬ！	Don't worry. I won't make the same mistake!
+7209	ふん、ザコが。造作もない。	Hmph, that was too easy. Just small fry.
+7210	戦闘終了。次へ行くぞ。	End of combat. Let's go to the next one.
+7211	つまらん時間だった。先に進むぞ。	What a waste of time. Let's move on.
+7212	我々にかなうはずもあるまい。愚か者め。	There's no way you could've stood up to us. What ignorance.
+7213	本気を出すまでも無かったようだな。	Seems like I didn't have to show my full strength.
+7214	何か用か？	You need something?
+7215	油断するなよ。	Don't drop your guard.
+7216	さあ、戦いの時間だ！	Now, it's time to fight!
+7217	共に戦おう、好敵手よ！	Let us fight together, dear rival!
+7218	さあ、かかってこい。蹴散らしてやる。	Bring it on. I'll beat the living snot out of you.
+7219	油断するなよ好敵手！	Stay focused, my dear rival!
+7220	服を剥ぎ取られぬっよう気を付けろ。	Make sure your clothes stay on.
+7221	我々にかなうとでも思ったか。バカめ！	Did you think you could beat us? What an idiot!
+7222	さあ、かかってこい！	Now, bring it!
+7223	なかなかやるな好敵手。俺も負けられん！	Not bad, my dear rival. I can't be falling behind!
+7224	待っていろ、今、ズタズタにしてやる。	Just you wait... I'll going to rip you to shreds.
+7225	この背中、お前に預けた！	I'll trust you to watch my back!
+7226	相手をよく見ろ。大した相手でもなかろう。	Take a look at them. They're not even that impressive.
+7227	無理せずに私に任せておけばいい！	Don't push yourself! You can leave it to me!
+7228	時間の無駄だ、一気にケリをつけるぞ。	We're wasting our time. Let's settle this now.
+7229	そろそろ楽にしてやろうぜ。	Let's put them out of their misery.
+7230	うう、少し油断し過ぎたようだ。	Urk, guess I was getting too careless.
+7231	バカ者、気を抜くな！	You idiot! Don't drop your guard!
+7232	攻撃は私に任せろ！	Leave the offense to me!
+7233	待機だな、解った。	You want me on standby? You got it.
+7234	さあ、必殺技の時間だ。協力して決めるぞ！	Now, time to bust out the special move. Let's work together and end this!
+7235	なかなか悪くない。	Not bad.
+7236	どうだ、私の実力に恐れおののいたか？	How's that? Feeling intimidated by my skills?
+7237	くっ、敵が思ったよりもやるな。	Urk, I hate to admit it, but this one's good.
+7238	囲まれたか……悪くないシチュエーションだ。	We're surrounded... Not a bad situation.
+7239	さらに磨きがかかってきたようだな。	I'm feeling I'm improving even more.
+7240	くっ……俺ともあろう者が……	Urk... How could this happen...?
+7241	一緒に行動する	Patrol together.
+7242	一緒に行動する（現パートナー：<heroine>）	Patrol together (Current partner: <heroine>)
+7243	一人で行動することにした	I decided to patrol on my own.
+7244	カティと一緒に行動することにした	Decided to patrol with Kati.
+7245	バトルの最中だ！　まず安全を確保しよう！	I'm in a middle of a battle! I need to make sure it's safe first!
+7246	もし、武器や服の強化が必要なら、\nアキバ自警団の皆に気付かれないよう、裏口から入って来て。	If you need to upgrade your weapons or clothes, come through\nthe back so the Akiba Freedom Fighters won't see you.
+7247	にぃにが何をしていても、どんな状況であっても\n妹は、にぃにの味方だから。	No matter what you do or what situation you're put in,\nI'm always on your side.
+7248	あれ、カティさんはどこ行っちまっただか。\n金髪メイドさんが居ねえと、わだす不安だ。	Oh, where did Ms. Kati go? If the blonde maid isn't here,\nI don't feel very confident.
+7249	妹の友達を守るのは、にぃにの義務！\n今は、ライコっちを救うことに集中するのです。	It's Brotagonist's responsibility to protect his sister's friend.\nYou need to focus on saving Raikocchi right now.

@@ -1,0 +1,150 @@
+3000	妹のボディーガード	Sister's Bodyguard
+3001	脱衣戦争　～アキ通杯～	Strip Wars: Akitsu Cup
+3002	魔骸狩り	Synthister Hunter
+3003	マナーモード	Silent Mode
+3004	衝撃ポニーステーション大人買い	Such Shougeki PonyStation!
+3005	魔骸狩り２	Synthister Hunter 2
+3006	魔骸狩り３	Synthister Hunter 3
+3007	メイドへの一歩	A Step Toward Maid(en)hood
+3008	代理グルメ観光	Proxy Gourmet
+3009	代理看板観光	Proxy Animu
+3010	ゴスロリへの一歩	So You Want to Be a Gothic Lolita
+3011	脱衣入門書	Dummies' Guide to Stripping
+3012	マナーモード２	Silent Mode 2
+3013	マナーモード３	Silent Mode 3
+3014	可愛い妹のお願い	Adorable Little Sister's Request
+3015	アイドルへの一歩２	How To Be An Idol 2
+3016	ネギ品切れ中	Leekless
+3017	これからはじめる楽器のすすめ	The Instrument For Me
+3018	運動不足解消のすすめ	Reversing Sedentary Atrophia
+3019	モニターを求めて	My Dream Monitor
+3020	ノートＰＣを求めて	My Dream Laptop
+3021	痛Ｔを求めて	My Dream Outfit
+3022	ケバブを求めて	My Dream Kebab
+3023	高年レイヤー	High Level Cosplayer
+3024	過剰なオタ芸	Overzealous Fanboy
+3025	見えざるレンズ	The Unseeable Lens
+3026	キャッチ戦争の火種	Battle For Attention
+3027	横暴ゲーマー	Tyrannical Gamer
+3028	ダークブラックナイトへの挑戦状	Challenge to the Dark Black Knight
+3029	悪徳勧誘	Shady Solicitor
+3030	Ｂを愛する者	She Wants the D...on D
+3031	アキバ暴走電車	Akiba's Runaway Train
+3032	過激妄想少女	That Girl Ain't Right
+3033	～澪朗と珠理江～	-Lolio and Yuriette-
+3034	～４８人の叫び～	-48 Screams-
+3035	～邪魔者を追い出せ！～	-Disperse the Rabble-
+3036	～ぶらりアキバ珍名所めぐり～	-A Virtual Tour of Akiba's Grandeur-
+3037	～大混乱で大乱闘！？～	-Giant Confusion Equals Giant Brawl-
+3038	～ギャルを守れ～	-Save the Gal, Save the World-
+3039	～メイドの人材探しまショウ～	-Let's Scout Some Talented Maids-
+3040	～レア衣装を探せ～	-Find The Rare Outfit-
+3041	～ナンパを撃退せよ～	-Get Rid of the Sweet-Talkers-
+3042	～女は怖いよ～	-Women Are Scary-
+3043	～アキバを案内せよ～	-Guide Me Through Akiba-
+3044	～コーディネートと告白～	-Coordination and Confession-
+3045	～怪しいパーツの収集～	-Collect Odd Parts-
+3046	～アキバのマナーを叩きこめ～	-Make 'em Mind Their Manners-
+3047	～アキバイメージアップ大作戦～	-Operation: Akiba Makeover-
+3048	～今度は戦争だ～	-This Time, It's Personal-
+3049	～ナニワからの逆襲～	-NANIWA's Revenge-
+3050	～懲りないヤツラ～	-Stubborn Horndogs-
+3051	～私を守るでゲソ～	-You Must To Be Protect-ink Me-
+3052	～怪しいパーツの収集２～	-Collect Odd Parts 2-
+3053	～怪しいパーツの収集３～	-Collect Odd Parts 3-
+3054	～妹ミッション１～	-Sister Mission 1-
+3055	～妹ミッション２～	-Sister Mission 2-
+3056	～妹ミッション３～	-Sister Mission 3-
+3057	～妹ミッション４～	-Sister Mission 4-
+3058	～妹ミッション５～	-Sister Mission 5-
+3059	～妹ミッション６～	-Sister Mission 6-
+3060	～バトルでロワイヤル～	-Battle Royale-
+3061	～魔骸者を倒せ～	-Defeat the Synthisters-
+3062	～マナー大戦勃発～	-Sudden Manner Massacre-
+3063	～最新号をゲットせよ～	-Get the Latest Issue-
+3064	～魔骸者を滅殺せよ～	-Eliminate the Synthisters-
+3065	～魔骸者を撃滅せよ～	-Terminate the Synthisters-
+3066	～メイド服を手に入れろ～	-Obtain a Maid's Outfit-
+3067	～秋葉原グルメ看板～	-A Taste of Akiba-
+3068	～ストプリをねらえ！～	-Aim for the Striprism!-
+3069	～憧れのゴシック＆ロリータ～	-Yearning for That Lacy Goodness-
+3070	～服をゲットせよ～	-Grab That Outfit-
+3071	～第２次マナー大戦～	-MWII (Manner War II)-
+3072	～第３次マナー大戦～	-MWU (Manner War Ultra)-
+3073	～はじめてのおつかい～	-My First Errand-
+3074	～再び服をゲットせよ～	-Grab That Outfit Again-
+3075	～ネギは食べ物～	-Silly Mascot, Leeks Are for Eating!-
+3076	～そうおん！～	-And SO-On!-
+3077	～生活習慣改善を目指して～	-Strive for A New Lifestyle-
+3078	～新しいモニタ～	-As In, the Computer Monitor of My Dreams-
+3079	～仕事のＰＣは必需品～	-For All Your Worktime Needs-
+3080	～痛Ｔはオシャレなのか～	-Are Anime Tees the Hip New Thing?-
+3081	～ケバブ食べたい～	-I Want to Eat Kebabs and You Do Too-
+3082	～うちのおかんを止めてくれ～	-Somebody Stop My Mom-
+3083	～応援もほどほどに～	-Everything In Moderation, Guys-
+3084	～盗撮は許しません～	-Prepping Tombs For Peeping Toms-
+3085	～お客争奪戦～	-Fight for the Customers-
+3086	～広場の荒くれ者～	-The Punk of the Plaza-
+3087	～因縁の対決～	-The Fated Struggle-
+3088	～失踪事件の真相～	-The Truth behind the Disappearances-
+3089	～なまものもいける人～	-Raw and Uncensored-
+3090	～誰か電車を止めてくれ～	-Somebody Stop That Train!-
+3091	～俺はお前の兄じゃない～	-I'm Not Your Brother-
+3092	依頼主の珠理江に会う。\n依頼主は、~cffd700ff「電気街口広場」~cffffffffの階段の横にいる。\n\n恋人に会えない女性からの依頼。\n親同士の仲が悪いため会わせてもらえないらしい。\n今回は決死の覚悟で会いたいために依頼した。	Your client is a girl named Yuriette. She's waiting next to the\nstairs at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nThis is a request from a woman unable to meet with the man\nshe loves due to an ongoing feud between their two families.\nBut she's prepared to see him anyway, no matter the cost.
+3093	依頼主のオタクに会う。\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffの\n~cffd700ff「NEWNEYS」~cffffffffの前にいる。\n\n人気アイドルグループが抗議活動をしているようだ。\nその騒ぎに嫌気がさしたファンからの依頼。\n抗議活動を鎮静化してもらいたいらしい。	Your client is an otaku. He's waiting in front of ~cffd700ff[NEWNEYS]~cffffffff\nat the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nA popular idol group has staged a protest. This request comes\nfrom a fan who's not liking it one bit. He wants you to stop\nthem.
+3094	依頼主の女子高校生に会う。\n依頼主は~cffd700ff「昭和通り改札口」~cffffffffにいる。\n\n地元住民からの依頼。\n子供たちの遊び場にチンピラたちが居座っているらしい。\n彼らに他所へ行くよう説得してほしい。	Your client is a female high school student. She's waiting\nat the station's ~cffd700ff[Showa Street Exit]~cffffffff.\n\nThis request is from a local resident. There are thugs hanging\nout in the park, where children play. She wants you to try\nconvincing them to go elsewhere.
+3095	依頼主の「フリーマン」に会う。\n依頼主は~cffd700ff「裏通り」~cffffffffをねぐらにする自由人。\n\n秋葉原の珍名所巡りをしたいのだが、動くのが面倒なので\n写真を撮ってきて見せてほしいという依頼だ。	Your client calls himself "Freeman." He's a free spirit\n(read: bum) who sleeps along the ~cffd700ff[Side Streets]~cffffffff.\n\nHe wants to go see all the famous spots in Akihabara, but\nsince he's too lazy to move, he's asking if you could go\nget pictures of them instead.
+3096	依頼主の店長に会う。\n依頼主は~cffd700ff「中央通り北西エリア」~cffffffffにいる。\n\n大人気ソフトのインドアーズＸＰが発売される。\n徹夜組もふくめ、大勢の客が\nソフトショップに殺到しているようだ。\n店長は、客が暴徒化するのを恐れて依頼したらしい。	Your client is a store manager. He's currently in front\nof his shop on ~cffd700ff[Main Street Northwest]~cffffffff.\n\nThe next iteration of the popular InDoors operating system,\nInDoors XP, is about to be released, and OS otaku tensions\nare high. The manager is afraid there's going to be a riot, so\nhe's requested you to help keep things under control.
+3097	依頼主の女性に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。\n\nぽつり。で人気のネットアイドルからの依頼。\nうっかり秋葉原でオフ会などとつぶやいてしまい、\n沢山の若者たちを集めてしまった。\n女性いわく、彼らを解散させてほしいとのこと。	Your client is a woman in ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nThis request comes from a popular Pitterer. She made an\naside in one of her plips about maybe having an offline\nmeeting, and now she's completely inundated with fans.\nShe wants this crowd dispersed so she can get home\nin peace.
+3098	依頼主のメイドマスターに会う。\n依頼主は~cffd700ff「裏通り」~cffffffffにいる。\n\n「裏通り」にオープンする予定のメイドカフェ。\nそのスタッフを探してほしいという依頼。\nメイドマスター本人も同伴して、\n採用の合否判定をしたいらしい。	Your client is a head maid from the ~cffd700ff[Side Streets]~cffffffff.\n\nA new maid café is slated to open there, and you've been\nasked to help her find suitable employees. The head maid\nwants to go scouting with you, as only she can successfully\ndetermine who's got it and who hasn't.
+3099	依頼主のフィギュア王に会う。\n依頼主は、~cffd700ff「裏通り」~cffffffffの~cffd700ff「ツクモ　パソコン本店」~cffffffff近辺で\n待っている。\n\n依頼主は、自分の持っている等身大フィギュアに\n今流行のストプリの衣装を着せたいらしい。\nこれらの衣装は、簡単には手に入らないアイテムのようだ。	Your client is best known as the "Figure King." He's waiting\nat the ~cffd700ff[Tsukumo Computer Shop]~cffffffff on one of the ~cffd700ff[Side Streets]~cffffffff.\n\nThe client is looking for a costume from the popular anime\nseries "Striprism" for his life-sized figure. But those sorts of\noutfits are none too easy to get one's hands on!
+3100	依頼主の女子高校生に会う。\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffのゲームセンター前にいる。\n\n登下校のたびナンパをしてくる、\nしつこい若者をなんとかしてほしい。\n彼らが二度とアキバに戻ってこないよう\n懲らしめてほしいとのこと。	Your client is a female high school student. She's waiting\nfor you in front of the arcade in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nOn her way home, she always gets hit on, and it's really\nstarting to creep her out. She'd like you to beat up those\nplayboys and make sure they never come back to Akiba.
+3101	依頼主の由比香に会う。\n依頼主は~cffd700ff「裏通り」~cffffffffにいる。\n\nなんと、女の子から君に告白したいとの依頼がきた。\n相手の素性はわからないが、\nとにかく依頼主に会ったほうがいいだろう。\n心の準備ができたら指定された場所へ向かってほしい。	Your client's name is Yuika. She's waiting somewhere along\nthe ~cffd700ff[Side Streets]~cffffffff.\n\nAmazingly, a girl wants to confess her love to you! Not much\nis known about her, but how can you refuse an offer like\nthat? Once you've calmed down, you should go meet her.\n
+3102	依頼主のワンに会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。\n\n依頼者は秋葉原で買い物がしたいらしい。\nただ、１人では心細いので買い物に同行してほしいとのこと。\n依頼者が危険な目にあわないよう守るのが目的だ。	Your client is a guy named Wang. He's waiting for you in the\n~cffd700ff[Electric Town Plaza]~cffffffff.\n\nThe client wants to do some shopping in Akihabara. However,\nhe's not very sure of himself, so he's requesting your accom-\npaniment. The mission here is to make sure he doesn't get\ninto any trouble along the way.
+3103	依頼主の俊也に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。\n\n女性への告白を手伝ってほしいという依頼。\n彼女に嫌われない服装を選び、\n告白するのを手伝って欲しいらしい。	Your client is named Toshiya. He's waiting for you in the\n~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHe needs help confessing his feelings to a woman. Help\nhim select an outfit she might like, then see if you can\ngive him any pointers on what to say.
+3104	依頼主のマギに会う。\n依頼主は~cffd700ff「ジャンク通り」~cffffffffにいる。\n\n研究材料を集めてほしいという依頼。\n材料は多種にわたるので情報を収集する必要がありそうだ。\n詳しくは依頼主に会って話を聞くこと。	Your client is named Magi. She hangs out on ~cffd700ff[Junk Street]~cffffffff.\n\nHer request is for you to find her a rare item to be used as\nresearch material. It's not going to be easy to locate, though!\nSpeak with her directly for details.
+3105	依頼主のマスターに会う。\n依頼主は~cffd700ff「モグラ」~cffffffffにいる。\n\n中央通りをパトロールしてほしいという依頼。\nもし、マナー違反をしている人を見つけたら注意すること。\n説得に応じないようなら実力行使もやむをえない。	Your client is Pops. He's at ~cffd700ff[MOGRA]~cffffffff.\nBut you knew that.\n\nHis request is to patrol Main Street. If you see someone\nbehaving inappropriately, let that person know. And if he\nor she is uncooperative about it...feel free to go to town.
+3106	依頼主の観光協会長に会う。\n依頼主は~cffd700ff「ラジオ会館周辺」~cffffffffのカレー屋付近にいる。\n\n秋葉原観光のサービス強化をしたいという依頼。\n具体的には、観光客を写真撮影してあげることらしい。\n詳しくは依頼主に会って聞くこと。	Your client is the president of the Tourist Association.\nHe's near the curry shop in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nHis request is to take photographs of Akiba that paint the\ntown in a good light, to be used as materials for future\ntourism advertisement. For more information, seek him out\ndirectly.
+3107	依頼主の勤め人に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。\n\nキャッチセールスで絵画を販売するエウリアン。\n騙されて、高価な絵画を購入させられた青年からの依頼。\nお金は戻ってこないが、せめて口のうまいエウリアンたちを\nギャフンと言わせてほしい。	Your client is an office worker in the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHis request is about Artliens -- a slang term for art dealers\nwho accost you on the street and forcefully sell you their\nworthless goods. It's from a young man who was tricked into\nbuying an expensive piece of art from one particular Artlien.\nHe knows he won't get his money back, but he seeks revenge!
+3108	依頼主のオタクに会う。\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffの\n~cffd700ff「NEWNEYS」~cffffffffの前にいる。\n\n今度は例の人気アイドルの関西グループが\n抗議活動をしているようだ。\nその騒ぎに嫌気がさしたファンから再びの依頼。\n今回も抗議活動を鎮静化してもらいたいらしい。	Your client is a thoroughbred otaku. He's waiting for you in\nfront of ~cffd700ff[NEWNEYS]~cffffffff in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nThe problem has arisen once more, and with the same group.\nThis time, their Kansai constituent has begun protesting, and\nthis dedicated fan is having none of that. He wants you to\nshut down their ill-conceived picketing once and for all.
+3109	依頼主のマギに再び会う。\n依頼主は~cffd700ff「昭和通り改札口」~cffffffffにいる。\n\n研究材料を集めてほしいという依頼。\n今回も非常にレアな一品のようで\n情報を収集する必要がありそうだ。\n詳しくは依頼主に会って話を聞くこと。	Your client is Magi again. She's waiting for you at the\n~cffd700ff[Showa Street Exit]~cffffffff from the station.\n\nSeems she needs further research material. And once again,\nthe item she seeks is extremely rare, so you'll need to speak\nwith her directly for details.
+3110	依頼主のマギに再び会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。\n\n研究材料を集めてほしいという依頼。\n今回も非常にレアな一品のようで\n情報を収集する必要がありそうだ。\n詳しくは依頼主に会って話を聞くこと。	Your client is Magi, for the third time. She'll be waiting\nfor you in the station at the ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHer request is -- you guessed it -- another obscure and\nhighly disturbing research material. Same as before, the\nitem she needs is exceptionally rare, so you'll need to ask\nher directly for the necessary details.
+3111	妹からの依頼だ。\n\nどうやら、アキバに点在している\nメイドの写真を撮ってきて欲しいとのことだが……\n詳しい話は妹に会って聞いてみよう。	This request is from your sister.\n\nIt seems she wants you to go take pictures of maids from\ndifferent parts of Akiba. For more information, you'll need to\nspeak with her directly.
+3112	妹からの依頼だ。\n\n巷で噂になっているアキバのメイドカフェで販売されている\nケーキを買ってきて欲しいらしい。\n詳しい話は妹に会って聞いてみよう。	This request is from your sister.\n\nApparently, there's a cake at one of the maid cafés in town\nthat's been getting a lot of attention, and she wants you to\nbring her a piece. Speak with her directly for more information.
+3113	妹からの依頼だ。\n\nなにやら妹は「幸運のお守り」なるものを作りたいらしい。\nこのお守りを作るには、様々な素材が必要になるとのこと。\nその材料を集めてきて欲しいらしいのだが……\n詳しい話は妹に会って聞いてみよう。	This request is from your sister.\n\nIt seems she wants to make a lucky charm, but in order to\ndo so, there are a variety of materials she'll need. And...well,\ndo I even have to tell you that she wants you to go get\nthem for her? For further details, speak with her directly.
+3114	妹からの依頼だ。\n\nなにやら、妹がひいきにしている同人作家が\n失踪しているとのこと。\nどうやら探し出して欲しいらしい。\n詳しい話は妹に会って聞いてみよう。	This request is from your sister.\n\nApparently, her favorite fan comic author has disappeared\nand she wants you to find him. For more information, speak\nwith her directly.
+3115	依頼主のマスターに会う。\n\nどうやら妹に関する件らしいが、\n直接会って話しをしたいとのこと。\n~cffd700ff「モグラ」~cffffffffへ行ってマスターから話を聞こう。	This request is from Pops.\n\nIt seems he has some concerns regarding your little sister.\nHead to ~cffd700ff[MOGRA]~cffffffff and speak with him as soon as you can.
+3116	妹からの依頼だ。\n\nどうやら買い物に行くために\nボディーガードをしてほしいとのこと。\n\n詳しい話は妹に会って聞いてみよう。	This request is from your sister.\n\nApparently, she's going out shopping and wants a bodyguard.\nShe'll give you the full details in person.
+3117	依頼主のアクワイアスタッフに会う。\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffの\nファーストフード店の前にいる。\n\n今度発売されるアキ通の記事１ページをかけて\n脱衣競技大会が開かれるらしい。\nその大会で優勝し、記事１ページを手に入れてほしい\nという依頼。	Your client is a member of the development staff at a humble\ngame studio called ACQUIRE (I hear they make good stuff!).\nHe's waiting by the fast food place in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nAkitsu magazine is holding a strip battle tournament, and the\nprize is a one-page spread in the next issue. Your task is\nsimple: enter the tournament and win ACQUIRE that page!
+3118	依頼主のアキバ防犯協会員に会う。\n依頼主は~cffd700ff「中央通り南東エリア」~cffffffffにいる。\n\n最近、秋葉原でマナーの悪い一団が増えているらしい。\n安全に楽しくこの街を観光するために、\n力づくでもマナー違反者を取り締まってほしいという依頼。	Your client is a member of the Akiba Crime Prevention\nCommittee. Meet him on ~cffd700ff[Main Street Southeast]~cffffffff.\n\nIll-mannered groups have been on the rise in Akihabara lately,\nand the client wants you to help set them on the right track\nthrough brute force in order to make the city safer and more\nenjoyable for tourists.
+3119	依頼主のカティに会う。\n依頼主は~cffd700ff「モグラ」~cffffffffにいる。\n\n衝撃ポニーステーションの最新号を\n買ってきて欲しいとのこと。\nまずは詳しい話を聞きに行こう。	Your client is none other than Kati! She's at ~cffd700ff[MOGRA]~cffffffff.\n\nShe wants you to go buy her the latest issue of\nShougeki PonyStation magazine. See her for more\ninformation.
+3120	依頼主は元エージェント\n依頼主は~cffd700ff「ジャンク通り」~cffffffffにいる。\n\n最近、街の魔骸者が多くなっているらしい。\n街の魔骸者を撃滅らしてほしいという依頼。	Your client is a former agent. He's on ~cffd700ff[Junk Street]~cffffffff.\n\nRecently, there's been a notable increase in Synthister\nactivity, and he wants you to exterminate their ranks.
+3121	依頼主の「フリーマン」に会う。\n依頼主は~cffd700ff「裏通り」~cffffffffをねぐらにする自由人。\n\n秋葉原の各所にある食べ物の看板が見たいが、動くのが面倒なので\n写真を撮ってきて見せてほしいという依頼だ。	Your client calls himself "Freeman." He's that free spirit\n(read: bum) who sleeps along the ~cffd700ff[Side Streets]~cffffffff.\n\nHe's apparently hungry, but not for actual food -- no, he\njust wants to see what food is available to the good people\nof Akihabara. But since he's too lazy to go see for himself,\nhe wants you to go take pictures of food signs for him.
+3122	依頼主の勤め人に会う。\n勤め人は~cffd700ff「電気街口広場」~cffffffffの回転寿司の近くにいるらしい。\n\n彼女はゴスロリの服にあこがれており、\nついにゴスロリ服を着る決心をしたらしい。\nゴスロリ服を手に入れて届けてほしいという依頼。	Your client is an office worker. She'll be waiting for you\nnear the revolving sushi bar in the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nShe's always felt inspired by Gothic Lolita clothing and finally\ndecided to try wearing some herself. But since she's pretty\ninexperienced and you're...well, let's just say less inexperi-\nenced, she'd like you to find a Gothic Lolita outfit for her.
+3123	依頼主の一般男性に会う。\n一般男性は~cffd700ff「電気街改札口」~cffffffffにいるらしい。\n\n理由は言えないが指南書が欲しいという依頼。	Your client is an ordinary citizen of this fine town. He's\napparently waiting for you at the ~cffd700ff[Electric Town Exit]~cffffffff to\nthe train station.\n\nHe won't say why he wants it, but he's asking you to fetch\nhim a specific guidebook of some sort...
+3124	依頼主のアキバ防犯協会員に会う。\n依頼主は~cffd700ff「中央通り南東エリア」~cffffffffにいる。\n\nまた秋葉原でマナーの悪い一団が増えているらしい。\n少しでも安全に楽しくこの街を観光するために、\n力づくでもマナー違反者を取り締まってほしいという依頼。	Your client is a member of the Akiba Crime Prevention\nCommittee. Meet him on ~cffd700ff[Main Street Southeast]~cffffffff.\n\nIll-mannered groups have been on the rise in Akihabara lately,\nand the client wants you to help set them on the right track\nwith extreme prejudice in order to make the city safer and\nmore enjoyable for tourists.
+3125	依頼主のアキバ防犯協会員に会う。\n依頼主は~cffd700ff「中央通り南東エリア」~cffffffffにいる。\n\n秋葉原でマナーの悪い一団がかなり増えているらしい。\n安全に楽しくこの街を観光するために\n徹底的にマナー違反者を取り締まってほしいという依頼。	Your client is a member of the Akiba Crime Prevention\nCommittee. Meet him on ~cffd700ff[Main Street Southeast]~cffffffff.\n\nIll-mannered groups have been on the rise in Akihabara lately,\nand the client wants you to help set them on the right track\nwith EXTREME prejudice in order to make the city safer and\nmore enjoyable for tourists.
+3126	妹からの依頼だ。\n\n注文した本が入荷したので、本屋へ行って\n受け取ってきて欲しいとのこと。\n場所は~cffd700ff「裏通り」~cffffffffの~cffd700ff「Ｋ－ＢＯＯＫＳ」~cffffffffというお店らしい。	This is a request from your sister.\n\nA book that she ordered has arrived and she wants you to\ngo pick it up at the bookstore. The store is called ~cffd700ff[K-BOOKS]~cffffffff\nand it's located along the ~cffd700ff[Side Streets]~cffffffff.
+3127	依頼主の勤め人に会う。\n勤め人は~cffd700ff「電気街改札口」~cffffffffにいるらしい。\n\nNMWのファンで彼女たちの\nステージ衣装が欲しいという依頼。	Your client is an office worker. He's apparently waiting for\nyou at the station's ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHe's a huge fan of the pop group NMW, and he desperately\nwants one of their stage outfits. (Incidentally, why is this\n"How To Be An Idol 2"? Where was 1? This is the last\ntime I let the client name his own mission!)
+3128	依頼主のおばちゃんに会う。\n依頼主は~cffd700ff「中央通り北東エリア」~cffffffffにいる。\n\n晩御飯の買い物で見つからなかった\nネギが欲しいという依頼。	Your client is a middle-aged woman. She's waiting for you\non ~cffd700ff[Main Street Northeast]~cffffffff.\n\nShe was out shopping for dinner but couldn't find any leeks,\nand she'd like it very much if you'd do her the honor of\ntracking some down for her.
+3129	依頼主のチンピラに会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。\n音楽に興味があり、自分に似合う\n楽器を持ってきてほしいという依頼。	Your client is a common street thug. He's waiting for you at\nthe station's ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHe has an interest in music and wants to find an instrument\nto suit his specific tastes.
+3130	依頼主のサラリーマンに会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。\n最近運動不足で、何かスポーツを始めたいという。\nお勧めのスポーツの道具を持ってきて欲しいという依頼。	Your client is an office worker. He's waiting for you at the\nstation's ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHe says he needs to exercise more often, so he wants to\ntry playing a sport. He doesn't know which sport to play,\nhowever, so he wants you to bring him some sports\nequipment that you think might suit him.
+3131	依頼主の男子高校生に会う。\n依頼主は~cffd700ff「中央通り南西エリア」~cffffffffにいる。\n今まで使っていたモニターが壊れたため\n新しいモニターが欲しいという依頼。	Your client is a male high school student. He says he'll be\nwaiting for you on ~cffd700ff[Main Street Southwest]~cffffffff.\n\nThe monitor he was using with his computer broke, so he's\nin the market for a new one.
+3132	依頼主のアキバ女子に会う。\n依頼主は~cffd700ff「中央通り北東エリア」~cffffffffにいる。\n最近オシャレに興味があり、色々な服を集めているが\nなかなか手に入らない服があるので集めて欲しいという依頼。	Your client is a girl from Akiba. She's waiting for you on\n~cffd700ff[Main Street Northeast]~cffffffff.\n\nShe's recently started getting into popular fashion and\nhas been collecting all manner of outfits. This particular\nrequest is for you to find her some hard-to-get clothing.
+3133	うちのおかんがレイヤーに目覚めてしまった。\n今までは自宅でコスプレして楽しむ程度だったのに、\n私がアキバの街に出なくてどうするの！\nなんて叫びながらコスプレしてアキバの街に出かけてしまった。\n\n正直、家で楽しむ分には目をつむっていたけれど、\n街中にまで出るとなると話は別だ。\nなんとか説得して引きとめてほしい。	My mom started taking a liking to cosplay, but now she's\ngone too far. She yelled the following to me: "It's fun\ndressing up at home, but what's the point if I don't go\ninto Akiba?!" Then she up and left for the town in her\ncosplay!\n\nHonestly, it was hard enough to watch when she was\nat home, but now that she's out on the streets, it's just\nembarrassing. You have to talk her out of this, please!
+3134	最近、アキバの街にオタ芸を打って街ゆく人たちを\n無差別に応援している人がいます。\nはじめはみんな笑っていたのですが、\nだんだんと調子に乗ってきたのか\n過剰なレベルでオタ芸を打ち始めて\n迷惑をかけるようになりました。\n少し静かにするようにしてください。\n\nよろしくお願いします。	Lately, there have been an exorbitant number of otaku\nfanboys and fangirls who cheer on just about anyone.\nAt first it was fun and all, but then one guy had to take\nit a little too far. He's just...so incredibly annoying!\nWould you be able to quiet him down?\n\nThanks!
+3135	こんなことを相談していいものか困っていることがあります。\nなんだか、最近誰かにみられている気がするんです。\n\n自意識過剰な発言に聞こえるので、\n他の人には言いにくくって……。\n\n私の思い過ごしだったら別にいいんです。\nただ、確証がないと不安でどうしようもありません。\n\nお願いです。\n一度、調べていただくことは出来るでしょうか？\n\n場所は~cffd700ff「裏通り」~cffffffffです。\nそこで怪しい人がいないか調べてください。	I don't know if I should even be talking about this, but\nI feel like somebody's been...watching me.\n\nMaybe I'm just being overly paranoid or letting my ego\nget the best of me, I don't know. If it is just my imagination,\nall the better. But since I'm not sure, I can't help worrying.\n\nWould you please look into this for me?\n\nThe area where I've felt it most strongly is along the\n~cffd700ff[Side Streets]~cffffffff. Could you please see if there's\nanyone suspicious hanging around there?
+3136	アキバ界隈では今、お店の勧誘をする女の子で溢れています。\n以前まではそれほど目立つことが無かったのですが、\nここ数年で増えてしまった感じです。\n\n日々、女の子による勧誘が激しさを増してきまして、\n中には過激な勧誘をする子まで出てきました。\n\n今回依頼したいことは、健全な街の維持のため\n過激な勧誘をしている子に注意して欲しいのです。\n\nどうかよろしくお願いいたします。	All around Akihabara, there's been a real influx of girls\ncalling out to customers to lure them into their stores\nthrough their feminine wiles. It's been that way for a long\ntime, but it really feels like it's increased in scope these\npast few years.\n\nEach and every day the girls are getting more aggressive,\nand some of them are going pretty extreme.\n\nSo in the interest of maintaining public decency and keeping\nthis a wholesome place to live and work, I'd like it very much\nif you'd track some of those girls down and give them a nice,\nfirm warning.\n\nThank you.
+3137	ゲームのデータ交換や対戦相手を探すなどの目的で\n今でも利用する方が多い広場ですが、\n最近、マナーの悪いプレイヤーがいるんです。\n\n横暴な態度をとったり、一人騒いだり……\n強引に人気ゲームのレアモンを交換させられたりするんです。\nみんな怖がって何も言えなくて……。\nそいつがいるとゲームが楽しく遊べません。\n\nどうか楽しく遊べる広場を取り戻してください。	When it comes to trading in-game items or finding people to\nchallenge, this was always the place to do it. But recently,\nthere's been this one guy who just doesn't seem to want\nto play by the rules.\n\nHe's unpleasant, he flips out about everything, and most\ndamningly, he uses intimidation to make people trade away\ntheir rare game items for crap they don't actually want.\nBut nobody's got the guts to say anything to him, because\nthey're all afraid of what he might do!\n\nHe's really made it hard for us to enjoy ourselves like we\nused to. Can you help us make things right again?
+3138	わはははは！\n我は今日という日を心から待ちわびたぞ！\n\n宿敵のダークブラックナイトよ！\nどちらが世界の覇者として相応しいか\n決着をつけようではないか！\n\n我は約束の地にて\n貴様が来るのを待っているぞ！	HAHAHAHAHAHA! I've been waiting so long for this day!\n\nDark Black Knight, my sworn enemy! Let's settle this right\nnow to see which of us is worthy of becoming the world's\nsupreme ruler!\n\nI'll be here, at the promised location. Don't keep me waiting\nmuch longer!
+3139	最近の秋葉原で失踪事件の噂があるようです。\nそれに関連しているかは分かりませんが、\n悪徳な勧誘が秋葉原の人通り少ない場所で行われているらしいです。\n\n警察に言っても確証がないと動けない、\nと断れてしまって大変困っています。\n\n危険なことは承知しておりますが、\n自警団の方以外に頼れそうな人がいなかったので\n相談させていただきました。\n	I hear people have been going missing in Akihabara recently.\nI don't know if it's related, but there's this really shady guy\nwho waits in places where there's not a lot of foot traffic\nand accosts people as they walk by.\n\nI reported him to the police, but since I can't show them\nany evidence of wrongdoing, they aren't taking my report\nvery seriously. I didn't know where else to turn but to you\nAkiba Freedom Fighters. Is there anything you can do?
+3140	友人のことでご相談があるのです。\n\n私の友人は男性同士が絡む作品……\nいわゆるＢＬ的なものが好きなんです。\n\n人の趣味に対して何かを言うつもりもないですし、\n私もそういった偏見とかで友人をやめるつもりもありません。\n\nただ、最近街に出かけては興奮して近寄りがたい雰囲気でいる、\nっていう噂を聞きました。\nこのまま放っておくと何をするか分かりません。\n\n友人に自重するように言ってもらえませんか？\n戻ってきたら私からも言おうと思います。	I'm having a unique problem with a friend of mine.\n\nSee, she's really into works that have guys getting...you know,\ntangled up in each other. In other words, "boys' love." BL.\n\nThere's nothing wrong with that, of course, and I'm not about\nto judge her for it or break off the friendship or anything\nstupid like that. There shouldn't even be a problem at all, and\nbefore she discovered Akihabara, there wasn't. But now, she's\nkind of gone mental! She's turned into a full-blown yaoi queen.\nWhen she's here, she gets so into it that she embarrasses\nherself and anyone who knows her. She's got, like...a rep!\n\nCould you find her and tell her to keep herself under control?\nI'm thinking something like an intervention. I plan to intervene\nmyself, too, but word on the street is you're pretty persuasive.
+3141	アキバの街中を電車を持って走りまわっている人がいます。\n公共の場で皆の迷惑を考えずに一人騒いでいるため\nアキバに来る人がみな、困っております。\n\n注意している方もいたのですが、\nまともに話を聞いてくれません。\n\nやめてもらえるように説得していただけませんか？\nよろしくお願いします。	There's a guy running around Akiba holding a train, and let\nme tell you, he carries on like you wouldn't believe. He yells\nand whoops and makes choo-choo noises, and I think he\nmight even have a whistle on him that he blows from time\nto time. Literally every single person who's run into him\nhas been annoyed out of their skulls.\n\nWe tried talking to him, but he won't listen to us. He just\ngoes about his business, playing with that damned train all\nday, every day.\n\nCould you try making him stop? Please?
+3142	うふふ～。\nお兄ちゃん、久しぶり～。\nううん。毎日会っているから久しぶりなんかじゃないね。\nあのね、最近お兄ちゃんの周りに沢山女の人が増えたよね？\nあ、別にお兄ちゃんが他の女の人と仲良くすることに\n文句を言いたいってわけじゃないの。\nただ少しだけ、ほんの少しだけ心配なの。\nだってお兄ちゃんってとっても優しいから、\n悪い女に騙されるんじゃないかって……。\nでも安心して！\n私だけはお兄ちゃんの味方だから。\nだからね、お兄ちゃんが傷つかないように私が守ってあげる。\nお兄ちゃんを傷つけそうな危険因子なんてすべて排除してあげるから。\nだからね、私だけをみてくれればいいの。\n私とずっと一緒にいれば幸せなんだから。\nだからもう少しだけ待ってて。\n\nFrom あなただけの妹	Heheh. It's been a while, bro! Wait, that's not right. We see\neach other every day!\n\nAnyway, it seems you've got a lot of girls paying attention to\nyou lately. I'll spare you the lecture about toying with maidens'\npure hearts, but I am a little worried: You're a nice guy, and\nnice guys get suckered in by evil women all the time.\n\nBut don't worry! You can count on me as your ally. I'll make\nsure no harm comes to you whatsoever. Any threat to your\nhappiness will be erased from existence. And what's the price\nfor this invaluable service, you ask? Why, you simply have to\ngive me your undivided attention from time to time! If you're\nwith me always, you'll surely be happy forever. That's how\nsisters work, right? So wait for me, bro. Just a little longer.\n\nFrom,\nYour one and only sister
+3143	ソート⑫ 	Sort ⑫ 
+3144	【ユニゾンストリップ】	[Unison Strip]
+3145	【連ストリップ】	[Chain Strip]
+3146	【バトル態勢】	[Toggling Battle Mode]
+3147	【カウンターアタック】	[Counterattacking]
+3148	【カウンターストリップ】	[Counter Strip]
+3149	【とどめストリップ】	[Strip Finisher]

@@ -1,0 +1,250 @@
+4000	やっぱりAKWの衣装ってかわいいですよね！\n大切に家に飾ることにします。\nありがとうございました。	Oh my god, the AKW uniforms are SO cute! I know that they'll look\nperfect pressed on my wall. Thank you!
+4001	キュートでプリティな妹から\nにぃにに重要な話が……	Your cute and pretty sister has an important task for you to complete.
+4002	さっき調べたらぴなふぉあでも新しいケーキが出たらしいから\n買ってきて欲しい。	So, uh, anyway, word is they have a new cake at PINAFORE.\nGo buy me a slice. 
+4003	ぴなふぉあのケーキ、頼んだよ。\n崩れないように持ってきてね。	It's the PINAFORE cake, got it? Make sure you don't mess up even the\npackaging. 
+4004	妹さんの用事が終わったら教えて。\n待ってるから。	Let me know when you're finished. I'll be right here waiting.
+4005	他のみなさんは、\nそれぞれパトロールに\n行きましたよ。	Everybody else went out on patrol.
+4006	用事とやらが済んだら\nお前も雫ちゃんと\nパトロール頼んだぞ。	When you're done, I'm counting on you to go out on patrol with Shizuku.
+4007	にぃに、依頼内容を読んだのなら\nさっさと行くです！	Once you're done reading over the request details, hurry up and get\ngoing!
+4008	行き先がわからない場合は\nスマフォの「ＴＯＤＯ」を見るべし！	If you don't know where to go, check out the TO DO app on your\nsmartphone.
+4009	やや内角を狙い\nえぐりこむように確認するべし！	Check it religiously so you don't miss anything! Got it? 
+4010	にぃにはとんだグズ野郎です！	You're such a scumbag!
+4011	行き先がわからない場合は、\nスマフォの「ＴＯＤＯ」を見て\n確認するです！	If you don't know where to go, check out the TO DO app on your\nsmartphone.
+4012	「コスプレ裁縫のすすめ」を<sister>に渡した	[ I handed 'Cosplay Sewing Recommendations' to <sister>. ]
+4013	にぃに。\nよくぞこの本を受け取ってきてくれた。	Nice job delivering this to me. 
+4014	褒めてつかわす！	Praising you hurts, but it is a necessary evil every now and again.
+4015	激しくプリティな妹から\nにぃにへご褒美を授けよう！	Now, here's a reward from your strikingly beautiful little sister.
+4016	報酬として１０００円を受け取った	[ I received ¥10,000 as a reward. ]
+4017	服を受け取ることができなかった	[ I was unable to accept clothing reward. ]
+4018	プリティな妹からの用事は、\nスマフォの「サブミッション請負」を\n確認してもらうことなのデス。	Updates regarding the needs of your beautiful little sister can be found\nvia the Side Missions app on your smartphone.
+4019	そして、私からの依頼を達成したら、\nここに戻って来てくれたまへ。	Obviously, when you complete the request, you come back here.
+4020	では、頼んだぞ、にぃに。	I'm counting on you, Bro. 
+4021	パトロールあるみたいだし、\n雫を待たせてるんじゃないの？	It looks like you have to go out on patrol, so don't keep Shizuku waiting.
+4022	おっ！\nそこのニィちゃん。	Excuse me! You, over there!
+4023	もしかして、<sister>ちゃんの\nお兄さんかい？	Are you <sister>'s brother?
+4024	それじゃ、頼まれてた本が届いたんで\nコレを<sister>ちゃんに渡してくれよ！	If you are, could you deliver this book to her?
+4025	お代の方は、もう貰っているから大丈夫。	It's been paid in advance, so no need to worry about that. 
+4026	「コスプレ裁縫のすすめ」という本を受け取った	[ I accepted 'Cosplay Sewing Recommendations'. ]
+4027	それじゃあ、<sister>ちゃんに\nよろしくな！	Say hi to <sister> for me!
+4028	私、実はNMWのファンなんです。	To tell you the truth...I'm actually a NMW fan.
+4029	集めて欲しいのは「NMWのアイドルリボン」\n「NMWのアイドルコスチューム（上）」、\n「NMWのアイドルコスチューム（下）」の３つです。	I would like you to gather the 'NMW Idol's Ribbon', the 'NMW Idol\nCostume (Upper)', and the 'NMW Idol Costume (Lower).' 
+4030	やっぱりNMWの衣装ってかわいいですよね！\n大切に家に飾ることにします。\nありがとうございました。	NMW uniforms are so adorable! I know that they'll look perfect pressed\non my wall. Thank you so much!
+4031	あら、来てくれたのね？\nちょっとお願いがあるのよ。	Oh, you came? I have a favor to ask you.
+4032	晩御飯の材料を買いに来たんだけど\nどうしてもネギだけ見つからないのよねぇ。	I came here to buy some groceries for dinner, but for the life of me,\nI can't find any leeks! Everyone seems to be sold out. 
+4033	だからネギ、探してきてくれないかしら？\nネギだったら何でもいいわ。	Could you go find me some leeks? I don't care what kind.
+4034	よろしく頼んだわよ。	Thank you. I do hope you'll find some.
+4035	おかしいわよねぇ、ネギだけ見つからないなんて……\nとにかくよろしく頼んだわよ。	That's strange... Leeks have been so much harder to find compared to\neverything else. Good luck. 
+4036	あら、ネギ持ってきてくれたの？	Oh, did you find some leeks?
+4037	青ネギを渡す	Here's some green leeks. 
+4038	渡さない	No. I ate them all. 
+4039	バイオネギを渡す	Here's some organic leeks. 
+4040	ありがとうねぇ、これで晩御飯が作れるわ。\nこれお駄賃ね。	Thank you! I can finally start dinner. Here's a little something as thanks.
+4041	ありがとうねぇ。\nさて、家に帰って晩御飯つくらなきゃ！	Thank you. Now, time to go home and get dinner started!
+4042	お、自警団の人かな？\n来てくれてありがとう。	Oh, are you a Freedom Fighter? Thanks for coming.
+4043	最近音楽に興味が出てきてさ、楽器でも\n初めて見ようかな～と思うんだ。	I just started getting into music and I was thinking about learning how\nto play an instrument. But the thing is, I don't know which instrument to\nplay...
+4044	けど、どの楽器にしようか迷っちゃって……\n何か俺に似合いそうな楽器持ってきてくれないかな？\nよろしく頼むよ。	Could you bring do some research and bring me an instrument you think\nI'd be good at? Huh? Why can't I do it? Because you need side quests. 
+4045	どんな楽器を選んでくれるか、楽しみにしてるよ。	They say having an outside perspective is good, so...I'm actually kind of\nexcited to see what you think would suit me!
+4046	おっ！　ついに俺の楽器が決まったか！？	Oh! Have you found an instrument that suits me?
+4047	アコースティックギターを渡す	Here's an Acoustic Guitar. 
+4048	エレキギターを渡す	Here's an Electric Guitar.
+4049	リコーダーを渡す	Here's a Recorder.
+4050	ハンドベルを渡す	Here's some Hand Bells.
+4051	おぉ、この楽器を選んできたかっ……\n俺もちょっと目をつけてたんだよね。	Hmmm... So this is what says "me," huh? You know, I think you're right\non the money. I was kind of leaning towards this one, too!
+4052	あんたに選んでもらってよかったぜ。\nこれはお礼だ、受け取ってくれよ。	No doubt about it, this is the instrument for me. Thanks a lot, man!
+4053	頑張って練習するぜ。\nいつかあんたも聞いてくれよな！	I'll do my best and practice. Make sure to listen to my songs one day!
+4054	近頃どうにも運動不足でね。\n少しスポーツでもしてみようかと思うんだ。	Working out is dumb. It is so, so dumb. So I haven't been doing it.\nAnyway, everyone's been nagging me about my health, so I've been\nthinking of picking up a sport or something to shut them up instead. 
+4055	ただ、いざ始めるとなるとどんな\nスポーツにするか迷ってしまってねぇ……\n君のお勧めのスポーツの道具を持ってきてほしいんだ。	Thing is, I think sports are all kind of dumb too. Like, why would you\nwant to do things OUTSIDE? For fun? But whaaatever. Do you know\nany sports that you think would work for me? Any good equipment? 
+4056	そんなわけでよろしく頼むよ。	If you could recommend some equipment for starters, that'd be great.
+4057	君のお勧めのスポーツの道具、頼んだよ。	If you could find me some nice sports equipment that you think would\nwork for me, that would be great. 
+4058	おぉ、どんなスポーツを勧めてもらえるのかな？	Oh, what sport will you recommend that I should do?
+4059	金属バットを渡す	Here's a Golden Bat. 
+4060	（野球とかどうだろう？）	(How about baseball?)
+4061	サッカーボールを渡す	Here's a Soccer Ball.
+4062	（サッカーとかどうだろう？）	{How about soccer?)
+4063	テニスラケットを渡す	Here's a Tennis Racket.
+4064	（テニスとかどうだろう？）	(How about tennis?)
+4065	ボクシンググローブを渡す	Here's a pair of Boxing Gloves.
+4066	（ボクシングとかどうだろう？）	(How about boxing?)
+4067	ビート板を渡す	Here's a Kickboard.
+4068	（水泳とかどうだろう？）	(How about swimming?)
+4069	ほぅ……これはまた。\n若いころに少しやったんだが長続きしなかったんだ。	Hm... Not bad. To tell you the truth, I actually used one of these a lot\nwhen I was a kid. I know, I know, sports are dumb, right? But I had a lot\nof fun back then.
+4070	だがこれも何かの縁だろう。\nこれを使って少し体を動かしてみようかな。	Maybe this is fate. Maybe you showing me this was some sort of sign\nto get out there and start exercising again. 
+4071	勧めてくれてありがとう。\nこれはお礼だ、受け取ってくれ。	I really appreciate it. Here, take this. 
+4072	少しこれで体を動かしてみるよ。\n勧めてくれてありがとうね。	I'm gonna try and back into the groove. Thanks a lot for this!
+4073	プリティな妹からの依頼は\n見てくれたかね？	Have you seen your angelic little sister's request yet?
+4074	まだ見てないなら、\nスマフォの「サブミッション請負」を\n確認するべし！	If you haven't, make sure to check the Side Missions app on\nyour smartphone.
+4075	新しいチラシを手に入れた	I've obtained a new flyer!
+4076	プリティな妹からの用事は、\nスマフォの「サブミッション請負」を\n確認してみればわかりマス！	Your lovely little sister might have some more errands for you to run in\nthe future, so you should always check out the Side Missions app on your smartphone.
+4077	中身を確認したら、可及的速やかに\nミッションを実行し戻ってくるデス！	Once you read the contents, complete the errands you're supposed to\nrun and then come back here. 
+4078	おっ！\nそこの君！！	Hey! You there!
+4079	それじゃ、頼まれてた本が届いたんで\nコレを<sister>ちゃんに渡してください！	This is the book that <sister> ordered, so would you mind bringing it\nto her?
+4080	それじゃあ、<sister>ちゃんに\nよろしくね！	And say hi to <sister> for me!
+4081	あ、自警団の人？\nちょっと困ってたんだ、話聞いてくれる？	Oh, are you a Freedom Fighter? I've uh, got a bit of a problem.\nCould you hear me out?
+4082	ずっと使ってたブラウン管モニターが昨日壊れちゃってさ。\nモニター買い換えようと思ってきたんだけど\nお店に行ったらちょっとお金足りなくて……	The CRT monitor I've been using for all these years finally died on me\nyesterday. I thought about buying a new monitor, but I'm short on cash. 
+4083	中古でも何でもいいからモニターを探してきてくれない？\n払える範囲で代金払うから頼むよ。	Could you find me a used monitor instead? I don't have much, but I'll\npay whatever I can.
+4084	モニター、よろしく頼むよ。	I'm counting on you to find me a used monitor.
+4085	おぉ！待ちに待ったモニター！\nサイズとかもちょうどいい！	Whoa, awesome! This is in much better condition than I expected. Hell,\neven the size is perfect!
+4086	いや～、助かった。\nあ、もちろん代金払うよ。\nほんとありがとうね。	You've been a great help. Thanks for finding this for me. 
+4087	報酬の１万円を受け取った	[ I received ¥10,000 as a reward. ]
+4088	ありがとうね。\nこれで何とかパソコンが使えそうだよ。	Thanks! I can finally use my computer again.
+4089	自警団の方ですね？\n来ていただいて助かりました。	Are you a Freedom Fighter? Thank you for coming by.
+4090	最近仕事が忙しくて会社にいる間だけでは\n時間が足りないんです。	Recently, my company has been hounding me with work. I haven't had\ntime to do much of anything outside of spend time in the office. 
+4091	そこでノートPCを買いたいと思うんだけど\nさっき言った通り忙しくて……\n僕の代わりにノートPCを調達してきてもらえませんか？	I wish I had time to buy a new laptop, but even that eats up time that\nI just don't have. Could you buy a new laptop for me?
+4092	すみませんがよろしくお願いします。	I'm sorry, but please hurry.
+4093	ノートPC、よろしくお願いします。	Please buy me a new laptop.
+4094	ノートPCを用意していただけたんですね！？\nこれで外でも仕事をすることができます！	You got me a laptop? Whoo-hoo! I can finally work outside now!\nNo more being cooped up in the office all day for me!
+4095	助かりました。\nこれ、ノートPCの代金とお礼です。\n受け取ってください。	Thank you. Here's the money for the laptop and a little extra. 
+4096	ありがとうございました。\nこれでますます仕事に打ち込めます。	Thanks to you, I can get some work done even without being in the\noffice. 
+4097	あ、来てくれたんですね。\nありがとうございます。	Oh, here you are! Thank you very much.
+4098	秋葉原に旅行で来て友達へのおみあげに\nTシャツでも買って帰ろうと思うんですけど\nあんまりどういうのがいいかわからなくて……	I'm vacationing here in Akiba and was thinking about how I'd like to get\nsome souvenirs for a friend back at home. A T-shirt sounds like just\nthe thing for starters, but I really want one that feels like Akiba. 
+4099	秋葉原っぽい感じのするTシャツを\n選んで持ってきてもらえませんか？	Could you bring me a shirt that you think best represents Akiba?
+4100	もちろんお礼はしますので。\nよろしくお願いします。	I'll repay you, of course. Thanks for your help. 
+4101	秋葉原っぽいTシャツ、よろしくお願いしますね。	I'm looking for a T-Shirt that feels like Akiba.
+4102	Tシャツを持ってきてもらえたんですか？	Were you able to find a nice T-shirt? 
+4103	光姫Tシャツを渡す	Here's a Mitsuhime T-shirt.
+4104	（どうしようか……）	(What should I do?)
+4105	赤のキャラTシャツを渡す	Here's a Red Character T-Shirt.
+4106	青のキャラTシャツを渡す	Here's a Blue Character T-Shirt.
+4107	男の子用ストプリTシャツを渡す	Here's a Boys' Striprism T-Shirt.
+4108	男の子用ストプリTシャツ劇場版を渡す	Here's a Boys' Striprism Movie T-Shirt.
+4109	Rinファンクラブ限定Tシャツを渡す	Here's a Rin's Fan Club Limited Edition T-Shirt.
+4110	へ～、こういうのが秋葉原では流行っているんですねぇ。\n選んで来てくれてありがとうございます。	Huh. So this is what's big in Akiba these days... I don't think I could've\never picked this out on my own.
+4111	いいお見上げができました。\nこれ、代金とお礼です、\n受け取ってください。	Thanks for your help. Here's a little something in return. 
+4112	Tシャツありがとうございました。\n喜んでもらえるといいなぁ～。	Thanks for the T-Shirt! I'm sure my friend'll love it. 
+4113	……？おぉ、自警団の人か……\nよく来てくれた……	...? Are you a Freedom Fighter? *GROOOWL*\nThanks for meeting me here...
+4114	実はここのところ何も食べてない……\nもはや腹が減りすぎて動けないほどだ。	I haven't been eating anything for a while now... I'm so hungry now that\nI can't move.
+4115	今ならケバブ棒丸ごと食える自信があるほどだ……\nそんなわけでケバブ棒を持ってきてもらえないか？\n食べた後で礼はさせてもらうよ……	I could probably eat a whole kebab, stick and all, I'm so hungry...\nCould you bring me one? I promise I'll give you money after I eat it...
+4116	……ケバブ棒、よろしく頼む……	...Kebab... Please... *GROOOWL*
+4117	……！？\nこの匂いは間違いなくケバブ……！	...?! This succulent aroma... It has to be a kebab...!
+4118	持ってきてくれたのか……！	You brought one?!
+4119	久し振りに食べるケバブは格別にうまかった！\nいや～、今回ばかりは本当に危なかった。\nほんと、助かった。	It's been so long, but oh, how I could never forget the delicious taste\nof a kebab. It's simply...perfection. But yeah, I was cutting it close right\nthere. You actually saved me.
+4120	ありがとう、君は命の恩人だ。\nこいつは礼だ、受け取ってくれ。	I owe you my life. This is a gift from me to you. Take it. Please!
+4121	君のおかげで助かったよ。\nありがとうな。	I was saved because of you. Thank you. 
+4122	みんなにさっきのことを報告しないと！\n「モグラ」に戻るわよ。	We have to report this to everyone. Let's head back to MOGRA.
+4123	……力が……入ら……ない……	...I. don't...have...any strength...left...
+4124	いったい……なにが……	What...happened...?
+4125	意識が……とお……く……	...Conscience...fading...
+4126	うぅ……	Ugh...
+4127	ゼェ……ゼェ……	*pant*...*pant*...
+4128	なんで……倒れ……て……	Why...am...I...down...?
+4129	……たすけ……て……	...Help...me...
+4130	うごけ……な……い……	I...can't...move...
+4131	……もう……ダ……メ……	...Nothing...left...
+4132	……だ……誰か……	...Some... Someone...
+4133	いたい～	That hurts...
+4134	そいつなら「ＵＤ＋」の方へ行ったよ。	They went to UD+.
+4135	楽しいコスプレフェスタだったわねー。	Cosplay Fest was lots of fun!
+4136	クオリティーの高いレイヤーさんもいたし\n楽しかった～！	It's amazing how many top tier cosplayers there were. 
+4137	次回も絶対参加するわよー。	I'm definitely going to try entering again next year. 
+4138	手作りしてこそ、本物のレイヤーよね。	A true cosplayer does everything by hand. With their blood, sweat and\ntears. Commissioning is for rookies. 
+4139	ふむ、ふむ。\nやはりコスプレは楽しいでゴザルな。	I knew cosplay would be fun, but I hadn't expected it to be THIS fun. 
+4140	コスプレフェスタ、楽しかったなぁ。	I had a blast at Cosplay Fest this year. 
+4141	次回もエントリーするぞ！	I'll make sure to practice as hard as I can for next year's contest!
+4142	心までキャラになってこそのコスプレ道。\n恥ずかしさは命取りでゴザルぞ。	The true way of the cosplayer is to embody the character. You aren't\njust wearing their clothes. You are ONE with them. 
+4143	少額にしようかな	Cheap should be fine. 
+4144	やっぱりやめる	I'll hold off for now. 
+4145	最近オシャレに興味があって色々な服を\n集めてるんですけどなかなか手に入らない服があって……	There's some new hipster clothing out this season that's making the\nrounds. I'd really like them, but I'm just not sure where to find them. 
+4146	ほしい服は安手のウインドブレーカー、黒の反抗的ジャケット、\nケミカルウォッシュジーンズ、レディースデニムパンツの\n４つです。	What I want are a cheap windbreaker, a rebellious black jacket, a pair\nof acid-washed jeans, and a pair of ladies' denim pants.
+4147	安手のウインドブレーカーを渡す	Here's a Cheap Windbreaker.
+4148	黒の反抗的ジャケットを渡す	Here's a Rebel's Black Jacket.
+4149	ケミカルウォッシュジーンズを渡す	Here's some Acid-Washed Jeans.
+4150	レディースデニムパンツを渡す	Here's some Ladies' Denim Pants.
+4151	あと持ってきてもらいたい服は……	If you could bring these back here, I'd really appreciate it:
+4152	安手のウインドブレーカーと……	A cheap windbreaker,
+4153	黒の反抗的ジャケットと……	...a rebellious black jacket, 
+4154	ケミカルウォッシュジーンズと……	...a pair of acid-washed jeans,
+4155	レディースデニムパンツと……	...and a pair of ladies' denim pants.
+4156	以上ですね。\nよろしくお願いします。	That's it. Thanks again.
+4157	ありがとうございます。\nこれで欲しかった服が集まりました。	All right! Thanks for finding all that. Can't wait to try them on. 
+4158	これはお礼です。\n受け取ってください。	This should cover the costs of the clothes. I made sure there's enough\nextra in there for your trouble, too. 
+4159	おかげで欲しかった服が集まりました。\nありがとうございます。	Thanks to you, I can actually wear something fashionable for once. 
+4160	そうだな……４体ほど倒したところで\nまたここにきてくれ。報酬を渡そう。	Hmm... Come back here after defeating four of them. There is a cash\nreward should you successfully complete your task. 
+4161	そうだな……２体ほど倒したところで\nまたここにきてくれ。報酬を渡そう。	Hmm... Come back here after defeating two of them. There is a cash\nreward should you successfully complete your task. 
+4162	そうだな……６体ほど倒したところで\nまたここにきてくれ。報酬を渡そう。	Hmm... Come back here after defeating six of them. There is a cash\nreward should you successfully complete your task. 
+4163	モンド家の手下　５／６	Montokyu Family's Henchmen left: 5/6.
+4164	モンド家の手下　４／６	Montokyu Family's Henchmen left: 4/6.
+4165	モンド家の手下　３／６	Montokyu Family's Henchmen left: 3/6.
+4166	モンド家の手下　２／６	Montokyu Family's Henchmen left: 2/6.
+4167	モンド家の手下　１／６	Montokyu Family's Henchmen left: 1/6.
+4168	キャピ家の手下　５／６	Capuretto Family's Henchmen left: 5/6.
+4169	キャピ家の手下　４／６	Capuretto Family's Henchmen left: 4/6.
+4170	キャピ家の手下　３／６	Capuretto Family's Henchmen left: 3/6.
+4171	キャピ家の手下　２／６	Capuretto Family's Henchmen left: 2/6.
+4172	キャピ家の手下　１／６	Capuretto Family's Henchmen left: 1/6.
+4173	お～、ほんとに来てくれた！\n話聞いてくれる？	Listen to my story. This...may be my last chance. 
+4174	ちょっとわけは言えないんだけど\n「スカート(ノーマル)用指南書」っていう\n本が欲しいんだ。	I can't really say why, but I need a Skirt Guide (Normal).
+4175	だが今とても忙しくて自分じゃ買いに行けん……\n悪いんだけど代わりに買ってきてくれないか？	I'd get it myself, but I'm really, really busy right now. I know it's kind of\na pain, but could you please get one for me?
+4176	「ジャンク通り」の「三月兎　３号店」か\n「裏通り」の「コトブキヤ」で\n売ってるはずだ。	They should be sold both at march-rabbit #3 on Junk Street and\nat KOTOBUKIYA along the side streets.
+4177	どうかよろしく頼むよ。	I'm counting on you.
+4178	「スカート(ノーマル)用指南書」は\n「ジャンク通り」の「三月兎　３号店」か\n「裏通り」の「コトブキヤ」で売ってるはずだ。	A Skirt Guide (Normal) can be bought at march-rabbit #3 on either\nJunk Street or KOTOBUKIYA on the side streets.
+4179	おぉ～！買ってきてくれたか！	Aaaaah! You got it?!
+4180	これさえあればっ……と、すまんすまん。\n興奮しすぎた。こいつは礼だ。\n受け取ってくれ。	If I've got this, then I can--!! Oh, sorry. Got a little too excited there. \nHere's what I owe you, and I owe you BIG. 
+4181	これを使えば俺も脱衣の技が！\nありがとうな！	I can learn some awesome strip techniques with this! Thanks!
+4182	１／１２人追い返した！	You drove away 1/12 fanboys!
+4183	２／１２人追い返した！	You drove away 2/12 fanboys!
+4184	３／１２人追い返した！	You drove away 3/12 fanboys!
+4185	４／１２人追い返した！	You drove away 4/12 fanboys!
+4186	５／１２人追い返した！	You drove away 5/12 fanboys!
+4187	６／１２人追い返した！	You drove away 6/12 fanboys!
+4188	７／１２人追い返した！	You drove away 7/12 fanboys!
+4189	８／１２人追い返した！	You drove away 8/12 fanboys!
+4190	９／１２人追い返した！	You drove away 9/12 fanboys!
+4191	１０／１２人追い返した！	You drove away 10/12 fanboys!
+4192	１１／１２人追い返した！	You drove away 11/12 fanboys!
+4193	な、何するんだ！　ま、まさか僕の\n持ってる衝撃ポニーステーションが狙いか？\n一冊だって譲らないぞ！	A-are you after my Shougeki PonyStation magazines?! I-I-I would never\ngive them to you! Not a single copy! 
+4194	どうかワタクシを愛しい澪朗様に\n逢わせて欲しいのです。	Oh, Lolio. My dear, dear Lolio... How I pray for his safety.
+4195	ワタクシの冷木家と澪朗様の\n門戸家は、旧来からの宿敵……	My family, the Capurettos, and his family, the Montokyus, have been\nrivals for an eternity. 
+4196	澪朗様は、「ＵＤ＋」の奥で門戸家の\nボディーガードに匿われています。	Lolio is being held captive by the Montokyu family's bodyguards at UD+.
+4197	お願い致します。\nどうか澪朗様を救い出して、\nワタクシたちを合わせて下さいまし。	I beg of you, please rescue Lolio and let us see each other.
+4198	ああ、澪朗様、澪朗様！\nなぜあなたは、澪朗様で\nいらっしゃいますの？	Oh, Lolio, Lolio! Wherefore art thou Lolio?
+4199	澪朗様、どうかご無事で。\nお慕いしております。	Please be safe, my love, my Lolio. I long to meet you so.
+4200	あぁ、澪朗様。	Oh, Lolio.
+4201	これで澪朗様と駆け落ちを\nすることができます。	I can finally elope with Lolio.
+4202	さあ、澪朗様\n追手がまた来ないうちに行きましょう。	Now, Lolio. Let us leave before we are discovered!
+4203	おう、門戸家のクソども！	Well, well, if it isn't the Montokyus!
+4204	邪魔する両家の男たちを全て追い払え！	Defeat anyone who stands in the way of love!
+4205	門戸家のボディーガードを倒せ！	Duel the Montokyu bodyguards in the name of love!
+4206	門戸家の手下　７／８	Montokyu Family's Henchmen left: 7/8.
+4207	門戸家の手下　６／８	Montokyu Family's Henchmen left: 6/8.
+4208	門戸家の手下　５／６	Montokyu Family's Henchmen left: 5/8.
+4209	門戸家の手下　４／６	Montokyu Family's Henchmen left: 4/8.
+4210	門戸家の手下　３／６	Montokyu Family's Henchmen left: 3/8.
+4211	門戸家の手下　２／６	Montokyu Family's Henchmen left: 2/8.
+4212	門戸家の手下　１／６	Montokyu Family's Henchmen left: 1/8.
+4213	門戸家の手下はいなくなった	The lowly henchmen now humble themselves before you!
+4214	冷木家の手下　７／８	Capuretto Family's Henchmen left: 7/8.
+4215	冷木家の手下　６／８	Capuretto Family's Henchmen left: 6/8.
+4216	冷木家の手下　５／６	Capuretto Family's Henchmen left: 5/8.
+4217	冷木家の手下　４／６	Capuretto Family's Henchmen left: 4/8.
+4218	冷木家の手下　３／６	Capuretto Family's Henchmen left: 3/8.
+4219	冷木家の手下　２／６	Capuretto Family's Henchmen left: 2/8.
+4220	冷木家の手下　１／６	Capuretto Family's Henchmen left: 1/8.
+4221	冷木家の手下はいなくなった	The lowly henchmen now humble themselves before you!
+4222	門戸家のボディーガードを１人倒した	You dueled to victory against a Montokyu Bodyguard!
+4223	門戸家のボディーガードはいなくなった	The lowly henchmen now humble themselves before you!
+4224	澪朗様には指一本触れさせん！	I won't let you lay a finger on Lolio!
+4225	わ、わたし自分の口で\n言ってきます。	I suppose now's as good a time as any to speak...
+4226	今日は集まってくれて、\nありがとうです。	Thank you all for gathering here today. 
+4227	でも、こんなに沢山の\n人が集まるとは思って\nなかったんです……	To be honest, I... I didn't expect this many people to come.
+4228	許可もとってないので、\nこのままだとポリス沙汰に\nなっちゃうんです。	I didn't get permission for such a large gathering, either. At this\nrate, the cops will probably get involved and shut us down before\nwe can start.
+4229	おかげさまで\n助かりました～。	The plan went off without a hitch, thanks to you.
+4230	これ、少ないけど\n受け取ってください。	It may not be much, but please, take this.
+4231	それでは、最初にファッション\nコーディネートの指導を\nよろしくお願いします。	Thanks for helping me with this. I'm a total dunce when it comes to\nfashion. 
+4232	「中央通り南東」にある\n「ＡＩＫＩ’」の前で待っているので\n来てください。	I'll be waiting for you in front of AIKI on Main Street Southeast.\nSee you there!
+4233	「ＵＤ＋」へ急ぎましょう。	Let's hurry to UD+.
+4234	これでリア充の仲間入りだ！	I have IRL friends now! Whoopee!
+4235	リア充もげろ！！	May castration befall all 3D.
+4236	「中央通り南東エリア」にある\n「紳士服専門店」の前で\n待っているので来てください。	I'll be waiting in front of that store on Main Street Southeast that \nspecializes in menswear. See you there!
+4237	やっぱりスマホより大きい画面の方が\n見やすいわよね。	I'm much more comfortable with looking at a bigger screen, as opposed\nto smartphones. 
+4238	行き先がわからない場合は\nスマホの「ＴＯＤＯ」を見るべし！	If you don't know where to go, check your TO DO app on your smartphone.
+4239	プリティな妹からの用事は、\nスマホの「サブミッション請負」を\n確認してみればわかりマス！	For anything regarding the needs of your cute sister, check the Side\nMissions app on your smartphone.
+4240	しょうぶだ！	Let's battle!
+4241	我が志、貫くまで……	Until I pierce my ambitions...
+4242	かーぎやー！	Kaaa-BOOOOOOOM, I say!
+4243	あい　あむ　でっどっ……	Sorry, I'm dead.
+4244	おのれーっ！	Why, you...!
+4245	俺は戦地にて涙を流す男！	I'm not the kind of person who can walk out of a girl who can use my\nhelp and keep on a journey.
+4246	脱がされただと！？\n許せる！！	Stripped?! Well, that's entirely forgivable!
+4247	激おこぷんぷん丸！！ｑ（＠｀＾´＠）φ	ARGH, I MAD. I VERY, VERY MAD. ｑ（＠｀＾´＠）φ
+4248	たーまやー！	Kaaa-POOOOOOOW, clearly!
+4249	……イマシメロン食べたい。	Dance like the damned... Instant Balls! 

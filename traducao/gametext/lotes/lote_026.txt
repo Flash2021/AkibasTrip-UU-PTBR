@@ -1,0 +1,150 @@
+3900	カメラモード⑫ 	Camera Mode ⑫ 
+3901	Tシャツ(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nT-Shirt (Normal) category without\ntearing it.
+3902	Tシャツ(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nT-Shirt (Rare) category without\ntearing it.
+3903	コスプレ(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nCosplay (Normal) category without\ntearing it.
+3904	コスプレ(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nCosplay (Rare) category without\ntearing it.
+3905	ジャケット(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nJacket (Normal) category without\ntearing it.
+3906	ジャケット(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nJacket (Rare) category without\ntearing it.
+3907	ショートパンツ(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nShorts (Normal) category without\ntearing it.
+3908	ショートパンツ(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nShorts (Rare) category without\ntearing it.
+3909	スカート(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSkirt (Normal) category without\ntearing it.
+3910	スカート(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSkirt (Rare) category without\ntearing it.
+3911	スクール(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSchool (Normal) category without\ntearing it.
+3912	スクール(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSchool (Rare) category without\ntearing it.
+3913	ノンスリーブ(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSleeveless (Normal) category without\ntearing it.
+3914	ノンスリーブ(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSleeveless (Rare) category without\ntearing it.
+3915	フォーマル(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nDressy (Normal) category without\ntearing it.
+3916	フォーマル(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nDressy (Rare) category without\ntearing it.
+3917	ヘッドギア(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nHeadgear (Normal) category without\ntearing it.
+3918	ヘッドギア(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nHeadgear (Rare) category without\ntearing it.
+3919	帽子(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nHat (Normal) category without\ntearing it.
+3920	帽子(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nHat (Rare) category without\ntearing it.
+3921	ミニスカート(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nMini-Skirt (Normal) category without\ntearing it.
+3922	ミニスカート(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nMini-Skirt (Rare) category without\ntearing it.
+3923	ユニフォーム(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nUniform (Normal) category without\ntearing it.
+3924	ユニフォーム(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nUniform (Rare) category without\ntearing it.
+3925	ロリータ(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nLolita (Normal) category without\ntearing it.
+3926	ロリータ(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nLolita (Rare) category without\ntearing it.
+3927	ロングシャツ(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nLong-Sleeved (Normal) category\nwithout tearing it.
+3928	ロングシャツ(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nLong-Sleeved (Rare) category\nwithout tearing it.
+3929	ロングパンツ(ノーマル)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSlacks (Normal) category without\ntearing it.
+3930	ロングパンツ(レア)の\n服属性に分類される衣服を\n破らずに脱がすことができる。	You can now strip clothing under the\nSlacks (Rare) category without\ntearing it.
+3931	「<voice>」の声に変更します	Your voice will be changed to [<voice>].
+3932	肌の色を「<skin>」に設定します	Your skin color will be set to [<skin>].
+3933	「主人公」の声に変更します	Your voice will be changed to [Big Brother].
+3934	「男性若者」の声に変更します	Your voice will be changed to [Young Male].
+3935	「男性クール」の声に変更します	Your voice will be changed to [Cool Male].
+3936	「男性乱暴」の声に変更します	Your voice will be changed to [Ornery Male].
+3937	「男性気弱」の声に変更します	Your voice will be changed to [Weak Male].
+3938	「男性おたく」の声に変更します	Your voice will be changed to [Male Otaku].
+3939	「男性中年」の声に変更します	Your voice will be changed to [Middle-Aged Male].
+3940	「男性西洋人」の声に変更します	Your voice will be changed to [Western Male].
+3941	「男性東洋人」の声に変更します	Your voice will be changed to [Eastern Male].
+3942	「女性若者」の声に変更します	Your voice will be changed to [Young Female].
+3943	「女性クール」の声に変更します	Your voice will be changed to [Cool Female].
+3944	「女性ギャル」の声に変更します	Your voice will be changed to [Hip Female].
+3945	「女性ていねい」の声に変更します	Your voice will be changed to [Polite Female].
+3946	「女性おたく」の声に変更します	Your voice will be changed to [Female Otaku].
+3947	「女性ダーク」の声に変更します	Your voice will be changed to [Emo Female].
+3948	「女性おばさん」の声に変更します	Your voice will be changed to [Middle-Aged Female].
+3949	「女性西洋人」の声に変更します	Your voice will be changed to [Western Female].
+3950	「女性東洋人」の声に変更します	Your voice will be changed to [Eastern Female].
+3951	「マスター」の声に変更します	Your voice will be changed to [Pops].
+3952	「戒斗」の声に変更します	Your voice will be changed to [Kaito].
+3953	「悠斗」の声に変更します	Your voice will be changed to [Yuto].
+3954	「坂口 興馬」の声に変更します	Your voice will be changed to [Koma Sakaguchi].
+3955	「天羽 禅夜」の声に変更します	Your voice will be changed to [Zenya Amo].
+3956	「輝月 宗牙」の声に変更します	Your voice will be changed to [Soga Kagutsuki].
+3957	「雫」の声に変更します	Your voice will be changed to [Shizuku].
+3958	「霖」の声に変更します	Your voice will be changed to [Rin].
+3959	「志遠」の声に変更します	Your voice will be changed to [Shion].
+3960	頭 耐久度	Head Dur.
+3961	上服 耐久度	Upper Dur.
+3962	下服 耐久度	Lower Dur.
+3963	キャラクター 攻撃力	Character Attack
+3964	キャラクター 防御力	Character Defense
+3965	「トーコ」の声に変更します	Your voice will be changed to [Tohko].
+3966	「カティ」の声に変更します	Your voice will be changed to [Kati].
+3967	「妹」の声に変更します	Your voice will be changed to [Little Sister].
+3968	おまけ値３	Bonus Price 3
+3969	スゴイ	Freaky 
+3970	ヤバイ	Legit 
+3971	プロの	Pro-Tier 
+3972	戦慄の	Deluxe 
+3973	奇跡の	Super DX 
+3974	伝説の	Legendary 
+3975	不滅の	Wicked 
+3976	神の	Godlike 
+3977	頭装備	Headgear
+3978	上服	Upper Wear
+3979	下服	Lower Wear
+3980	アクセサリー	Accessories
+3981	靴	Footwear
+3982	インナー	Underwear
+3983	使用可能アイテム	Usable Items
+3984	使用不可アイテム	Useless Items
+3985	重要アイテム	Key Items
+3986	二つ名	Nicknames
+3987	脱衣スキル	Strip Skills
+3988	チラシ店舗	Ad Flyers
+3989	登場人物プロフィール	Character Profiles
+3990	コマンド表	Command List
+3991	チラシ店舗詳細	Shop Details
+3992	おまけ値４	Bonus Price 4
+3993	おまけ値５	Bonus Price 5
+3994	おまけ値６	Bonus Price 6
+3995	おまけ値７	Bonus Price 7
+3996	おまけ値８	Bonus Price 8
+3997	おまけ値９	Bonus Price 9
+3998	おまけ値１０	Bonus Price 10
+3999	肌	Skin
+4000	肌の変更	Change Skin Color
+4001	声	Voice
+4002	声の変更	Change Voice
+4003	肌の色を「色白」に設定します	Your skin color will be set to [Pale].
+4004	肌の色を「普通」に設定します	Your skin color will be set to [Default].
+4005	肌の色を「日焼け」に設定します	Your skin color will be set to [Tan].
+4006	肌の色を「褐色」に設定します	Your skin color will be set to [Very Tan].
+4007	主人公	Big Brother
+4008	男性若者	Young Male
+4009	男性クール	Cool Male
+4010	男性乱暴	Ornery Male
+4011	男性気弱	Weak Male
+4012	男性おたく	Male Otaku
+4013	男性中年	Middle-Aged Male
+4014	男性西洋人	Western Male
+4015	男性東洋人	Eastern Male
+4016	女性若者	Young Female
+4017	女性クール	Cool Female
+4018	女性ギャル	Hip Female
+4019	女性ていねい	Polite Female
+4020	女性おたく	Female Otaku
+4021	女性ダーク	Emo Female
+4022	女性おばさん	Middle-Aged Female
+4023	女性西洋人	Western Female
+4024	女性東洋人	Eastern Female
+4025	マスター	Pops
+4026	戒斗	Kaito
+4027	悠斗	Yuto
+4028	坂口 興馬	Koma Sakaguchi
+4029	天羽 禅夜	Zenya Amo
+4030	輝月 宗牙	Soga Kagutsuki
+4031	雫	Shizuku
+4032	霖	Rin
+4033	トーコ	Tohko
+4034	妹	Little Sister
+4035	色白	Pale
+4036	普通	Default
+4037	日焼け	Tan
+4038	褐色	Very Tan
+4039	カメラデバイスがないため、\nこの機能はご利用になれません。	Due to the lack of a camera device,\nthis feature cannot be used.
+4040	おまけ要素変更⑥ 	Change Bonus ⑥ 
+4041	<h> 時間 <m> 分 <s> 秒	<h>:<m>:<s>
+4042	<n> 回	<n>
+4043	<n> %	<n>%
+4044	<n> 枚	<n>
+4045	<n> 体	<n>
+4046	<n> 人	<n>
+4047	<n> 円	¥<n>
+4048	<n> ダメージ	<n>
+4049	<n> Chain	<n>

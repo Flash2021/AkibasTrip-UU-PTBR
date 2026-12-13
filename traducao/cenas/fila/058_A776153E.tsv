@@ -1,0 +1,48 @@
+# A776153E.bin JP 2CAE8FC2.bin
+0	Protagonista(pensamento)	65535	（………）	(...)
+1	Protagonista(pensamento)	65535	！	...!
+2	Protagonista(pensamento)	65535	（俺………、縛られてる！？）	(Am I strapped to a table?!)
+3	Protagonista(pensamento)	65535	（確かレアフィギュアが貰えるっていうバイトの面接に行って……）	(How'd I get here? I was... I was headed to a job interview\nfor some part-time gig that was supposed to pay in rare\nfigurines...)
+4	Protagonista(pensamento)	65535	（面接して……それから……？　思い出せない！？）	(...but what happened after the interview I...can't\nremember...)
+5	Cientista	2867	まあ落ち着きたまえ。	Now, now, try to stay calm.
+6	Cientista	2868	キミ、契約書にサインはしたんだろう？	You did sign the contract, didn't you?
+7	Protagonista(pensamento)	65535	（契約書……？　なんかの紙にサインはしたような……）	(Contract? I guess I signed something, but...)
+8	Cientista	2869	本契約において、\n甲：わが組織が行う実験及び業務において、乙……	Let's have a look at it, shall we? "Pertaining to the\nexperiments and business affairs of the organization, the\nsignee..."
+9	Cientista	2870	あぁ、これがキミの事だよ、は\nいかなる行為も拒否せず、忠実に協力及び実行する。と……	Ah, that's you! "...does hereby agree to faithfully and\nwillfully cooperate and participate in all assigned activities,\nwithout objection."
+10	Cientista	2871	対価として、甲は乙の望む希少価値の高いフィギュア、\n冊子、グッズ等を提供するものとする……	As compensation, the organization agrees to remit rare\nand valuable character goods, figurines and books per the\nsignee's wishes.
+11	Cientista	None	とまぁ、よくこんな怪しい文面にサインする気が起きるもんだけど……\nクククク……	Really, they're rather shady terms. It's a wonder you'd ever\nendorse such a document! Haha...
+12	Cientista	None	バイトの契約じゃないのか？	I thought it was just a standard job contract...
+13	Cientista	None	早くフィギュアをよこせ！	Whatever, just give me my figurines!
+14	Cientista	None	そんなことより早く始めよう。	Nobody ever reads the fine print!
+15	Cientista	2873	思い出したかい？\nキミはその身を、魂を、我々に売ったんだよ。	So you remember, then? You sold your soul...your very\nessence...to us.
+16	Cientista	2874	ふむ……ある意味前向きな発言ではあるね。	Well, now, aren't we feisty! A healthy attitude, though, for\nwhat lies ahead.
+17	Cientista	2875	ふむ……まぁ、気持ちは分からなくもないが……	Hmm. That is true enough, I suppose.
+18	Cientista	2876	しかし……キミは運がいいよ。\n今回の実験での成功はキミだけだからね。	Either way, fortune has smiled upon you today, as you are\nthe only one for whom this experiment succeeded.
+19	Cientista	2877	人一倍、欲望まみれ……\n物に対する執着心が強かった……という事か……	You, more than any other, overflow with desire. Your\nattachment to physical objects is stronger than I've ever\nseen before.
+20	Cientista	2878	あとの連中は、全員失敗作だったんでね……\nそうそうにお引き取り願ったよ。	The others simply couldn't measure up. They were failures,\nand were thus...asked to leave.
+21	Cientista	None	所詮、彼らは狩られる側の存在なのだから……	They're to exist as the hunted, you see...
+22	Cientista	None	狩られる側……？	The...hunted...?
+23	Cientista	None	いったい何を言っているんだ！？	What the hell are you babbling about?!
+24	Cientista	None	早く！早くフィギュアを！	Dammit, just give me my figurines already!
+25	Cientista	2880	フッ、落ち着きたまえよ。	Hmph. No need to look so concerned.
+26	Cientista	2881	そうだな……魔骸者について説明してあげよう。	Perhaps I should tell you a bit more about the Synthisters.
+27	Cientista	2882	魔骸者とは……\n人間を遥かに上回る運動神経、怪力を備えた選ばれし者だよ。	Synthisters are...chosen beings. Superhumans who exceed\nordinary humans in terms of motor reflexes and raw\nstrength alike.
+28	Cientista	2883	自らの欲望を原動力として、計り知れない力を引き出せる、\n無限の可能性を秘めた存在さ。	To fulfill their own desires, they exert a truly unfathomable\npower. One could even say their potential is downright\ninfinite.
+29	Cientista	2884	ただ一点……少しばかり\n太陽の光と相性が悪いのだけが難点だがね。	There is a catch, however! They have a certain...weakness\nto the light of the sun. It's their Achilles' heel.
+30	Cientista	2885	いわば人造吸血鬼とでもいうのかな？\nもちろん血を吸うわけではないけれど……ね。	You could almost think of them as manmade vampires...\nthough without that unfortunate thirst for blood, of course.
+31	Protagonista(pensamento)	65535	（き、吸血鬼……？　俺は……、人間じゃなくなったのか……？）	(V-Vampires...? Am I...no longer human...?)
+32	Cientista	None	この部屋にいる者たちも、\nすべて魔骸者への改造を施された、選ばれし者たちだよ。	Everyone else in the room has undergone this same\nmetamorphosis into a chosen being. They are the same as\nyou.
+33	Cientista	None	何をたくらんでいる！	What are you planning to do with us?
+34	Cientista	None	何が目的だ！	What's your angle?!
+35	Cientista	None	まずはフィギュアをよこせ！	Look, just give me the damned figurines!
+36	Cientista	2898	……。	...
+37	Cientista	2892	キミはアルバイトに来たんだろう？\n単純な話さ……「仕事」をして欲しいんだよ。\n魔骸者になったキミたちに……ね。	You came for a job, no? Well, that's all I want from you. I\nneed some part-time help. And you newly-born Synthisters\nare just the ones to provide it.
+38	Protagonista(pensamento)	65535	（……仕事？）	(...Help?)
+39	Cientista	2893	なあに、心配はいらない。\n誰にでもできる簡単なお仕事、だよ。	Oh, it's nothing like what you're thinking, I'm sure.  It's a\nsimple job. Something anyone can do, really!
+40	Cientista	2894	アキバを歩いている人間を襲い、その生命エネルギーを吸収する。	You're to attack the people wandering the streets of Akiba,\nand absorb their life energy.
+41	Cientista	2895	何も命を奪うわけじゃあない。\nただ、日々を生きるための活力である、生命エネルギーを拝借するだけさ。	Don't worry, it won't kill them! I simply wish to...borrow\nthat which gives them the will to carry on from day to day.
+42	Cientista	2896	キミは人間たちから奪った生命エネルギーを、\n我々のもとへ持ち帰るだけでいい。	Simply drain their life energy and bring it back to us, and\nyour job will be complete.
+43	Cientista	None	キミの活躍に応じて、望むだけの褒美を与えようじゃないか。	And of course, you will be handsomely rewarded for your\nefforts. As much as you'd like will be yours for the taking!
+44	Cientista	None	人を襲うなんて聞いていないぞ！	No one told me I'd be attacking people.
+45	Cientista	None	悪いが協力はできないな。	I'm sorry, but I can't be a part of this.
+46	Cientista	None	フィギュアがもらえないのなら……おやすみなさい！	No figurines, no deal. Good night to you, sir!

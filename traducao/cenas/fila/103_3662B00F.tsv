@@ -1,0 +1,47 @@
+# 3662B00F.bin JP 8BA2F53B.bin
+0	Master	1837	おぅ！　戻ってきたな！\nどこ行ってたんだ！　心配したぞ！	Hey, you're back. Took ya' long enough. Where were you\ntwo? We were gettin' worried!
+1	Shizuku	3968	ごめんなさい……実は……	I'm sorry. It's just that...
+2	Tohko	672	……そう……なんだ……	Wow. That's...heavy stuff.
+3	Tohko	673	雫って、人間じゃなかったんだ……	So you're...not human, then, Shizuku?
+4	Kati	1296	見た目は、フツーのカワイイ女のコなんですけどねー。	By appearances, you look like an ordinary cute girl!
+5	Yuto	374	なるほどね\nだから、魔骸者を判別できたのか……	So that's how you were able to distinguish Synthisters\nfrom normal humans, then?
+6	Kaito	174	まぁ、魔骸者と対等に戦ってる時点で、\nタダものじゃないと思ってたけどな！	Well, I can tell Synthisters from normal humans too...\nwhen I'm fighting 'em!
+7	Shizuku	3969	隠していてごめんなさい……	I'm so sorry to have kept the truth from you all this time.
+8	Shizuku	3970	後の判断は皆さんにお任せします……\n私は……少し休ませてください……	You may pass judgment on me as you see fit. But for now,\nI'd ask...that you please let me rest for a while.
+9	Master	1838	ん？　ぁあ……\n上の部屋で寝ると良い！	Hmm? Oh, sure. The upstairs room is all yours!
+10	Master	1839	いろいろとあったからな……、雫ちゃんも疲れただろ。	Guess an awful lot's happened lately. You've gotta be tired.
+11	Shizuku	3971	すみません……	If you'll excuse me, then...
+12	Kaito	None	……で？\n<player>は……その……許したのかよ？	...So? <player>, what're you gonna do? You gonna tell her\nit's okay, or...or not?
+13	Kaito	None	雫が命の恩人と言うことに変わりはない！	Whatever else she did, Shizuku saved my life.
+14	Kaito	None	もう人間に戻れないみたいだけど仕方ない。	It's fine. I won't really miss being human.
+15	Kaito	None	深夜アニメ見るのに影響が無いからな。	Ehh, doesn't affect me watching anime all night.
+16	Yuto	375	まあ……それはそうなんだけど……	Well...I suppose that is true.
+17	Tohko	674	……そんな……	Aww, that's sad!
+18	Kaito	176	基準がそこか！？\nニートやひきこもり前提ってお前な……	That's all you're worried about?! Dammit, how much of a\nneckbeard hermit are you?!
+19	Master	1840	おいおい、空気がえれぇ重いぞ。	Come on, now. This is serious stuff.
+20	Irmã	3367	……	...
+21	Kati	1297	あ、いもーとサン……	Oh, it's the sister...
+22	Irmã	3368	にぃにはもう、人間じゃない……の？	Brototype, is it true? Are you...not human?
+23	Irmã	3369	人でなしになっちゃったの？	Have you been made into an inhuman monster?
+24	Tohko	675	い、いや、その、あの……ね、\n元々ろくでなしと言うか……	E-Er, no, it's... I mean, it's not like he was really doing\nanything with his humanity before, you know?
+25	Yuto	376	まぁ、人でなしと言うか、人ならざるもの、何だけど……	He is, as you said, not human. Or inhuman. Possibly\nsuperhuman. It's a bit unclear.
+26	Irmã	3370	別に……いい……\nにぃにがにぃになら……むしろ個性的……	Well...all right. I'm okay with this. He is who he is.
+27	Irmã	3371	……寝る。	...I'm going to bed.
+28	Tohko	676	あ……	Uhh...
+29	Master	1841	ふむ、ま、なんだ。	Hmph. More things change, the more they stay the same.
+30	Master	1842	雫ちゃんの正体がわかっても、やることは変わらねぇだろ。	We may know what Shizuku's deal is now, but what we\ngotta do ain't changed one bit.
+31	Master	1843	とにかくアキバの事件を、何とかしねぇとな。	Crazy things are still goin' down in Akiba, and it's all on us to\ntake care of 'em!
+32	Tohko	677	そうだね。	You got that right.
+33	Yuto	377	……組織の全容もわからないし、もっと根本的な解決を図らないと……	But we still don't have a firm grasp on what this\n"organization" even is, nor do we have any real\nplan for quelling the attacks...
+34	Kati	1298	ダメでーす！\n皆さん元気だしていきましょー！	Hey, hey, HEY! You all need to light up before you walk\nout that door!
+35	Kati	1299	ダークサイドはアキバ自警団っぽくないデス。	Akiba Freedom Fighters have no room for the dark side!
+36	Kati	1300	<player>センパイを人に戻す方法も、きっとありますよ～！	Maybe as we go, we can even find a way to change you back,\n<player>!
+37	Tohko	678	うん……、そうだよね！	Yeah... Yeah, you're right!
+38	Tohko	679	こんな時こそ、しっかりしなきゃ！	We need to keep our heads up higher than ever in times\nlike this!
+39	Master	1844	カラ元気も元気ってな！	Hey, why not? A forced smile's still a smile.
+40	Tohko	None	んじゃ、気晴らしにパトロールにでも行こっか！	All right! So let's all paste on some smiles and head out on\npatrol like usual!
+41	Tohko	None	ついでにおでん缶おごってくれ！	Will you buy me a can of oden along the way?
+42	Tohko	None	サンヴォに牛丼喰い行こうぜ！	Let's grab some beef bowls while we're at it!
+43	Tohko	None	まずはじょんがららーめん寄ってからな。	...After vivaciously stopping for ramen!
+44	Tohko	681	……<player>ののーてんきさは尊敬する……	Your sense of timing for inappropriate interjections is kind\nof amazing, you know that?
+45	Tohko	682	じゃ、行こうか！\n秋葉原公園のほうねっ！	Anyway, let's go! To Akihabara Park!

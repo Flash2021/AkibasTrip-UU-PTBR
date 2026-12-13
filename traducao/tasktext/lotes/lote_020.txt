@@ -1,0 +1,250 @@
+5000	やばかったら下がってていいからね。	Don't worry about dipping out if it's too risky. 
+5001	ガッツーン！　と強力なの決めたいわね。	Ka-POW! Right in the kisser!
+5002	マスター、ハロー。	Hello, Pops.
+5003	戒斗さん、ハロー。	Hello, Kaito.
+5004	雄斗さん、ハロー。	Hello, Yuto.
+5005	パトロールしましょー。	Let's patrol.
+5006	「裏通り」に行きましょー。	Time to head to the side streets.
+5007	「UD+」に行きましょー。	Time to go to UD+.
+5008	「モグラ」に戻りましょー。	Time to return to MOGRA.
+5009	ふっふふーん♪	Hm Hm Hmmm. ♪
+5010	バトルものアニメみたいですね～。	I want to watch an anime with lots of battles!
+5011	ワタシはサポート要員と思ってください。	Please classify me as the support type. 
+5012	アレ？　ワタシは戦闘キャラじゃないような？	I think I'm learning the hard way that the fighter job class is\nnot my speciality...
+5013	センパイとワタシの仲良しパワーをみせましょう！	Let's show them our power of friendship!
+5014	メイド道……それは戦闘力も必要とか。	I believe that Maid Power is required here!
+5015	センパイ、無理はしないでくださいネ。	Hey! Please, don't push yourself so hard. 
+5016	やばそうならエスケープもありですヨ？	If it gets too dangerous, escaping isn't such a bad thing.
+5017	戦うセンパイの勇姿に感動デス！	I'm positively moved by your warrior's spirit!
+5018	こんにちは、雫ちゃん。	Hello, Shizuku.
+5019	こんにちは、霖。	Hello, Rin.
+5020	こんにちは、登子さん。	Hello, Ms. Tohko.
+5021	こんにちは、カティ。	Hello, Kati.
+5022	こんにちは、妹さん。	Ah, the little sister. Hello.
+5023	こんにちは、マスター。	Hello, Pops.
+5024	こんにちは、戒斗君。	Hello, Kaito.
+5025	こんにちは、雄斗君。	Hello, Yuto.
+5026	「ラジオ会館周辺」に行きましょうか。	Why don't we head to the Radio Kaikan Area?
+5027	「モグラ」に戻りましょうか。	Why don't we return to MOGRA?
+5028	パトロールしましょうか。	Why don't we go on patrol?
+5029	「空中闘技場」に行きましょうか。	Why don't we go to the Outdoor Battle Arena?
+5030	「秋葉原公園」に行きましょうか。	Why don't we go to Akihabara Park?
+5031	「中央通り南西」に行きましょうか。	Why don't we go to Main Street Southwest?
+5032	「組織研究所」に行きましょうか。	Why don't we go to the Organization's Laboratory?
+5033	「裏通り」に行きましょうか。	Why don't we go to the side streets?
+5034	「秋森神社」に行きましょうか。	Why don't we go to the Akimori Shrine?
+5035	「中央通り北東」に行きましょうか。	Why don't we go to Main Street Northeast?
+5036	良い運動になるといいわね。	This will be a good workout.
+5037	私はこうみえて強いのよ？	I may look dainty and beautiful, but I'm quite resilient. 
+5038	さ、私の前に跪く準備をしなさい。	Prepare to kneel before me!
+5039	キミは私についてこれるかしら？	Can you keep up with me?
+5040	覚悟はあるのよね？	Are you ready?
+5041	お姉さん、こうみえて激しいからね⑭	I like playing rough. ⑭
+5042	攻撃をよける努力も怠らないでね。	Avoiding their attacks will serve you well in the long run. 
+5043	危なかったら逃げるも一手よ。	There's always an escape route if things get out of hand. 
+5044	フフ……。たまにはこういうのもいいわね。	Hee hee. Doing this isn't so bad from time to time.
+5045	おじさんがいる。	Hi there, mister.
+5046	キモイ方がいる。	Hi there, creeper. 
+5047	イケる方がいる。	Ah, how pretty. 
+5048	パトロールしてやらないこともない。	I don't mind going on patrol from time to time.
+5049	戦いとは常に非情なものなり。	To live is to fight. It is a necessity to our daily lives. 
+5050	お前は私を怒らせたな！	Don't make me angry!
+5051	殴られる覚悟はあるか！	You're asking to get hit, aren't you?
+5052	さあ、にぃに。今こそ力を解き放つときだ！	Now, Bro! It's time to unleash your true power!
+5053	私はまだ変身を２回残している……という設定。	This isn't even my final form! ...That's what the script says, anyway. 
+5054	まだだ、まだあわてるような時間じゃない。	Not yet. We can't panic just yet. 
+5055	攻撃など当たらなければいいのだよ、にぃに。	Just don't get hit, Bro. It's that simple.
+5056	……危ないと思うなら逃げようね。	If you think it's too dangerous, then let's get out of here. 
+5057	勝利の栄光を、私に！	May the glory of victory be yours! Or...not. 
+5058	この街の何が人を惹きつけるのか。	What is it about this city that draws people to it, anyway?
+5059	賑やかな街よね。	What a lively city.
+5060	日差しが強いわね……。	The sunlight is quite strong...
+5061	魔骸者はどれくらい潜んでいるのかしら。	I wonder how many Synthisters are hiding in plain sight. 
+5062	キミにとっては秋葉原は庭みたいなもの？	Akihabara feels like home to you, right?
+5063	やること忘れたらToDoを見ましょう。	If you forget what you're supposed to do, check the TO DO app.
+5064	……私も携帯くらい持つべきなのかしら。	Maybe it would be a good idea for me to get a cell phone too...
+5065	目に入るものすべてが新鮮な気分。	Everywhere I turn, there's something new to see. 
+5066	キミなら十分に戦える！	Your fighting abilities have grown exponentially.
+5067	このまま秋葉原で買い物でもしたいですわね。	I'd love to go shopping here in Akihabara sometime.
+5068	下僕、のどが渇きましたわ！	Minion, I'm thirsty!
+5069	秋葉原は楽しい街ですわよね。	Akihabara's a really a fun place, huh?
+5070	やっぱりアキバはいいですわね。	Akiba's the greatest.
+5071	ファンに感違いされる行動は慎むこと。	Don't do anything that would give your fans the wrong idea. 
+5072	相変わらずアキバは熱気に包まれてるわね。	As usual, Akiba is brimming with passion. 
+5073	ファンの視線が刺さりますわね。	I can feel my fans watching me...
+5074	シャキッとしなさい、下僕！	Get it together, minion!
+5075	ねえさまと今度遊びに行きたいですわね……	I'd like to go out with Sis next time, if I can...
+5076	せっかくだしどこか遊びに行きたいわね。	Since we're here, I want to go have fun.
+5077	あんたとよくこの辺りで遊んだわね。	Remember when we used to play around here?
+5078	……アキバは思い出がたくさんあるわね。	...There are a lot of nice memories in Akiba.
+5079	さ、どこに行こうか。用事も大事だけどね～。	Where are we going? Remember, you've still got work to do. 
+5080	街に異変が起きてるなんて信じ難いわね……。	Hard to believe this city has something evil lurking underneath...
+5081	やること一杯あるけど、何から片付けようか。	We've got a lot to take care of, so what's first on the itinerary?
+5082	自警団がここまで忙しくなるなんてね……。	Never figured that the Freedom Fighters would be this busy...
+5083	そういや、戦いに備えて筋トレとかしたら？	Why not do some training at the arena for any upcoming battles?
+5084	早いとこ今回の件が片付くといいわね。	It would be nice if we could settle this case swiftly.
+5085	消化しきれないくらい娯楽だらけの街ですネ。	A city like this will always smile in the face of adversity. 
+5086	モグラの参考になりそうなお店は……	I wonder what stores around here would be best to model MOGRA after...
+5087	アキバはいつみてもタノシイ雰囲気ですネ。	Akiba's atmosphere is always so festive. 
+5088	センパイ、暇ならあっちに行ってみましょうヨ。	Whenever you're free, let's hang out over there. 
+5089	アキバの平和はセンパイにかかってますヨ。	The fate of Akiba is in your hands. 
+5090	う～ん。コスプレするならやっぱ……	Hmm... If I'm going to cosplay, then...
+5091	センパイ、オヒサマは大丈夫ですか？	Are you all right out here with Mr. Sunshine? 
+5092	オヤ！　あれはなかなかカワイイコスプレ。	Oh! I see an adorable cosplay over there!
+5093	帰ったらアニメをみようかナ～。	Maybe I should watch an anime when I get home...
+5094	次は何を調べようかしら……。	What should I research next...
+5095	非科学的なことってワクワクするわよね！	Fantastical things are just as exciting as the scientific ones, you know!
+5096	さ、面白そうなものを探しにいきましょ。	Now, let's go find something that looks fun.
+5097	キミの周りは何か起きそうな雰囲気あるわよね。	You look like you've picked up on something. 
+5098	次はどんな楽しいことが起きるのかしら？	I wonder what fun place our little adventure will take us to next?
+5099	今度新しいお薬の試飲してみない？	Next time, would you like to taste a new kind of tea?
+5100	ふふ。この先にはどんな不思議があるのかしら。	Hee hee. I'm looking forward to the unexpected. 
+5101	おねえさんの強さの秘訣は秘密よ。	The key to my strength is a secret.
+5102	今回の次はアレを調べてみるのもありかも……	I wonder if I'll have time to study that in the near future...
+5103	おねえさん、こうみえて激しいからね⑭	I like playing rough. ⑭
+5104	大人しく待っている妹にお菓子を買うべき。	You'll need to buy some sweets for your patient little sister. 
+5105	視界内に物欲センサーが反応中……！	I sense something I want nearby... No, something I NEED. 
+5106	アキバは欲しいものが大体揃う。	Everything is pretty much available in Akiba.
+5107	む！　あのアニメの最新話を観ないと！	!! I have to watch that anime's last episode!
+5108	右よし、左よし。	Right...good. Left...good.
+5109	にぃに、あれ買ってくれてもいいよ。	Bronation, I give you permission to buy me something. 
+5110	ふっふふ～ん♪　にぃにとおでかけ～♪	Hm Hm Hmmm. ♪ Wouldn't you know! I'm hanging out with Bro! ♪
+5111	私をこれだけ歩かせるのはにぃにだけだ！	Ooof! Only you would make me walk this much!
+5112	ちなみに、私は家から出ないわけではない。	It's not that I never leave the house. 
+5113	くっ！　私のエナジーが不足しそう……！	Ugh! Running low...on...health...
+5114	何があっても秋葉原は秋葉原らしい。	Whatever happens, Akihabara will always be Akihabara.
+5115	このチラシは既に持っている	I already have this flyer.
+5116	アキバを狙う謎の敵、\n守る正義の味方……これってまんま\n「ストプリ」の構図だよな。	A mysterious villain who targets Akiba, a protector of justice...\nThis is straight out of Striprism.
+5117	センパイ！　今度ぽつぽつ動画に\n「魔骸者を退治してみた」動画を\nウプしてみませんカ？	Oh! Have you considered uploading the 'I've defeated a Synthister'\nvideo onto Potsu Potsu Doga?
+5118	あ、でも……\n同人作家　「だった」　と\n言ったほうがいいかもしれません。	Oh... Or should I say, "He USED to draw fan comics?"
+5119	向こうが「かかってこい」って\n言ってるんだから仕方ないでしょ！	They said, "Bring it on!" so looks like we don't have a choice!
+5120	にぃに、よく来てくれやがりました。	Nice of you to come, Bro.
+5121	うむ、にぃに。\nよく来た！	Nice of you to show, Bro!
+5122	とても可愛くてキュートな妹から\nにぃにへ話がありやがります。	Your ultra cute sister has something to tell you.
+5123	とても可愛くてキュートな妹から\nにぃにへ話が……	Your ultra cute sister has something to tell you.
+5124	私どもの秋葉原観光協会から、\n<last>さんへ是非お願いしたい案件が\nございまして、連絡を差し上げました。	I am here on behalf of the Akihabara Tourist Association, and we would\nlike to ask you, Mr. <last>, for a favor. 
+5125	何とかなったわね。	At least it's all over now. 
+5126	……戦いに情けは不要。	...There's no need to hold back in battle.
+5127	まだまだですわね。	Not yet.
+5128	あたしの本気、見せられずに残念。	It's too bad I couldn't show my true potential.
+5129	ん？　もしかしてあたしの顔に何かついてる？	Hm? Is there something on my face?
+5130	夜空の星になれーっ！　って感じかな！	I'll strip you into stardust! Or...um...yeah.
+5131	準備運動にはまだ足りないかな。	I'm just getting warmed up. 
+5132	この勝負、あたしの勝ちね！	A winner is me!
+5133	ユージョー！　ドリョク！　ショーリ！	Friendship! Hard work! Victory! Yes!
+5134	う～ん。疲れましたよ、センパイ。	Mmm. I'm tired.
+5135	……ショーブにギセイはつきものデス。	There are times when sacrifices must be made for the sake of battle.
+5136	おねえさんの強さの理由は秘密よ。	The source of my strength is...a secret!
+5137	この街のパワー、この源は何なのかしら？	What is the source of this city's power?
+5138	大きな危険は勝利の瞬間にあるわよ。	The greatest danger occurs at the moment of victory.
+5139	私の行く道は勝者の道なのよ。	The path I walk is the path to victory.
+5140	さ、私の前に跪きなさい。	Now! Kneel before me.
+5141	何があっても秋葉原は秋葉原だ。	Whatever happens, Akihabara will always be Akihabara.
+5142	うむ。私の指示が的確だったようだ。	Hm. It seems my instructions were accurate.
+5143	お前の敗因は……たったひとつだぜ……	There's only one reason... for your loss...
+5144	悪いけど、こっから先は一方通行だ！	It's useless! From here on out, this ain't nothing but a one-way street!
+5145	爆ぜろリアル！	Oppose reality!
+5146	おっと、忘れてた。\nほい、コレはお駄賃だ。\nま、とっととけよ。	Oh, I almost forgot. Here you go, your payment. Just take it.
+5147	ちょいと頼みたいことが……\nっと、お前いろいろ頼まれてて忙しいみてぇだな。	I've got something I need for you to do...but it looks like you've got a lot\non your plate already. 
+5148	まずはジョイナス高林に近い人物……\n同人ショップで聞き込みをするのが\nいいかもしれない。	First, you'll have to find someone close to Joinus Takabayashi.\nIt might be good to investigate at the fan comic shops.
+5149	おっと、忘れてた。\nほい、コレはお駄賃だ。\nま、とっとけよ。	Oh, I almost forgot. Here you go, your payment. Just take it.
+5150	私、<sister>のこと、\n嫌いになってなんかないよ。	I could never hate you, <sister>.
+5151	あれから<sister>が\n勝手に勘違いしたのか、私たちのこと\n無視し始めたんじゃない！	Wasn't it you who started to ignore us, <sister>?\nOver a misunderstanding?
+5152	あなた、この前モグラにいた……	You were at MOGRA the other day...
+5153	お前……、廃棄物か！	You're...the reject!
+5154	お前……\n魔骸狩りの<nick>！	You're the <nick>...\na.k.a. The Synthister Hunter!
+5155	賞金首の<nick>！！	It's the <nick>...\nIt's the Synthister Hunter!
+5156	お前……、廃棄物の仲間か！	Well, well. If it isn't the reject!
+5157	魔骸狩りの<nick>の仲間か！	If it isn't my favorite Synthister Hunter,\nthe <nick>!
+5158	賞金首の<nick>の仲間か！！	I see you're hanging out with that Synthister Hunter,\nthe <nick>!
+5159	うわぁぁぁぁぁん！	WAAAAAAAH!
+5160	廃棄物……発見！	It's...the reject!
+5161	魔骸狩りの<nick>……\n発見した！	I've found him!\n<nick>, the Synthister Hunter!
+5162	賞金首の<nick>……\n逃がさん！	The one and only <nick>... \nThe one and only Synthister Hunter... Don't let him escape!
+5163	「モグラ」に戻ろう	Time to return to MOGRA.
+5164	魔骸狩りの<nick>……\n発見した！	I've found him! <nick>, the Synthister Hunter!
+5165	賞金首の<nick>……\n逃がさん！	<nick>, the Synthister Hunter...\nDon't let him escape!
+5166	お前……\n魔骸狩りの<nick>！	You're <last>, the Synthister Hunter!
+5167	賞金首の<nick>！！	It's <last>, the Synthister Hunter!
+5168	魔骸狩りの<nick>の仲間か！	You're allies with <last>, the Synthister Hunter!
+5169	賞金首の<nick>の仲間か！！	You're allies with <last>, the Synthister Hunter!
+5170	ウフフ……\nいい返事ネ。最高よ……	Hee hee... Great response. It's perfect.
+5171	じゃあこれからゲートを閉じるわネ。\n基本的に試合中はリングからは降りれないワ。	Well then, I'll be closing the gate. You normally wouldn't be able to\nescape during a match. 
+5172	どうしても止めたくなったら\nアタシに言いなさい。	If you'd like to stop, let me know. 
+5173	キミのプライドが許すなら……ネ。	But only if your pride will let you.
+5174	ヒカルとはずっと友達！	We're totally BFFs4Lyfe, Hikaru!
+5175	来るか？	Do you wanna play?
+5176	お主の逃げ場はない……！	Thou hast nary a place to run!
+5177	激おこぷんぷん丸！！ｑ（＠｀＾´＠）ｐ	ARGH. I MAD. I VERY, VERY MAD. ｑ（＠｀＾´＠）ｐ
+5178	うわぁ！	Whoa!
+5179	お金を持ってるうちは……	At least I'm...super rich...
+5180	……来れず、か	I didn't ask...for this...
+5181	私の逃げ場はある……！	There's a way out! An escape route! No need to pout!
+5182	キリエとはずっと友達！	You're SO right, Kyrie!
+5183	私は……強いぞ。	I'm...strong.
+5184	人気がある間だけ……	I'm still more...popular...than you...
+5185	強くはなかった……	I wasn't strong...
+5186	たのしみましょう。	Let's have fun.
+5187	たのしかった……	It was fun!
+5188	力での解決が一番。	Everything can be solved with a little power. 
+5189	力負けか……	To lose in a battle of strength...
+5190	若い子には負けない！	I can't lose to some punk!
+5191	くるっぽー。	Rarely is the question asked, is our children learning?
+5192	私は勇者ああああ。	I am the warrior known to all as AAAA.
+5193	撃ちます！	I'll take you down!
+5194	次鋒はもう嫌だー！	I'm tired of going second!
+5195	もう若くはないか……	Ah, youth...how I miss thee...
+5196	ワールド……	So this is... The World...
+5197	ぽー……	Pwaaah...
+5198	名前変え……え？　できない？	Name change...huh? You can't?
+5199	……素顔をみられた！？	...You saw my true face?!
+5200	装甲ががががが！	My armooooooor?!
+5201	フレッシュな動きをっ！	What a purrr-fect performance you've shown thus far...
+5202	からっぽー。	The rent is too damn high!
+5203	私は勇者あああい。	I am the warrior known to all as AAAB.
+5204	当てます！	I'm going to score a hit!
+5205	いたたた……腰が……	Ow ow ow... My hip...
+5206	チャーン……	Golly...
+5207	やられてしまうとは……	How could I lose?
+5208	恥ずかしい……	This is so embarrassing...
+5209	被弾！　退却します！	We're under enemy fire! Retreat! Retreat!
+5210	ばかっぽー。	I did not have sexual relations with that woman!
+5211	私は勇者あああう。	I am the warrior known to all as AAAC.
+5212	勝利をこの手に！	I will soon be back, with victory in hand.
+5213	なさけない……	How humiliating...
+5214	返して、私の顔……	━Σ(ﾟДﾟ|||)━ !!!! Give me back my face!
+5215	戦闘続行不可！	It is currently impossible to continue the battle!
+5216	わたしね、アオイっていうの～	Hiya, mister. I'm Aoi. That means Bwue!
+5217	この先は赤じゃい！	I've discarded my birth name. My true name is...Super Safety Ranger Red!
+5218	名前なんてどうでもいい……	I don't care if my name is stupid!
+5219	メシウマ！	Mmmm... Your tears will be delicious!
+5220	許さねぇ！	Unforgivable!
+5221	みなぎる笑顔！	That's the smile of an angel...
+5222	設定だけは18だからセーフ！	As wong as my pwofile wists me as eighteen, it's aww okay!\nOwwie...
+5223	赤は止まらんかい！	Think you're so hot? Well, red means S-T-O-P!
+5224	普通の名前がよかった……	A normal name would've been better...
+5225	ノシ	( ´ ▽ ` )ﾉ *waves furiously*
+5226	わらうがいいさ……	Go ahead and laugh...
+5227	笑顔がくもって……	That's a...dangerous little smile.
+5228	わたしは、リコでぇ～す。	I'm Riko. Nice to meet you, mister!
+5229	この先は青だと思うね。	My old name is bye bye. New name is...Super Safety Ranger Blue!
+5230	こ、これは本当の名前です！	Y-yeah, Maddyceine's my real name! Wanna fight about it?
+5231	wktk	GET HYPE!
+5232	許さんぜよ！	That's messed up!
+5233	きらめく 純真っ！	I'm the m@ster! 
+5234	うわ～ん。いぢめる～。	You're such a meanie-pants... Boooooo...
+5235	進めばいいと思うよ。	Did you know? Blue and Green mean GO-GO-GO! 
+5236	本当は幸子っていうんです……	Okay, my real name's just Madison...
+5237	orz	orz
+5238	生まれの証が……	The proof of my birth...
+5239	純真が奪われ……	My innocence has been stolen...
+5240	この先は黄色だよぉ。	I shall now be known as...the Super Safety Ranger Yellow!
+5241	ニコラで～す♪	My name is Rainbow Dreams. ♪
+5242	今北産業	tl;dr, why are we here again?
+5243	ゆるさんかいね！	I cannot allow this!
+5244	あふれる希望！	With overflowing hope!
+5245	気をつけて進むといいよぉ……	Yellow? Excercise caution, good fellow!
+5246	仕事用なの……	It's only my stage name, though...
+5247	乙	I can't be bothered to think up something clever to say. Oh, interneeeet!
+5248	邪悪な闇が……	The evil darkness...
+5249	希望が消えて……	Hope is lost...

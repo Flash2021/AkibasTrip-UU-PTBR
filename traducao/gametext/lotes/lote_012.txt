@@ -1,0 +1,150 @@
+1800	悠斗のスリークォーターパンツ	Yuto's Three-Quarter Pants
+1801	坂口のロングパンツ	Sakaguchi's Slacks
+1802	紺の女子高生スカート	Navy Blue Schoolgirl Skirt
+1803	赤の女子高生スカート	Red Schoolgirl Skirt
+1804	ハードウォッシュスカート	Hard-Washed Skirt
+1805	白のキャンギャルコスチューム(下)	White Ad Girl Costume (Lower)
+1806	水色のキャンギャルコスチューム(下)	Light Blue Ad Girl Costume (Lower)
+1807	赤のシフォンスカート	Red Chiffon Skirt
+1808	紺のスカート	Navy Blue Skirt
+1809	灰色のスカート	Gray Skirt
+1810	黒地のレトロフラワースカート	Black Retro Flower Skirt
+1811	居酒屋娘の服(下)	Waitress Uniform (Lower)
+1812	婦警のスカート	Policewoman's Skirt
+1813	爽やかな浴衣(下)	Invigorating Yukata (Lower)
+1814	黒のロリータスカート	Black Lolita Skirt
+1815	白のロリータスカート	White Lolita Skirt
+1816	緑のスカート	Green Skirt
+1817	紫のメイドスカート	Purple Maid Skirt
+1818	緑のメイドスカート	Green Maid Skirt
+1819	水色のメイドスカート	Light Blue Maid Skirt
+1820	白のメイドスカート	White Maid Skirt
+1821	ピンクのメイドスカート	Pink Maid Skirt
+1822	レディースデニムパンツ	Ladies' Denim Pants
+1823	灰色のレディスパンツ	Ladies' Gray Pants
+1824	黒のレディスパンツ	Ladies' Black Pants
+1825	献血嬢の制服(下)	Blood Drive Nurse's Uniform (Lower)
+1826	デニムホットパンツ	Denim Hot Pants
+1827	イエローホットパンツ	Yellow Hot Pants
+1828	ピンクホットパンツ	Pink Hot Pants
+1829	ベージュのキュロット	Beige Culottes
+1830	オレンジのキュロット	Orange Culottes
+1831	小学生のスカート	Grade School Skirt
+1832	花柄のスカート	Flower-Patterned Skirt
+1833	赤巫女の袴	Red Shrine Maiden Hakama
+1834	スクール水着(下)	School Swimsuit (Lower)
+1835	黒いブルマ	Black Bloomers
+1836	水色チアガールコスチューム(下)	Light Blue Cheerleader Outfit (Lower)
+1837	隊員服(下)	Military Outfit (Lower)
+1838	赤いチャイナドレス(下)	Red Cheongsam (Lower)
+1839	青のメイドスカート	Blue Maid Skirt
+1840	雫の水着(下)	Shizuku's Swimsuit (Lower)
+1841	霖の水着(下)	Rin's Swimsuit (Lower)
+1842	志遠の水着(下)	Shion's Swimsuit (Lower)
+1843	トーコの水着(下)	Tohko's Swimsuit (Lower)
+1844	カティの水着(下)	Kati's Swimsuit (Lower)
+1845	妹の水着(下)	Sister's Swimsuit (Lower)
+1846	AKWのアイドルコスチューム(下)	AKW Idol Costume (Lower)
+1847	NMWのアイドルコスチューム(下)	NMW Idol Costume (Lower)
+1848	ぽたるのコスチューム(下)	Potaru Costume (Lower)
+1849	ぽたみのコスチューム(下)	Potami Costume (Lower)
+1850	そに子のコスチューム(下)	Sonico Costume (Lower)
+1851	白騎士のコスチューム(下)	White Knight Costume (Lower)
+1852	スズのコスチューム(下)	Suzu Costume (Lower)
+1853	リリのコスチューム(下)	Lili Costume (Lower)
+1854	トウカのコスチューム(下)	Touka Costume (Lower)
+1855	黄のシフォンスカート	Yellow Chiffon Skirt
+1856	黒の女子学生スカート	Black Schoolgirl Skirt
+1857	白地のレトロフラワースカート	White Retro Flower Skirt
+1858	ベテラン居酒屋娘の服(下)	Veteran Waitress Uniform (Lower)
+1859	淑やかな浴衣(下)	Graceful Yukata (Lower)
+1860	青の花柄レギンス	Blue Flower-Patterned Leggings
+1861	クリームグリーンのレギンス	Cream Green Leggings
+1862	赤の花柄レギンス	Red Flower-Patterned Leggings
+1863	サーモンピンクのレギンス	Salmon Pink Leggings
+1864	赤のキャバクラドレス(下)	Red Hostess Club Dress (Lower)
+1865	青のキャバクラドレス(下)	Blue Hostess Club Dress (Lower)
+1866	無垢なるゴシックドレス(下)	Modest Gothic Dress (Lower)
+1867	気高きゴシックドレス(下)	Prideful Gothic Dress (Lower)
+1868	白のレディスパンツ	Ladies' White Pants
+1869	熊のきぐるみ(下)	Bear Suit (Lower)
+1870	カーキのハーフパンツ	Khaki Shorts
+1871	灰色のハーフパンツ	Gray Shorts
+1872	深緑のカーゴパンツ	Dark Green Cargo Pants
+1873	迷彩のカーゴパンツ	Camo-Patterned Cargo Pants
+1874	洗ってないチノパン	Unwashed Chinos
+1875	ダメージジーンズ	Damaged Jeans
+1876	ドレスパンツ	Dress Pants
+1877	赤の前かけ	Red Waist Apron
+1878	黒の前かけ	Black Waist Apron
+1879	一般的なジーンズ	Ordinary Jeans
+1880	ケミカルウォッシュジーンズ	Acid-Washed Jeans
+1881	チェックのジーンズ	Checkered Jeans
+1882	憂国のミリタリーパンツ	National Military Pants
+1883	警官のロングパンツ	Policeman's Slacks
+1884	ライダースーツ(下)	Riding Suit (Lower)
+1885	お堅いビジネスパンツ	Proper Business Pants
+1886	借金取りのロングパンツ	Debt Collector's Pants
+1887	縦縞のロングパンツ	Striped Pants
+1888	男子学生のロングパンツ	Schoolboy's Pants
+1889	エメラルドのキュロット	Emerald Culottes
+1890	黒巫女の袴	Black Shrine Maiden Hakama
+1891	赤いブルマ	Red Bloomers
+1892	赤色チアガールコスチューム(下)	Red Cheerleader Outfit (Lower)
+1893	青いチャイナドレス(下)	Blue Cheongsam (Lower)
+1894	白いスクール水着(下)	White School Swimsuit (Lower)
+1895	でじこのコスチューム(下)	Dejiko Outfit (Lower)
+1896	クマちゃんのきぐるみ(下)	Mr. Bear Suit (Lower)
+1897	報国のミリタリーパンツ	Patriotic Military Pants
+1898	限定ライダースーツ(下)	Limited Edition Riding Suit (Lower)
+1899	灰色のビジネスパンツ	Gray Business Pants
+1900	ヴィンテージ風スカート	Vintage Skirt
+1901	青のワンピース(下)	Blue Dress (Lower)
+1902	歌姫のコスチューム(下)	Songstress Outfit (Lower)
+1903	スーのワンピース(下)	Sue's Dress (Lower)
+1904	赤のワンピース(下)	Red Dress (Lower)
+1905	ディーバのコスチューム(下)	Diva Outfit (Lower)
+1906	太陽のジーンズ	Taiyo's Jeans
+1907	レザーホットパンツ	Leather Hot Pants
+1908	益荒男のタオル	Towel of Manliness
+1909	タイガーストライプの水着(下)	Tiger-Striped Swimsuit (Lower)
+1910	妹のパジャマズボン	Sister's Pajama Pants
+1911	フーラのスカート	Hula's Skirt
+1912	フーラのコスチューム(下)	Hula's Outfit (Lower)
+1913	雫のワンピース【漆】(下)	Shizuku's Dress (Bottom) [Dark]
+1914	霖のアイドルスカート【皇】	Rin's Idol Skirt [Imperial]
+1915	トーコのサイクルパンツ【活】	Tohko's Cycling Shorts [Fiery]
+1916	カティのメイドスカート【燈】	Kati's Maid Skirt [Bright]
+1917	志遠のオーダーメイドパンツ【真】	Shion's Custom-Made Pants [Expository]
+1918	妹のスカート【愛】	Sister's Skirt [Loving]
+1919	タモツのズボン	Tamotsu's Pants
+1920	マヨのスカート	Mayo's Skirt
+1921	キングスパンツ	King's Pants
+1922	マーヒネンの戦装束（スカート）	Maahinen's Battle Attire (Skirt)
+1923	邪妖精の拘束具（下）	Dark Fairy's Bonds (Lower)
+1924	瑠衣のスカート	Rui's Skirt
+1925	瀬那のダブプリパンツ	Sena's DBP Pants
+1926	舞那のダブプリスカート	Mana's DBP Skirt
+1927	サラのスカート	Sara's Skirt
+1928	可もなく不可もなく普通のジーンズ。\n普通の着こなし。	An ordinary, everyday pair of jeans. Nothing special about\nthem at all.
+1929	霖がライブなどで使用する赤いチェックのスカート。\nとてもミニ。見えそうで見えない。\n……見えないよね？	Rin's red, checkered skirt, which she wears during\nconcerts. It's...really short. So short you kinda feel like\nyou can sneak a peek if you, like, sneeze the right way...
+1930	志遠が履いているオーダーメイドのパンツ。\nまさにかっこいい女性を絵にかいたような服装。\nお値段については……考えないでおこう。	Custom pants worn by Shion, tailored specifically to make\nher look as fiery as she feels. Best not to think about how\nmuch that fire costs.
+1931	トーコが履いているスポーツ自転車用のパンツ。\n体にぴったりフィットしてペダルを踏む\nときに邪魔にならないようになっている。	Cycling wear worn by Tohko. Form-fitting (and short) so\nas not to get caught on anything.
+1932	カティの履いているメイドスカート。\n実用性の重視されたビクトリアンメイド型。\n店の支給品ではなくカティ自前の品である。	A maid skirt worn by Kati, modeled after traditional maid\noutfits from the Victorian era. This one is not supplied by\nthe bar, but rather comes from Kati's personal collection.
+1933	妹が履いている黒いスカート。\nふりふりでかわいいのが\n妹のお気に入りらしい。	A black skirt worn by your little sister. It's frilly and cute,\njust the way she likes it.
+1934	宗牙が履いている黒いロングパンツ。\nそのたたずまいに人々は畏怖を憶える。	Black pants worn by Soga. Sends shivers down your\nspine just to behold them.
+1935	禅夜が履いている紫のロングパンツ。\n非の打ち所のない、仕立てがなされている。\n相手に付け入る隙を与えない彼の性格のようだ。	Purple pants worn by Zenya. Perfect in every way. It's just\nlike his personality: so polished and refined as to be almost\ndisconcerting.
+1936	マスターの履いているハーフパンツ。\n迷彩柄かと思いきや花柄である。	Shorts worn by Pops. People think they're camo-patterned,\nbut it's actually flowers.
+1937	戒斗が履いているスリークォータージーンズ。\nお揃いというわけではないが悠斗が\n履いているのもスリークォーターである。	Three-quarter jeans worn by Kaito. Inadvertently matches\nwhat his brother is wearing (they didn't plan it that way,\nhonest!).
+1938	悠斗が履いているスリークォーターパンツ。\nお揃いというわけではないが戒斗が履いているのもスリークォーターである。	Three-quarter pants worn by Yuto. Inadvertently matches\nwhat his brother is wearing (they didn't plan it that way,\nhonest!).
+1939	坂口専務が履いているロングパンツ。\n会社上役なだけあって高級なスーツのようではあるが\nどこかくたびれているようにみえる。	Pants worn by Managing Director Sakaguchi. They look\nsuitably expensive for his position, but something about\nthem seems off...
+1940	雫の着ているワンピース。\n色違いのバリエーション。	A lovely dress worn by Shizuku, accentuated by\nnot-blue ribbons. (BIZARRO VERSION. Bam.)
+1941	霖がライブなどで使用するスカート。\n色違いのバリエーション。	Rin's checkered skirt, which she wears during\nconcerts. (BIZARRO VERSION. Bam.)
+1942	トーコが履いているパンツ。\n色違いのバリエーション。	Cycling wear worn by Tohko. Form-fitting (and short) so\nas not to get caught on anything. (BIZARRO VERSION.\nBam.)
+1943	カティの履いているメイドスカート。\n色違いのバリエーション。	A maid skirt worn by Kati, modeled after traditional maid\noutfits from the Victorian era. (BIZARRO VERSION. Bam.)
+1944	志遠が履いているオーダーメイドのパンツ。\n色違いのバリエーション。	Custom pants worn by Shion, tailored specifically to make\nher look as fiery as she feels. Best not to think about how\nmuch that fire costs. (BIZARRO VERSION. Bam.)
+1945	妹が履いているスカート。\n色違いのバリエーション。	A skirt worn by your little sister. It's frilly and cute,\njust the way she likes it. (BIZARRO VERSION. Bam.)
+1946	女子高生が履いている青いチェックのスカート。	A blue checkered skirt worn by schoolgirls.
+1947	女子高生が履いている赤いチェックのスカート。	A red checkered skirt worn by schoolgirls.
+1948	元の色から色落ちし、使い込んだ\n感じのあるスカート。\nその状態で販売される場合もある。	A skirt that appears to have been worn so thoroughly that\nits color has begun fading. Why do people purchase clothes\nin this condition? Is it "hip"? Otaku don't need to be hip!
+1949	白と赤の生地で作られた\nキャンペーンガールのスカート。\n高い露出と派手目な色が客を呼び寄せる。	An ad girl skirt in red and white (the national colors of\nJapan! BANZAAAAI!!). With its revealing design and sharp\ncolors, it will no doubt succeed at attracting customers.

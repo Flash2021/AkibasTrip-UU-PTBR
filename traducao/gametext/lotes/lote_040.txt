@@ -1,0 +1,150 @@
+6000	服の強化	Upgrading Clothes
+6001	全体マップについて	Expanding the Map
+6002	サブミッションについて	Side Missions
+6003	レベルアップ	Leveling Up
+6004	コンフィグ	Configuration
+6005	拾う	Picking Up Items
+6006	システムを再起動しています。	System will reset.
+6007	電源を切らないでください。	Please do not turn off the system.
+6008	使用可能アイテム(飲食物)	Usable Items (Food)
+6009	使用可能アイテム(脱衣経験値アップ)	Usable Items (Strip Experience Upgrades)
+6010	年齢	Age
+6011	選曲する	Select Track
+6012	店を出る	Leave Store
+6013	ストリプリズム	Striprism
+6014	PRESS START	PRESS START
+6015	ランキング	Ranking
+6016	１位	1st
+6017	２位	2nd
+6018	３位	3rd
+6019	４位	4th
+6020	５位	5th
+6021	６位	6th
+6022	７位	7th
+6023	８位	8th
+6024	たいへん！	Oh no!
+6025	あぁ！プリズムが…	AAH! The Prism...
+6026	アキバライフ	Akiba Life
+6027	やっつけたてき	Enemies Defeated
+6028	スコア	Score
+6029	ゲームをやめますか？	Quit the game?
+6030	はい	Yes
+6031	いいえ	No
+6032	心配してるわよ！	Worried
+6033	このバカ！\n丸三日連絡もしないで、どこほっつき歩いてんのよ！\n今日帰って来なかったらマジ怒るからね！　ボマイェ十連発の刑だからね！	Hey dumbass! It's been a full 3 days with no\nreply. Where the hell are you?!\nIf you don't come home tonight, I'm seriously\ngonna be pissed! You're gonna suffer 10\npower bombs from me!\n
+6034	大丈夫か？	You all right?
+6035	連絡ないけど大丈夫か？\nもしものことがあったら、捜索願い出さなくちゃいけないから、\nこのメールを見たらすぐに連絡してくれよ。	I haven't heard from you, are you all right?\nIf something's up, I'll have to send a search\nand rescue team so when you see this\nmessage, respond as soon as possible.
+6036	生きてるか～？	You alive?
+6037	KAITO	KAITO
+6038	三日も家を空けちまうと、アニメの録画溜まって大変ダゾ。	It's been three days and your anime recordings\nare piling up.
+6039	シッソウした？	Have you vanished?
+6040	Ｍｏｉ．　センパイ！\nシッソウはいけませんヨ！\n何か悩みがあるのなら、カティが聞きますカラ！	Hey! You can't disappear! If you want\nsomeone to talk to, I will be more than\nhappy to listen.
+6041	にぃにへ	Brody bro bro bro shabadoo
+6042	にぃに……どこ……？	Bro, where are you?
+6043	オークション落札のお知らせ	Auction Outbid Notice
+6044	ｅ！べぃ	xBay
+6045	とっても「ｅ！べぃ」からのお知らせ         \nお客様が入札された\n　「１／８　ピンクリズムビーチエディションフィギュア」\nは、他のお客様が落札されました。\n\nまたのご利用をお待ちしております。	This is an official xBay notification.\nYou have been outbid on the following item:\n"1/8 Scale Pinkrism Beach Ed. Figure."\n\nIf you wish to guarantee procurement of\nthis item, please sign in and bid again.
+6046	特訓どうだったよ	How was your training?
+6047	どうだい？　特訓の成果は。\nちょっくらモグラに寄って、お前の目の輝きをみせてくんねぇか？	How was it? Do you feel stronger?\nStop by MOGRA and let me see that\nyouthful glow in your eyes!
+6048	＜Ｎｏ　Ｔｉｔｌｅ．＞	(no subject)
+6049	すぐに秋森神社へ来て\n必ずひとりでくること	Come to Akimori Shrine right now.\nAnd come alone.
+6050	わかったぞ！	I figured it out!
+6051	＞自警団ＡＬＬ\n魔骸者について気付いたことがあるんだ。\n至急、モグラに集まってほしい。	>  +FreedomFighters\nI just realized something important about the\nSynthisters. Everybody please come back to\nbase as soon as you can.
+6052	話したいことがあります。	Have something to discuss
+6053	霞会志遠	Shion Kasugai
+6054	＞自警団ＡＬＬ\nメールの送信テストも兼ねて皆さんに連絡。\nちょっとお話があるので、\nモグラに集まってくれないかな？	>  +FreedomFighters\nWanted to test and make sure my Freedom\nFighters mailing list isn't missing anyone, so\nwhen you get it, please let me know.\n\nI have something to discuss with you all.\nWould you please gather at the bar at your\nearliest convenience? I'd be most appreciative!
+6055	にぃにに人生相談があります。\n\nうそです。\nにぃにに相談するようになったら\n人生終わりです。\n\nちょっと頼みたい用件があるので、\n至急モグラまで。	I have something very important I need to ask\nyour advice on.\n\njk. If I ever need to ask you for advice,\nI might as well just die on the spot.\n\nI do need to ask you a favor, though,\nso come back to base right away.
+6056	緊☆急☆指☆令	E-MER-GEN-CY ☆ MIS-SION
+6057	にぃに、ご機嫌いかが？\n\nぶっちゃけ、にぃにの機嫌が良かろうが\n悪かろうが、別にどうでもいいのだけど。\n\nちょっとお願いしたい案件があるので、\nマッハでモグラまで。	How are you, brother?\n\nActually, don't answer that. I was just trying\nto be nice.\n\nI have something I need you to do for me,\nso come back to base at mach speed.
+6058	最優先命令	Order of the Highest Priority
+6059	ミタクール？　にぃに。\n\nフィンランド語で\nお元気ですかという意味。\nライコっちに教えてもらったのだけど、\nにぃにも覚えておくといい。\n\nそれはともかく、\n新たな指令が発生したので、\n急ぎモグラまで。	Mitä kuuluu, brother?\n\nThat's Finnish for "How's it going?" Räikkö\ntaught me that, so you should learn it too.\nThat way I have someone to say it to.\n\nAnyway, I have a new mission for you,\nso come back to base. Quickly.
+6060	危急の任務	 - = ** Emergency Mission ** = -
+6061	初メール、ども……。\n私みたいなチヨダンマニア、\n他にいますかっていねーか、はは。\n\n軽いジョークを飛ばしたところで、\nにぃににお願いがあります。\n\n至急、モグラに出頭するように。	Long time listener, first time emailer.\nWondering if anyone there is as obsessed\nwith Chiyodan as I am, or if I'm all alone in\nthe dark depths of my fanaticism.\n\nHaha, jk. Of course! Just wanted to see if\nI could confuse you. Maybe make you think\nyou were getting someone else's email, like\nmaybe you'd accidentally hacked into the\nmailbox of one of the creators of Striprism.\n\nAnyway, I got a favor to ask you.\n\nCome to my lair as soon as you can.
+6062	ヘイ、ガイズ！	Hey you guuuuys!
+6063	俺だ、いわゆるマスターだ。\nちょっとお使い頼みたいんだけどよ、\n暇ならモグラまで来てくれ。\n\nま、暇じゃなくても来いや(命令)。	Pops here. I got something to ask you, so\ncome see me at the bar if you got the time.\n\nOr even if you don't. (In other words,\ncome right now!)
+6064	致命的な致命傷	Lethally fatal wound
+6065	おいィィィ？\nどうして妹のメールに即座に\nレスを返さないわけ？\n\n即レスをしない男性はモテないという\nリア充情報をにぃにに与えつつ、\n頼みがあるのでモグラまで\nカカッと走ってきて下さいと願う妹。	HEEEEY! Why aren't you responding to my\nemails? They should be the most important\nthing in the world to you, coming from your\ndear little sister!\n\nYou know, guys who don't respond ASAP\nare never gonna be popular. But anyway,\nI have a favor to ask of you, so consider this\na sisterly request for you to please drop what\nyou're doing and come running to my arms.
+6066	裁きの日は近い！	The Day of Judgment is near!
+6067	ぱにぱに教団	Pani Pani Brotherhood
+6068	欲望の海に溺れる罪人たちよ、\n間もなく裁きの日は訪れる！\n\n贅と萌えにその目を曇らし、\n現実から目を背けることなかれ。\n大いなる災いののち、\nこの街に救世主が降り立つ。\nそして、浄化の後に\n自然へと回帰するであろう。\nふんぬぐるるるる！	Sinners who swim in a sea of desires, your\nday of judgment is upon you!\n\nThis luxury and fortune blinds you to the\ntruth. A great disaster is nigh, to be followed\nby the advent of a savior upon this town.\nAfter the cleansing, it will be one with nature\nagain, and all will be right.\n\nPRAISE AND REPENT!!
+6069	無し	No Subject
+6070	＜不明＞	<UNKNOWN>
+6071	余計な火遊びは身を滅ぼす。\n魔骸者に関する事件から手を引け。\n\nこれは忠告ではない。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n警告だ。	If you play with fire, you're going to get burned.\nCease your investigation into the Synthisters.\n\nThis is not advice.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nIt's a warning.
+6072	カレー屋「インド人を右に」近日開店！	"Indian to the Right" Curry Coming Soon!
+6073	ザソギュラ	Zamgyura
+6074	アクセハ全開！\nすんごいカレー屋がアキハバラに\n近日才ープン！\n\n本場のインド人がお届けする\nキャセルン不可能のビクッリ味。\n港で噂になる前に、\nお前の舌で確かぬてみよこ。	Full steam ahead! The superest of super curry\nrestaurants is opening in Akihabara shortly!\n\nTaste the fullest, boldest set of authentic\nIndian spices in Japan...but get here quickly,\nbecause once people find out about this\nplace, there's no doubt people will be lining\nup around the block to see what the fuss is\nall about!
+6075	カレー屋「インド人を右に」につきまして	"Indian to the Right" Important Notice
+6076	先日、メーリングリストで\nお知らせいたしました\nカレー屋「インド人を右に」ですが、\n諸般の事情で開店中止となりました。\n\n開店を期待して頂いた皆様には、\n慎んでお詫びをもうしあげます。	The opening of the curry restaurant,\n"Indian to the Right," has been canceled\ndue to unforeseen circumstances.\n\nWe deeply apologize to those who were\nlooking forward to it.
+6077	猛者大募集中☆	Eagerly seeking brave warriors! ☆
+6078	はろはろ～ん。\n闘技場の管理人、アントワネットよ☆\n\nアキハバラ闘技場では、\n活きのいい強者を募集しているワ。\n我こそはというグラップラーや、\nファイトマネーを稼ぎたいアナタ、\n闘技場はいつでも門を開けて\n待ってるわヨ～。\n\nPS.\n門と言ってもアッチのほうの\n門じゃないからね。キャッ☆	Ahoy hoy. It's your arena manager,\nAntoinette.\n\nI'm looking for spunky warriors to fight\nin my arena. Those who consider\nthemselves grapplers or just want\nto score some winnings, step right up to\nmy open-air arena -- you know the one.\nI'll be waiting for you. Let loose and open\nthe floodgates of your desire.\n\nAnd no, I'm not talking about THOSE\nfloodgates. Oh, my! ☆
+6079	スマホ初メール！	First e-mail from Smartphone!
+6080	スマホ買い換えを記念して\nメールしてみたよ！\n\n実際に押すボタンがなくて、\n液晶をタッチするだけなのは\nなんかヘンな感じ。\n\nフリック入力？　ってのも\n慣れないんだけど、\nそのうち慣れるのかな？\n(´・ω・｀)	To commemorate my purchase of a\nbrand-new Smartphone, here's my first\ne-mail! Aren't you lucky.\n\nIt feels weird to type by touching the\nscreen instead of pressing buttons.\n\nStill not sure about this whole flick input\nthing, either, but hopefully I'll get used to it.\n(´・ω・｀)  At least crazy face emoticon\nthings are easier to type now!
+6081	志遠です	Shion here
+6082	こんにちは。\nコレ、私のメールアドレスね。\nアナタのアドレス、\nマスターに教えて貰っちゃった。\n\n魔骸者について情報がわかったら、\n何でもメールしてね。\n\n悪戯に使っちゃダメだぞー。	Hello. This is my email address. The\nowner gave me yours.\n\nIf you find out anything about the Synthisters,\nplease let me know as soon as possible.\n\nYou can also email me to chat if you'd like,\nbut try to keep things PG.\n\nPG-13 at worst.
+6083	アルバイト募集中！	Part-time workers needed - unique benefits
+6084	Ｆｒｏｍ－Ｚ	From-Z
+6085	<player>様\n\nアルバイト募集のお知らせとなります。\n弊社は製薬会社の下請けとして、\n新薬の検体アルバイトを募集中です。\n\n多額の報酬の他にも、\n今では入手不可能なレアグッズなど、\n様々な謝礼をご用意しております。\n\n簡単な面接で採用試験は終わりますので、\n奮ってご参加下さい。\n\n秋葉原駅前のバスロータリー、\n９番乗り場からバスが出ておりますので、\n是非ともご利用下さいませ。\n\n欲しかったあのグッズや\nあのアイテムを、\n入手する絶好のチャンス！	Greetings, <player>.\n\nWe would like to let you know about an\nexciting part-time position as a subcontractor\nthat's just opened up in our pharmaceutical\ndivision. We need patients who are willing to\ntest a new experimental drug.\n\nOn top of standard payment, we are also\nprepared to offer rare, out-of-print character\ngoods from a wide variety of properties.\n\nAll we require of you to get started is a simple\ninterview and compatibility test, so why not\ndrop by? There's nothing at all to lose.\n\nOur facility is readily accessible from the\n#9 stop at the Akihabara Station bus terminal.\n\nThis is the perfect chance to get that elusive\npiece of merchandise you've always sought\nbut could never find!
+6086	新作続々入荷！	New items just keep on coming!
+6087	新シーズンに相応しい\n話題のファッションが勢揃い！\n\n半期に一度のクリアランスセールで、\nお求めやすい価格にて徹底ご奉仕！\n\n今の自分に満足できない貴方、\n『５Ｄａｙ’ｓ』に急げ！\n乗るしかない、このビックウェーブに！	A lineup of the most popular fashion for\nthe new season...\n\nOur semi-annual clearance sale is finally\nhere, and we've got just what you're looking\nfor!\n\nIf you're not satisfied with how you look,\nhurry down to 5Day's. Come and hang ten\non our wave of savings!
+6088	新シーズンに相応しい\n話題のファッションが勢揃い！\n\n半期に一度のクリアランスセールで、\nお求めやすい価格にて徹底ご奉仕！\n\n今の自分に満足できない貴方、\n『ラムタラ　エピカリアキバ』に急げ！\n乗るしかない、このビックウェーブに！	A lineup of the most popular fashion for\nthe new season...\n\nOur semi-annual clearance sale is finally\nhere, and we've got just what you're looking\nfor!\n\nIf you're not satisfied with how you look,\nhurry down to LAMMTARRA. Come and\nhang ten on our wave of savings!
+6089	ラムタラ　秋葉原	LAMMTARRA Akihabara Store
+6090	新シーズンに相応しい\n話題のファッションが勢揃い！\n\n半期に一度のクリアランスセールで、\nお求めやすい価格にて徹底ご奉仕！\n\n今の自分に満足できない貴方、\n『ラムタラ　秋葉原店』に急げ！\n乗るしかない、このビックウェーブに！	A lineup of the most popular fashion for\nthe new season...\n\nOur semi-annual clearance sale is finally\nhere, and we've got just what you're looking\nfor!\n\nIf you're not satisfied with how you look,\nhurry down to LAMMTARRA. Come and\nhang ten on our wave of savings!
+6091	新シーズンに相応しい\n話題のファッションが勢揃い！\n\n半期に一度のクリアランスセールで、\nお求めやすい価格にて徹底ご奉仕！\n\n今の自分に満足できない貴方、\n『トキワムセン』に急げ！\n乗るしかない、このビックウェーブに！	A lineup of the most popular fashion for\nthe new season...\n\nOur semi-annual clearance sale is finally\nhere, and we've got just what you're looking\nfor!\n\nIf you're not satisfied with how you look,\nhurry down to TOKIWAMUSEN. Come and\nhang ten on our wave of savings!
+6092	新シーズンに相応しい\n話題のファッションが勢揃い！\n\n半期に一度のクリアランスセールで、\nお求めやすい価格にて徹底ご奉仕！\n\n今の自分に満足できない貴方、\n『メディアランド』に急げ！\n乗るしかない、このビックウェーブに！	A lineup of the most popular items for\nthe new season...\n\nOur semi-annual clearance sale is finally\nhere, and we've got just what you're looking\nfor!\n\nIf you're not satisfied with your present\nequipment, hurry down to MEDIALAND.\nCome and hang ten on our web of savings!
+6093	新商品入荷のお知らせ！	We even have NEW in our name!
+6094	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『NEWNEYS』へ\n是非とも御来店下さい！！	You've been waiting, and now it's over!\nThe most talked-about product of the\nseason is here!\n\nWhat could it be?\n\nYou'll just have to stop by NEWNEYS\nand find out!
+6095	新商品のお知らせ	New products in stock
+6096	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『じゃんぱら秋葉原　４号店』へ\n是非とも御来店下さい！！	The wait is over! JANPARA Akihabara No.4\nStore has the thing you're looking for (and\nmore!).\n\nDon't believe us? Come on down and pore!
+6097	三月兎　３号店	march-rabbit No.3 Store
+6098	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『三月兎　３号店』へ\n是非とも御来店下さい！！	The wait is over! The march-rabbit No.3\nStore has the thing you're looking for (and\nmore!).\n\nDon't believe us? Come on down and pore!
+6099	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『あきばお～　伍號店』へ\n是非とも御来店下さい！！	The wait is over! The akibaoo No.5 Store\nhas the thing you're looking for (and more!).\n\nDon't believe us? Come on down and pore!
+6100	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『ドスパラ　秋葉原本店』へ\n是非とも御来店下さい！！	The wait is over! DOSPARA Akihabara Main\nStore has the thing you're looking for (and\nmore!).\n\nDon't believe us? Come on down and pore!
+6101	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『ツクモ　パソコン本店』へ\n是非とも御来店下さい！！	The wait is over! TSUKUMO Personal\nComputer Main Store has the thing you're\nlooking for (and more!).\n\nDon't believe us? Come on down and pore!
+6102	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『ツクモ　パソコン本店Ⅱ』へ\n是非とも御来店下さい！！	The wait is over! TSUKUMO Personal\nComputer Main Store II has the thing\nyou're looking for (and more!).\n\nDon't believe us? Come on down and pore!
+6103	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『ツクモ　パソコン本店Ⅲ』へ\n是非とも御来店下さい！！	The wait is over! TSUKUMO Personal\nComputer Main Store III has the thing\nyou're looking for (and more!).\n\nDon't believe us? Come on down and pore!
+6104	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『スーパーポテト』へ\n是非とも御来店下さい！！	The wait is over! The world-famous\nsuperpotato store has the thing you're\nlooking for (and more!).\n\nDon't believe us? Come on down and pore!
+6105	長らくお待たせいたしました！\n今話題のあの商品がついに入荷です！\n\n『あきばお～　弐號店』へ\n是非とも御来店下さい！！	The wait is over! The akibaoo No.2 Store\nhas the thing you're looking for (and more!).\n\nDon't believe us? Come on down and pore!
+6106	天職発見	Found my true calling
+6107	突然ですが、\n今日から株とＦＸで\n食べていこうと思う。\n\nお年玉を元手に\n世界と戦う予定。\n大金を手にしたら、\nにぃににも何か買ってあげる。\n(５００円までね)	I know it's sudden, but I'm thinking about living\noff of stocks and foreign exchange.\n\nUsing my new year's money as capital, I intend\nto fight the world. And when I get rich doing\nit, I'll buy something for you, Brotoplasm.\n\n(Only up to 500 yen though.)
+6108	世界は私を裏切った	The world has betrayed me
+6109	突然ですが、\n株とＦＸでの生活は\n諦めようと思う。\n\n外に一歩も出ずに、\nマネーゲームで一攫千金。\nそう思っていたころが\n私にもありました。\n\nウォール街のハイエナども、\n絶対に許さない……。	I know it's sudden, but I've decided to quit\nthis lifestyle of stocks and foreign exchange.\nAll this fast money and flashy cars is just too\nmuch for me. I thought I could make big bucks\nquickly without even stepping outside by playing\nthe game, but instead, the game played me.\n\nI'll never forgive those wolves on Wall Street\nfor this.
+6110	うう……	Ugh...
+6111	さっき鏡見たら、\nおでこの所にニキビが……。\n\nおのれ、\n穢れた世界の障気が\nこんなところにまで\n浸食してくるとは。\n\nにぃに、あんまり\nニキビないよね。\nどうやって治したの？	I just looked in the mirror and I have a pimple\non my forehead.\n\nDamn this polluted world infiltrating my fortress\nof solitude! Is there no escape?\n\nBro, you don't get zits very often at all\nanymore. How did you get rid of them?
+6112	新たな世界の秩序を	New world order
+6113	ネットにブラクラを貼る人は\nトイレ一日我慢の刑に\n処すのがいいと思います。\n\n夜中にこわいブラクラを見て、\nトイレに行けなくなった人の\n辛さと悲しみ、苦しみを\n身を持って味わうべきだと\n思います。\n\n……思います。	Those who post browser crashers on the net\nshould be sentenced to room arrest for a day.\nNo ability to use the bathroom for 24 hours.\n\nThat way they can taste the pain, sorrow and\ngrief their victims felt when they opened a\nscary browser crash site in the middle of the\nnight.\n\nI should be mayor.
+6114	質問こーなー	Question Corner
+6115	博学自慢のにぃにに聞きたい。\nクマって寒いと\n冬眠するんだよね？\n\nじゃあ、\nホッキョクグマは\n一年中冬眠してるの？\n\n教えて！	Since you have a wide array of knowledge,\nI wanna ask you a question. When it gets\ncold, bears hibernate, right?\n\nDoes that mean polar bears hibernate\nALL YEAR?\n\nI really want to know! And don't tell me to\nlook it up online. Online isn't brother.
+6116	任せた	Counting on you
+6117	ファザーとマムが、\n早く帰ってこいと\n相変わらずうるさい。\n\n私は家出中にあらず。\n精神鍛錬の旅に\n出ている最中なり。\n\nにぃにからも\nうまく言っておいてほしい。	Father and Mum are begging me to come\nhome and they won't get off my back.\n\nI'm not running away, you know. I'm in the\nmiddle of mental training, like an old monk.\nIt's a journey of self-fulfillment.\n\nCan you talk to them for me, brother?
+6118	提案	Proposal
+6119	夏場って、炭酸飲料\n飲みたくなるけど、\nいつもひとくち飲んで\n満足しちゃう。\n\nひとくちサイズボトルとか\n売り出せばいいのに。\n\nにぃにの力でなんとかして。	Summertime makes people want to drink soda,\nright? But soda is super-heavy, and I'm always\nsatisfied with just one sip.\n\nTherefore, they should just sell one sip-sized\nbottles.\n\nDo something about this, brother.\n\nMake it happen.
+6120	からおけ	Karaoke
+6121	さっきネットで知ったけど、\nストプリ幻の挿入歌\n「断崖絶壁★クリティカル」が\nカラオケで配信されているらしい。\n\n歌いたいけど、\nカラオケみたいな\nリア充空間に近寄ったら\n死んでしまう……。\n\n悩む。	I just found out on the net that Striprism's\nelusive theme song, "Sheer Precipice ★\nCritical," is finally available to sing at karaoke.\n\nI wanna sing it so bad, but I'll die if I go\nanywhere near an IRL social gathering spot\nlike a karaoke box.\n\nThis is a true conundrum.
+6122	おめでとうございます！！	Congratulations!!
+6123	三文司馬懿	Shibai Sanmon
+6124	-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-\n☆期間限定：２００万円あげちゃうゾ\n\n-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-\n\n毎週２００万円の副収入を稼ぐ方法教えます！\n\n今月のみ限定ですので、お急ぎ下さい。\n詳細は、メールでお送りします。\nフリーメールで構いませんので、\nこのメールに返信して下さい！\n\nさあ、セレブの扉を開こう！\nレッツジョイナス！	 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+\n★Limited Time Offer: 2,000,000 yen can be yours!\n +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+\n\nEvery week, I'll teach you a new way to make\n2,000,000 yen!\n\nThis is only for one month, so hurry. Details\nwill be sent in another email, free of charge.\nAnd you can't say no to a free email with tips\non making a fortune, right? Reply now with the\nsubject line "SUCKER" to get on the mailing list\nand take the first step toward the rest of your\nlife!\n\nCome, open the door to a lifestyle of wealth and\npower. It's only a step away...
+6125	出会い系サイト最終兵器登場！	The ultimate weapon in dating
+6126	魁ギラーミン	Pioneer Guillermin
+6127	宇宙人でもムー大陸人でも、\n必ず出会える超時空出会いサイト、\n「出会っチャヲ」爆誕！\n\n登録するだけで、\n千人単位で知り合いが増えちゃうゾ。\n\n\n限界集落のような\n過疎化マックス出会い系サイトには\nもうこりごり！\n\n「出会っチャヲ」で次元を越えた\n出会いを楽しもう！　ミ☆☆☆	Even if you're an alien or someone from\nAtlantis, you'll meet your perfect someone\non the ultimate dimension-jumping dating\nsite, 'Love2Love.'\n\nYou'll meet a thousand new friends just by\nregistering!\n\nAre you tired of all those high-expectation\ndating sites that leave you with nothing but\ndisappointment and self-doubt?\n\nWell, come check out 'Love2Love,' where\nover a fraction of our dates end in marriage.\nLet's enjoy finding that perfect someone!
+6128	昨日はありがとう！	Thanks for yesterday!
+6129	プセルス熊夫	Psellus Kumao
+6130	花園さんへ\n\n昨日は練習に\n付き合ってくれてありがとう。\n\nどうしてもノーボムで抜けられなかった\n５ボスが何とかなったのは、\n花園さんのアドバイスのおかげだよ。\n\n６面のザコをもっと早回しできれば\nスコアもかなり伸びると思うんだ。\nあと、６ボスの左右のハッチにも、\n勇気を出して張り付こうと思う。\n\n巷ではクソゲー呼ばわりされてるけど、\n僕はいいゲームだと思うんだ。\nこれからも二人三脚で攻略していこう。	Hanazono,\n\nThanks for training with me yesterday.\n\nI couldn't get past the 5th boss on Novom\nbefore, but you knew all the right tricks, and\nI'm proud to say I've finally done it!\n\nI think if I beat the 6 masks faster, my score\nshould go up considerably. And that may give\nme the confidence I need to latch onto the\n6th boss' left and right hatches.\n\nEverybody says this is a crappy game, but I'm\nreally enjoying it. Let's keep working together\nand beat this thing! It's time to kick some ass and\ncontinue...and I'm all out of continues! Haha.
+6131	どうしたのかな？	What's up?
+6132	花園さんへ\n\nメールの返事がこなかったけど、\n元気にしているのかな？\n\n４ボスで新しい稼ぎを\n思いついたんだ。\nさっそく見て貰いたいな。\n\n例のゲーセンで、\nいつもの時間に待ってる。	Hanazono,\n\nI got no response, so I was wondering if you're\nokay.\n\nI just thought of a good way to farm the 4th\nboss, but I want to get your take on it.\n\nI'll be waiting for you at the arcade at our usual\ntime. Please actually be there this time, okay?
+6133	花園さんへ\n\nどうして返事をくれないんですか？\n僕があんな地味ゲーに\nこだわってるから\n愛想をつかしたんですか！？\n\n最後にチャンスを下さい。\n例のゲーセンで待ってます。	Hanazono,\n\nWhy haven't you replied yet? Is it because you've\nlost interest in the game or something?\n\nPlease give me another chance. I'll be waiting\nfor you in front of the arcade at our regular\ntime, okay?
+6134	あったまきた！	Where the hell are you?!
+6135	もういい！\nあんなゲームやめてやる！\nクソゲーだよクソゲー！	Screw you! I'm done with that game! It's a\npiece of shit anyway. It's not like I don't have\nanything better to do with my time!
+6136	失礼します	Sorry
+6137	はじめまして。\n\nどうやら知人と間違えて、\n見ず知らずの方にメールを\n送っていたようです。\n\n大変お手数ですが、\n過去に送信したメールは\n抹消して頂けますでしょうか。\n\n宜しくお願いします。	Hello.\n\nIt seems I've been accidentally sending emails\nto you instead of to my friend Hanazono.\n\nI'm very sorry for the trouble. Would you please\ndelete the emails I sent previously?\n\nThank you.
+6138	魚影探知機オール９０％ＯＦＦ！	All Fishing Radars 90% Off!
+6139	上昇電気	Rising Electric
+6140	ギョエー！\nあの欲しかった魚影探知機が\n驚きの価格で手に入る！\n\n趣味の釣りライフはもちろん、\n本格漁業にも欠かせない高性能探知を、\nセール価格で大放出！\n\nこのクーポンをお持ち頂ければ\n全品９０％ＯＦＦでお求め頂けます。	WHOA! That fishing radar you've always\nwanted is now at a low, low price!\n\nEven if fishing is just a hobby, you can get\nthe kind of high quality fishing radar that's\nusually only available to the pros and wow all\nyour buddies at the lake, and it'll barely cost\nyou a thing!\n\nBring this coupon in and all items in your order\nwill be a staggering 90% off. Everything in the\nstore!\n\n*Note: Some restrictions may apply.
+6141	新規開店でっす☆	Grand Opening!
+6142	隊長	Captain
+6143	筋肉密度１２０％ーッ！\nマッスルメイドだけを集めた\n武闘派カフェ「ケルド・ルバ」近日開店！\n\n癒しなんざクソ喰らえ！\nそこはまさにリアルな戦場、\n鬼さえ逃げ出す地獄の一丁目！\n硝煙の香り漂うデストロイドカフェが、\nお客様の生存本能を呼び覚ます！\n\nなお、オープン記念として\n当カフェのメイドによる\nアイアンクローマッサージを\n無料でご奉仕！(握力９０ｋｇ)\n\nきたれ、電気街の勇者たちよ！	Muscles at 120%! A gathering of all the\nstrongest maids, the fighting café "Keld\nRuba" is just about ready to open its doors.\n\nRelaxation can go suck it! This place is\nlike a real battlefield, where even the strongest\ndemons will cower in fear! The aroma of smoke\nwafting from the café's half-destroyed,\npost-apocalyptic interior will awaken all the\nsurvival instincts within even the softest and\npansiest of customers.\n\nAs a special commemorative bonus, a free iron\nclaw massage will be available from our maids\nfor a limited time! (Gripping power of 90 kg)\n\nGet ready to cry into your omelet rice like a\nlittle bitch. Come get your ass kicked lovingly by\nambiance and maids!
+6144	ハバラＮＯＷ！　Ｖｏｌ．１	Habara NOW! Vol. 1
+6145	マイコー笠原	Maiko Kasahara
+6146	アキバなんていう呼び名はもうダサイ！\nこれからはクールかつインテリジェンスに、\n「ハバラ」って呼んじゃおうＺＥ！\n\nそんなハバラのイケてる情報をお届けする\n強制送付メールマガジン、ハバラＮＯＷ！\nＤＪはこのオレ、マイコー笠原。\n\nこう見えてもハバラ歴はケッコー長いんで、\nみんなに耳よりレア情報\nティーチしていこうかなー、っと。\n\nじゃ、また合おうＺＥ！	What a droll nickname "Akiba" is these days.\nPredictable, tired and played-out, it needs to be\nput out to pasture. Let's start calling it something\ncooler and more intelligent. Let's start calling it...\nHabara!\n\nAnd the DJ who brings you "Habara NOW!" --\na newsletter filled to the brim with the latest\nhip info on this happening place -- is none other\nthan yours truly, Maiko Kasahara.\n\nNow, I've had a long history with Habara,\nso I've got all kinds of exclusive dirt to share.\nBut I have to leave something a mystery to\nkeep you reading, don't I?\n\nSo until we meet again, my new Habara friend...
+6147	ハバラＮＯＷ！　Ｖｏｌ．２	Habara NOW Vol. 2
+6148	ＹＯ！　ハバラってる？　\nそろそろハバラって呼び名も\n定着してきたと思うけど、みんなはどう？\n\n声に出して言ってみれば、\nもっとしっくり来ると思うんだ。\nＳＡＹ　ＹＯ～！　ハバラ！\n\nどうだい、腹に響くだろ？\n腹に響くと言えば、\nじょんがららーめんの\nスープ濃いめ全部入れ\nメンタイコマシマシ。\n\n通はライスを頼んで、\nラーメンの上の明太子を移植して、\nカスタマイズ明太ごはんを\nメイキンするのがいい感じ。\nみんなも試してＮＥ！	YO! How's that Habara going for you? I think\nthe name Habara is starting to sink in to the\npublic consciousness, don't you?\n\nIf you say it out loud, it sounds even better.\nSo go ahead and say it! HABARA!\n\nDoesn't it just flow through your stomach,\ntickling your esophagus as it ekes out into\nthe world at large?\n\nActually, speaking of flowing through your\nstomach, Jongara Ramen's thick soup\nwith spicy cod roe and everything on it is\nwhat I'm talking about.\n\nOrder some rice and slap some of that spicy\ncod roe on top for a special custom dish.\nIt gets my Habara DJ seal of approval for sure.\nTry it out!
+6149	ハバラＮＯＷ！　Ｖｏｌ．３	Habara NOW! Vol. 3

@@ -1,0 +1,250 @@
+3750	止めるには戦うしか……	Let's end this! Right here, right now!
+3751	すべてを出し切りましょう！	Let's fight with all we got!
+3752	戦いましょう……！	We have to fight!
+3753	敵ね。がんばりましょう。	We can do this!
+3754	戦闘開始！	Battle...start!
+3755	油断せずにいきましょう！	Let's be careful, okay?
+3756	そろそろ服を脱がせそう。	I think we can strip them now!
+3757	少し危険かも……	This might be more dangerous than I thought...
+3758	危ないわよ！	It's dangerous!
+3759	攻撃は任せて！	Leave the offense to me!
+3760	待機ね、わかった。	Stand by? Understood.
+3761	ここは協力して攻撃しましょう！	It's time to double team the enemy!
+3762	良い感じ。	Great!
+3763	脱衣の真髄をみた……って感じね。	Seems you've become fairly adept at stripping. 
+3764	敵が多いみたいね……	So many enemies to fight...
+3765	囲まれてる……？	We're surrounded...?
+3766	少し動きが良くなってきた……かな。	It should be safe to move on now.
+3767	くっ……これ以上は……	Ugh... I can't take it any more...
+3768	あ……いいフレーズを思いつきましたわ。	Ah... I wonder if I should say some cool catchphrase right about now. 
+3769	次はいつライブをやりましょうか……	When should I do my next live performance...?
+3770	子羊たちの視線を感じるわ……	I can feel the loving gaze of my sheeplings...
+3771	下僕、暇なら少し肩でも揉みなさい。	Minion! If you have time to spare, then massage my shoulders.
+3772	何をしているんですの。早く行きますわよ！	What are you doing? Let's hurry up and go!
+3773	このままでは何も始まらないわよ！	Nothing will start if we don't do anything!
+3774	秋葉原は、あたしのホームって感じですわ！	Akihabara is like my home!
+3775	こんな場所があったなんて知らなかったわ	I didn't know that this place existed.
+3776	ここの人すべてがあたしのファンだと思うと……	When I think of how everybody here is a fan of mine...
+3777	秋葉原は必ずあたしが元に戻しますわよ！	I swear I'll return Akihabara back to the way it was!
+3778	あまりジロジロ見てると見物料をとりますわよ！	Stare for long enough and I may start charging you. 
+3779	あたしに見惚れちゃうのはしょうがないわね。	I suppose you simply can't help falling for me...
+3780	ちょっと！　あたしを置いて行くなんて！	Hey! How dare you leave me behind!
+3781	変な誤解される前にあたしから離れなさい！	You're too close! Get away, or people will start getting the wrong idea!
+3782	ねえさま！	Sis!
+3783	ごきげんよう、登子。	How do you do, Tohko?
+3784	ごきげんよう、カティ。	How do you do, Kati?
+3785	霞会志遠……。	Shion Kasugai...
+3786	あらぁ！　妹さんですわね！	Oh! This must be your sister!
+3787	あたしとしたことが……この屈辱晴らしますわ！	This is so humiliating... I'll never be able to live it down!
+3788	にいさま！　負けを認めください！	Big Brother! Please, just admit defeat!
+3789	もう決着はつきましたわ！	The end has been decided!
+3790	完！全！勝！利！	Per...fect...vic...tory...!
+3791	まぁ、こんなものですわね。	Well, I guess this is all right.
+3792	アイドルに逃走はありませんわ！	There's no such thing as "retreat" for an idol!
+3793	「中央通り北西」に行きましょう。	Let's go to Main Street Northwest.
+3794	用が無いなら気安く話しかけないで。	If you have nothing to say, then please don't talk to me.
+3795	なんですの？　下僕。	What is it, minion?
+3796	さあ！　行きますわよ、下僕！	Now, big R! It's show time!
+3797	負けませんわ！	I won't lose!
+3798	もうひと押しですの！	Just a little bit more...!
+3799	最後まで全力で！　ついてきなさい下僕！	Full force until the very end! Come, minion!
+3800	さぁ下僕！　やっておしまいなさい！	Now, minion! Finish them off!
+3801	あたしに逆らおうなんて身の程知らずですわ。	Attempting to go against me is just plain foolishness.
+3802	刃向かうことを後悔するといいですわ！	You'll regret the day you faced me!
+3803	良い音を奏でますわ！	You have a wonderful voice!
+3804	相手はボロボロですわ！	The opponent is a complete mess!
+3805	このあたしが追い込まれてる！？	Am I being cornered?!
+3806	こら、下僕！　身を護ることを覚えなさい！	Hey, minion! You need to learn to watch your back!
+3807	あたしの華麗なテクを披露いたしますわ！	Time to pull out all the stops for this performance!
+3808	あたしが待機している間、頑張りなさい！	Just...stand over there while I dazzle with my attacks. 
+3809	下僕！　攻撃をあたしに合せなさい！	Minion! It's time for a duet!
+3810	ま、あたしに合せられたことを褒めてあげる。	I suppose you did a fine job keeping up with me. 
+3811	凄まじい脱がしっぷりですわね……	Not exactly the classiest way to take off someone's clothes...
+3812	あたしのファンが多いですわね……	There are a lot of fans here...
+3813	注目されるのもアイドルの宿命ってやつですわ！	To steal the spotlight from others is the fate of all idols...
+3814	下僕も少しは様になってきたようですわね。	Seems you've gotten a little better.
+3815	しまった……！　あたしとしたことが……	Oh, no.! What have I done...?
+3816	そういえば新作スニーカーが出たんだっけ……	Oh, yeah, so this new pair of sneakers just came out...
+3817	どこか行こうよ。黙ってると落ち着かないし。	Let's go somewhere! It's too quiet here.
+3818	あんた、何突っ立ってるのよ。	What are you standing around here for?
+3819	アキバは毎日のように変化してくわね。	Akiba never stops changing, huh?
+3820	ここに来ると暴れたい気持ちになるなぁ……	Every time I come here, I just want to get out and move! Do something! 
+3821	やっぱこの街の空気は落ち着くわね。	Something about this place really feels like home, doesn't it?
+3822	この街を好きにはさせないわ！	I won't let them do whatever they want to this city!
+3823	ん？もしかしてあたしの顔に何かついてる？	Hm? Is there something on my face?
+3824	な、何よ、さっきから……	Wh-what?
+3825	ちょ、ちょっとあんた足速くなってない？	H-hey, wait up!
+3826	な、なんで……そんなに密着してるのよ！	Why...are you standing so close to me?
+3827	やっほー、雫ちゃん！	Hey, Shizuku!
+3828	やっほー、霖ちゃん！	Hey, Rin!
+3829	やっほー、カティ！	Hey, Kati!
+3830	やっほー、霞会さん！	Hey, Ms. Kasugai!
+3831	やっほー、ナナちゃん！	Hey, <sister>!
+3832	うぅ……、油断したなぁ。	Ugh... I dropped my guard.
+3833	あたしたちの力、負ける気がしない！	By our powers combined, we are unstoppable!
+3834	やった！　あたしたちの勝ちだ！	All right! We won!
+3835	よーし。良い調子！	All right. Feelin' A-OK!
+3836	想駆抜蹴撃！　……ってね！	Lightning Spin Drive Smasher! Or...something...
+3837	夜空の星になれーーーっ！　って感じかな！	I'll strip you into stardust! Or...um...yeah.
+3838	「中央通り北東」に行きましょう。	Let's go to Main Street Northeast.
+3839	「中央通り南西」に行きましょう。	Let's go to Main Street Southwest.
+3840	ん～～。少し休憩しよっか？	Hmm... Let's take a little break.
+3841	どうしたの？　何か問題発生？	What's up? Something wrong?
+3842	あたしがあんたを護るから！	I'll do whatever it takes to protect you!
+3843	目の前に集中！	Eyes up front! Keep focused!
+3844	いけそう！　……かも。	We can do it! ...I think.
+3845	さあ！　あたしの本気１２０％でお相手するわ！	Now! I'll fight you with all I got!
+3846	アタシ流の強気、みせてやる！	I've got a kick-ass fighting style, and I'm not afraid to use it!
+3847	ラストスパートいくわよ！	I've got a little more fight left in me. Let's do it!
+3848	オーケー！　いくわよ！	Okay! Here I go!
+3849	ちゃっちゃとやるわよ！	Let's just get this over with.
+3850	あたしは結構手強いから覚悟することね！	I'm pretty strong, so I hope you're ready!
+3851	ガンガンいくわよ！	I'm gonna go all out!
+3852	敵が弱っているわ！	This guy's totally weak!
+3853	ちょっとピンチ……かも。	Damn... We're in a bit of a bind here.
+3854	あんた、危ないの分かってる！？	Hey, don't you know how dangerous that is?!
+3855	戦闘態勢スイッチオン！	Battle mode. Press start to begin!
+3856	オッケー。あんたに任せた！	Okay, I'll leave it up to you.
+3857	あたしたちのコンビネーション見せよう！	Let's show them our combined power!
+3858	息ぴったりじゃん！	We make a great team, don't you think?
+3859	そこまでやるあんたに脱帽だわ……	Ten points for effort, I guess...
+3860	まわり敵だらけね……・	There are enemies everywhere...
+3861	あたしが狙われてる！？	Crap! I'm being targeted!
+3862	なかなかやるじゃない。	Not bad.
+3863	いやっ……！　ちょっとごめん！	No...! I've gotta bail. Sorry!
+3864	今期は神アニメが多いデスね。	There's a lot of great anime airing this season.
+3865	あの子のコス……ああいうのもアリですネ。	That cosplay... It's very cute!
+3866	もしかしてセンパイ寝ちゃてマスか？	Are you sleeping?
+3867	休憩するならメイド喫茶に入りまセンか？	If you want to take a break, why not visit a maid café?
+3868	アキバはクールジャパンの宝石箱ですネ。	Akiba is the jewel of Japan!
+3869	ここはまたヘンなとこですネ。	Yet another strange place...
+3870	娯楽が溢れた街ですね、アキバは。	Akiba is always full of entertainment!
+3871	この街どうなっちゃうんでしょうネ……。	What's going to happen to this city...?
+3872	センパイ……。さっきからワタシの胸みてます？	...You haven't been staring at my chest all this time, have you?
+3873	そんなにジット見られると……スコシ照れマスね。	You don't have to stare that much... It's embarrassing...
+3874	センパイー！　待ってくだサイー！	Hey! Wait for me!
+3875	そんなにワタシの傍にいたいのデスカ？	Is it okay for you to stand so close? 
+3876	雫サン、発っ！　見っ！	I...found...you, Shizuku!
+3877	霖チャン、偶然デスネ。	What a coincidence, Rin.
+3878	トーコさん、見つけマシた！	I found you, Tohko!
+3879	霞会サン、ドーモ。	Hello, Ms. Kasugai.
+3880	いもーとサン、こんなトコロで珍しいデスネ。	Ah! It's the little sister. What a surprise!
+3881	ただいまカムバッーク！	We just came back!
+3882	ここで勝利のポーズ！　キメッ！	It's time for the victory pose!!
+3883	ユージョー！　ドリョク！　ショーリ！　デス！	Friendship! Hard work! Victory! ...Yes!
+3884	Voittaa！　センパイ流石デスー。	Voittaa! Well done. Hee hee. 
+3885	「UD+」に行きましょう	Time to go to UD+.
+3886	アキバ自警団もとってもニギヤカになりましたネ。	The Akiba Freedom Fighters have become more lively, don't you agree?
+3887	センパイと一緒だと、すごくタノシーです。	Whenever I'm with you, I always have a fun time! Hee hee. 
+3888	オウエンはお任せ下サイ！	Leave the cheering to me!
+3889	センパイ、ガンバッテ！	Good job! Keep it up!
+3890	ふぁいと、おー。デス！	Fight ooooon! Hooray!
+3891	キリキリバトルでいきましょう！	Let's make this battle nice and easy!
+3892	むむっ！？　これはチャンスってヤツですカ？	Oh? Could this be the perfect time to strike?
+3893	センパ～イ！　ヘルプミーです。	Oh, no! Help meee!
+3894	態勢整えないとヤバそうデスヨ、センパイ！	Please be careful! It's dangerous if you aren't well prepared. 
+3895	微力ながらですが、戦うデスヨ。	I may not be strong, but I'd still like to fight at your side.
+3896	センパイ、やっちゃえー！	Go for it!
+3897	センパイ！　なんかやれそうな予感！	Oh, this is nice! I feel unstoppable!
+3898	ナイスな連携ってやつですネ～。	We work together well, don't we?
+3899	センパイ……ベリー激しい……	Oh, no... You're so rough...
+3900	なんだかみなさん殺気立って、いけませんね。	It seems everyone is on edge at the moment...
+3901	ワタシよりセンパイの方がオイシイですよ～	Well, aren't you tasty! Even tastier than me! Hee hee. 
+3902	センパイ、なかなかカッコイイですヨ。	You are so very cool!
+3903	あぅぅ……、戦略的テッタイです……	Oh... I think we should retreat for now...
+3904	ボーっとして……時間がもったいないわよ？	Just standing there won't do us any good, you know?
+3905	女の子は待たせない。……何よその含み笑いは。	It's no good to keep a lady waiting... My, my, what's that smirk for?
+3906	先を急ぐわよ。	Let us hurry.
+3907	いろいろと興味が尽きないわね、この街は。	This city never ceases to hold my interest. 
+3908	面白い施設があったものね……。	What a fascinating establishment...
+3909	この街に広がるパワー、この源は何なのかしら？	What is the source of this power that pervades these streets?
+3910	どこへ行こうとしているのかしらね、秋葉原は。	I wonder what the future holds for Akihabara...
+3911	もしかしてキミは視姦が好みなのかしら？	You must like what you see. 
+3912	……そんなに私を見たいなんてずいぶん物好きね。	The curious type, hmm? You've been ogling me for quite some time. 
+3913	ちょっと待って！	Hey, wait!
+3914	そんなに近寄って何か企んでるのかしら？	You're a little too close... Are you expecting something, perhaps?
+3915	雫ちゃん	Ah, Shizuku.
+3916	霖	Ah, Rin.
+3917	トウコサン	Ah, Tohko.
+3918	カティ	Ah, Kati.
+3919	妹さん	Ah, <last>'s little sister. 
+3920	今戻ったわ。相手も容赦しないのね。	We're back. Those Synthisters... Merciless things, aren't they?
+3921	私たちの勝利よ！	Victory is ours. 
+3922	終わり……と。戦いはブレインよ。	That's that. Fights are more about brains than brawn. 
+3923	いいデータがとれたわ。この調子でいきましょう。	You've helped me acquire some fine data. Please, continue. 
+3924	私もまだまだいけるわね。	I can still go for more.
+3925	「組織研究所」に行きましょう。	Let's go to the organization's laboratory.
+3926	あら？　何かしら。	Oh? What is it?
+3927	キミとの雑談もいいけど、タイムイズマネーよ。	I don't mind small talk, but time is money. 
+3928	運命は私たちが決めるわ！	We will be the ones to decide our fate!
+3929	ここで負けるわけにはいかない！	We won't lose here!
+3930	もう少しで！　キミも頑張って！	Just a bit more! Keep up the pace!
+3931	しょうがないわね。始めましょうか。	Oh, all right. Let us begin.
+3932	降りかかる火の粉は払わないとね。	Remember to practice caution; this is already quite dangerous as-is.
+3933	私に跪く準備をするといいわ。	Prepare to kneel before my presence!
+3934	手加減はしないわよ。	I won't be holding back.
+3935	もう観念なさい！	Accept your defeat!
+3936	ちょっと私を助けなさい！	Help me!
+3937	キミ！　危ないから下がりなさい！	This is too dangerous for you. Step aside!
+3938	さあ、戦いましょうか。	Let's fight, shall we?
+3939	わかったわ。キミの後ろに下がりましょう。	I understand. I'll stay right behind you. 
+3940	強力なのを決めるわよ！	Let's try a little something together now, hmm?
+3941	私に刃向かったことを後悔なさい。	I sincerely hope you regret what you just did. 
+3942	すごいわね。やり過ぎって思わなくもないけど。	Impressive. I feel that went very well. 
+3943	ちょっと数が多いわね。	We have a much bigger audience than I'd anticipated. 
+3944	あら？　もしかして……みんな私を狙ってる？	Oh? Could it be that the enemy can't keep their eyes off of me?
+3945	少しはたくましくなった感じね。	I see you've become a little stronger. 
+3946	これ以上は危険ね……退避するわ！	It wouldn't be wise to keep this up... I need to rest.
+3947	日差し辛い……。基地が恋しいです。	The sunlight disturbs my skin. ...Oh, how I wish I were back at the base. 
+3948	にぃに……ジュース……。	Brofer... I want juice. Go get me some. 
+3949	大人しく待っているカワイイ妹にお菓子を買うべき。	You should buy candy for your cute, considerate little sister. 
+3950	にぃに……何もしないなら帰りたい……	Bromidic... If we're not doing anything, I wanna go home...
+3951	視界に入るものに物欲センサーが反応中……！	I sense something I want nearby... No, something I NEED. 
+3952	ここは落ち着くけど、基地のほうがいい。	This place is relaxing, but I prefer our home base.
+3953	アキバがなくなると私は困る。にぃに何とかして。	It's going to suck for me if Akiba disappears. Do something, Bro. 
+3954	やはりにぃにはチヨダンに似ているようだ……	You're a lot like Chiyodan, you know.
+3955	にぃに見ているなっ……	Quit staring. Pervert.
+3956	にぃにの速さに追いつけないだとっ！	It's harder to keep up with you than I thought...
+3957	……にぃにがシスコンなのはわかった。	I see you have a thing for cute little sisters. 
+3958	シズクがいる。	There's Shizuku.
+3959	リンがいる。	There's Rin.
+3960	トウコネェがいる。	There's Tohko.
+3961	ライコっちがいる。	There's Räikkö.
+3962	おばさ……っと。	There's the old lad...err...
+3963	私、ここに復活！	I have been resurrected!
+3964	流石にぃに。妹のためによく働く。	Good job! You've been working so hard for your sweet little sister. 
+3965	アキバの平和は私が護る！　……ときもある。	I will always fight for peace in Akiba!
+3966	燃え尽きて　涙あふれる　全アキバナンバー１	I'm so burned out that I feel like crying... But I'm the best Akiba has. 
+3967	にぃに……。疲れた。	Bro... I'm tired.
+3968	そろそろ基地に戻りたいことを進言してみるテスト。	My next mission for you requires that we return to the base. 
+3969	にいには身命を賭してカワイイ妹の盾になるべき。	You must put your life on the line to protect your dear little sister!
+3970	わたしのターン。にぃにを召喚してターンエンド！	<sister>'s turn. Sister summons Brocobo for a Brocobo Kick!\n<sister>'s turn ends. 
+3971	私の正義がこの世の悪を許さない……	My sense of justice will not allow you to pervert this world with evil!
+3972	この戦い、無事では済むまい。……にぃにが。	This battle will not end well...for you.
+3973	ピコーン。敵の服がはだけている模様。	RIIIIIIP! That's the sound of the enemy's HP dropping!
+3974	にぃに！　妹のピンチに駆けつけるのが義務！	It's time for Broperation, "Rescue Your Darling Little Sister"!
+3975	にぃに！　妹に心配かけるな！	Bro! You idiot, don't worry me so much. 
+3976	……戦う。	...I'm ready to fight. 
+3977	……待ってる。ずっとこのままでも可。	I'll wait. I won't move from this spot, no matter how long it takes. 
+3978	にぃに！　私の中の秘めたる力が解放されそう！	I think I'm ready to perform my Mystic Arte!
+3979	またつまらぬ物を殴ってしまった……。	It's boring beating up fodder mobs.
+3980	にぃにのすごさを再認識……。	Bronderful! I have reconfirmed your greatness!
+3981	ぬ……人が多いのは少し辛い。	Hmm... It's a little uncomfortable with all these people.
+3982	ふぇっ！？　私狙われてる！　にぃに何とかする！	Aah! Hurry up! They're targeting your cute little sister!
+3983	にぃにが強化されつつある……。	Did you level up?
+3984	いやぁーつ！　にぃに後は任せた！	NOOOOOO! I...leave the rest...to you...
+3985	秋葉原にはいろいろなアニメだのゲームだのの\n看板があるだろう？　人気のストプリの看板が\n見たいんだが見ての通り動くのがめんどくさい。	You know how Akihabara has all these anime and game ads?\nWell, I want to see the Stripism ones. But moving is suuuuch a pain...
+3986	そこで、お前さんにストプリ看板の写真を\n撮ってきて見せて貰いたいという\nわけなんだ。	That's why I want you to go take pictures of Striprism ads for me. 
+3987	それじゃ、撮ってきて欲しい\nストプリの看板の場所を教えるから、\nバッチリ撮ってきてくれよ。	I'll let you know where they are, so be sure to get me some great shots.
+3988	最初は、中央通り南西のソフマップにある。	The first one is the sofmap on Main Street Southwest.
+3989	次は、北東のとらのあなにある。\n秋葉原店Aにあるほうな。	The second one is at TORANOANA on the Northeast side. 
+3990	この２箇所を写真に収めて、オレに見せてくれ。	Grab both of these shots and show them to me.
+3991	１枚目の看板は３人のアップだな。	The first one has a zoomed in shot of all three girls.
+3992	２枚目の看板は全身が映っているものだな。\nピンクリズムの髪の毛が多すぎで二人は全身とは\n言えないのが何とも不憫だな。	The second one is a full-body shot, but Pinkrism's hair is so big that\nyou can barely see the bodies of the other two. That's a shame...
+3993	最初の看板は、中央通り南西の\nソフマップにある。	The first ad is at the sofmap on Main Street Southwest.
+3994	次の看板は、北東のとらのあなにある。\n撮ってくるのは秋葉原店Aのほうな？	The second one is at TORANOANA on the Northeast side. 
+3995	私、実はAKWのファンなんです。	The truth is...I'm actually an AKW fan.
+3996	今彼女たちの衣装が\nとても素敵で……	I think the girls have the cutest uniforms...
+3997	お願いです、彼女たちが着ている\n衣装を集めてもらえませんか？	Please, could you go grab one of their uniforms for me somehow?
+3998	集めて欲しいのは「AKWのアイドルリボン」\n「AKWのアイドルコスチューム（上）」、\n「AKWのアイドルコスチューム（下）」の３つです。	I'd like the 'AKW Idol's Ribbon', the 'AKW Idol Costume (Upper)', and\n'AKW Idol Costume (Lower).'
+3999	集めてきてくれたんですね！	You actually got everything?!

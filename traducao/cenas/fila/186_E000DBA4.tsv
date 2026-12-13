@@ -1,0 +1,27 @@
+# E000DBA4.bin JP 354120D0.bin
+0	Zenya	None	お、戻ったようだな。\nどうした、楽しい時間を過ごした後の顔色じゃないな。	Look who's back. You were supposed to get some air,\nbut if anything you look worse than before.
+1	Zenya	None	いや、大丈夫。ばっちりだ！	No, I'm fine. I'm feeling great, actually!
+2	Zenya	None	いやいや、カティとのデートは最高だったぜ！	No, no. My date with Kati was amazing!
+3	Zenya	None	いや～、カティとチューしちゃいました。	Phew, I can't believe I stole a kiss from Kati.
+4	Zenya	3078	おいおい、そんな嘘をついてまで見栄を張るもんじゃないぜ。	Hey now, you're not going to impress anybody with such\nan obvious lie.
+5	Kati	1502	センパイ、何を言っているんですか！！\nそんな事言われると、さすがにワタシも恥ずかしいです。	What are you saying, <player>?! We should keep that\nbetween us.
+6	Sakaguchi	3212	ご歓談のところすみません。\nちょうど今、マーヒネンのデータ解析が完了して\nカティさん用のプログラムの用意が完了しました。	Excuse me for butting in, but we've just finished\nanalyzing the Maahinen data. The program for\nMs. Räikkönen is ready.
+7	Sakaguchi	3213	あとは宗牙からアークを奪い、\n現在のアークに入っているデータを抜き取ってから\nこのプログラムをアークに送り込み、	All that's left now is to capture the Ark from Soga and\nextract the data, install this program...
+8	Sakaguchi	3214	カティさんからマーヒネンの力を取り出すだけです。\n……とはいうものの、本当に大変なのはこれからなのですけれどね。	And remove the Maahinen's power from Ms. Räikkönen.\nListing it out like that, I see what a monumental task\nthis will really be.
+9	Zenya	3079	くっくっく、いよいよ作戦決行だな。\n腕が鳴る。血がたぎる。せいぜい暴れまくってやるさ。	Hehehe, at long last. My fists are aching and my heart's\npounding. Time to get this party started.
+10	Sakaguchi	3215	それは頼もしい……といいたい所ですが、\nアークの操作は、かなりの時間と繊細さを必要とします。\nアークを傷つける事はもちろん、近くでの戦闘も避けねばなりません。	While I admire your enthusiasm, the Ark is a delicate\npiece of equipment. You must try to keep your brawl\naway from it, lest you damage it.
+11	Sakaguchi	3216	かといって、アークを移動する事は不可能ですからね。\nかなり難しい作戦になる事は間違いないでしょう。	And in any case, the Ark is not something that can be\nmoved. This is a very complicated operation, as you can\nsee.
+12	Zenya	3080	つまり、宗牙をおびき出し、作業している間、\n足止めをする必要があるという事だな。	Right, so we need to draw Soga out again and distract\nhim while you're working on the machine.
+13	Zenya	3081	大丈夫だ。心配ない。\n俺とこいつは、先の修行でユニゾンストリップを身に付けた。\n２対１でかかれば、足止めなど造作もない事。	No problem. We've mastered the Unison Strip, so if it's\n2-on-1 against Soga, we don't need to stall him. We'll\njust knock him out.
+14	Sakaguchi	3217	念のため言っておきますが、もし、カティさんをアークに接続し\nマーヒネンの魂を消している間、アークが停止させられたり、\nアークに衝撃を加えるようなことがあったら…	Now listen up because this is very important, if the Ark\nstops or is damaged while the Maahinen's soul is being\nremoved from Ms. Räikkönen...
+15	Sakaguchi	None	その時は、カティさんの命を保証する事は出来ません…。	I cannot guarantee her survival.
+16	Sakaguchi	None	大丈夫だ。絶対に守ってみせる。	Don't worry. I'll protect it with my life.
+17	Sakaguchi	None	愛が奇跡を巻き起こすから、安心してくれ。	Rest assured. Our love will conquer all.
+18	Sakaguchi	None	ダメだったら、マジでゴメン…。	Sorry in advance if I heck this up, everyone.
+19	Kati	1503	大丈夫です。ワタシ、センパイを信じてます。\nだから、センパイこそ気を付けて下さい。\n一人で先に逝っちゃうなんて、絶対に許しませんから。	I believe in you, so just be careful out there and\nremember, dying is not an option. I won't allow it.
+20	Zenya	None	フフッ…オタクなら、リア充爆発しろと言うべき所か？\nだが、そんな気分にはなれない。不思議なものだな。	Heh... A real otaku would say something about 2D\nsupremacy right now, but I'm not feeling it. How\nstrange.
+21	Zenya	None	坂口さん　カティを頼みます。	I'm counting on you, Sakaguchi.
+22	Zenya	None	坂口、カティに何かあったら許さないぞ。	If anything happens to her, I'll end you.
+23	Zenya	None	坂口が心配だなぁ…大丈夫かなぁ…。	You sure you've got this, Sakaguchi? You seem a little shaky...
+24	Sakaguchi	3219	大丈夫、任せてください。\nこの作戦、絶対に成功させましょう！！	Don't worry. Just leave it to me. Let's all do our part to\nmake this operation a success!
+25	Zenya	3083	いよいよ、大詰めだ。頼りにしているぜ、相棒！	All right, here we go. I'm counting on you, partner!

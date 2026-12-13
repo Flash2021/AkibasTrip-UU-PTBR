@@ -1,0 +1,95 @@
+# 0CE0B6BD.bin JP 6220FBE9.bin
+0	Tohko	548	ただいまー！	We're back!
+1	Tohko	547	あれ、早いわね。何もなかった感じ？	Oh, hey, so are you. Found nothing to speak of, I take it?
+2	Master	1795	おう、ご苦労さん。戒斗はどうした？	Glad you made it back in one piece, but what happened to\nKaito?
+3	Tohko	549	いつものとおり、パトロールついでのレア物あさり！\n飽きもせず……まったく！	You know how it is with him. Once the patrol's over, it's\nstraight off to the anime shops to hunt for rare goods.\nThere's no stopping that dork!
+4	Master	1796	そうか、まぁあいつがいないほうが静かで良いけどな！\nそれはさておき、……こっちは厄介な問題が起こっちまった。	Ah, okay. Well, quieter without him around anyway, so I\nsay let 'im have his fun! But since you're back, at least...we\ngot ourselves a little problem.
+5	Shizuku	3803	……これを。	Here.
+6	Tohko	550	なにこれ？　名刺？\n……大師本製薬ＣＥＯ。霞会 志遠？	What's this? A business card? ...Daishihon Pharmaceuticals\nCEO, Shion Kasugai?
+7	Shizuku	3804	私たちを尾行してた。	She's been following us.
+8	Tohko	551	……え？	...What?
+9	Shizuku	3805	彼女の部下たちに襲われて……\n私たちの力を試したとか言ってたけど……	We were attacked by her subordinates. According to her, it\nwas a test of our abilities.
+10	Tohko	552	な、何よそれ！　まさか、このえーっと……	Wh-What the hell?! Are you telling me this...umm...
+11	Tohko	553	かすがい しおんって人も、バケモノ連中と関係あるの？	...Shion Kasugai person...is on the monsters' side?
+12	Shizuku	3806	「組織」の連中とは違うみたい。彼女は、魔骸者に興味を示してた。	She doesn't appear to be part of the organization, no. It\nseems she's simply taken an interest in the Synthisters.
+13	Tohko	None	それって……<player>が魔骸者だって、知られてるってこと？	Wait...so does she know you are one, <player>?
+14	Tohko	None	……おそらく、な。	I'm afraid she does.
+15	Tohko	None	きっと彼女は俺のファンなんだ。	I think she's just a fan of mine.
+16	Tohko	None	ただの年下好きかもしれない。	I think she just has a thing for young stallions.
+17	Shion	2030	ご明察！　貴方の身体能力は、人間のソレを遥かに超えていたもの。	It was rather obvious. As I said, you're a far finer physical\nspecimen than any ordinary human.
+18	Shion	2032	……あのねぇ。仮にも一企業のＣＥＯが、そんなに暇なわけないじゃない！	Come, now, do you really think the CEO of an entire\ncorporation has time enough to fawn over an otaku like\nyourself?
+19	Shion	2034	んー、人を好きになったら、年上も年下も関係ないと思うけど。	Well, I don't believe age should be a barrier to love, per\nse, but let's not get ahead of ourselves.
+20	Shizuku	3807	……！	...!
+21	Shion	2035	ふふ。皆さんはじめまして。	Tee hee. Well, it's a pleasure to meet you all.
+22	Shion	2036	やあねぇ、そんな怖い顔しないで。今は、私一人だけよ。	Oh, no need for those faces. I left the henchmen back at\nthe office this time.
+23	Master	1797	待ちな……	Hold up a sec.
+24	Master	1798	綺麗なお嬢さん、あんたは客として来たのか、それとも……	You here as a customer, pretty lady, or did you come here\non...business?
+25	Shion	2037	フフ……私は少なくとも、貴方たちと仲良くしたいだけよ！	Hee hee. Let's just say I'm hoping to make friends. Or...\nacquaintances, at the very least.
+26	Master	1799	じゃあ、とりあえずは客だな！　いらっしゃい！\nゲームバーのモグラにようこそ！　さてさて、ご注文は？	So...a customer, then! Well, why didn't ya' say so sooner?\nWelcome to Game Bar MOGRA! What'll ya' have?
+27	Shion	2038	真昼間からお酒……ってわけにいかないし。\nそうね、このアイスティーでも頂くわ。	Well, it's a bit early in the day for sake. So...perhaps I'll\nsample a bit of this tea. Iced, please.
+28	Master	1800	まいど！	Comin' right up!
+29	Shizuku	3808	……何の……用？	Why...are you here, exactly?
+30	Shion	2039	ふふっ。面白いプレゼントを持ってきたの。	Hee hee. I come bearing gifts! Well, one gift, but I think\nyou'll appreciate it.
+31	Shion	None	キミ、ちょっと一枚。写メ、撮らせてくれるかな？	Might I take your picture with my phone, little boy?
+32	Shion	None	一枚だけなら。	Okay, but just one!
+33	Shion	None	タダで写真を撮らせるほど安くはない。	Okay, but it'll cost you!
+34	Shion	None	カッコよく撮れるなら許してやる。	Okay, but only if you make me look gooood!
+35	Shion	2041	はい、ありがとう……っと。	Much obliged. All right, hold still. ...There we are!
+36	Shion	2042	あら、お金ならあるわよー。出してあげないけど……ふふっ。	Oho, you want money, do you? Well, I do have plenty, of\ncourse, but not for you! Hee hee.
+37	Shion	2043	カッコいいかは被写体の問題よ～。……っと。	Looking good is the subject's job, not the photographer's.\nAnyway...there we are!
+38	Tohko	555	何これ……？　\n<player>だけがノイズだらけで、ほかは普通に映ってる……	What's going on? You're all staticky, <player>, but\neverything around you is crystal clear...
+39	Shion	2044	今までの研究成果と、新たな解析結果をもとに作ってみた、撮影アプリよ\n勿論まだ試作品だけど。	It's a photo app I put together, based on the results of my\nresearch and analysis so far. It's still an early alpha, but it\nworks.
+40	Shion	2045	魔骸者からは、人間の目では見ることが出来ない、微弱な不可視光線。	You see, Synthisters give off a slight glow, of sorts, that's\ninvisible to the naked eye.
+41	Shion	2046	紫外線領域視覚でしか捉えられない、\n特殊な波形が放出されてるのが、これまでの私達の研究でわかっているわ。	But as I learned from the data I gathered, if you're able to\nsee the UV spectrum, it looks like a wavy distortion in the\nsurrounding light.
+42	Shion	2047	で、ウチの部下との、手合わせの時にね……	...To tell you the truth, I couldn't have made this\nbreakthrough without you. You see, when I sicced my\nsubordinates on you...
+43	Shion	2048	実は、キミの髪の毛一本、回収してたんだなー。	...I, hmm, had one of them grab a hair from your head.
+44	Shizuku	3809	……やっぱり貴方、彼が魔骸者だってことを知ってて……	So you really did know he was a Synthister from the very\nstart, then...
+45	Shion	2031	今、仮説が確信に変わったわ。	That was my hypothesis, yes. And now it's confirmed.
+46	Shion	2051	なんにせよ、これを使って撮影すれば、魔骸者かどうかを識別できるわ。	In any case, if you make use of this app, you'll be able to\ndistinguish between Synthisters and ordinary humans \neasily.
+47	Tohko	556	じゃ、じゃあですよ？\nこのアプリを無料で配れば、被害は減るんじゃないですか……？	Okay, so why not just give everybody the app for free? It'd\ncut down on the number of victims, don't you think?
+48	Shion	2052	うーん、でもコレ、対象が近くないと識別ができないのよ。	Well I had considered that, yes. But for one thing, the app has a\nvery short range. You can only see the distortion if they're\nvery close by.
+49	Shion	2053	魔骸者に近寄ってそんな事をすれば、\nむしろ……襲われないかしら？　本末転倒じゃなくって？	If we encouraged everyone to get closer to the Synthisters,\nwe'd only be exposing them to danger. It's putting the cart\nbefore the horse.
+50	Shion	2054	魔骸者の存在も、未だに一般に認知されてはいないし。	Remember also, the general public isn't truly aware of\ntheir existence yet.
+51	Shion	2055	そんな状態でこのアプリを公開しても、\nネタ扱いされて終わるんじゃないかしら？	Introduce an app like this into the environment we have\nnow, and suddenly, everyone wants a piece of the pie.\nAnd then...ugh, nothing but headaches.
+52	Tohko	557	う……	Hmm...
+53	Tohko	558	あれ？　ちょっと待って……\n雫は、魔骸者と人間の区別がついてたよね？	Wait... Shizuku, you said before that you were able to tell\nSynthisters from regular people, right?
+54	Tohko	559	何か見分けるコツって、あったの？	How do you do it? Is there some kind of giveaway or\nsomething?
+55	Shizuku	3810	……私の場合は……なんとなく感じるだけ……	My case is a bit special. I can simply...sense them.
+56	Shion	2056	ふふん。\nこのアプリがあれば、たった一人の勘に頼らなくってもよくなるわよ。	And that's where I come in. If you use my app, you won't\nneed to rely on one single person's senses to spot the\nenemy anymore.
+57	Shizuku	3811	……何が……狙いなの？	...What are you after?
+58	Shion	2057	言ったでしょ。私は魔骸者そのものに興味があるの。	I already told you. I'm simply interested in the Synthisters\nthemselves.
+59	Shion	2058	魔骸者の背後には謎の組織があって、彼らが混乱を生んでいる……	There's some kind of nefarious organization pulling the\nstrings behind the scenes, actively striving to create\ndisorder in this town.
+60	Shion	2059	私は知りたいのよ。\n魔骸者とは、いったいどんな存在なのか。	And I want to know what we're dealing with. I want to\nknow what manner of creature these things are.
+61	Shion	2060	その謎の組織とやらは、魔骸者で何をしようとしているのかを……	And what this secret organization is planning to do with\nthem.
+62	Shizuku	3812	……	...
+63	Shion	2061	キミを魔骸者にしてしまったのも、組織の仕業なんでしょ？	They must be the ones responsible for your condition as\nwell, are they not?
+64	Shion	None	どうしてあなたは、その「組織」とやらを脱走しようと思ったのかな。	They're hunting for something... But you refused to be a\npart of it, didn't you? You rejected them and fled. Why is\nthat?
+65	Shion	None	間違ったことになんか、手を貸せるかよ。	I'd never be a part of their evil schemes.
+66	Shion	None	先にレア物を渡さなかったからだ！	They refused to give me any figurines!
+67	Shion	None	俺は常にレディの尻を追っかけてるだけだ！	The only thing I ever hunt is tail.
+68	Shion	2063	あら？　意外と正義漢なのね。	Oh? That's quite a brave and noble sentiment.
+69	Shion	2064	渡されてたら残ったのかしら？	If they had, would you have stayed, I wonder?
+70	Shion	2065	あら、じゃあ今度は、私のお尻についてくるのかしら……	Oho! I wonder if you'll be hunting my tail, then, now that\nwe've become acquainted...
+71	Shion	2066	いろいろと……ふふっ、興味深いわね。\nこのアプリはあげるから、試してみてね。	At any rate, this has been a most enlightening conversation.\nMy app is yours to use as you wish, and I do hope you'll put\nit through its paces.
+72	Shion	2067	あっと、長居しちゃったわね……紅茶は……キャンセルでいいわ！	Ah, but look at the time. I'm afraid I'll have to cancel my tea\norder.
+73	Master	1801	えっ？　もうちょっとで出来るんだが……お代は……？	Huh? But it's just about done... You gonna pay for it, at\nleast?
+74	Shion	2068	あぁ、もちろんお支払いしますわ！　おつりも結構ですよ。	Oh, of course! You may keep the change, as well.
+75	Master	1802	万札！　さすがは社長さん！　気前が良いねぇ～。	A ten thousand yen bill?! Man, you management types sure\ndon't mess around!
+76	Tohko	560	あ、その着メロ、Ｒｉｎの曲ですよね。	Hey, I know that ringtone! It's one of Rin's\nsongs, right?
+77	Shion	2069	ああ、そうよ。\n彼女には、我が社のマスコットガールをやってもらっているの。	Of course! She sings for our company as a mascot idol.
+78	Tohko	561	そういえば、風邪薬のコマーシャルで流れてるわよね、Ｒｉｎの曲。	Oh, yeah, like in that TV commercial for your guys' cold\nmedicine, right?
+79	Shion	2033	確か……今日はそろそろ、ゲリラライブの予定だったかしら。	Yes, and she has a little surprise performance in store for\neveryone today...not long from now, in fact.
+80	Tohko	562	え！？　ホントですか！　場所は……	What? Seriously?! ...You wouldn't happen to know where,\nwould you?
+81	Shion	2071	場所？　たしかベルサーレの広場……だったと思うわよ。	At the plaza outside the Bellehalle assembly hall, if\nmemory serves.
+82	Tohko	563	行ってみようよ！　雫も一緒にどう？	We should totally go! Shizuku, what do you think? Do you\nwant to come with?
+83	Shizuku	3813	私は……いい。	I'll...pass.
+84	Tohko	564	そっかー。じゃあ、あたしたちで、\nパトロールとアプリのテストも兼ねて、見に行こ！	Oh...okay. Well, then the two of us will go! We'll patrol the\narea, test out the camera app and catch the street show,\nall at once! Three birds with one stone!
+85	Shion	2072	それでは、私は失礼するわね。\nまた会いましょう皆さん……ふふっ。	On that note, it's time I take my leave. Until we meet again!\nHee hee...
+86	Master	1803	毎度あり～。	Come back anytime!
+87	Irmã	3359	あのひと、何か隠してそうな予感。	That woman is hiding something.
+88	Master	1804	おわっ！　い、いつもながら、いきなり出てくるとビックリするだろ！？	ACK!! Sh-sheesh, no matter how many times you skulk out\no' that room o' yours, it always scares the crap out o' me...
+89	Irmã	3360	……そもそも、大人は信用できない。	Adults can't be trusted to begin with. But her? She's\ndefinitely keeping secrets.
+90	Master	1805	するってーと、わしも信用されてないのか？	You sayin' you can't trust me, either?
+91	Tohko	565	いわゆる、一般的な「大人」扱いされてないんじゃないの？	Don't worry. You're still one of the cool kids.
+92	Master	1806	……複雑な気分だな……	...Kids, huh? Not sure how I feel about that...
+93	Tohko	566	それじゃあ、中央通り北西の、ベルサーレの広場に行きましょ。	Come on, we don't want to miss the show! Bellehalle Plaza!\nIt's just northwest off of Main Street!

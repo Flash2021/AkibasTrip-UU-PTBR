@@ -1,0 +1,150 @@
+5400	カティとのデートは、秋葉原の街に点在する、\nカティとの思い出に触れるだけでなく、彼女の思いに触れるものだった。\n\n彼女を助けたい。言葉にすれば簡単な事だが、\nその重責はこの手に余るものではないだろうか？\nいや、今は考えない。今は愚直に進む事しかできないのだ。	On my date with Kati, I didn't just revisit memories of Akihabara\nscattered around town, I was able to sense her true feelings\n\nI want to save her. It's an easy thing to say, but can I handle that\nkind of pressure when the chips are down? I don't want to think\nabout it right now. I just have to keep pressing forward.
+5401	坂口とカティがアークでの作業を円滑に行う為、\nオレと禅夜は宗牙に再び陽動をかける事に。\n\nどうにかして、宗牙を誘い出す事が出来るだろうか？\n胸に不安が募るが、今はそんな事を言ってはいられない。\nともかく、今はアジトを出て宗牙を探し出そう。	In order for Sakaguchi to access the Ark without any distractions,\nZenya and I are once again becoming bait for Soga.\n\nHow are we going to lure him out? I have my doubts about this plan,\nbut we don't have any time to waste. We just have to leave the base\nand begin our search.
+5402	宗牙を探そうとアジトを出たオレ達を待っていたのは宗牙だった。\n\n時間を稼ぐためにも、宗牙をここから遠ざけなければならない。\nラジオ会館から遠い場所、~cffd700ff「中央通り北西」~cffffffffに宗牙を誘い出そう。	We intended to search for Soga, but he came and found us instead.\n\nOur mission is to bait him away from the Ark. We need to get as\nfar away as possible, meaning we'll head to ~cffd700ff[Main Street Northwest]~cffffffff.
+5403	結果を踏まえて考えれば、もっといい方法があったのかもしれない。\nしかし現実に俺達は失敗し、宗牙は作戦の真意を知ってしまった。\n\n宗牙は~cffd700ff「アーク」~cffffffffへと向かっていった。\n今は一刻も早く宗牙を追いかけなければならない。	Hindsight is 20-20, but our plan was half-baked at best. No use\ncrying over spilled ramune, but Soga now knows exactly what we're\nafter.\n\nHe took off for the ~cffd700ff[Ark]~cffffffff. We have to catch up to him as soon as\npossible.
+5404	時間を稼ぐこと失敗してしまった。\nこのままでは、アークに居る坂口とカティが危ない。\n\n~cffd700ff「アーク」~cffffffffへ急ごう。	We failed to stall Soga. Sakaguchi and Kati are in danger.\n\nWe have to get back to the ~cffd700ff[Ark]~cffffffff!
+5405	坂口はカティを庇いやられてしまった。\n最後の最後で彼は、医の道にその身を置いた志を思い出した様だった。\n\nそして、現れた雫は宗牙と組み、俺達と戦う事となった。\nもし、俺が自警団に残っていたのなら…。\n雫もこんな辛い決断をしなくて済んだのだろう。	Sakaguchi bravely tried to protect Kati and lasted about one\nsecond against Soga. At the end, he had rediscovered a love\nfor medical science that he'd once lost.\n\nShizuku appeared and teamed up with Soga, and we took on the\nboth of them. If I hadn't betrayed the Freedom Fighters, she never\nwould've been in this position.
+5406	マーヒネンに支配されたカティは、アークのエネルギーを解放し\n街を消滅させようとする。\n\nそれを阻止しようとする禅夜だったが、\n魔骸者の再生能力が追い付かないほどのダメージを負ってしまい\n<player>に託して事切れてしまった…。\n\nアークには亀裂が入り、暴走を始めてしまった。\n絶望する宗牙だったが志遠に諭され協力して暴走を止めようとしている。\n\nオレと雫は、マーヒネンに支配されたカティを追うことにした。	The Maahinen took control of Kati and plans to destroy the city\nby releasing the energy from the Ark.\n\nZenya tried to stop her, but the damage he received was far\ngreater than a Synthister's regeneration could keep up with.\nHe left it all up to me...\n\nThe Ark has cracked and is going haywire. Soga already threw\nin the towel, but Shion gave him some pep talk and now they're\nworking together to stop the destruction.\n\nShizuku and I teamed up once again and went after Kati.
+5407	マーヒネンに支配されたカティが、秋葉原に解き放たれてしまった。\nカティを止めるために、オレと雫はカティの行った先、\n~cffd700ff「中央通り北西」~cffffffffへと向かう。\n\nカティ、絶対にオレが助けてやるからな。	Now possessed by the Maahinen, Kati has completely forgotten her\nfeelings for Akihabara. In order to stop her, Shizuku and I head toward\n~cffd700ff[Main Street Northwest]~cffffffff.\n\nI'll save you, Kati...no matter what.
+5408	マーヒネンに支配されたカティを救う戦い。\nカティを傷付けることなく、無事に救うことができるだろうか…。\n\n自警団を離れたことで、一度は敵対してしまった雫だったが\n今はカティを救うために戦ってくれている。\n\n待ってろカティ、必ず救ってやるからな。	We battle Kati as we try to rescue her from the Maahinen's control.\nWe can save her without hurting her...right?\n\nShizuku left the Freedom Fighters and faced off against me,\nbut now she fights to save Kati.\n\nHold on, Kati. I'll make sure to save you.\n
+5409	マーヒネンに憑りつかれた雫を救う戦い。\n真意を知った自警団のみんなが駆けつけ、オレとカティはこれ以上は無いというエールを受けた。\n\nやっぱり秋葉原に悲しい物語は似合わない。\n\n秋葉原の物語は、愛と希望と勇気、そして…\nちょっぴりのお色気に満ち溢れているべきだ！	The battle to rescue Shizuku from the Maahinen. Right when all\nhope seemed lost, the Freedom Fighters arrived. They understood\neverything and energized Kati and me with a cheer the likes of\nwhich we'd never heard before.\n\nAkihabara is just not a place for tragedies.\n\nThe only stories that work here are ones filled with love, hope,\ncourage, and just the riiight amount of fanservice!
+5410	雫からマーヒネンを引き離す事に成功した。\nもう、マーヒネンに戦うだけの力は残されていない様だ。\n\n雫は光の球になったマーヒネンを抱き、そして一つになった。\nそして見つけたのだ。夜咬が未来へとつながる希望を。\n\nこの物語、唯一の完全なる解決を。	We successfully stripped the Maahinen out of Shizuku. It lost all\nremaining strength to keep fighting.\n\nShizuku took in the remnants of the Maahinen's soul. In doing so,\nshe found the answer to her prayers. She found a path forward\nfor the Nighteaters.\n\nIt's the perfect ending to this story.
+5411	どうにか、マーヒネンに支配されたカティを救い出す事が出来た。\n\nしかし、その引き換えに雫がマーヒネンに取り込まれてしまった。\n雫の内にある憎念がマーヒネンを引き寄せてしまったのだ。\n\n彼女の内に憎しみを育ててしまったのは、俺がカティを救う事を選んだから。\nだから俺には、雫を救う責任があるんだ。	We were somehow able to save Kati from the grips of\nthe Maahinen.\n\nBut, in exchange, Shizuku was consumed by the spirit instead.\nIt fed on her feelings of jealousy and regret... Feeling that were\nentirely my fault, but I had made my choice.\n\nNow it's my responsibility to save Shizuku.
+5412	陽動のために騒ぎを起こせば、自警団が来るのは分かっていた。\n覚悟を決めていたつもりだったが、かつての仲間とは遭いたくなかった。\n\nしかし今は、カティのために時間を稼ぐ必要がある。\n3人には悪いが、利用させてもらおう。	I knew that if I created enough of a diversion, the Freedom\nFighters would show up. I thought I was ready for this moment,\nbut meeting them was still going to suck.\n\nBut right now, I'm going to stall for Kati's sake. Sorry everyone,\nbut I'll be taking advantage of this moment.
+5413	空中闘技場で待っていたのは、霖と登子だった…。\nしかも、登子はオレを止める為に人間であることを捨て、霖の眷属と化していた。\n\nだがオレは、カティのために戦うと決めたんだ。\n禅夜とのユニゾンストリップ習得のため、登子には悪いが勝たせてもらう。	Rin and Tohko were waiting for us at the Outdoor Battle Arena...\nBut, in order for Tohko to stop me, she threw away her\nhumanity and became Rin's familiar.\n\nBut, I've already decided to fight for Kati. In order to learn the\nUnison Strip with Zenya, I would need to win against Tohko.
+5414	目的地：「中央通り北西」　パートナー条件：「カティ」	Destination: Main Street Northwest / Partner Required: Kati
+5415	カティと買い物にでかけたところ、宗牙に遭遇してしまった。\n\n古の存在…？　我が大望はなされる…？\nいったい何のことだかサッパリ分からない。\n\nとにかく今はカティを守ることが優先だ。	While Kati and I are out shopping, we ran into Soga.\n\nAncient One...? Plans coming to fruition...? I don't understand\na single thing he said.\n\nEither way, I need to focus on protecting Kati right now.
+5416	お使いでジャンク通りに来たオレとカティだったが、\n突然現れた黒服たちに襲われ、カティが攫われてしまった。\n\nカティを追いたいが、黒服たちが邪魔をする。\nまずは黒服たちを何とかしよう。	Kati and I came to Junk Street to take care of some errands,\nbut agents in black suits suddenly appeared and kidnapped Kati.\n\nI wanted to go after her, but the agents are standing in my way.\nThere's no way in hell I'm going to let them get away with this.
+5417	カティを追ってラジオ会館周辺に来たが\nまたしても黒服たちが邪魔をする…。\n\n宗牙がこんな回りくどい事をするとは考えにくい…。\nすると、いったい誰の仕業なのか。\n\nまずはこの邪魔な黒服たちを何とかしなければ。	I chased after Kati to the Radio Kaikan Area, where there were\nmore agents waiting...\n\nIt's hard to believe that Soga would do something like this...\nSo who else could it be?\n\nI'll first need to take care of these pesky agents.
+5418	二度あることは三度ある…？\nこの期に及んで黒服たちが邪魔をする。\n\nこれだけの人員を使えるなんて。\nカティを攫った奴等は大きな組織のようだ。\n\nとはいえ、さすがにもうこれで終わりだろう。\nさっさと片付けてカティを助け出そう。	If there's a second wave, then logically there'll be a third...? \nThe agents won't stop coming.\n\nIf there are this many people, then the ones who kidnapped Kati\nhave to be from some major organization.\n\nBut there's no way there's going to be a fourth wave. I need\nto hurry and save Kati.
+5419	ラブレターなどではなかった。\n待ち合わせの場所で待っていたのは禅夜だった。\n\n来なければ良かった、心底そう思った。\n\nこうなっては仕方がない、相手をしてやるか…。	It wasn't a love letter. Zenya was the one waiting at the\nlocation.\n\nI shouldn't have come. Not even a million years would make me\nbelieve otherwise.\n\nAt this point, I guess I don't have much of a choice. I'll humor him...
+5420	モグラに戻るか...	Guess I should return to MOGRA...
+5421	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・闇妖精に魅入られしカティ	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n- Kati, Bewitched by the Dark Fairy
+5422	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・嫉妬に囚われた雫	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n- Shizuku, Prisoner of Jealousy
+5423	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・闇妖精に魅入られしカティ	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Kati, Bewitched by the Dark Fairy
+5424	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・嫉妬に囚われた雫	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Shizuku, Prisoner of Jealousy
+5425	カティルートクリア特典を手に入れました。\n\nマーヒネンの戦装束（ブーツ）\nバタフライズ フラッピング（橙）	You have obtained special items for completing Kati's route:\nMaahinen's Battle Attire (Boots), Butterfly Wings (Orange)\n
+5426	AKIBA'S TRIP2	AKIBA'S TRIP: Undead & Undreassed
+5427	AKIBA'S TRIP2 - Config Window	AKIBA'S TRIP: Undead & Undreassed - Config Window
+5428	©2013-2015 ACQUIRE Corp. Licensed to and published by XSEED Games / Marvelous USA, Inc.	©2013-2015 ACQUIRE Corp. Licensed to and published by XSEED Games / Marvelous USA, Inc.
+5429	プレイ	Play
+5430	キャンセル	Exit
+5431	デフォルト	Default
+5432	言語	Language
+5433	テキスト	Text
+5434	繁体字	Chinese
+5435	ボイス	Voice
+5436	グラフィック	Graphics
+5437	解像度	Resolution
+5438	640x480	640x480
+5439	800x600	800x600
+5440	1024x768	1024x768
+5441	1152x720	1152x720
+5442	1152x864	1152x864
+5443	1176x664	1176x664
+5444	1280x720	1280x720
+5445	1280x768	1280x768
+5446	1280x800	1280x800
+5447	1280x960	1280x960
+5448	1360x768	1360x768
+5449	1366x768	1366x768
+5450	1440x900	1440x900
+5451	1600x900	1600x900
+5452	1600x1200	1600x1200
+5453	1680x1050	1680x1050
+5454	1768x992	1768x992
+5455	1920x1080	1920x1080
+5456	1920x1200	1920x1200
+5457	2560x1440	2560x1440
+5458	2560x1600	2560x1600
+5459	3840x2160	3840x2160
+5460	3840x2400	3840x2400
+5461	フルスクリーン	Full Screen
+5462	垂直同期	VSync
+5463	アンチエイリアス	Anti-Aliasing
+5464	ムービーを無効にする	Disable movies
+5465	NPC 稼働人数	Max Number of Appearance NPC
+5466	NPC 表示人数	Max Number of Draw NPC
+5467	FPS	FPS
+5468	75 (Buggy)	75 (Buggy)
+5469	120 (Buggy)	120 (Buggy)
+5470	144 (Buggy)	144 (Buggy)
+5471	240 (Buggy)	240 (Buggy)
+5472	コントロール	Controls
+5473	GamePad	GamePad
+5474	Keyboard	Keyboard
+5475	Mouse	Mouse
+5476	マウス感度	Mouse Sensitivity
+5477	戦闘／フリーシーン切り替え	Change Combat Mode
+5478	ショートカット上	Shortcut Up
+5479	ショートカット下	Shortcut Down
+5480	ショートカット左	Shortcut Left
+5481	ショートカット右	Shortcut Right
+5482	ジャンプ	Jump
+5483	マップ上にターゲット表記	Toggle Map Markers
+5484	押しのける	Shove aside
+5485	拾う／話す／選択	Pick up / Talk / Choose
+5486	マップ上にターゲット表記画面	View Map of AKIBA
+5487	スマホ画面	Check Smartphone
+5488	キャラの移動（奥）	Move Character Front
+5489	キャラの移動（手前）	Move Character Back
+5490	キャラの移動（左）	Move Character Left
+5491	キャラの移動（右）	Move Character Right
+5492	カメラ回転（水平上）	Rotate Camera Up
+5493	カメラ回転（水平下）	Rotate Camera Down
+5494	カメラ回転（垂直左）	Rotate Camera Left
+5495	カメラ回転（垂直右）	Rotate Camera Right
+5496	ディフェンス	Defend
+5497	ユニゾンストリップ	Unison Strip
+5498	アイテム画面	Shotcut to Item screen
+5499	パートナーに攻撃指示	Have Partner Attack
+5500	パートナーに防衛指示	Have Partner Sit tight
+5501	上段攻撃（長押しでストリップ）	High Attack / High Strip (Hold)
+5502	中段攻撃（長押しでストリップ）	Mid Attack / Mid Strip (Hold)
+5503	下段攻撃（長押しでストリップ）	Low Attack / Low Strip (Hold)
+5504	ユーザーインタフェース／その他	UI / Other
+5505	選択（上）	Select Up
+5506	選択（下）	Select Down
+5507	選択（左）	Select Left
+5508	選択（右）	Select Right
+5509	決定	Decide
+5510	キャンセル	Cancel
+5511	モデル回転（左）	Rotate Model Left
+5512	モデル回転（右）	Rotate Model Right
+5513	前カテゴリ	Before Category
+5514	次カテゴリ	After Category
+5515	ソート	Sort
+5516	売却ロック	Lock Selling
+5517	一括選択	All Select
+5518	壁紙鑑賞	Wallpaper viewing
+5519	武器コマンド一覧／二つ名選択	Attack Command / Select A.K.A.
+5520	ToDo画面	To TODO
+5521	イベント：次へ	Event: Next
+5522	イベント：早送り	Event: F.Fwd
+5523	イベント：オート	Event: Auto
+5524	イベント：ウィンドウ非表示	Event: Hide Window
+5525	あどれなRin：アタック	AdrenaRin: Attack
+5526	あどれなRin：ジャンプ	AdrenaRin: Jump
+5527	秋葉少女ストリプリズム：ショット	Akiba Squad Striprism: Shot
+5528	秋葉少女ストリプリズム：特殊ショット	Akiba Squad Striprism: Special Shot
+5529	カメラモード	Camera Mode
+5530	カメラモード：スキャン	Camera Mode: Scan
+5531	カメラモード：撮影	Camera Mode: Take Photo
+5532	カメラモード：ほふく	Camera Mode: Sneak
+5533	繁体字	Traditional Chinese
+5534	韓国語	Korean
+5535	簡体字	Simplified Chinese
+5536	テキストを繫体字に切りかえます。	Set the language for all in-game text to Traditional Chinese.
+5537	テキストを韓国語に切りかえます。	Set the language for all in-game text to Korean.
+5538	テキストを簡体字に切りかえます。	Set the language for all in-game text to Simplified Chinese.
+5539	タイプＥ	Type E
+5540	タイプＦ	Type F
+5541	タイプＧ	Type G
+5542	タイプＨ	Type H
+5543	カティトゥルールートクリア特典を手に入れました。\n\nマーヒネンの戦装束（ブーツ）\nバタフライズ フラッピング（橙）\n邪妖精の拘束具（ブーツ）\nバタフライズ フラッピング（黒）\nマーヒネンの呪詛	You have obtained special items for completing Kati's true route:\nMaahinen's Battle Attire (Boots), Butterfly Wings (Orange),\nDark Fairy's Bonds (Boots), Butterfly Wings (Black),\nMarhinen's curse
+5544	＜ご注意＞	<NOTICE>
+5545	ゲームソフトを権利者の許諾なく、\nインターネットを通じて配信、配布する行為、\n\nまた、違法なインターネット配信と知りながら\nダウンロードする行為は法律で固く禁じられております。\n\nみなさまのご理解とご協力をお願いいたします。	Software piracy is a crime!\nUnauthorized transmission of game\nsoftware through the interwebs\n(be it uploaded or downloaded) harms\npublishers, developers, caterers,\nparents of caterers, and your\nown immortal soul.\n\nAlso, we'll send hired goons after you.
+5546	当ゲームにおける秋葉原近辺の\n建造物・モニュメント等は\n2012年秋～2013年夏時点のものを基準としております。	The buildings and monuments in this game are based on\nAkihabara in the summer of 2012 to 2013.
+5547	AKIBA'S TRIP2 ディレクターズカット	AKIBA'S TRIP: Undead & Undressed -Director's Cut-
+5548	主人公設定	Main Character Settings
+5549	妹設定	Sister Settings

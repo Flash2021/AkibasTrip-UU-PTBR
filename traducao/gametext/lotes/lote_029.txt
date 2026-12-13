@@ -1,0 +1,150 @@
+4350	創造	Creation
+4351	一族	Family
+4352	運命	Destiny
+4353	竹内 良太	Ryouta Takeuchi
+4354	刻風 雫、霖に「兄」として慕われる「ヤガミ」の一族。\n「ヤガミ」は長命で、すでに宗牙は永い年月を過ごしている。\n\n風貌は、長身美麗、異国人ともとれ、観光客の\n多い秋葉原にいると、当然、間違えられることもある。\n\n滅びの運命にある「ヤガミ」の一族を、\n生きながらえさせるため、あらゆる策を\n講じたがかなわず、秋葉原を舞台に、\n「魔骸者」に関わる、謎の計画を行おうとしている。	Shizuku and Rin's "brother" (in the non-familial sense),\nhe is a man of considerable clout among the Nighteaters.\nBecause Nighteaters possess such extremely long\nlifespans, it's fair to say that he's been alive for far longer\nthan most could ever know. Physically, his tall and handsome\nphysique -- along with his unique wardrobe choices --\noften see him mistaken for a foreign tourist in Akihabara.\nIn actuality, he seems to be enacting some form of unholy\nmaster plan centered around the Synthisters in an effort to\nsave his dying race...no matter the cost.
+4355	マップの色設定	Map Color Settings
+4356	画面効果設定	Visual Effects
+4357	フォグ	Fog
+4358	色収差	Color Offset
+4359	エッジ	Edge Tools
+4360	いろいろな画面に簡単設定します。	Choose from various image presets.
+4361	キャラの色を設定します。	Customize the color settings for in-game characters.
+4362	マップの色を設定します。	Customize the ambient color settings used on the map.
+4363	明度や彩度、ブルームなどの効果を設定します。	Mess around with settings like brightness, saturation and bloom.
+4364	フォグを設定します。	Customize the fog that hangs in the air over Akihabara...
+4365	色収差を設定します。	Create your own unique chromatic aberrations.
+4366	エッジを設定します。	Set the sharpness of the world around you. Like a knife, baby!
+4367	リセット	Default
+4368	夢の中	In the Dreamtime
+4369	グリーンモニター	Vib-Trip Runner
+4370	ビビットスペース	Manga Life
+4371	異界化した秋葉原	Aki-hell-bara
+4372	失われた過去	Faded Memories
+4373	三丁目の夕焼け	It's Always Sunny in Akihabara
+4374	初期状態にリセットします。	Reset all visual filters to their default settings.
+4375	キャラのカラー【R】	Character Coloring [R]
+4376	キャラのカラー【G】	Character Coloring [G]
+4377	キャラのカラー【B】	Character Coloring [B]
+4378	キャラ陰のカラー【R】	Character Shading [R]
+4379	キャラ陰のカラー【G】	Character Shading [G]
+4380	キャラ陰のカラー【B】	Character Shading [B]
+4381	マップ陰のカラー【R】	Map Shading [R]
+4382	マップ陰のカラー【G】	Map Shading [G]
+4383	マップ陰のカラー【B】	Map Shading [B]
+4384	明度	Brightness
+4385	彩度	Saturation
+4386	ディレクショナルライト	Directional Light
+4387	フォグのカラー【R】	Fog Color [R]
+4388	フォグのカラー【G】	Fog Color [G]
+4389	フォグのカラー【B】	Fog Color [B]
+4390	有効距離（近く）	Effective Range (Near)
+4391	有効距離（遠く）	Effective Range (Far)
+4392	コントラスト【R】	Contrast [R]
+4393	コントラスト【G】	Contrast [G]
+4394	コントラスト【B】	Contrast [B]
+4395	エッジのカラー【R】	Edge Color [R]
+4396	エッジのカラー【G】	Edge Color [G]
+4397	エッジのカラー【B】	Edge Color [B]
+4398	エッジの太さ	Edge Thickness
+4399	エッジの強さ	Edge Strength
+4400	キャラの色をR値で変更します。	Adjust the red value for character models.
+4401	キャラの色をG値で変更します。	Adjust the green value for character models.
+4402	キャラの色をB値で変更します。	Adjust the blue value for character models.
+4403	キャラの陰の色をR値で変更します。	Adjust the red value for character model shading.
+4404	キャラの陰の色をG値で変更します。	Adjust the green value for character model shading.
+4405	キャラの陰の色をB値で変更します。	Adjust the blue value for character model shading.
+4406	マップの陰の色をR値で変更します。	Adjust the red value for map shading.
+4407	マップの陰の色をG値で変更します。	Adjust the green value for map shading.
+4408	マップの陰の色をB値で変更します。	Adjust the blue value for map shading.
+4409	明度を変更できます。	Adjust overall brightness.
+4410	彩度を変更できます。	Adjust overall color saturation.
+4411	ディレクショナルライト	Adjust directional light.
+4412	フォグの色をR値で変更します。	Adjust the red value for in-game fog.
+4413	フォグの色をG値で変更します。	Adjust the green value for in-game fog.
+4414	フォグの色をB値で変更します。	Adjust the blue value for in-game fog.
+4415	有効距離（近く）を変更します。	Set the effective range (near) for these changes.
+4416	有効距離（遠く）を変更します。	Set the effective range (far) for these changes.
+4417	コントラストの色をR値で変更します。	Adjust the red value for contrast coloring.
+4418	コントラストの色をG値で変更します。	Adjust the green value for contrast coloring.
+4419	コントラストの色をB値で変更します。	Adjust the blue value for contrast coloring.
+4420	エッジの色をR値で変更します。	Adjust the red value for character and object edges.
+4421	エッジの色をG値で変更します。	Adjust the green value for character and object edges.
+4422	エッジの色をB値で変更します。	Adjust the blue value for character and object edges.
+4423	エッジの太さを変更します。	Set the thickness of edges on characters and background objects.
+4424	エッジの強さを変更します。	Set the intensity of edges on characters and background objects.
+4425	空のカラー【R】	Sky Color [R]
+4426	空のカラー【G】	Sky Color [G]
+4427	空のカラー【B】	Sky Color [B]
+4428	空の色をR値で変更します。	Adjust the red value for the sky.
+4429	空の色をG値で変更します。	Adjust the green value for the sky.
+4430	空の色をB値で変更します。	Adjust the blue value for the sky.
+4431	色収差（横方向）【R】	Horizontal Offset [R]
+4432	色収差（横方向）【G】	Horizontal Offset [G]
+4433	色収差（横方向）【B】	Horizontal Offset [B]
+4434	赤の色要素の横方向を変更します。	Adjust the horizontal offset for the color red.
+4435	緑の色要素の横方向を変更します。	Adjust the horizontal offset for the color green.
+4436	青の色要素の横方向を変更します。	Adjust the horizontal offset for the color blue.
+4437	ブルーム	Bloom
+4438	ブルームの強度を変更します。	Change the intensity of bloom effects in-game.
+4439	ブルームのしきい値	Bloom Threshold
+4440	ブルームのしきい値を変更します。	Change the threshold for in-game bloom effects.
+4441	ミドルグレイ	Middle Gray
+4442	中間のグレーを変更します。	Set the game's median color value.
+4443	画面ブラー	Motion Blur
+4444	画面ブラーの強度を変更します。	Set the intensity of motion blur during gameplay.
+4445	空の色・コントラスト	Sky Color & Contrast
+4446	空の色とコントラストを設定します。	Set the color and contrast settings for the sky.
+4447	マップのカラー【R】	Map Coloring [R]
+4448	マップのカラー【G】	Map Coloring [G]
+4449	マップのカラー【B】	Map Coloring [B]
+4450	マップの色をR値で変更します。	Adjust the red value for map coloring.
+4451	マップの色をG値で変更します。	Adjust the green value for map coloring.
+4452	マップの色をB値で変更します。	Adjust the blue value for map coloring.
+4453	色収差（縦方向）【R】	Vertical Offset [R]
+4454	色収差（縦方向）【G】	Vertical Offset [G]
+4455	色収差（縦方向）【B】	Vertical Offset [B]
+4456	赤の色要素の縦方向を変更します。	Adjust the vertical offset for the color red.
+4457	緑の色要素の縦方向を変更します。	Adjust the vertical offset for the color green.
+4458	青の色要素の縦方向を変更します。	Adjust the vertical offset for the color blue.
+4459	ダークカティ（闇妖精に魅入られしカティ）	Dark Kati (Kati, Bewitched by the Dark Fairy)
+4460	闇妖精に魅入られたメイド	Bewitched Maid
+4461	コスプレ、人間への復讐してみた動画配信	Cosplay, livestreaming her revenge on humanity
+4462	にくい人間の名前の詠唱	Chanting the names of any and every loathsome human
+4463	上書きしますか？	Do you want to overwrite this saved data?
+4464	エラーメッセージ	Error Message
+4465	セーブしています	Saving...
+4466	ロードしています	Loading...
+4467	OK	OK
+4468	壊れたデータ	Broken Data
+4469	データがありません。	Data not found...
+4470	セーブデータの削除	Delete Save Data
+4471	ゲームを終了する	Exit Game
+4472	セーブデータを削除します。	Delete save data.
+4473	セーブデータを削除します。\nよろしいですか？	Delete save data.\nAre you sure?
+4474	セーブデータの削除に失敗しました。	I failed in delete of save data.
+4475	セーブデータを削除しました。	Save data was deleted.
+4476	ゲームを終了します。	Exit game.
+4477	ゲームを終了します。\nセーブしていないデータは失われます。\nよろしいですか？	Are you sure you want to exit game?\nAll unsaved data will be lost.
+4478	納豆、人間への復讐	Natto, revenge on humanity
+4479	ホラーもの、人間	Anything horror, humanity
+4480	フィンランドの古の妖精、マーヒネンの怨念に支配されたカティ。\n\n永い眠りから目覚めたマーヒネンの復活による高揚感と、\n人間に対する復讐心により、カティの深層にある狂気が強化され\n具現化されている。\n\n加虐性・残虐性の強いダークカティが短絡的な手段に出ないのは、\n取り込まれているカティの主人公を思う心がそれを妨げている為であり、\nもし、主人公とカティの間に絆が結ばれていなければ\n秋葉原は一瞬にして消されていたかもしれない。	Kati's new form after being possessed by the Maahinen,\nan ancient entity from Finland. The Maahinen physically\nmanifested from the insanity residing deep within Kati,\namplified by its excitement of being reborn and burning\nhatred for humanity.\n\nThough Dark Kati is sadistic and cruel, she was unable to\nact rashly due to the lingering feelings within her vessel\nfor <player>. Without those bonds, Akihabara would\nhave been wiped from the face of the earth in an instant.
+4481	ダーク雫（嫉妬に囚われた雫）	Dark Shizuku (Shizuku, Prisoner of Jealousy)
+4482	呪術手伝い	Cursed self-appointed housekeeper
+4483	絶望、嫉妬	Despair, jealousy
+4484	どこでも嫉妬してしまう	Getting jealous anywhere
+4485	絶望	Despair
+4486	化粧、おしゃれ、裏切った男	Makeup and other forms of beautification, treacherous men
+4487	フィンランドの古の妖精、マーヒネンの怨念に支配された雫。\n主人公とカティの間に絆が生まれた事に対して、雫の中に\n芽生えた嫉妬心。その嫉妬心をマーヒネンに見抜かれ、\nマーヒネンに取り込まれてしまった。\n\n雫自身が嫉妬心と絶望に苛まれている為、\nダークカティの時の様な枷は無く、肉体も人間よりも\nはるかに強靭な夜咬一族のものである為、マーヒネンは\n手加減することなく能力を発揮する事が出来る。\nまた性格は、雫の冷たさがより強調され、冷徹な物になっている。	Shizuku's new form after being possessed by the Maahinen,\nan ancient entity from Finland. The Maahinen used the jealousy\nShizuku felt toward the burgeoning relationship between Kati\nand <player> to enter the Nighteater's heart.\n\nShizuku's jealous heart allowed the Maahinen to manipulate her\nwithout the restraint exhibited by Kati, which, coupled with her\nphysical prowess as a Nighteater, allowed the Maahinen to\nexpend power without limits. Shizuku's calm demeanor was also\nwarped into an ice-cold wrath.
+4488	フィンランドの森にすむ妖精	Finnish forest fairy
+4489	読書、編み物	Reading, sewing
+4490	食べられる植物探し	Foraging for edible plants
+4491	穏やかな里での暮らし	A peaceful existence in their home
+4492	穏やかな生活を犯す人間	Peace-disrupting humans
+4493	太古のフィンランドで人間からの侵攻をうけた森の妖精マーヒネン。\n長い年月の中でその肉体を失い、今では一族の末裔の\n肉体の中に封じられた思念体となっている。\n\n一族は安寧と平和を願い、祈る事で人間と同化していったが、\n長く封印され覚醒した際には祈りの記憶を失っており\n暴走する形となった。\n\n戦いの後は一族の末裔であるカティの下には戻らず、\n雫と同化する事で夜咬一族存続の道を示す一助となる。	An ancient race of Finnish forest fairies called the Maahinen were once\npersecuted by humans. Eventually losing their form, they slumbered\nwithin descendants, praying for peace and harmony. But when the spirit\ninside Kati awoke from its slumber, it sought only revenge.\n\nAfter the battle, the Maahinen did not return to its original host, but\ninstead stayed with Shizuku, and the two decided to search for a path\nforward for Nighteaters.
+4494	実績	Achievements
+4495	マーヒネンの悲劇	Tragedy of the Maahinen
+4496	惨劇の記憶	Cruel Memories
+4497	祈りと光	Prayers and Light
+4498	カティの思い	Kati's Feelings
+4499	キミの手のぬくもりを	Your Hand in Mine

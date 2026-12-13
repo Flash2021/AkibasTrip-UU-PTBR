@@ -1,0 +1,150 @@
+900	本気の桃カブト	Serious Peach Helmet
+901	本気のブチ山	Serious Buchiyama
+902	本気の猛者	Serious Mosa
+903	本気のヤミー(自称)	Serious Yamee (Allegedly)
+904	本気のヨミー(自称)	Serious Yomee (Allegedly)
+905	本気の桃園スズ(自称)	Serious Suzu Touen (Allegedly)
+906	本気の碧海リリ(自称)	Serious Lili Oumi (Allegedly)
+907	本気の黄澄トウカ(自称)	Serious Touka Kisumi (Allegedly)
+908	アントワネット(蕩)	Antoinette (Unleashed)
+909	文月瑠衣	Rui Fumizuki
+910	北田瀬那	Sena Kitada
+911	北田舞那	Mana Kitada
+912	サラ	Sara
+913	着せ替えることに喜びを感じる者の名称。\nスタイリストともいうかもしれないが、\n一歩間違えると「いい大人が……」なんて言われる。	You're only truly at peace when you're changing clothes.\nSome might call you a fashionista or a stylist in the making,\nbut you know better. This goes well beyond that...
+914	星の数ほどある書籍・アニメ・ゲームなど、\n全てを制覇しているといわれる伝説の存在。\n歩くデータベースといっても過言ではない。	A legendary existence wherein one hast conquered all manga,\nanime and games. Thou art as a walking database!
+915	ライブ会場にて、アーティストと寸分たがわぬ踊りを\n披露できる者が呼ばれる名前。\n他の観客に迷惑をかけないようにしよう。	You know the exact dances of the artists during concert\nperformances, and can predict when and how they'll be\naltered. Other people in the audience kind of hate you.
+916	世の中には常に勝者となる存在がいる。\nその者がいる限り、勝利は約束されたようなもの。\nいわゆる存在がチート。	There are people in this world who are always winners. As\nlong as they're nearby, victory is right around the corner.\nThey're like cheat codes for life. And you are among them.
+917	一糸乱れぬ統制でアイドルを盛り上げ、\nそして時には外敵からの壁として戦うこともある。\nみんなの夢を言葉にのせて、届けこの熱き想い！	You have one simple goal: to make your idol the most popular\nin all of Japan. You defend her. You promote her. You cram all\nyour dreams for her into words of encouragement. Viva la Rin!
+918	正義だから強いのではなく、\n強い者が正義を語ることができるのだ。\nただし、「強さ」を理解できるものは少ない。	Justice itself isn't strong. Rather, it's only the strong who have\nthe right and the power to speak of justice and mold it to their\nown ideals. But you...you are strong. And just. In your own way.
+919	過去の呪縛、運命を振り切り、\n未来に希望を持って生きる者の名前。\n人は変わることができる。	You curse your past and lament your decisions, but continue\nto hope for a better tomorrow -- fate be damned! Thus are\nyou a true Pioneer of the Future.
+920	定めを乗り越え、\n新しい道を生き行く者たちが呼ばれる名前。\nこれからも未知なる道を歩んでいく。	You seek to overcome your destiny and strive to forge a new\npath for yourself. May you continue to walk the path of the\nunknown!
+921	手を取り合い、互いに助け合いながら、\n秋葉原を守っている者が呼ばれる名前。\n昔も、今も、これからもぬくもりを忘れない。	You watch over Akihabara like a guardian angel, holding the\nhands of the weak and helping them in any way you can.\nI've never forgotten (and will never forget) that warmth...
+922	世界を股にかけ、\n自分探しの旅をする人たちが呼ばれる名前。\n未来への可能性は無限に広がっている。	You've traveled the globe in search of your true identity.\nThe future holds limitless possibilities -- where will it take\nyou next?
+923	マイシスター、マイエンジェルのために\n心血を注ぎ、尽くし続けた\n伝説のにぃにがこう呼ばれる。	You are a legendary brother who would sacrifice your own\nblood and sweat for your sister...your angel...
+924	こことは似て非なる世界。\n全ての可能性を見てきた者を\n人はいつしかこう呼んだ。	In a world just like this one...one man saw every possible\noutcome to every possible decision. That person was\neventually known as this. (Hint: That person is you.)
+925	一つの旅の始まりから終わりまでを\n見た者に与えられる名前。\n次の旅に向かっても構わんのだろう。	You've seen anything and everything, from when it all began\nto the bitter end. Nothing can stop you from your next big\njourney...and no one would even dare to try.
+926	難しければ難しいほど、\nクリアした時の達成感が大きくなる。\n「次はもっと先へ、もっと高みの難易度へ。」	Challenge = fun. The harder it is, the more satisfying it is to\nclear. "I must go even farther next time," you mutter. "It\ncan be tougher. More frustrating. More intense. Just...more!"
+927	どんな苦境、無理難題にも心折れずに、\n戦い続けた猛者に与えられる名前。\n「限界なんてものはないんだよ。」	No matter what obstacle you faced...no matter how against\nyou the odds were stacked...you never gave up. You\ncontinued to fight till the bitter end. You are without limits.
+928	ときには破いてしまうこともあるけれど、\n多くの経験を積んできた。\n今こそ脱衣界羽ばたくとき！	You may have torn your fair share of garments, but you\nlearned the fine art of stripping others as time went on.\nAnd now is the moment to let your strip flag fly!
+929	脱衣道を志し、技術を磨いて幾星霜。\nついにプロの境地にたどり着く。\nいままでに脱がした服の枚数は数えていない。	You paved the way of the stripper and spent many months\nperfecting your techniques. You are now like unto a "pro."\nYou can't even keep track of all the garments anymore!
+930	エコサイクルなんて、なんのその。\n破く、破く、全て破く。\nなぜ破くのか、そこに服があるからだ。	Who cares about the eco-cycle? Just tear, tear and tear\nsome more. Why tear? Because you CAN. Waste not,\nwant not? More like...WASTE. Woo!
+931	インナーを求めて西へ東へ。\n性別・年齢・職業問わず。\n脱ぎたてはポイント高し。	Hoard all the unmentionables! Sex? Age? Occupation?\nUtterly meaningless. It's a collection, like any other.\nBonus points are awarded only for ease of removal.
+932	ヒラりと攻撃を避けては\n電光石火の如き一撃を叩きこむ。\nその姿にアキバ住民は雷神を見たという。	Dodge attacks like thunder and strike with lightning speed.\nWhen you're around, people swear they've borne witness\nto the god of thunder himself.
+933	風が巻き起きたかと錯覚するほどの激しさに\n着ている服が脱がされる。\nその姿にアキバ住民は風神を見たという。	Suddenly, everyone's clothes are blown away as if by a gale.\nWhen you're around, people swear they've borne witness\nto the god of wind himself.
+934	最後の１枚まで確実に脱がしていく。\n計算し尽くされた脱衣術に人々は釘づけになる。\n…や、やつはプロだ！	It's always that stubborn final garment that causes trouble.\nBut not for you! People are stunned by your well-calculated\nstripping technique. They say you must be a pro!
+935	脱がす者、脱がされる者の美しさを\n極限まで引き出す、流水のようなその動き、\n芸術と呼ぶにふさわしい。	You move like a flowing river and strip with a heretofore\nunseen beauty behind every motion, every grab and pull.\nYou truly are an artist of the highest caliber.
+936	アキバを守る者に代々受け継がれてきた、\n究極の脱衣戦闘法。\n連撃が止むとき、それは服が無くなったとき。	A title handed down to the one who will protect the\npeople of Akiba with the ultimate stripping style.\nWhen the flurries end, your clothes are already gone.
+937	相手が気付かないほどの速度で\nラッシュを紡ぐ者に与えられる名前。\n横で見た者は時が止まっているようだと言った。	A name given to he who attacks at such high speeds that\nthe opponent doesn't even notice he's there. Some even\nsuggest that time may have been frozen.
+938	人生に３回あるとか言われているモテ期が\n絶賛到来中の人が呼ばれる名前。\n美少女よりどりみどり。	People say that in one's lifetime, there will be three\nmoments of extreme popularity. This name was given\nto you in one such moment, with cute girls on all sides.
+939	心の鎖を解き放ち、\n新たな自分に覚醒した者に与えられる名前。\n今の自分に後悔なんてあるわけない。	You cut the chain that bound your heart and this name\nwas given as you evolved into a new being. You have\nno regrets: you are who you are.
+940	どんな服でも上手に着こなし。\nアキバの街を歩くと注目間違いなし。\n流行の最先端を歩く者に捧げる言葉。	No matter the clothing, you can make it look good. You're\nthe talk of Akiba when you walk through the streets. This\ntitle is for those who don't follow trends, but set them.
+941	地域の経済活動に貢献する者が呼ばれる名前。\nお店に入ったら、何か買わないといけないという\n強迫観念に負けたわけではない……	A name given to those who support their local economy.\nBuying figurines is not an obsession, but a civic duty!\nHow else will the figurine-makers stay in business?!
+942	アキバナンバー１の力を勝ち取った者が\nみなから尊敬と畏怖を込めてこう呼ばれる。\nお前が「覇王」だ。	You are Akiba's #1 most influential human being (er,\nnonhuman being?). Everybody respects you, looks up to\nyou and values your opinion. Next stop: same thing IRL...
+943	秋葉原に住む人々のために\n汗水流して頑張ります。\nたまにミスもごあいきょう。	You bleed, you sweat and you cry, all for the residents of\nAkihabara. What are a few mistakes to a hard worker like\nyou?
+944	知らない人はもぐり。\nといわれるほど秋葉原に尽くした自警団員。\n慢心せずに平和のために走り続ける。	There is no one you don't know. That's how much you've\nworked to live up to the Freedom Fighter name. But don't\nget complacent! You must continue striving for peace.
+945	多くの武器を集めた者が呼ばれる名前。\n武器を愛してやまない人に贈られる名前。\n悪いことには使わないさ。	You have a lot of weapons. Like, a crazy lot. You clearly\nlove weapons like no one else. And that's okay, as long\nas you keep it to Akiba's Trip! Please?
+946	並び立つものがいないほどに\n武器を集めた者が呼ばれる名前。\nその姿はまさに武器庫。	You yourself are like unto a weapons locker. You are more\nweapon collection than man. Your blood is weapons. Your\ntears are weapons. You sneeze weapons. You pee weapons.
+947	並び立つものがいないほどに\n多くのかぶり物を集めた者が呼ばれる名前。\nその影響力は社会現象を起こすほど。	A name given to those who have cornered the market on\nheadgear. The extra H is for...ummm...heavenly? Yeah, that's\na lie. It's just for alliteration.
+948	上服をたくさん集めた者が呼ばれる名前。\nおしゃれに走りはじめたばかり。\nアキバでもおしゃれに着こなしていこう。	You are nearly hip. You've collected so many tops, and have\njust begun to understand what fashion truly means. Now the\nquestion is, can you remain hip and fashionable henceforth?
+949	上服をはんぱなく集めた者が呼ばれる名前。\n着こなしを極めたあなたを人は、\n「おしゃれマスター」と呼ぶ。	You have more tops than there are grains of sand on the\nbeach. (Okay, that MIGHT be an exaggeration, but still!)\nFor your sizable wardrobe, people call you...DANDY MASTER.
+950	下服をたくさん集めた者が呼ばれる名前。\nファッションに目覚め始めるお年頃。\nもっともっと服が欲しい！	Fashion isn't just about tops, but bottoms as well. In fact,\nthey may be the best part! And you've just begun to realize\nthis. Keep it up and we'll make a fashionista out of you yet!
+951	下服をはんぱなく集めた者が呼ばれる名前。\n誰からも憧れられる対象、人はそれを「ファッショニスタ」と呼ぶ。\n絶対、流行に乗り遅れるわけにはいかない！	Toldja we'd make a fashionista out of you. Would I lie?\nYou have the bottoms. You have ALL the bottoms! (Or close\nto it, anyway.) You know how to coordinate. You look GOOD.
+952	多くの靴を集めた者が呼ばれる名前。\n靴を愛してやまない人に与えられる称号。\nこの靴のツヤがたまらない！	This title represents your undying love for shoes and other\nassorted footwear. There's nothing quite like the shine of a\nwell-polished shoe! But if you scuff it up, I WILL CUT YOU.
+953	多くのインナーを集めた者が呼ばれる名前。\nいつ着るのか、誰に見せるのか、\nそれは本人にも分からない。	Under where? Oh, you know where! Nobody knows when\nyou'll wear all the "prizes" you've claimed, nor who will see\nwhen you do, but the fact remains: you have a lot of undies!
+954	多くのアクセサリーを持つ者が呼ばれる名前。\n見た目を変え、動きを変え、\n見る者を楽しませる。	You certainly have amassed a fine selection of accessories!\nBut the question is, who benefits from them more: you, or\nthe nebulous player who watches your life unfold?
+955	街頭でチラシを配るお姉さん。\nお近づきにもらっていたら、\nいつ間にか、たどり着いてしまった場所。	If not for the kind souls who hand you flyers, how would\nyou ever know what's open, and when, and where? And\nwhat would you do for scrap paper?
+956	数々の猛者たちが集う混沌の地で\n生き残ってきた者に与えられる称号。\n気がつけばこんなに遠くまできたものだ。	You are a survivor from a battlefield full of fallen warriors.\nAnd you've come an awfully long way to get where you\nare now. Take pride in your accomplishments, whelp!
+957	いつしか貯金通帳を見る瞬間が\n１番の快楽に変わってしまった者の名前。\n趣味はもちろん、お金稼ぎ。	Moneymoneymoneymooooneeeey... (moooneeey!)\nYou've-a-got-a-lot-a-mooooo-neeeey... (yeeeea-heeeeah!)
+958	妹と初めて合成した者に与えられる名称。\n妹との愛ある合成で、パワーアップしていくのだ。\n「さぁ、にぃに！　私と合成しよ！」	This title was given to you for somehow ordering the fusion\nof two unrelated items into a stronger version of one of those\nitems for the first time. "Now, Brother! Let US fuse!"
+959	今ある物に手を加え、完成させる者の名前。\nあまりに高い完成度に、\n同業者に絶望を与えてしまうこともある。	You leave nothing half-done. You are a perfectionist, always\ninsisting on boosting things to the max. Because of this,\nother craftsmen are jealous of you...and worried for their jobs.
+960	アキバのほぼ全ての雑学を知る者の総称。\nある者は畏敬の念を抱き、\nまたある者はドン引きする。	You know almost everything there is to know about Akihabara.\nSome people find this inspirational, while others just back away\nslowly until they're off-camera, then run for the hills.
+961	多種多様なアイテムを持ち、\nそれらを状況に合せて使いこなす者の名前。\nどこに収納されているのかは企業秘密。	You always seem to have just the right items for the job on\nyour person. Where you're storing those items, however, is\na trade secret. And if you ever tell, you'll be sorry! *fistshake*
+962	風紀を乱す者は許さない。\nルールは破るためのものではなく\n守るためのものだということを教えてあげよう。	Anyone who disrupts public morals must be punished. This\nincludes breaking existing rules, as well as defending those\nrules from all who oppose them on principle.
+963	極秘研究に係わった者が呼ばれる名前。\nなぜ極秘研究に係わっていたことが\nばれているのかはわからない。	A name given to those who were involved in secret research.\nDoes that include you? Well...it's a ssssecret! (Shut uuup!)
+964	ドルオタの夢を砕きし者よ！\n失意と憎しみの感情を受けながら、\nゴシップ誌の前に屈するがいい！	Your strongest desire is to crush the dreams of idol otaku,\nbecause screw those guys! Give in to the hate. Shatter\ntheir spirits, then kick the shards to the wind and laugh.
+965	ガレージキットの組み立てから魔改造まで。\nお金と資材、時間さえいただければ\nどんなものでも作ります。	If you build it, they will come. And you, my friend, can build\nit. You can build it like nobody's business.
+966	僕がお金を払うことで、\n大勢の人々の命が救えるのなら\nこんなに素晴らしいことはない。	There is no better feeling than that of spending money to\nsave countless people.
+967	幻となったストプリのゲームを\nクリアしたものに与えられる名称。\n秋葉原の未来を守るのはこの手だ。	A title given to those who have beaten the rare Striprism\ngame. You must defend the future of Akihabara with those\nmagic hands!
+968	メイドさんを雇っている人のみが\n呼ばれることを許させる伝説の名称。\n周りからの視線が心地いい。	Simple, yet descriptive. You are only a Master if you have\nmaids at your beck and call. And there is no greater feeling\nthan the attentive gaze of a loyal maid.
+969	気が弱いのなら気が強くなりそうな\n見た目から入れば問題ない。\nでも、もう少し人に勧めるものは選びましょう。	If you're timid, just look tough and people will assume you\nARE tough. Though that might not help your reputation\nvery much.
+970	コノカイガハスバラシイモノデス……\n侵略者の魔の手にかかり、\n正常な判断力を失った者の末路。	The invaders caught hold of you, probed you and surgically\nremoved all common-sense decision making from your brain.\nBut damn, that is some fine art!
+971	デュフフ……　女子に話しかけられた……\nきっとオレに気がある……\n困ったな～　三次元には興味ないのに……	Duhuhuh... A girl talked to you... She's into you... She wants\nyour hot bod... But 3DPD, man... 2D forever, solids never!
+972	その内側からあふれ出す大人の魅力に\nもう、抗うことはできない。\nいざ行かん、桃源郷へ。	The lolicons can keep their lolis, you're more interested in\nthe adult charms of an older woman. Now, where do all\nthe MILFs hang out these days...?
+973	アキバの素晴らしさを世界に！\n大きな夢と情熱を道行く人と分かち合いたい。\n思い出は次世代の若者へ伝えよう。	The world needs to know about the greatness of Akiba!\nYou must share your passion and your dreams with\neveryone...photographically! Leave your legacy in pictures!
+974	勝ち組、人生の勝者、夢を掴んだ者。\n一瞬で勝利のエスカレータに乗った者の名前。\n「働いたら負け」と本気で言えるぞ！	You've stepped on the escalator to victory, so even if you\ndon't move a muscle, you're on your way to the top. Work?\nPfft. Who needs it? Just keep on a-ridin'!
+975	行きすぎたファンサービスで\n街の治安を悪化させる悪しきアイドル。\nそんな悪を私は討つ。	What's that? An idol has gone too far with her fanservice\nand is now terrorizing the city with impure thoughts?!\nNEO IDOL BUSTER, AWAAAAY!!
+976	女性を守るためにやっている。\n決して男がむかついたから～とか、\nジェラシーからではない！	This is for all the women out there. You're doing it for their\nsakes, NOT because you're jealous of the playboys. Really!
+977	今日も今日とてメイドさんを追いかける。\n街のメイドさんを全て把握しきる\n恐ろしい才能を持っている。	As per usual, you're all over the maids again today. And you\nknow every one of them, by name, which is...really kind of\nfrightening. I am so outta here!
+978	甘いものは別腹。\n甘くなくても別腹。\nケーキなら何ホールでも食べられます。	You desire sweets. If it is cake, you will take. Yum!
+979	選択⑤ 	Select ⑤ 
+980	戻る① 	Back ① 
+981	決定② 	Decide ② 
+982	ソート③ 	Sort ③ 
+983	モデル回転⑨ 	Rotate Model ⑨ 
+984	次へ② 	Next ② 
+985	ロック④ 	Lock ④ 
+986	部位変更⑦⑧ 	Change Parts ⑦⑧ 
+987	解除④ 	Unlock ④ 
+988	カテゴリ変更⑦⑧ 	Change Category ⑦⑧ 
+989	スキャン⑧ 	Scan ⑧ 
+990	通常① 	Normal ① 
+991	撮影② 	Take Photo ② 
+992	スクロール⑤ 	Scroll ⑤ 
+993	オート③ 	Auto ③ 
+994	詳細② 	Detail ② 
+995	拡大② 	Zoom In ② 
+996	縮小① 	Zoom Out ① 
+997	読む② 	Read ② 
+998	使う② 	Use ② 
+999	切替⑥ 	Change ⑥ 
+1000	音量⑥ 	Volume ⑥ 
+1001	ログ③ 	Log ③ 
+1002	早送り① 	F.Fwd ① 
+1003	オートキャンセル① 	Auto Cancel ① 
+1004	スレッド選択⑤ 	Select Thread ⑤ 
+1005	交通安全、家内安全、\n恋愛成就、学業成就……\n新しいお守りを求めて神社を巡る。	Traffic safety, home safety, luck in romance,\naccomplishments in school... There's not a shrine\ncharm you haven't bought, is there?
+1006	年２回の即売会参加は当たり前。\n目当ての本手に入れるためなら、\nどんな犠牲もいとわない。	You're going to participate into the biannual indie comic expo.\nThat pretty much goes without saying. You have needs, right?\nAnd money is no concern -- you'll pay whatever it takes.
+1007	今宵も人知れず、誰かの後ろを追いかける。\nこれはあくまで護衛のためなのだ。\nターゲットを発見。このまま尾行を始めます。	Tonight, once more, you will tail someone for hours on end\nwithout anyone noticing. To protect them from would-be\npredators, of course! ...Target acquired. Continuing to follow.
+1008	世界の危機よりも、妹が大事。\n妹は全てにおいて優先される。\nビバ、妹！	What is more important than a danger to the entire world?\nWhy, your little sister, of course! Your sister is priority one,\nalways, without exception. Viva la sister!
+1009	エウリアンの魔の手から\nこの星を守りきるまで、\nオレ達の戦いは終わらない！	Until we can completely protect this planet from the cold,\ngray hands of the evil Artliens, we must not-- nay, we\ncannot rest!
+1010	⑦ 男女混合 ⑧	⑦ Boys And Girls ⑧
+1011	⑦ 男女別 ⑧	⑦ Boys Or Girls ⑧
+1012	⑦ ロック状態 ⑧	⑦ Locked ⑧
+1013	入手順	Obtained
+1014	強化値順	Upgraded
+1015	図鑑掲載順	Encyclopedia Listing
+1016	ロック On/Off④ 	Lock On/Off ④ 
+1017	彼女の決意	Her Resolution
+1018	澪朗奪還作戦	Operation: Rescue Lolio
+1019	家族間抗争	Family Rivalry
+1020	捕らわれの澪朗	Captive Lolio
+1021	最後の障害	Final Obstacle
+1022	愛の行方	Love's Outcome
+1023	愛の結末	Love's Conclusion
+1024	壊れゆく幻想	Shattered Fantasy
+1025	アイドルに届け、この思い	Sendin' Our Love Down the Wall
+1026	拳にのせて	I Got Your Benefits Right Here
+1027	アイドルに届いた？	Did I Reach Them?
+1028	引き受けるべきか	Should I Accept?
+1029	４８人の叫び	48 Screams
+1030	思い出の場所	Not the Way I Remember It
+1031	公園の平和を守れ！	Protect the Peace of the Park!
+1032	消毒完了	Job Well Done
+1033	訪れた平和	Tran-quality!
+1034	珍名所巡り	Virtual Tourism Bureau
+1035	どこから行こう	Where To Begin
+1036	本当に忙しいのか？	A Man's Work Is Never Done
+1037	想定外	Selling Beyond All Reason
+1038	戦地へ……	To The Battlefield...
+1039	暴徒鎮圧	Suppress the Violence
+1040	鎮圧完了	Suppression Complete
+1041	増減⑥ 	Increase/Decrease ⑥ 
+1042	着替えを終える① 	Finish Changing ① 
+1043	次のＯＳまでは……	Until the Next OS...
+1044	若さゆえの過ち	The Follies of Youth
+1045	観察者	Impartial Observer
+1046	女性の保護が最優先だ	Her Protection Is the Highest Priority
+1047	無常	Internet Fame is a Fickle Mistress
+1048	安全第一	Safety First
+1049	いつか笑い話に	We'll Look Back On This and Laugh One Day

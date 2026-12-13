@@ -1,0 +1,13 @@
+# DC9BDD9F.bin JP 31DC22CB.bin
+0	Master	None	おう、お疲れさん。急な依頼を頼んじまって済まなかったな。\n問題なく、依頼は解決できたか？	Hey, welcome back. Sorry again for the sudden request.\nI take it there were no issues?
+1	Master	None	ああ、問題なく依頼を解決して来たよ。	Yeah, everything went off without a hitch.
+2	Master	None	問題があったと言えばあった気もする。	I wouldn't exactly say that...
+3	Master	None	実は坂口が……	You'll never believe who we saw. Saka--
+4	Kati	1445	センパイ、それは言っちゃダメなやつですよ。\n相談するにしても、もう少し考えてからにしましょう。	<player>, let's keep that to ourselves for now. Even if\nyou want to ask for Pops' advice, you should think about\nthe right approach.
+5	Master	1903	そうか、特に問題なしか。それならよかった。\n差し迫った用事は無いから<player>はゆっくり休んでくれ。	What matters is the job is done. I got nothin' else for\nnow, so kick your feet up and relax, <player>.
+6	Kati	None	それじゃ、センパイ。ワタシはお仕事に戻ります。\n少し動いている方が気がまぎれるのです。	I'll be getting back to work now. Moving my body will\nkeep my mind busy.
+7	Kati	None	あまり無理はしない様にね。	Don't push yourself, okay?
+8	Kati	None	辛かったら声をかけてくれ。	Let me know if there's anything I can do.
+9	Kati	None	こんなお店で真面目に働く事ないよ。	Of all the jobs to take seriously...
+10	Kati	1447	こんなお店なんて言っちゃダメですよ。\nオーナーは顔は怖いけど、とても良い人なんですから。\nでも、ワタシの事心配してそう言ってくれたんですよね。	Now, now, be nice. Pops may look scary, but he's\nalways on my side. Still, thank you for thinking of\nme.
+11	Kati	1448	センパイは優しいです。\nそれじゃ、お仕事、頑張ってきますね～。	You're a good friend. Well, I'm off to work.

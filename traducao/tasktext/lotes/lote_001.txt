@@ -1,0 +1,250 @@
+250	天羽が黒幕ってことはないよね。\n必ず、後ろに大物がいるはずなんだ。	Amo doesn't look to be the mastermind. There's always something\ngreater lurking in the shadows. 
+251	……兄貴、浪人中だってのに\nまったく自覚がないんだよな……	Being unemployed doesn't concern my brother in the least. I wish he'd\nbe at least a little more self-aware...
+252	Ｒｉｎちゃんも何か事情を\n知ってるのは間違いなさそうなんだけど……\n問題は、何をどこまで知ってるか、だね。	I've no doubt Rin knows something about the situation, so the real question\nis, "how much does she know?" 
+253	こういうときにこそ、冷静にしないと……\n熱くなって我を忘れないように\n気をつけて。	It's times like these that we have to remind ourselves to stay calm.\nTake care not to lose yourself. 
+254	霞会さんのことは信用したいけど、\n念のために用心しておいてね。	I want to trust Ms. Kasugai too, but...always be on guard with her.
+255	フィギュアについて\n語りだすと……\n兄貴は止まらないんだ。	Once Kaito starts talking about figures, it's impossible to get him\nto stop.
+256	魔骸者に襲われた人間は、\nその前後の記憶がなくなるらしいね。\nだから、現場検証も難しい。	Humans who are attacked by Synthisters forget everything that\nhappened both before and after. That makes acquiring actual evidence\ndifficult.
+257	坂口さんが連れてるエージェントの連中も\n一筋縄ではいかないみたいだからね。\n気を抜いちゃダメだぞ。	Mr. Sakaguchi's agents won't be easy, so be sure you're prepared to\ndeal with them. 
+258	ついでに魔骸者がいないか、\nパトロールを頼むよ。	Would you patrol the area to see if there are any Synthisters?
+259	兄貴は面白いものや変なものを\n見つけるとすぐメールしてくるから……\n画像フォルダが大変だよ。	The second Kaito finds something strange or interesting, he immediately\nhas to snap a photo and send it to me. My image folder is now...colorful,\nto say the least. 
+260	僕も引き続き、カティの目撃情報がないか\n探してみる。必ずどこかに、\n手がかりはあるはずなんだ。	I'll follow up and try to find anyone who saw Kati. There has to be a clue\nsomewhere.
+261	ウチの大学にもRinのファンは多いよ。\n今度、学園祭にも呼ぶとか言ってたよ。	There are quite a number of Rin fans at my university. I remember there\nwas even talk of inviting her to perform at the next festival. 
+262	兄貴、パトロールって言いながら\nレアグッズがあるとすぐ\nそっちに行っちゃうからな……	My brother says he's going on patrol, but if he spots something rare on\nthe way, there's no stopping him from heading off who knows where. 
+263	バケモノを何とかするのも大事だけど、\n困ってる人を助けるのも\nアキバ自警団の大切な仕事だよ。	I agree that it's important to deal with these monsters, but let's not\nforget: the Akiba Freedom Fighter's main goal is to help those in need.
+264	些細なことでも見逃さないように、\n注意してパロトールしよう\n引き出せるといいんだけどね。	Keep a sharp eye out. Going out on patrol is all well and good, but you\ncould miss something if you're not too careful. 
+265	・雄斗　電気街口北側広場\n・1章　Phase　320\n【会話メッセージなし】	- Yuto  Electric Town North Plaza\n- Chapter 1  Phase 320\n[No dialogue message]
+266	兄貴がついでに買いたいものがあるって\n走って行ってしまったんだ……	My brother said he wanted to buy something, so off he went, of course.
+267	雫ちゃんも霖ちゃんも\n僕の何倍も生きてきたんだね。\nとてもそうには見えないけど。	To think Shizuku and Rin have lived so much longer than me...\nEven when I look at them now, I can hardly believe it. 
+268	僕も引き続き、カティの目撃情報がないか\n探してみる。　必ずどこかに、\n手がかりはあるはずなんだ。	I'll follow up and try to find anyone who saw Kati. There has to be a\nclue somewhere.
+269	一番厄介で、しかもありがちなのは……\nカティが敵として、俺たちの前に\n立ちはだかるってパターンなんだよなァ。	A most common but unfortunate trope would be...Kati becoming our\nenemy and standing in our way.
+270	どうした、ケンカか？	What's wrong? A fight?
+271	魔骸者か！？	Synthisters?!
+272	うおっ……\nオレが脱がされるとは……\nいったん引かせてもらうぜ。	Gah... They got me. Gonna have to head back for now.
+273	おいおい、ずいぶん怖い顔してるな。	Hey, what's with the dirty look?
+274	ん？\n「闘技場」なら、「裏通り」から行けるぞ。	Hmm? Can't find the battle arena? Kinda weird, considerin' how big\nan' conspicuous it is. Just head past the side streets and you'll see it.\nCan't miss it, really!
+275	ジャンク通りは中央通北西の裏だ。\n宜しく頼むぜ。	Junk Street is just behind Main Street Northwest. I'm countin' on you!
+276	パトロール、しっかり頼むぜ。\n人がアキバにこなくなっちまったら\n商売あがったりだからな！	I'm countin' on you to patrol. If people stopped comin' to Akiba,\nmy business would go belly-up in no time flat!
+277	ゲリラライブに夢中になって、\n魔骸者をスルーするなんてことは\n勘弁してくれよ。	C'mon, you can't be ignorin' the Synthisters just because you got caught\nup in the street performance. That ain't conduct becomin' of a Freedom\nFighter!
+278	おう、\n買い物、頼んだぜ。	Don't you have shopping to do?
+279	地道にコツコツ、\nやれることをやっていこうぜ。	Let's do what we can, best 's we can.
+280	まだそう遠くには行ってないだろ。\n早く探しにいってやれ\nサイフに優しいゲームバーだぜ。	They couldn't 've gone too far. Hurry up and find 'em.\nThis 'ere game bar ain't gonna make its own money!
+281	どんなヒーローにも、\n壁となるライバルキャラは存在する。\nここが踏ん張りどころだな。	No matter who the hero is, there's always a rival he's gotta conquer.\nAnd that's where you gotta step it up.
+282	ま、今更言うまでもねえが、\nお前は一人じゃない。\nみんなと力を合わせるんだぞ。	Well, pretty sure you already know this, but remember, you ain't alone\nin your fight. We're all in this together!
+283	パトロール中か？　ご苦労さん。\n店は問題なしだぜ。\nたまには店で食事してくれよな！	Patrol goin' well? Good to hear it. Got no problems at the shop.\nYou should stop by and grab a bite to eat every now an' again!
+284	お、どうした？　トラブルか？\n気を引き締めて行けよ！	What's up? Somethin' the matter? Come on, tighten those pants and get\na move on!
+285	最近、自警団も見回りを\nやってなくてな。	The Freedom Fighters need to start steppin' up on their patrols.
+286	どうもマナーの悪い連中が\nアキバに増えてきたらしい。	There's more of those punks roamin' Akiba's streets 'n ever.
+287	ちょっと中央通りを一回り\nパトロールしてくれないか。	Could you do a round on Main Street?
+288	もちろん、報奨はだすぜ。	There'll be a bonus in it for you, 'course.
+289	この街も油断すると雰囲気が\n悪くなっちまう。	You drop your guard on this city and things get dark.
+290	見回りは任せたぜ。	It's up to you to keep the peace!
+291	天羽も倒したし、\nこれで店の売り上げが上がれば\nあとは言うことないんだがな！	Amo's all taken care of, so as long 's the shop starts gettin' back\nin black, I think everything's gonna be A-OK!
+292	まあ、起こっちまったことはしょうがない。\n大事なのは、これからどうするかだ。	Can't change the past, but 's long as you got a handle on the future,\nain't no problem too big.
+293	ジャンク通りにある店の店長に、\n幻のゲーム「ブラックパンセル」の基板を\n届けてくれよ！ 頼んだぜ。	Deliver that rare Black Panther game ROM to my manager buddy on\nJunk Street. I'm countin' on you!
+294	アキバ、最大規模のイベントだからなぁ！\n店にも客が来ると良いんだが……。\nトホホ……	This is Akiba's biggest event! Sure hope customers come down to\nthe shop while they're out an' about. Like, seriously...we need 'em, bad!
+295	やっぱ許せるのはＦＭ音源までだな。\nＰＳＧとの組み合わせは最高だな。	FM synth is the best music out there. Combine it with PSG, though,\nan' you got yourself a little slice o' heaven!
+296	独りで出歩くときは、\n魔骸者に襲われないように\n気をつけた方がいいぞ。	Be careful you're not assaulted by Synthisters when you're out there\nalone, okay?
+297	製薬会社にアキバアイドル……\n魔骸者を中心に、いろいろと\n糸が絡み合ってるみてえだな。	An Akiba idol and a pharmaceutical company...\nIt just screams vampires, don't it? This plot is messed up...
+298	窮鼠猫をかむってな。\n追いつめられた相手は何をしてくるか\nわからねぇ。　用心しろよ……	Cornered animals are gonna bite ya'. Best to stay on your toes.
+299	とりあえず、黒幕がわかっただけも\n一歩前進という感じだな。	At least we now know who the mastermind behind all this nonsense\nis now, so that's a step in the right direction...
+300	ま、虎穴に入らずんば虎子を得ずだ。\n気をつけて入ってこいよ。	Nothin' ventured, nothin' gained, I guess. Stay alert when you're out\nthere!
+301	お？\nなんだなんだ、デートか？\n楽しんでこいよー。	Oho, you two out on a date? Have fun. Wink, wink, nudge, nudge!
+302	そうだなあ、\n霞会さん、駅前にいくとか\n話してた気がするなぁ。	Ms. Kasugai did say somethin' about headin' to the station...
+303	ここで製薬会社と組織のパイプを\n潰しておくと、あとあと\n楽になるこたぁ間違いないだろうな。	If we cut the pipe between the pharmaceutical company and the\norganization, things'll get a whole hell of a lot simpler.
+304	青春だねぇ……	Ah, the travails of youth...
+305	本当はノートＰＣもそろえたいんだよな。\nよかったらおまえ、\n今度、適当なの探してきてくれよ。	I been thinkin', wouldn't it be cool to deck this place out with some\ngaming laptops? Keep an eye out for good deals while you're out an'\nabout.
+306	天羽を倒したからといって、\nあまり油断するんじゃねえぞ。\n気を引き締めていけ。	Just because you defeated Amo doesn't mean you're outta the woods\nyet. Don't drop your guard!
+307	なに？	What?
+308	遊ぶ	Play.
+309	やめる	Never mind.
+310	（１ゲーム２００円か……）	(One game is ¥200.) 
+311	お金が足りなかった	I don't have enough money.
+312	何か用？	You need something?
+313	なんでもない	It's nothing.
+314	貴様の服を貰おうか	I'll be taking those clothes off your back.
+315	覚悟しろ魔骸者	Hey. 'Sup, Synthister.
+316	(さて、相手は魔骸者だが……)	(Now then, my opponent is a Synthister...)
+317	くっ、何故ばれた！？	Huh... How did you find out?!
+318	えっ、ばれちゃった！？	What?! My cover's blown?!
+319	残り１４人	14 remain.
+320	残り１３人	13 remain.
+321	残り１２人	12 remain.
+322	残り１１人	11 remain.
+323	残り１０人	10 remain.
+324	残り９人	9 remain.
+325	残り８人	8 remain.
+326	残り７人	7 remain.
+327	残り６人	6 remain.
+328	残り５人	5 remain.
+329	残り４人	4 remain.
+330	残り３人	3 remain.
+331	残り２人	2 remain.
+332	残り１人	There can be only one.
+333	……あぁ？\nなんだテメェ。\n人様呼びとめといて相応の覚悟はあるんだろうな。ん？	...Huh? Who the hell are you? You've got guts, holding me up.
+334	正義の鉄拳受けてみろ！	Eat my FISTS. OF. JUSTICE!!
+335	それは犯罪だ。覚えておいた方がいいぞ。	That's illegal. Just...keep that in mind.
+336	お、お金落としましたよ。	I... I dropped my money.
+337	（逃げちゃだめだ……）	(Don't run...)
+338	ちっ……めんどくせぇ奴……	Tch... What a pain in the ass...
+339	テメェこそ覚えていた方がいいぜ……	Maybe you should keep that in mind...
+340	バカは早死にするってな！	Dumbasses are always the first to die!
+341	……へーぇ	I see.
+342	あー確かに落としたわー。\n１万円くらい落したわー。	Oh, guess I dropped it after all. About ¥10,000.
+343	つーわけで拾ったんならさっさと返せよ。	So hurry it up and give it back if you find it, yeah?
+344	１万円を返した……	(I returned the ¥10,000.)
+345	もうけもうけ。	Make that paper!
+346	……なんだチキンか。\n失せな。	What? You chicken or something? Get the hell outta my face.
+347	……ってなんだ、持ってねーのか。	What? You got nothing on you.
+348	オマエ、かわいそうな奴なのな……	Wow. You're damned pitiful, y'know that?
+349	これ、持って行けよ。	Here, take this.
+350	強く生きろよ……	Live strong...
+351	痛い！	Ow!
+352	やめて下さい！	Please stop!
+353	見回りがきた。\n逃げなきゃ！	Patrol's showing their faces. Let's get outta here!
+354	押すのはヤメるでゴザルよ！	I beseech thee, do not push!
+355	やめるでゴザル！	Cut it out!
+356	おいコラ。\nさっきからこっちをジロジロと何見てやがるンだよ。	Hey. You've been starin' at me for a while now. What's your problem?
+357	何か言いたいことがあるなら言ってみろや。\nあ？	If you got somethin' to say, then speak the fuck up. What?
+358	吸いたきゃ喫煙所に行け。	There's a smoking section right over there. 
+359	タバコは体に悪いですよ。	Cigarettes are super-dee-duper bad for your health.
+360	秋葉原を汚す奴はこの俺様が成敗してくれる！	Anyone who taints Akihabara will feel my wrath!
+361	（今こそ勇気を振り絞る時……）	(Now's the time to give it all the courage I've got!)
+362	アキバは金持ってるやつが多くてボロいな。\nひひひひ。	Man, Akiba's full of suckers with money to burn. Show 'em something\nnew and the profits just keep pouring in! Heh heh heh. 
+363	おいコラ。\nちょっと待てよ。	Hey, you. Hold up a second.
+364	人にぶつかっておきながら謝罪一つなしなんて\nそうは問屋が卸さないんじゃないか？	Don't you think it's rude to bump into me and not even apologize?
+365	ごめんなさい……	I'm sorry.
+366	今急いでるんで……	I-I'm in a hurry right now...
+367	お前の服を貰おうか。	Your clothes. I must take them. 
+368	（俺は言ってやった）	(I guess I should say...)
+369	謝る意思はあるようだな。\n感心感心。	Well, you really do look sorry. I can appreciate that. 
+370	なら出すものがあるよなぁ？\n誠意見せてみろよ。	So, you got something else for me, right? C'mon, words ain't enough of\nan apology. Show some humanity. 
+371	５０００円でいいぜ。	¥5,000 yen'll be enough.
+372	どうぞ……	Here you go.
+373	チンピラに払う金はない。	I got no money for punks like you.
+374	（どうしよう……）	(What should I do?)
+375	はっはっは。\nそこまで払いたいって言うなら受け取ってやるよ。	Ha ha. If you really wanna pay that much, then I'll gladly take it off your\nhands. 
+376	これからも金ヅルとして頑張ってくれたまえ。	Good luck on being my source of revenue.
+377	５０００円支払った……	I paid ¥5,000.
+378	はっ。\nつまり謝る気はねぇってことでいいんだな？	What's that? So does that mean you got intention of apologizin'? 
+379	その言葉後悔しやがれ！	You're gonna regret those words!
+380	はっ。\n知ったことかよ。	Huh? The hell should I care?
+381	それよりもお前がぶつかってきたせいで\nちょっと肩がいてーんだよ。	But ever since bumped into me, my shoulder's been hurtin'. 
+382	もしかしたらヒビが入ってるかもしれねぇ。	You might've even cracked the bone. 
+383	これから病院行くから\nその分の治療費１０万円払ってもらおうか。	I'm gonna head to the hospital so I'll be needing... Maybe ¥100,000 for hospital fees.
+384	どうみてもピンピンしています本当に（ｒｙ	Suck it up. You look totally fine to me.
+385	も、持ってないです……	I... I don't have that much...
+386	いいっすよ。	Don't worry.
+387	お前の態度はよーくわかった。	That's some attitude you got there. 
+388	ホントか？	Really?
+389	確認してやるぜ！	I'm gonna check!
+390	って持ってねぇじゃねぇか！	What, you really do got nothing!
+391	馬鹿にしやがって！	Makin' a fool outta me!
+392	逃がすかよ！	You're not gettin' away!
+393	え！？ちょ、ま！	What the--?! H-hold up!
+394	ってなんだよ。\nそれっぽっちしか持ってねーのかよ。	The hell? That's all you got on you?
+395	ったく。\n使えねーキモオタだな。	Man, you're just another of those useless, creepy otaku.
+396	今回は見逃してやる。\nさっさと行け。	I'll let you go this time. Hurry up and scram.
+397	無視かよ。\nキモオタまじキメェ。	Ignorin' me, huh? Man, you otaku are just straight up weird. 
+398	ねぇ。\nちょっとキミ。	Hey. Hold on.
+399	実はお兄さん、\nちょっとパチンコで磨っちゃってさ。\n今すっからかんなんだよねー。	Your old pal just got cleaned out from pachinko. I got nothin' on me. 
+400	金貸せよ。	Let me borrow some cash.
+401	パチンコなんてやってないで働け。	Why don't you work instead of playing pachinko?
+402	は？\n何偉そうに説教垂れちゃってんのコイツ。	Huh? Are you trying to lecture me or something?
+403	痛い目見なきゃわかんないようだな！	Looks like things gotta be a bit more physical for you to understand your\nsituation.
+404	ちょっとお前、跳んでみろよ。	Hey, you. Start jumping.
+405	持ってんじゃねーかよ！	You really do got nothing on you.
+406	嘘つきは泥棒の始まりだぞ！	Start off as a liar, soon enough you'll just be a another useless punk\nmugging money off the streets!
+407	ちっ。\n本当に持ってねーのかよ。\n使えねーキモオタだな。	Tch. You really got nothing on you. Fuckin' otaku. 
+408	おーサンキュー。\n物分かりのいい奴は出世するぜ。	Oh, gracias. You obedient types'll go far in life. 
+409	じゃあ１０００円な。\nそのうち返すよ。気が向いたらな。	So, that'll be ¥1,000. I'll pay you back eventually. When I feel like it.
+410	１０００円を貸してあげた……	I lent out ¥1,000. 
+411	じゃあお財布の中身全部ね。	I think I'll be taking whatever's in that wallet of yours. 
+412	お金を貸してあげた……	I gave away all my money.
+413	逃げようったってそうはいかねぇぞ！	Don't even think of running!
+414	な？いいだろ？\nお前のものは俺のものって言うじゃんかよ。	C'mon, you get it, right? What's mine is mine and what's yours is mine. 
+415	ん？なんだお前。\n何か用かよ。	Hm? Who are you? You need something?
+416	待て！悪事は許さないぞ！	I WILL NEVER FORGIVE SUCH EVIL. 
+417	道を尋ねたいんですが……	Could I ask you for some directions?
+418	俺にも分け前を。	It'll cost you.
+419	（俺は言ってやった……）	(I've gotta stand up for myself!)
+420	は？\n何言ってんのお前。	Huh? What're you talking about?
+421	俺たち親友なんだよ。心の友なんだよ。	We're friends, right? Friends 'til the end.
+422	友達同士で金貸しあったら……	Friends should lend money to one another...
+423	悪いのかよ！	Is that so wrong?
+424	なぁ？	C'mon.
+425	友達じゃ……ないです……	We're...not friends.
+426	文句あんのかコラー！	You got somethin' to say, huh?!
+427	……は？\n交番にでも行けよ……	Huh? Why don't you go to the police station?
+428	……って、あ！	...Wha?!
+429	営業妨害だぞ、このヤロウ！	Hey, you little bastard! You're messin' with my business.
+430	あいつの代わりに\nお前が有り金置いて行け！	Drop all the cash you got in exchange for him!
+431	……は？	...Huh?
+432	いきなり出てきて何言ってんのお前。	What the hell are you saying?
+433	事のついでだ！\nお前も有り金置いて行きな！	You damn well know what I'm sayin'. You leave all the money you have\non you, too!
+434	そっちから話しかけてきた癖に\n何帰ろうとしてやがるんだよ。	You come up to me first and now you wanna walk away?!
+435	お前の服を迷惑料代わりにしてやるぜ！	It's off with your clothes for compensation!
+436	いってーな！	That hurt!
+437	や、やめてくれぇ～	P-please stop.
+438	いらっしゃいませー。\nここは宝くじ販売所ですよー。	Welcome! We sell raffle tickets here. 
+439	一等が当たれば１００万円ゲット！\nあなたもBIGドリームを狙ってみてはいかがです？	You could even win ¥1,000,000! Will you aim for the BIG DREAM?
+440	１枚買う	Buy one.
+441	１０枚買う	Buy ten.
+442	買わない	Don't buy.
+443	（１枚１０００円か……）	(One ticket is ¥1,000.)
+444	買えるだけ買う	Buy as much as I can.
+445	はいどうぞー。\n当たるといいですねー。	Here you go. I hope you win!
+446	宝くじを１枚購入した	I purchased one raffle ticket.
+447	ありがとうございましたー。\nまたのご利用をお待ちしてますー。	Thank you very much. Please come again soon.
+448	はいどうぞー。\n幸運を祈っていますよー。	Here you go. I wish you luck worthy of reaching the BIG DREAM. 
+449	宝くじを１０枚購入した	I purchased ten raffle tickets.
+450	あらあら。\n夢を追わないなんて寂しい人ですねー。	Oh, my. How sad that you don't wish to even take the first step towards\nreaching the BIG DREAM. 
+451	またのご利用をお待ちしていますー。	Please come again.
+452	……と思ったんですけど、ごめんなさいー。\nもう全部売れてしまっていましたー。	Well, that's what I want to say. Unfortunately, we are completely out of\nstock. I apologize for the inconvenience. 
+453	暫くしたら入荷すると思いますので\n細目にチェックしてみてくださいねー。	We will restock again soon, so please check back again later.
+454	あらあら。\n１枚分のお金もありませんよー。\n人生逆転も狙えないなんて残念な人ですねー。	Oh, my. You don't have enough money to purchase a ticket. Ho sad that\nyou can't even hope to reach the BIG DREAM. 
+455	あらあら。\nお金が足りませんねー。\n台所の把握くらいきちんとして下さいー。	Oh, my. I'm afraid you don't have enough for even one ticket. Be sure to\nhave your finances under control, or you'll never reach the BIG DREAM. 
+456	やぁ、いらっしゃい。\n宝くじが欲しいの？	Welcome! You're getting a raffle ticket, right?
+457	今のお勧めはコレ！\n一等賞金額なんと１００万円！\nウチからも一等出したことあるんだよ！	Check this out! Win and get ¥1,000,000! We've had a winner here before,\nyou know. 
+458	もちろん買うっしょ？	Of course you'll buy, right? RIGHT?
+459	まいどありー。\n当たるといいね！	Thanks. I hope you win!
+460	ありがとうね！\nまたよろしくー！	Thanks! Come back again!
+461	まいどありー。\nお客さんいい買い物したねー！	Thanks! You just made the best decision of your life, I guarantee it.
+462	次は買っていってくれよな！	Not today, huh? Hope you'll get one next time!
+463	……と思ったんだけど\nよく見たら売り切れてたわ。\nこの宝くじすごい人気だからね。	Oh, would you look at that. All sold out. This stand's pretty popular,\nso that's no surprise. 
+464	まぁその内にまた入るはずだから\n暫くしたら来てみてよ。	But we'll get more in stock soon, so come by later. 
+465	またよろしくねー。	Thanks for stopping by.
+466	あらあら。\n冷やかしかい？\nこんな店に冷やかしなんて暇だねー。	Huh. You're just looking? You must be pretty bored if you're window-\nshopping here.
+467	あらあら。\nまとめ買いにはお金が足らないよ。\n先立つ物がないと売れないなぁ。	Uh oh. You don't have enough money to buy that much. Sorry, I can't sell\nthem to you if you don't have the money. 
+468	次はお金を用意してきてくれよな！	Make sure you bring more next time, okay?
+469	おばちゃん、宝くじ１０枚！	Lady, give me ten tickets, please!
+470	おばちゃん、バラで１０枚。	Lady, give me ten tickets, please. Random, not consecutive. 
+471	おばちゃん、宝くじ１枚だけ……。	Lady, just one ticket, please...
+472	なによ！	What?!
+473	新しい曲を聞きたいって？	Would you like to hear a new song?
+474	頼む	Boy, would I ever!
+475	遠慮する	I'll pass.
+476	おう、そうか。\n違う曲を聞きたくなったら、声をかけてくれよ。	Oh, that's too bad. If you'd like to hear something different, let me know.
+477	じゃあ、別の曲を弾くから聞いてくれよな。	All right, let's play something different. Listen up!
+478	押すなよ！	Don't push!
+479	おっと、ここは演奏禁止なんだよね。	Oh, playing here is forbidden.
+480	【エラーストップ行】	[ Error Stop Action ]
+481	近頃の若者は乱暴だ！	Young people these days are awfully violent.
+482	こんな所でケンカするなよ！	You can't fight here!
+483	世界の恵まれない子どもたちへ愛の手を。\n募金にご協力くださーい！	Extend a loving hand to the unfortunate children of the world.\nPlease, every little donation helps!
+484	急いでますので……	Nah, I'm in a hurry.
+485	ご協力します	Those poor, unfortunate souls!
+486	恵まれない子どもたち？	Unfortunate children?
+487	（募金活動か、どうしよう……）	(Should I donate?)
+488	ケチ……	Cheapskate.
+489	世界中には恵まれない子どもたちがたくさんいます。	There are many underprivileged children living in this world. 
+490	私たちはそんな子どもたちへ支援を行なっているんです。	We work day and night to offer them support. But we need your help.
+491	あなたの募金で餓えている子どもや\n病気で苦しんでいる子どもを救うことが\nできるかもしれないんですよ。	With your contribution, we can work together to save all the sick and\nstarving children from around the world. 
+492	是非募金を宜しくお願いしまーす。	Please, donate whatever you can.
+493	だが断る！	But I don't want to!
+494	（さて、どうしよう……）	(What should I do?)
+495	あなたは心が貧しい人なんですね……。	You will forever feel the pain and suffering of a million deaths. 
+496	もっと入れる	Donate more. 
+497	（さて、いくら入れよう……）	(How much should I put in?)
+498	ご協力ありがとうございまーす。	Thank you for your generous donation.
+499	ご協力ありがとうございますー。	Thank you for your generous donation.

@@ -1,0 +1,35 @@
+# DF43F255.bin JP 34843781.bin
+0	Sakaguchi	3191	お二人とも、私のささやかな隠れ家へようこそ。\nこれからは仲間として行動をする事になる、\nまずは親睦を深める為、握手をしようじゃないか。	Welcome to our humble base of operations. As we're\ngoing to be working together, let me extend my hand\nin friendship.
+1	Zenya	3042	二人が誘いに応じてくれたからと言って調子に乗るな。\nだれも、おっさんと握手なんてしたがらない。	Settle down. Just because they accepted our invitation\ndoesn't mean they have to shake your clammy hand.
+2	Sakaguchi	3192	おお、これは失礼。二人が来てくれた事で少し浮かれていた様だ。\nまずは、ここに新たな勢力が生まれた事を祝おうじゃないか。	M-My apologies. I'm just so pleased to see you both\nhere. I believe this calls for some sort of celebration.
+3	Zenya	3043	だから、調子に乗るなと言っている。	Like I said, don't get carried away.
+4	Kati	1466	うふふ…坂口サン、もっとコワイ感じの人かと思っていました。\nそうでも無くて、スコシ安心です。	Hee hee... You are much less intimidating than I\nthought, Mr. Sakaguchi. I must say I'm relieved.
+5	Sakaguchi	3193	怖い感じの人だと思われていたんですね…。\nなるほど、うちの社の若い連中が私を避けていたのも\nそういう事か……ちょっとショックですね。	Intimidating? Me? So THAT'S why all those young\nemployees were avoiding me... I'm a bit hurt.
+6	Zenya	3044	談笑は、それぐらいで良いだろ。\n時間はあまりないんだ、二人に早く状況の説明をしてやってくれ。	Let's keep the chit-chat to a minimum. We don't have\nmuch time, so hurry up and explain the current\nsituation.
+7	Sakaguchi	3194	そうですね。\nまず最初に説明をしておかないといけない事は、\n宗牙がどこでアークを製造しているかでしょう。	You're right, of course. The first thing we need to discuss\nis the whereabouts of the Ark that Soga is constructing.
+8	Sakaguchi	3195	今、宗牙がアークを製造している場所。それは私たちの頭上。\nこの工事中のラジオ会館全体が宗牙のアジトであり、\n今も屋上で宗牙は計画を進行し続けています。	In fact, construction of the Ark is taking place...right over\nour very heads. The Radio Kaikan building is also Soga's\nbase of operations. His plan is proceeding on the\nrooftop.
+9	Sakaguchi	3196	でも、ご安心ください。ここは工事業者に秘密裏に手を回し、\n宗牙に気が付かれない様に用意させた隠れ家です。\nさすがの宗牙も自分の本拠地に近すぎて、今も気づかれていません。	Don't be alarmed. We paid off the construction team to\nbuild this secret hideout. We're right underneath him,\nyet he hasn't got a clue.
+10	Kati	1467	なるほど、それはダイタンなアイディアですね～。\n灯台根本からクラッシュ！です。	I see. What a bold strategy! We will bring him down\nfrom right inside his nose!
+11	Zenya	None	灯台根本からクラッシュか……\n言わんとする事は解るが、ツッコミを入れた方がいいのか？	Inside...his nose? I get what she means, but should I\ncorrect her or...?
+12	Zenya	None	好きにしたらいいよ。俺もたまに困惑するし。	Do what you want. Sometimes even I don't know what to say.
+13	Zenya	None	優しくツッコミを入れてあげて下さい。	Yes, but nicely.
+14	Zenya	None	放っておいても大丈夫です。	Leave it be.
+15	Zenya	3046	ああ、とりあえず、取り扱いに困るという事は解った。	Right, okay, I'm not sure how to react here.
+16	Sakaguchi	3197	作戦の説明を続けますね。現在、宗牙は私達が\n団結した事には気が付いておらず、相変わらず、\n雫さんや霖さんが所属しているアキバ自警団を警戒しています。	Let's get back to the matter at hand. Soga is still\nunaware of our alliance. His attention is focused\non Shizuku, Rin, and the Akiba Freedom Fighters.
+17	Sakaguchi	3198	しかし、我々が裏切った事、団結した事に気付くのも時間の問題でしょう。\nだからこそ、今、先手を打って行動し、相手の虚を突くのが効果的です。	But it's only a matter of time before he realizes that\nwe've betrayed him and allied ourselves with you.\nWe must strike while the iron is hot to gain\nthe advantage.
+18	Sakaguchi	3199	<player>さんと、禅夜は、\n宗牙を誘い出しアークから離れている時間を作ってください。	I'd like to ask you and Zenya to draw Soga out of his den\nand away from the Ark.
+19	Zenya	3047	ああ、わかった。信用が薄くなっているとはいえ、\n仲間だと思っていた者からの裏切りは効くだろうぜ。\n今から、宗牙の顔を見るのが楽しみだぜ。	Got it. He and I weren't exactly on the best of terms, but\nI bet it'll sting when he realizes I've betrayed him. Can't\nwait to see the look on his face.
+20	Sakaguchi	3200	カティさんは、ここで解析機によるデータ解析を受けてください。\n作戦を遂行するには、マーヒネンをより深く解析する必要があります。	Ms. Räikkönen, I need you to stay here for some tests.\nIn order for our plan to succeed, we need to better\nunderstand the Maahinen.
+21	Kati	1468	わかりました。よろしくお願いします。	Understood. I can do that.
+22	Sakaguchi	3201	そしてその間、私はアークから基本的なプログラムを拝借します。\n作戦を遂行する為には、我々の目的の通りにアークを動かす\nプログラムを用意する必要がありますからね。	As for me, I'll be...borrowing some of the Ark's\nfundamental programming. A key part of our plan\nrequires a program capable of controlling the Ark.
+23	Sakaguchi	3202	敵の本拠地に乗り込むのは恐ろしいですが……。\n仕方ありません。	I am not thrilled about sneaking into Soga's base of\noperations...but it seems I have little choice.
+24	Sakaguchi	None	その時間を稼ぐため、お二人は出来る限り長く、\n宗牙を引き付けてください。いわゆる陽動と言うやつです。\n部下の少ない彼には最も効果的な手段となるでしょう。	That's where you two come in. Keep Soga distracted for\nas long as possible. Remember: for our purposes, you're\nbait. Luring him out with some antics should be enough.
+25	Sakaguchi	None	任せろ。陽動は得意なんだ！	Leave it to us. I was born to be bait!
+26	Sakaguchi	None	動揺して失敗しないようにしないとな。	We gotta keep Soga waiting with bated breath.
+27	Sakaguchi	None	任せろ。ヨーロレイヒーは十八番だ。	Leave it to us. I'm an expert 'bater, you see.
+28	Kati	1469	センパイ、とっても頼もしいです！	You are so cool, <player>!
+29	Zenya	3048	派手好きなお前にはお似合いな作戦だよな。	It sounds like you're just the man for the job.
+30	Zenya	3049	ちがう。ヨ・ウ・ド・ウだ。\nまあ、作戦前に冗談が言えるようなら心配もないか。	He said bait. Bait! Well, I guess we can allow a little\nhumor to ease the tension.
+31	Kati	1470	うふふ、センパイ面白いです。	Hee hee, you're so funny, <player>.
+32	Sakaguchi	3204	さあ、なごんでいる時間はありませんよ。作戦開始です！\n早速、マーヒネンの解析を始めます。\n潜在意識を開放する為、麻酔導入を行います。よろしいですね。	There's no time to waste, so let's commence the\noperation. We'll begin by analyzing the Maahinen.\nI'll need to anesthetize you to unlock your\nsubconscious. Do I have your consent?
+33	Zenya	3050	それじゃ、俺達も行くとするか。\n宗牙を誘い出すため、中央通りでひと暴れしてこようぜ。	We should get going. Let's go make some noise on\nMain Street. That'll be sure to get Soga's attention.

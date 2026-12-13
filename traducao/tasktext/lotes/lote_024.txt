@@ -1,0 +1,250 @@
+6000	おうおう、認められた途端、マシンガンの様に話し始めたな。	Yeah, yeah. You know, seems like you talk a bunch after you're\nacknowledged.
+6001	あれ？　本当だ。\n人見知りで人と話すのが苦手だったハズなのに。	Huh? Oh, you're right. Because I'm so shy, it was hard to open up to\npeople.
+6002	君のおかげで裏グッズではなく、オフィシャルグッズとして\n販売する目途が立ちそうだ。	Thanks to you, my goal to have my merch being sold is about to\ncome true. Not to mention, they might become official.
+6003	その上、自信が付いたのか、人見知りも治ってしまった。\n本当にありがとう！	On top of that, I don't know if I became more confident or what,\nbut my shyness is cured. Thank you so much!
+6004	自信が付いたのか、人見知りも治ってしまった。\n本当にありがとう！	I don't know if I became more confident or what, but my shyness\nis cured. Thank you so much!
+6005	おめえのおかげで、アイドルグッズを産み出す\n才能ある者に出会えた。本当にありがとうな。	You brought us idol fans someone with the potential to create new\nmerch for us. We can't thank you enough.
+6006	やあ、来たみたいだな。待ってたぜ。	Yo, you made it. I've been waiting.
+6007	お前を呼んだのは…その、何だ…。\nなんていうか…。	The reason I called you was...well... How to say it...
+6008	緊急事態か？	Is it an emergency?
+6009	パトロールか？	A patrol?
+6010	もしかしてデートか？	Could it be a date?
+6011	いや、緊急事態という訳でもないのだが…	No, it's not an emergency, but...
+6012	じゃあ、何故呼んだ？とでも言いたげな顔だな。	Your face says, "Then why call me?"
+6013	パトロール？　ああ、そうだな。	Patrol? Uh, yeah.
+6014	パトロールの様な感じでもあるが、\nそうでもない様な感じでもあるな。	It's kinda like a patrol, but not exactly.
+6015	デート！？　私とお前でか！？\nそ、そんな事、あるわけないだろう！！	Date?! Me and you? H-Ha, as if!
+6016	その何だ、つまり、アレだな…。	Well, it's that...
+6017	ええい、まどろっこしい！	Aaah, this is going nowhere!
+6018	俺とお前は、これから強大な敵に対し、\n共に力を合わせて戦うわけだ。	You and I must face off against a powerful enemy. So, we need to\nwork together.
+6019	つまり、お前と俺の関係というか、\n仲の良さというか、そういう物がだな…	Like comrades, or friends, or something like that...
+6020	ともかく、お前は俺と一緒に行くんだ！\nまずは、中央通り北東のドンキ前まで行くぞ！	Anyway, We're going together! First up, we're heading to HonQui\non Main Street Northeast!
+6021	フフフ、ドンキ前までやって来たな。	Ha ha, we've arrived at HonQui.
+6022	ここで何をするのかって？　それはだな…。	What are we doing here, you ask? Well...
+6023	お前、小腹は空いていないか？\nちょっと甘いものが欲しいとか？	You hungry? Craving for something a bit sweet?
+6024	別に腹は減っていない。	Not really.
+6025	そういえば、小腹が減った。	I could go for something.
+6026	何を考えているんだ？	What are you scheming?
+6027	そ、そうなのか？\n少しも食べる事ができないという感じなのか？	O-Oh. Not even for a tiny snack?
+6028	なあ、少しぐらいなら…\n少しなら食べられなくはないだろ？　そうだよな？	A little bite won't hurt. You'll still have room for a full meal later.
+6029	ハッハッハッ、そんな事だろうと思っていた。	Ha ha ha. Somehow I had a feeling that would be the case.
+6030	な、何もやましい事など考えていないぞ。	P-Psssh, I'm not scheming.
+6031	私はただ、お前の体調を気遣ってだな…。	I just want to make sure you're taking care of yourself...
+6032	おおっ、こんな所に、たい焼き屋があるではないか！\nこれは何たる偶然だ！	Oh, who knew there was a taiyaki shop here?
+6033	私は、ちょうど小腹を空かせている。\nたい焼きは、私の好物の一つなのだ。	And there goes my stomach growling. Taiyaki is one of my\nfavorite things to eat.
+6034	よし、ちょうどいい。私がおごってやる。\nだからお前も一緒にたい焼きを食え！	How perfect! This one's on me. C'mon, at least eat one with me!
+6035	<last>は、禅夜と一緒にたい焼きを食べた。	<last> and Zenya ate taiyaki together.
+6036	はっはっは、どうだ美味かったか？	Ha ha ha. How was it? Tasty, yeah?
+6037	甘いものは疲労を回復させたり、\n脳の働きに良いというからな。	Sweets wear off fatigue and refresh your mind.
+6038	これからの戦いに備えて英気を養うという意味でも、\n二人でたい焼きを食べた甲斐があるというものだな。	This taiyaki will also get our energy back so we're ready for the\nupcoming battle.
+6039	って、なんでそんな哀れんだ目で私を見るのだ？\nお前に哀れみをかけられる覚えはないぞ！	Wait, why are you looking at me with such pitiful eyes? I’m not\ndoing anything that would warrant that look from you!
+6040	と、ともかく、ゆくぞ。\n今度は、中央通り南東だ！	A-Anyway, we're off. Next up, Main Street Southeast!
+6041	秋葉原といったら、ここからの眺めだな。\nいかにも趣都といった面持ちではないか。	When you think Akihabara, you think of this view. Doesn't this\nalmost feel like it's the capital?
+6042	どうだろう、\nここで一緒に記念撮影などしてみないか？	How about it? Why don't we take a commemorative photo here?
+6043	うん？　なんだ、そんな顔をして？	Hm? What's with that look?
+6044	パトロールはどうした？	What about our patrol?
+6045	お前と写真なんて嫌だ。	I don't want a photo with you.
+6046	やっぱり、デートじゃないか。	So, this IS a date.
+6047	いや、これはれっきとしたパトロールの記録だ。\nお前と一緒に、パトロールをした記念にだな…	It's a record of our patrol. A commemoration of...us doing our jobs\ntogether...
+6048	いや、これは記念などではない！\n私はお前と出かけられて浮かれてなどいないのだ！	No, not a commemoration! It's not as if I'm having fun being with\nyou!
+6049	ともかく、これはパトロールの記録だ！\n我々が大望を成すために必要な事なのだ。	Anyway, this is a record of our patrol! It's necessary for us to\novercome great obstacles.
+6050	さあ、一緒に写真を撮ろうではないか！	Now, let's take a photo together!
+6051	なっ、私とお前の仲ではないか。\n何故、一緒に写真を撮ることを拒絶するというのだ？	Wha?! It's a bonding experience. Why are you rejecting a photo with\nme?
+6052	ああ、そうか。私はお前よりも整った容姿を\nしているからな。それで気おくれするのだな。	Oh, I get it. You look like a slob next to me, is that it? So that's why\nyou're hesitating.
+6053	そんな事、私は気にしない。いい記念になるぞ！\nさあ、一緒に写真を撮ろうではないか。	Eh, who cares how we look. It'll be a great way to commemorate\nthis moment. Now, let's take a photo together.
+6054	な、何を言っている！\nこれは決して、デートなどではないぞ！	Wh-What are you saying?! This isn't a date!
+6055	何故、この私が、\nお前とデートなどしなくてはならないのだ！	Why would I go on a date with you?!
+6056	これはあくまで、パトロールでしかない！\n本当だ！　私をそんな、哀れんだ目で見るな！	This is only for our patrol! It's true! Stop giving me that pitiful look!
+6057	これは決してデートなどではない！\n写真はあくまでパトロールの記録なのだ！	This isn't a date, got it?! The photo is only a record of our patrol!
+6058	さあ、一緒に写真を撮ろうではないか。	Now, let's take a photo together!
+6059	すまない…俺は過去に友達がいた事が無くて、\n他人との距離感の詰め方が解らないのだ。	Sorry... I've been kinda friend-less until recently, so I don't know\nhow to get closer to people.
+6060	秋葉原を共に歩き、買い食いをし記念撮影をする。\nそんな事を友達としてみたい。	Walk, eat, and take photos together in Akihabara. I wanted to do\nthings like these with a friend.
+6061	そんなささやかな事に、私は憧れていたのだ。\nプライドの高い私の精一杯の努力だったのだ。	I was always hoping to do those kind of simple things. I went a\ngung-ho because it was important to me.
+6062	一緒に写真を撮ってやる。	I'll take a photo with you.
+6063	気持ちはわかる。寂しい人生だな。	I understand. You had a lonely life.
+6064	いや、それでも写真は断る！	Yeah, but still no photo!
+6065	本当か！　嘘や冗談ではないだろうな？\n本当に一緒に写真を撮ってくれるのだな！	Really?! You're not messing with me, right? 
+6066	そうであれば、早速撮影だ！\nさあ、どこを背景にする？　あっちが良いか！	If that's the case, then let's do this! Now, what do you want\nas the background? Over there?!
+6067	なあ、私の髪型は変ではないか？\n変に、にやけた顔になってなどいないか？	Hey, is my hairstyle weird? Am I smiling awkwardly?
+6068	こういう時、友達らしさを出すために\n手をつないだり、肩を組んだ方が良いのか？　	Is it better to hold hands or have our arms around each other's\nshoulders? Which'll look more friend-like?
+6069	え、やっぱりやめるだと？　何故だ！\nそんな事言わないで、一緒に写真を撮ってくれ！	What? You'll pass now? Why?! Don't say that! Let's take a photo\ntogether!
+6070	おお、解ってくれるか！\nそれなら是非、私と写真を撮ってくれ！	Oh, you understand?! Then let's take a photo together!
+6071	何故だ！　何故、私の孤独を知りながら、\nその様な拒絶をするのだ！	Why?! You know how lonely I am, yet you still refuse!
+6072	私の性格に難があるのは、私自身が一番解っている。\n中学生の頃からだんだんと周りが離れはじめ…	I know how annoying I could be! I really do. Ever since middle\nschool, people around me gradually began to drift away...
+6073	高校で注目されようと悪魔に憑りつかれた設定で\n逆転を狙うが、それはさらに孤立を深めていった！	In high school, I tried to get attention by saying I was possessed\nby the devil, but that made it even worse!
+6074	心配した担任が、放課後に私を呼び出して、\n悩み事は無いかと聞いてくる程にな！	My teacher was worried, so she called me over to speak with me\nafter class. It was that bad!
+6075	何故だ。何故、そこまで頑なに写真を断るのだ！\nこんなにも平身低頭、頼んでいるのではないか！	Why? Why do you refuse to take a photo with me?! I'm begging here!
+6076	私の何が気に入らない？\n私に至らない所があるというのなら直してみせる！	What part of me don't you like? If there's something, then I'll do\neverything I can to fix it!
+6077	だから頼む！　一緒に写真を撮ってくれ！！	So please! Take a photo with me!
+6078	……すまない。取り乱した様だ。\nお前がそこまで拒絶するのなら仕方ない。	...Sorry. I got carried away. If you really don't want to take a photo,\nthen I can't force you to.
+6079	私は、お前との写真を諦めよう。もう終わりだ…。	Whatever. I give up on the photo...
+6080	今後の人生でも、誰かと二人で写真を撮るような\n事は無いだろうな…。まったく、哀れな人生だ…。	From this point on, I'll never have a photo with someone else...\nWhat a pitiful life...
+6081	（しかたない。一枚だけ写真を撮ろう……）	(Fine. I'll just take one photo...)
+6082	それでは写真を撮るぞ！\n緊張することはない、リラックスするんだ！	Well, let's get started! There's nothing to be nervous about!\nJust relax!
+6083	はい、チーズ！	Say "cheese!"
+6084	よし、写真が撮れた！　これでお前と私は親友。\n言うなればエターナルフレンドという訳だ！	All right, I got a photo! With this, we're best friends. You could\nalso say we're Eternal Buds!
+6085	何故だ？　写真を一緒に取ったのだぞ？\n写真を撮ったのなら、もう親友だろう！	Why? But we took a photo together! Since we did, that makes us\nbest friends!
+6086	え、違う？　ただの知り合い？\nそうか…やはり人間関係は難しいものだな…。	Huh? It doesn't? We're just acquaintances? I see... Seems like\nhuman relations are quite difficult... 
+6087	だがしかし、一歩前に進んだことは間違いない！\nこれからも邁進して行くぞ！　はっはっはっ！	But, there's no doubt we moved a step closer! And I'm going to keep\nmoving forward! Ha ha ha!
+6088	互いの関係が一歩前に進んだことは間違いない！\nこれからも邁進して行くぞ！　はっはっはっ！	There's no doubt our relationship took a step forward! And I'm\ngoing to keep trying to improve it! Ha ha ha!
+6089	よく来てくれた！　私の事はエロ中二。\nもちろん仮の名だが、本名とは一文字違いだ。	Thanks for coming! The name's Ero Chuuni. It's a fake name, of course,\ncan never be too careful, but it's a syllable off from my real name.
+6090	ここに来たという事は、俺のを受けてくれるという事だな。\n受けるといっても、もちろん依頼の事だぞ。	You being here must mean you're down, right? For my request.
+6091	この秋葉原には、様々な都市伝説がある。\nその中に、究極の同人誌の話があるのは知っているな。	Akihabara is packed with urban legends. Have you heard the one\nabout the ultimate fan comic?
+6092	その同人誌は、あまりにもスゴイ内容である為、\nイベントやショップで販売ができず、秋葉原に封印されたという。	Word is, the contents are so out there insane that events and shops\ncan't sell it. But it's still locked away somewhere in Akihabara.
+6093	もう、そんな同人誌が存在していると考えただけで\n情熱を持て余す！　何としてもその同人誌で情熱を迸らせたい！	Just thinking about its existence is making my passion run wild!\nI must release it with that book!
+6094	うっ…ハァ…ハァ…ちょっと待て。\n急に大きな声を出したものだからイキそうになった…。	Urk... *pant* *pant* Hold on a sec. I almost passed out since\nI raised my voice so suddenly...
+6095	私自身が秋葉原を巡り、その同人誌を探し出したい\n気持ちはあるのだが、ご覧の通り、	I'd like to roam Akihabara and search for this fan comic,\nbut as you can see...
+6096	口では自分で探したい、探したいと言っても、\n体は素直なのだ。心と体は裏腹なのだ。	The heart is strong, but the flesh is weak.
+6097	というか過度なまでに敏感！　ああ、なんという不幸！\nこのままでは、私は永くはもたないだろう。	It's excessively sensitive! Oh, how could this be?! At this rate,\nI don't think I would last very long.
+6098	そこでキミには私に代わり、エロ同人誌を探し出してほしい。\nもちろん、報酬はたわわな果実のごとく弾む！	There's where you come in. I'd like you to search for this erotic\nbook for me. Of course, I'd handsomely reward you for your efforts!
+6099	まずは、同人誌と言えば中央通り北東にある、とらのあな。\nその付近で情報を集めてみてくれ！	If you think about it, the best place to search for fan comics is\nToranoana on Main Street Northeast. Find out what you can!
+6100	おおっ！　おおおおっ！　ハァハァ…。\nちょっと待ってくれ…あぁ、落ち着いてきた。	Oooh! OOOOOOH! *pant* *pant*... Hold on a sec... Okay, I've\ncalmed down.
+6101	待っていたぞ！　ずっと待っていたぞ！\n放置プレイだと思い込んで、じっと耐えていたんだ！	Yes! Finally! I've been waiting, enduring, as if my mistress had left me tied up and wanting. But now the wait is over!
+6102	どうだ、究極の同人誌は手に入ったのか？	You got it, right? The ultimate fan comic?
+6103	おおおっ、コレかっ！　これなのかっ！\nもう、情熱がっ！　情熱がっ！　早速見てみるぞ！	Oooh, this?! Is this it?! Oh, my passion! MY PASSION! Let me take\na look!
+6104	おおっ…お？　ぉぉ？　ぁぁ…。	OOOH...Oh? Ooh? Oh...
+6105	これが究極の同人誌？\n絵も内容も古くて、ちっとも情熱が迸らない…	This...is the ultmate fan comic? But it's so old. This doesn't ignite\nthe flames of my burning desire at all...
+6106	でも、まあ、これが時代の流れか…。やはり、\n今の時代の今の同人誌を楽しむのが一番ということか…	But, well, I suppose that's just how it is. This generation's fan\ncomics are more my thing, after all.
+6107	残念な結果になったが、スッキリしたよ。\nある意味では、スッキリはしていないけど。	What a bummer. Though, in a way, I'm kind of relieved.
+6108	おや、お客さん。\nその鋭い眼光は活きのいい同人誌をお探しだね。	Hello! Wait, let me guess: you're looking for a nice fan comic.
+6109	スゴイ同人誌を下さい。	Give me something awesome.
+6110	別に、探してないんだからねっ！	Do I really look like the type who'd be searching for one?
+6111	ハードコアな気持ちになりたい！	Got anything...dirty?
+6112	おお、あるよ、あるよ。\n産地直送、イキのイイ同人誌たちが勢ぞろいだ！	Oh, we got plenty of that. We have a line-up of great fan comics\nstraight from the distributor!
+6113	今、人気なのはこの作家さんかねぇ。\n王道な展開ながら、絵柄の良さでビシっと決めてくる！	The current hit right now is this author. The story development is\nnothing wild, but the art is to die for!
+6114	あと、こっちの作家さんもおススメだ。\n絵柄はイマイチだが、実用性バッチリ！	Next, I also recommend this author here. The design may be\nlacking, but its practicality is spot-on!
+6115	え、探しているのはコレじゃないって？	Huh? This isn't what you're looking for?
+6116	またまた～　そんな事言って、\n本当は探してるんでしょ？　夜のお供！	Now, now. You don't mean that. You're actually looking for them right?\nSomething to help you at night!
+6117	この仕事を始めて3年も経つとね、\nお客さんの考えている事なんてお見通しなのよ。	I've been at this job for three years. I've gotten good at reading my\ncustomers.
+6118	お客さん、同人誌探してる顔してる！　正に同人顔！	And right now you've got the patented "addicted to fan comics"\nexpression!
+6119	え、そんな事を言われても嬉しくないって？\nそれは失礼しました。	Huh? You're not happy to hear that? Please excuse me, then.
+6120	それじゃ、どんな同人誌を探しているの？	Well, what kind of fan comic are you looking for?
+6121	って、紹介する前に一つ言っておくとね、\nこの同人誌は、何人もの犠牲者を出しているんだよ。	Hmm, well before this goes further, a word of caution. This comic\nhas already claimed multiple victims.
+6122	あまりにハードな内容過ぎて、他の同人誌では\n物足りなくなり、この同人誌無しでは生きられない体に…。	It goes so hard that other comics just can't satisfy the same way\nafter you read it. You'll end up unable to live without it...
+6123	え、怖いから止めておくって？\nそっか、それは賢明な判断だ。	Huh? You're scared so you'll pass? A wise decision.
+6124	それじゃ、どんな同人誌が良いんだい？	Now then, what kind of fan comic are you looking for?
+6125	なるほど、秋葉原の都市伝説で語られている、\n究極のエロ同人誌を探しているのか。	I see. You're after Akihabara's urban legend, then.
+6126	う～ん、うちではそんな同人誌は扱っていないなぁ。\nうちのはどれも、表向き健全で通っているからね。	Sorry, but we don't carry that one. Or anything like it, really. All of\nour books are safe for the public.
+6127	そういう同人誌なら、地下の同人情報に通じた人に\n話を聞いてみた方が良いんじゃないか？	Your best bet for those kinds of books is to check in with\nunderground fan comic groups who are better informed.
+6128	ちょうど、中央通り南西には、地下に店を構えている\n同人ショップがある。そこに行ってみるといいよ。	You should see if the underground comic shop on Main Street\nSouthwest has what you seek.
+6129	ああ、いらっしゃぁい。何かぁ、お探しですかぁ？	Welcome, welcome. Can I help you find something?
+6130	え、究極の同人誌を探してるぅ？\n地下に通じた人ならわかるんじゃないかってぇ？	Oh, you're looking for the ultimate fan comic? And you came here\nbecause you think we know where to find it?
+6131	あ～あ～う～、それは無いですよぉ。店の場所が\n地下ってだけで、裏事情には通じてないですからねぇ。	No can do, sorry. Our shop might be located underground, but that\ndoesn't mean we have all the hush-hush intel.
+6132	う～ん、でも、秋葉原のどこかに、同人の歴史や\n業界の裏に通じている人が居るって聞いた事があるにぇ。	Hm... That being said, I did hear about someone who knows\neverything about the history and backdoor comic industry.
+6133	そうそう、裏通りだ。裏通りのあの人なら、\nきっと探している同人誌について知っていると思うよ。	Oh yeah...Side Streets. Just hit them up on the Side Streets\nand I'm sure you'll get more info on what you're looking for.
+6134	キミは同人誌を探している。間違いないかな？\nおっと失礼。私は秋葉原の同人誌の歴史を見て来た男。	You're looking for a fan comic. Am I right? Oh, pardon me. I'm a\nman who as witnessed the history of fan comics in Akihabara.
+6135	故に、キミの様な同人誌を探している者を見かけると\nどうしても放っておけなくてね。	So, if I see someone like you looking for a fan comic, I just have\ncan't leave them alone.
+6136	かつてこの通りの雑居ビルには、後に大手となる\n同人誌ショップが店を出していたんだよ。	This place used to house a fan comic shop that became one of the\nmajor retailers later on.
+6137	今はメイドであふれるこの場所は、\n同人誌の歴史にとって始まりの聖地。感慨深いねぇ。	These days it's only crammed full of maids, but people need to\nremember it's holy ground. A vital piece of fan comic history!
+6138	おっと失礼。私の悪い癖だ。\nすぐに昔を懐かしみ、語り始めてしまう。	Ahem. Apologies. Bad habit. Whenever I get to talking about the\ngood old days I start to ramble.
+6139	そう言えば、キミは同人誌を探しているんだったね。\n良かったら話を聞かせてくれないか？	Oh yes, you were looking for a fan comic. If it's okay with you,\ncould you tell me your story?
+6140	なるほど、キミは都市伝説で語られている、\n究極の同人誌を探している訳か。ふむふむ、面白い。	So you're looking for the ultimate fan comic of legend. Interesting.
+6141	それでは、少し、昔話をしよう。\nこれは今から15年以上前の話になる。	Let me tell you a tale, then. One that happened over 15 years ago.
+6142	田舎からマンガ家を目指し上京して来た男がいた。\n彼は情熱は持っていたが、お金は持っていなかった。	There was a man who came to the city to become a comic artist.\nHe had no money, but the passion to create burned bright in him.
+6143	そんな彼は、生活の糧を得るために同人誌を描いたんだよ。\n当時流行っていた、ギャルゲの同人誌をね。	To make a living, he drew fan comics based on a dating sim hugely\npopular around that time.
+6144	そして、その同人誌は飛ぶように売れた。\nイベントでもショップでも、面白いぐらいにね。	And those books sold like hotcakes. They were flying off shelves\nat events and shops.
+6145	多分、キミが探しているのは、\nその男の書いた同人誌の総集編の事だろう。	I believe the book you're looking for is a compilation of those\ncomics the man drew.
+6146	しかしその熱狂の中、男は夢を忘れ去ってしまった。\n結果、マンガ家にはなれず、時代と共に同人誌も売れなくなった。	But during that rush of fame, the man forgot his dream. In the end,\nhe never went professional, and sales dried up.
+6147	そしてその男は、今も当時の熱が忘れられず\n同人業界の片隅でひっそりと暮らしている。	His ever-burning passion keeps him tucked into a corner of the fan\ncomic industry to this day.
+6148	まあ、その男って言うのは私の事なんだがな。	Asyou may have guessed, that man is me.
+6149	総集編を出したのはいいが大量に売れ残ってしまって、\nどうにか処分しようと都市伝説を流す事にしたんだ。	I did release a compilation, but there was nearly zero interest. I had\nso many to get rid of that I decided to spread the urban legend.
+6150	キミの様に、都市伝説に釣られて\n私の同人誌を求める者がやってくると信じてね！	All in the hopes that someone like you would take the bait and\ncome searching for it!
+6151	これは、話を聞いてくれたキミに、私からのプレゼントだ！	As a gift for listening to my story, here, have a copy!
+6152	イマイチ納得がいかないが、究極の同人誌を手に入れた。	For some reason I feel a little unsatisfied, but at least I got the ultimate fan comic.
+6153	是非読んでくれ。感想はSNSで拡散してくれたまえ！	Please read it! And don't forget to share on social media!
+6154	おうおう、よく来てくれたね。\n依頼してだいぶ経つから、もう来ないかと思ってたよ。	Oh, you came. I made that request some time ago, so I half-\nexpected you not to show.
+6155	ああ、自己紹介をしなくちゃな。俺は、碓氷峠 英二。\nこの界隈では名の知れた、抱き枕の愛好家だ。	Ah, yeah, guess I should introduce myself. Name's Eiichi Usuitoge.\nI'm a prominent member of the body pillow community.
+6156	早速だけど、彼女に奪われた、\n俺の抱き枕を取り戻してほしいんだ。	I'll get right to the point. My girlfriend took my body pillow, and I'd\nlike you to get it back.
+6157	事の経緯を説明すると、俺が部屋で一人の時、\nいつものように抱き枕をペロペロ、チュウチュウしてたのよ。	See, it's like this. I was in my room like normal, by myself, getting\nclose and comfortable with my body pillow.
+6158	わかるだろ、抱き枕をペロペロ、チュウチュウだよ。\nそうすると、ほら、落ち着くじゃねぇか。	You get what I'm saying, right? A little of this, a little of that... It just\nhelps you feel more at ease.
+6159	そんな感じで、いつものようにペロペロ、チュウチュウ\nしてるとな、そこに彼女がやって来たんだよ。	And while I'm showing my pillow some love, my girlfriend busts in.
+6160	抱き枕をペロペロ、チュウチュウしている所を\n見られた被害者は俺だってのに、彼女は何故か大激怒。	It was just a little cuddling and smooching -- I'm the victim here! --\nbut she was seeing red for whatever reason.
+6161	彼女は俺から、唾液でベットベトになった抱き枕を\n取り上げると、処分すると言って秋葉原に飛び出していった。	She yanked away my saliva-drenched pillow and told me she was\ngoing to Akihabara to get rid of it.
+6162	まったく、なんて日だっ！	Can you believe it?!
+6163	そんなわけで、あんたには秋葉原のどこかにいる\n彼女を探し出して、俺の抱き枕を取り戻してもらいたい。	So I'm asking you to search for her in Akihabara and get back my\nbody pillow.
+6164	あんたには秋葉原のどこかにいる彼女を探して、\n俺の抱き枕を取り戻してもらいたい。よろしく。	I'm counting on you.
+6165	ああ、戻ってきたようだね。抱き枕は取り戻せたかい？	Oh, you're back. Were you able to retrieve the pillow?
+6166	って、チギリ！　なんで、お前までここに？	Whoa, Chigiri! Why are you here?
+6167	この人に、事情を説明したら解ってくれたのよ！\nもう、抱き枕の事は諦めなさいっ！	He told me everything, Eiichi! Just give up on the body pillow!
+6168	くそっ、なんて日だ！　こうなったら、\nお前たちを倒して抱き枕を返してもらうまでだ！	Dammit, what a day! If that's the case, I'll take you both down\nand get my pillow back!
+6169	ううう、負けてしまった…まったく、なんて日だ…。	Uuuh, I lost... Seriously, this day sucks...
+6170	英二、ごめんなさい。\n私、アナタが抱き枕を大切にしているは知っている。	I'm sorry, Eiichi. I know how much you love that pillow.
+6171	それと同じぐらい、私にとってあの部屋は大切な場所なの。\nこの抱き枕の臭いが原因で、あの場所を失いたくないの。	But that apartment is important to me as well. I don't want to be\nkicked out over an odor from a body pillow of all things.
+6172	…そうか、わかったよ。まったく、なんて日だ。\n俺にとって、本当に大切なものが何か解るなんてな。	...I see. I understand. Man, what a day. To think I would find out\nwhat I truly cherish.
+6173	なあ、あんた。何の礼にもならねぇかも知れねぇが、\nこの抱き枕をもらってくれないか？	Hey, you. You probably don't have any need for it, but would you\nmind taking this body pillow for me?
+6174	俺にはもう、必要ないんだ。\n俺には、最愛の人、チギリがいるからな。	I have no need for it anymore. Because Chigiri is the love of my life.
+6175	英二…私も、英二の事が大好きっ！	Oh, Eiichi... I love you too!
+6176	じゃあ、俺達は帰るぜ。チギリとの愛の巣にな！	Now, let's go home. To our beloved nest!
+6177	おお、あんたか。\nどうやら抱き枕を取り返してくれたようだな。	Oh, it's you. Looks like you managed to get my pillow.
+6178	ありがとう、これで安心して眠る事ができるよ。\nところで、チギリの様子はどうだった？　怒ってたかい？	Thanks. With this back, I can sleep in peace. But, uh, how was\nChigiri? Was she very angry?
+6179	ええっ、この抱き枕が原因で部屋を追い出される？\nチギリはそんなこと一言も…それに実家に帰るって！	What? We're going to be evicted because of the pillow? I had no\nidea... And Chigiri's staying with her parents?!
+6180	ううう。抱き枕がそんなに迷惑をかけていたなんて…。\nまったく、なんて日だ！	Uuuh. To think how much trouble this pillow was bringing...\nThis day has been the worst!
+6181	すまない、キミに抱き枕を取り戻すよう依頼を\nしておきながら、やはりチギリの存在には代えられない。	Sorry. I know I requested that you get my pillow back, but I don't\nwant to lose my girlfriend because of it.
+6182	抱き枕はキミにあげるよ。\nそれじゃ、俺は急いでチギリを追いかけないと！	Take the pillow. I've got to get to Chigiri ASAP!
+6183	ありがとう、これで安心して眠る事ができるよ。	Thanks. With this back, I can sleep in peace.
+6184	おや、なんだか雰囲気がおかしいね。どうしたんだ？	Hm? You seem to be acting funny. Something wrong?
+6185	彼女の次は、俺を倒すって？　まったく、なんて日だ！\nいったいどこで、そんな話になったっていうんだ？	You took her down, but you're going to take me down too? What the\nhell? Damn, what's up with you?
+6186	そうか…俺達二人をぶっ飛ばしたのは、\nそういう理由だったのか…。	I see. So that's why you took us both out.
+6187	彼女が抱き枕を勝手に処分しようとしたのも悪い事だが、\n俺も抱き枕の臭いに関して配慮が足りなかった…。	I hated her for trying to toss out my pillow like that, but, to be\nfair, I did kinda let it get a little funky. Okay, a lot.
+6188	ホント、キミの言う通りだ。\n大切な事に気が付かせてくれてありがとう。	Seriously, you're absolutely right. Thank you for reminding me on\nwhat's truly important.
+6189	帰ってチギリに謝り、話し合ってみる事にするよ。\nまったく、なんて日だ…。	I'm going back to apologize and talk it out with Chigiri.\nSeriously, this day has been terrible...
+6190	この抱き枕はキミにあげよう。これには僕の汁という汁の\n全てがしみ込んでいる。大切にしてくれよな。	I'll give you this pillow. All my sweat is soaked into the fibers. Make\nsure to take good care of it.
+6191	何、あんた？　私に何か用？\nえ、依頼を受けて抱き枕を取り返しに来た？	Who're you? Did you need something from me? Huh? You accepted\nmy boyfriend's request to retrieve his body pillow?
+6192	あの野郎、反省をするどころか、人に依頼して\n取り戻そうとするなんて、本当に見下げ果てた男ね。	That bastard... You'd think he'd take this time to realize the error of\nhis ways, but no, he just wants his pillow. How pathetic.
+6193	え、何で人の大切にしている物を捨てるのかって？\n私だって、人の物を捨てるなんて事したくないわよ。	What? Why would I steal someone's treasured item? You think\nI'd like to do this kind of stuff?
+6194	でも、仕方ないじゃない。これ、臭いのよ。\n毎日の様になめているのに、ろくに洗濯しないから。	But this can't keep going. This thing stinks. He slobbers all over it\nevery day, and barely washes it. It's disgusting.
+6195	大家さんから何度も何度も、\n近所からクレームが入ってますよと注意されてて	I've gotten multiple messages from the landlady warning me that\nthe neighbors have been filing claim after claim about it.
+6196	ついに先日…臭いが解決できないなら、\n退去してくれって泣き付かれたのよ！	And just the other day she came to me in tears, begging us to\neither get rid of the smell, or to throw it out!
+6197	臭いのあまり両隣が引っ越しして、新しい入居者も\n決まらない有り様じゃ、大家さんに何も言えないでしょ！	If tenants are fleeing to get away, and new ones refuse to move\nin, of course the landlady would want something done about it!
+6198	これでも私が悪いって言うの？\nあの部屋は私が一人暮らしを始めた思い出の場所なのよ！	Can you still claim that I'm the antagonist? That place holds the\nmemory of the first time I began living on my own!
+6199	一緒に暮らした彼氏の抱き枕のせいで追い出されるなんて\nそんな悲しい退去なんてあまりに悲しすぎるでしょ？	Getting evicted over your boyfriend's body pillow. Isn't that just the\nsaddest, most embarrassing thing you've ever heard?
+6200	そうだ、それじゃこういうのはどうかしら？	You know what, how about this?
+6201	私があんたを雇うわ。一緒に英二を倒しましょう！\nそして、改心させて抱き枕を諦めさせるのよ！	I'll hire you. Let's beat Eiichi together! We can put him through a little\ndetox after, and get him to give up on the body pillow.
+6202	よし、そうしよう！	You got a deal!
+6203	依頼を受けた以上、それはできない。	I accepted his request first, sorry.
+6204	ぶっ飛ばせればどうでもいい	Hey, as long as I can take someone down, I'm game.
+6205	ありがとう。助かるわ。\nそれじゃ早速、英二をぶっ飛ばしにゆきましょう！	Thanks, I mean it. Time to whip some sense into someone who has\nit coming!
+6206	そうね、確かに仕事として受けた以上、\n話を曲げる事なんてできないわよね。	I understand. You can't go back on it, can you?
+6207	いいわ、それも仕方ない。\n私は私の生活を守る為、自らの手で戦う事にするわ！	I guess I have no choice but to fight to protect my way of life with my\nown hands!
+6208	ううう、負けてしまったわ。でも仕方ない。\nこれが戦いの結果だもの…。	Oww. I lost. I won't try to backtrack or anything; you won fair and\nsquare.
+6209	どうぞ、くっさい抱き枕は返すわ。\n私は実家に帰って、英二との関係を考え直す事にするわね。	This smelly pillow is your responsibility now. I'm going to crash at my \nparents' place while I reevaluate whether it's worth it to be with Eiichi.
+6210	（さあ、依頼主の待つ、ジャンク通りへ帰ろう）	(Time to return to Junk Street where my client is waiting.)
+6211	ええっ、どういう事なの？\nと、とにかく抱き枕は渡せない！　行くわよっ！	Huh? Just what are you saying? Wh-Whatever, I won't give you this\npillow!
+6212	ううう、負けてしまった。この抱き枕は渡すわ。	Oww. I lost. Fine, take the pillow.
+6213	もしかして、英二もぶっ飛ばすつもりなの？	Are you planning on beating up Eiichi, too?
+6214	ふふふ、あんたにぶっ飛ばされる事で、\n英二の気持ちも変わればいいんだけど…ね。	Ha ha, wouldn't it be great if he changed his tune, too? One can only\nhope.
+6215	おやおや、依頼していたヤツが\n来たようですよ、ヨミー様。	Oh! It seems the one we requested has appeared, Lord Yomee.
+6216	ホッホッホ、よく来てくれたね。\n今日は折り入って、アンタに頼み事があってね。	Oho! You came. We have a special favor to ask you.
+6217	ヤミー、説明してやりな。	Would you please take care of the explanation, Yamee?
+6218	実は、秋葉原にレアなセル画が\n出回っているって噂があるのよ。	Apparently, there is a rare animation cell floating about in\nAkihabara.
+6219	それを手に入れたいんだけど、ボクちゃん達、\n秋葉原のお店には何でか出入り禁止になっちゃってて	We are eager to obtain it, but for some reason the shops in\nAkihabara have banned us from entering.
+6220	自分たちで探したり、買ったりする事が\nできないのよ。トホホホ…。	So, you can see how this hampers us from purchasing it.\nIt makes us want to cry.
+6221	そこで、私達の代わりに秋葉原を巡って、\nそのレアなセル画を探して来て欲しいってわけ。	That's where you come in. We'd like you to search Akihabara high\nand low for that animation cell.
+6222	レアなセル画を手に入れられれば、\nきっと、ヤジロベー様もお喜びになられるはず！	Obtain it, and even Lord Yajirobe is certain to be pleased!
+6223	ともかく、セル画を探して来てちょうだい。\n鑑定眼を持つ店員が、ジャンク通りに居るからよろしくね。	Either way, I'd like you to find the animation cell. An expert clerk\nis on Junk Street so go check them out.
+6224	どうやら、無事に戻ってきたようね。\nさあ、そのセル画をこっちにわたすのよ～ん！	Ah, you've safely returned. Now it's time for you to hand over the\nanimation cell, if you please!
+6225	なに？　セル画を粗末にするなら渡せない？\nそんな事どうでもいいんだよ。こっちに渡しな！	What? You won't give it to us if we're just going to be reckless\nwith it? Who cares about that. Now hand it over!
+6226	抵抗すると、全国3千万の\nボクちゃんのファンが黙ってないのよ～ん！	If you continue to refuse, our 30 million fans won't accept this\nquietly!
+6227	まったく、癇に障るヤツだねぇ。\nヤミー、やっておしまい！	UGH! The NERVE of this guy! Yamee, take care of him!
+6228	アイアイ、サッサカサー！	Ya got it, boss!
+6229	アイタタタ…\nやられてしまいましたね、ヨミー様。	Ow ow ow... I was defeated, Lord Yomee.
+6230	まったく、アンタがドジだからこうなるんだよ！\nこの、スカポンティアンヌ！	UGH! Honestly, it's because you're such a klutz that we keep losing!\nWhat a brainless bonehead!
+6231	どうだい、彼に負けて少しは反省したかい？	How does it feel? Have you reflected on your actions at all?
+6232	な、何でお前がここに居るんだ？	You! Why are you here?
+6233	店に出入り禁止にしただけじゃなく、\n笑いに来たってのかい？	Not only are we banned, but are we to be laughed at as well?
+6234	そうじゃない。笑ったりしないさ。	No, I won't laugh at you.
+6235	今回、自警団が協力してくれたから、\n言った方が良いと思ったことがあってね。	Since the Freedom Fighers were called in, I thought I should\nexplain.
+6236	キミ達がタイムドキュンを好きすぎて、\nそういう行動をしてることは解るんだ。	You both are ardent fans of Time Kaboom, so I understand why you did\nwhat you did.
+6237	でも、好きだからって\n何をしてもいいわけじゃない。	But, just because you love it doesn't mean you can do whatever\nyou want.
+6238	みんなが同じように楽しむ為に、\n順番や常識、ルールを守っているんだよ。	In order for everyone to enjoy it, the fans all follow the rules and etiquette.
+6239	確かに、そうかもしれなわね。\n今度から気を付けるよ～ん…。	I suppose you are right. We'll do better next time.
+6240	でも、気を付けるのは今度から！\n今回は、セル画を頂いて行くわよっ！	But not today! That animation cell is ours now!
+6241	大丈夫、追わなくていいよ。\n彼らが持って行ったのは複製セルだから。	It's fine, you don't need to give chase. That was just a replica they\ntook.
+6242	今回のことで彼らも少しは\n解ってくれたんじゃないかと思うよ。	I get the feeling you managed to beat them into learning to be at\nleast a little bit better.
+6243	今度は常識やルールを守ってくれるって\n約束もできたし、良かったんじゃないかな？	They promised to follow the rules next time, and I expect they plan\nto do just that.
+6244	依頼を破ってまで、協力してくれてありがとう。\nさすがは秋葉原自警団だね。	Thank you for your help, even if it meant you had to go against the request.\nI can always trust the Akihabara Freedom Fighters.
+6245	は～っはっはっはっ！　待っていたぞ諸君。\n我が名は客間！　鳳凰ＩＮ客間だ！	HA HA HA HA HA! I have been waiting for you. I'm known as\nKyakuma! Kyakuma IN Houou!
+6246	私の招待に応じてくれて、たいへんうれしく思う。\n早速だが、依頼内容を説明しようと思う。	I'm pleased that you decided to respond to my request. Let's get \nright into it, then.
+6247	このサイバー都市、秋葉原のどこかに在ると噂される\nレトロパソコン、IPM5100を探し出してもらいたい！	I need you to hunt down an elusive retro PC, the IPM5100! It's hidden\nwithin the winding depths of this cyber city of Akihabara!
+6248	機関が監視している可能性がある為、詳細は省くが、\n我々の敵は世界転覆を目指すセレソ！	As there's a chance they might be watching us, I'll be brief: our\nenemy is CERESO, and their end goal is the downfall of society!
+6249	セレソの魔の手によって世界に降りかかろうと\nしている危機を回避する為と理解してくれればいい！	This mission is vital to prevent CERESO from enacting their sinister\nplans of endangering the planet!

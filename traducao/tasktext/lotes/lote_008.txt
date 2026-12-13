@@ -1,0 +1,250 @@
+2000	買うことにした	I'd like to purchase something. 
+2001	もう少し見る	I'll keep looking. 
+2002	もう少しじっくり見たいのですね。\nどうぞどうぞ、ご覧になってください。	You want to look more closely, I see? Please do so. There's no hurry.
+2003	いやいやいや、考えなおすなんて言わないで、\nぜひ私達どもの絵を御覧ください！	Oh no, no, no, there's no reason to think about it. Please, take a look at\nour art!
+2004	ここまできたら、ただでお帰りいただくわけには\n参りませんね…\n身ぐるみはがさせていただきます。	We're not going to let you just go home when you came all the way\nhere... We'll strip you of all your possessions.
+2005	いやいやいや、やめるなんて言わないで、\nぜひ私達どもの絵を御覧ください！	Oh no, no, no, there's no reason to say that. Please, take a look at our\nart!
+2006	この出会いは奇跡なんですよ。\nこの機会を逃してはなりません！	This encounter is what you might call "destiny". Don't let this chance\nescape you!
+2007	そうでしょう、そうでしょう。\nここで買わなきゃ男がすたる！\nぜひ私達どもの絵を御覧ください！	Now you're starting to understand. If you don't buy now, your manhood\nwould go obsolete! Chop! Gone, just like that! Please, take a look at our\nart!
+2008	そうでしょう！\nなんて日だ！\n今日はいったいなんて日だ！	Now you get it! What a day this is! What! A! Day!
+2009	結局、絵を買ってしまった	I ended up purchasing one of the paintings. 
+2010	私達を倒したからって、いい気にならないでね。	Don't get so cocky just because you won. 
+2011	今に第五、第六のエウリアンが現れるわ。	Soon, the ringers will take our places. The DX model Artliens with\nserial numbers 005 and 006A will come.
+2012	首を洗って待っていることね。	Say your prayers, <first>!
+2013	私が踏み台にされた…？	Was I just used as a stepping stone...?
+2014	さあ、いくわよ	Here we go.
+2015	それはそれは素晴らしい作品ですよ。	That is a wonderful piece of work.
+2016	本気でお勧めできます。	I highly recommend it.
+2017	お若いのに本物を見向く眼を\nもってらっしゃるのですね。	You're young, but you seem to have the eyes of a professional.
+2018	とりあえず、ご覧になるだけでも\nいかがですか？	How would you like to take a peek?
+2019	優れた絵画は、あなたの生活に潤いを\nあたえますよ。	This soothing painting would greatly improve your lifestyle, wouldn't it?
+2020	この絵を手に入れた人たちは\nみんな幸せになってます。	Yes! Those who purchased this piece are all living in so much happiness\nand good fortune that they're smoking rainbows. 
+2021	そうでしょう！\nあなたは素晴らしい決断をなさいました。	I agree. You have made a wonderful decision.
+2022	キャー、信じられない！	AAAH! This cannot be!!
+2023	追い込むわよ	Let's get 'im!
+2024	リフレクソロジー効果もありますよ。	This will positively improve your reflexes. You heard right!
+2025	金運、健康運も上昇します！	This will improve your happiness and bring good fortune!
+2026	私達が声をおかけしたのは\n間違いじゃなかった！	We couldn't go wrong, speaking with you!
+2027	見るのは無料ですからね。\n無料、無料、無料です！	Looking is free, you know? Free, free, freeee!
+2028	今なら分割手数料は当社で\nお支払いします！	Just for you, we'll give an extra special discount!
+2029	私たちはあなたに幸せになって\nほしいだけなんです！\nどうしてわかってくれないんですか！！	We just want you to be happy! Why don't you understand that?!
+2030	そうでしょう！\n人生が変わりますよ！\n明日から新しいあなたの誕生です！	Thanks for understanding! I guarantee your entire life will change!\nTomorrow, you'll be born anew!
+2031	おお、来てくれてありがとうございます。	Oh, thank you very much for coming.
+2032	残念なことに、またしても抗議行動が\nおきてしまいました。	Unfortunately, another protest movement is going on right as we speak. 
+2033	今や、自分たちで自分を煽っているような\n状態です。	Right now they're working themselves up into quite a fervor. It's getting\nso bad that they're even starting to fight amongst themselves. 
+2034	暴動になる前に止めてほしいのです。	I want you stop them before this gets out of hand.
+2035	え！？\n今回は引き受けていただけないのですか！	Huh?! You don't want to do it this time?!
+2036	これ、少ないですけど\n受け取ってください。	It may not be much, but I'd like to give you this. 
+2037	二つ名：「ネオ・アイドルバスター」を獲得した	I've earned the 'Neo Idol Buster' title!
+2038	そうや、そうや！	That's right!
+2039	なんやアンタ！	Who the hell are you?!
+2040	ウチらに文句でもあるんか？	You got a problem with us?
+2041	文句ないです	I support your fight against THE MAN. 
+2042	やめさせる	You need to cut it out. 
+2043	ウチらは４８人やで？\nホンマに戦うんか？	You know there's like, forty-eight people here, right?\nYou really gonna tell all of us to cut it out?
+2044	さっさと始めよう	Let's get this over with.
+2045	やっぱりやめます	Eh... Have fun protesting. 
+2046	かかってこいや！	Bring it on!
+2047	ふん、口ほどにもないわ。	Cool. Then let's keep up with the protesting!
+2048	ウチらの結束力をなめんといて！	You've been underestimatin' our tenacity.
+2049	邪魔や！	Outta the way!
+2050	わあ、ほんとに来てくれた！	Wow, you really came!
+2051	ありがとうございます。	Thanks soooo much!
+2052	ヨドバシの前に、チャラい男の子たちが\nたむろしてて困ってるんです。	There's a bunch of super, mega annoying guys hanging out in front of\nYODOBASHI AKIBA. I'm getting kind of freaked out, to be honest. 
+2053	お店に入ろうとするたびに声を\nかけてくるし、断ってもしつこいしで\n本当に困っているんです。	Every time I head over here, they come up to me and ask me out\nsomewhere. I seriously reject them every time, but it's, like, not working!
+2054	なんとか止めさせてください。\nお願いします。	Please put a stop to them. Please! I'm begging you. 
+2055	「女装」ができるようになった	You can now dress like a girl. Awesome!
+2056	「男装」ができるようになった	You can now dress like a boy. Hot. 
+2057	連中はヨドバシ前にいます。	They're hanging out in front of YODOBASHI AKIBA. 
+2058	二度とアキバに来ないように、\nキツーイお仕置きを\nしちゃって下さい！	Like, teach them a lesson so hardcore they never want to come back\nto Akiba again!
+2059	本当に助かりました！	You are so, totally awesome!
+2060	これで不快な思いをしないで済みます！	Can't believe I won't have to worry about those jerks anymore. 
+2061	これ、少ないですけど気持ちです。	Take this as my thanks, okay?
+2062	二つ名：「ナンパを狩るモノ」を獲得した	I've earned the 'One Who Hunts Playboys' title!
+2063	男には用はないちゃら～。	Fuck off. I don't got no time for dudes, yo.
+2064	オレたちと遊びにいこうちゃらよ～。	Hey, gurl. Why don't you come play with us, yo?
+2065	もちろん遊んでやるぜ、足腰立たなくなるまでな	Well, okay, but you might walk a little funny in the morning.
+2066	その腐った性根を叩きなおしてやる	I'm gonna beat you up and take your lunch money. 
+2067	もう、そんな口はきけないようにしてやるぜ	You'll never say those words to another girl again!
+2068	げげっ！お前は男の娘！	YOOOOOOOOOOOOO! You're one of those?!
+2069	なんて乱暴な口をきく女ちゃら～！？	This chick's got a filthy mouth yo!
+2070	こんなオトコオンナみたいなヤツは\n願い下げちゃら～。	YOOOOOOOOOOOOOO, you a chick-looking dude or somethin'?!
+2071	ヤロウはあっちいけちゃら～。	Dudes can go piss off, yo.
+2072	オレたちと遊ぶちゃら～！	Ya gotta go with us, yo!
+2073	男なのちゃら～！？	Right now I'm like, YOOOOOOOOOOOOO, this chick's a dude, yo!
+2074	凶暴な女はキライちゃら～。	I hate violent chicks, yo!
+2075	女の子が見えないだろちゃら～。	I'm only eyeing chicks, yo!
+2076	ねえねえ！\n遊ぶちゃら～！	C'mon gurl. We gotta hang, yo!
+2077	この変態野郎を\n叩きのめすちゃら～！	YOOOOOOOOOOOOO, I'm gonna have to beat this sick dude, yo!
+2078	こんな口汚い女は\n矯正してやるちゃらよ～！	YOOOOOOOOOOOOO, I'm gonna have to correct this filthy-mouthed\nbitch, yo!
+2079	注文の多いマザーボードというアイテムが\n必要になってしまってね。	I'm currently in need of a "Motherboard of Many Orders."
+2080	報奨ははずむから、探してくれないか？	I've a reward prepared for you, should you be up for the task of\nretrieving it for me. 
+2081	引き受けてくれるのか！	You'll accept?
+2082	それではお願いするよ！	Then please, find one for me as quickly as possible!
+2083	そ、そんな。	Oh... I see.
+2084	あんたたちが最後の希望だったのに。	That's disappointing to hear. You were my last hope. 
+2085	私はここにいるから、気が変わったら\n声をかけてくれ。	I'll be here so if you ever change your mind. Do stop by. 
+2086	注文の多いマザーボードを慎重に手渡した	[ I gingerly handed over the Motherboard of Many Orders. ]
+2087	これ、これだよ！	This... This is it!
+2088	まさにこのマザーボードだよ！	This is the motherboard I needed!
+2089	ん～ひさびさに感動しちゃったわ。	Mmm... I haven't felt a rush like this in some time. 
+2090	ありがとう！これはお礼さ。	Thank you. Here's that reward I promised. 
+2091	5000円を受け取った	[ I received ¥5,000 as a reward. ]
+2092	また、何かあったらよろしく頼むね。	If there's something else I need, I'll be certain to send a request. 
+2093	引き受けてくれる気になったのかい？	Have you decided to accept it?
+2094	注文の多いマザーボード！？	A Motherboard of Many Orders?! That's--!
+2095	そんなアイテムは聞いたことがないな。	...something I've never heard of before. 
+2096	注文の多いマザーボートっていうパーツに\nついてなんだけど…	Concerning the Motherboard of Many Orders...
+2097	みんなに聞いてみたんだが、\n誰も知らないみたいだ。	I've asked my usual contacts, but it appears everyone else is as\nunfamiliar with the name as I am. 
+2098	お前の妹もパソコンに詳しかったよな。\n聞いてみたらどうだ？	Your sister seems savvy enough with computers. Perhaps she might\nknow something?
+2099	本当にあったんだな。\n近づくだけで禍々しい気配を感じるよ。	Oh, it's real, all right. Just approaching it manages to raise the hairs\non the back of your neck. 
+2100	注文の多いマザーボード……か。	A Motherboard of Many Orders, huh?
+2101	にぃに、お金持ってきた？	You got any cash, o bropulent one? 
+2102	にぃに、なに？	What's up, Bro?
+2103	注文の多いマザーボード？	A Motherboard of Many Orders?
+2104	ん～と。	Hmmm...
+2105	ちょっと待ってね。	Give me a sec. 
+2106	なにやらガサゴソ探している	(She seems to be looking for something...)
+2107	ふぅ、お待たせ！	*phew* The wait is over.
+2108	あったよ。	I found it.
+2109	でもタダっていうわけにはいかないな～。	However, I'll not just hand this over. Your adorable little sister requests\ncompensation. 
+2110	３万円	¥30,000. Cough it up. 
+2111	（いくら妹に渡そうか……）	(How much should I give her?)
+2112	せこっ！	You are so cheap!
+2113	今回は特別だからね！	I'll let it slide this once, though. But you owe me.
+2114	１０００円を妹に手渡した	[ I handed over ¥1,000. ]
+2115	もう！	Seriously?!
+2116	注文の多いマザーボードを受け取った	[ I received the Motherboard of Many Orders. ]
+2117	１万円を妹に手渡した	[ I handed over ¥10,000. ]
+2118	はい！	Here!
+2119	レアアイテムなんだから大事に使ってね。	It's rare, so be careful with it. 
+2120	このアイテムの価値をわかってるね！	Though I have no doubt you're well aware of the true value inherent\nin such a rare item.
+2121	３万円を妹に手渡した	[ I handed over ¥30,000. ]
+2122	はい、どうぞ。	Here you go.
+2123	何に使うか知らないけど、キケンな\nアイテムだから取り扱いは注意してね。	I don't know what you're going to use it for, but it's dangerous.\nI encourage you to practice caution when handling it.
+2124	にぃに、お金足りない！	Where's my money?! Stop procrastinating!
+2125	じゃあ、ゆずれないよ。\nお金ができたらまた来てね。	Then I refuse to give it to you. That is the law of equivalent exchange.
+2126	「サダコのビデオカード」というアイテムが\n必要になってしまってね。	I'm now in need of "Sadako's Video Card".
+2127	おぉぅ…、なんてことだ！	Ooh... How could this be?!
+2128	これでは研究が…。\nでも、あんたたちに無理強いすることは\nできないな。	Then my research will never... Oh, but I suppose I can't possibly force\nyou to do something this dangerous for my sake. 
+2129	私はここにいるから、引き受けてくれる気になったら\n声をかけてくれ。	Should you ever change your mind, I'll be waiting. 
+2130	手に入れてきてくれたのか！？	You were able to obtain it?!
+2131	サダコのビデオカードを慎重に手渡した	[ I gingerly handed over Sadako's Video Card. ]
+2132	おお！\nこりゃあ凄まじい妖気だね。	Oh, YES! What an astounding aura.
+2133	もしかして、あんたたち引き受けてくれる気に\nなったのかい？	Could it be... Are you willing to accept my quest now?!
+2134	サダコのビデオカード！！	Sadako's Vide--!
+2135	都市伝説になってる恐怖のアイテムだぞ。	*ahem* It Which Must Not Be Named. That item brings about a terror\nso primal with just the utterance of its name, yet confirmation of its\nexistence remains merely that of an urban legend. 
+2136	そんなアイテムを探すのはやめとけ。	I heavily advise you NOT to go looking for it.
+2137	どうしてもっていうなら、ちょっと仲間に\n電話して聞いてみるから待っててくれ。	But, since you are so insistent, I'll make a few calls.  
+2138	サダコのビデオカードっていうパーツに\nついてなんだけど…	Hello? I have a quick question. I need to know if you've heard anything\nabout...THAT. Yeah...that.
+2139	やっぱりそうだよな。	Hmm. That doesn't surprise me. 
+2140	手間かけさせて悪かったね。\nありがと！	Sorry to hold you up.
+2141	みんなに聞いてみたんだが、誰も知らないし\n知りたくもないみたいだよ。	I asked all of my contacts, but I'm afraid no one knows. 
+2142	お前の妹でもわからなかったのか。\nこれは難儀しそうだな。	Even your sister doesn't know, correct? This might be the most difficult\nchallenge yet. 
+2143	なんか情報が掴めたようだね。\nあんまり深入りするなよ。\nヤバそうなアイテムだし。	Looks like you've found a clue. I still think you should exercise\ngreat caution. That item is dangerous. 
+2144	うわ、そのアイテムの周りの空間だけ歪んで\n見える気がするよ。\n頼むからこっちに持って来ないでくれ。	Whoa! I think I can see the fabric of the cosmos warping around that\nitem. I'd rather you...not bring it anywhere near me. Thank you. 
+2145	さすがアキバだな。\nまだまだ、あんなアイテムがあるのかな。	I expect nothing less from Akiba. I wonder if other such items are hidden\nhere, waiting to be discovered. 
+2146	え？サダコのビデオカード！！	Huh? Sadako's Video Card?
+2147	そんなレアもの、私のコレクションにもないよ。	I don't even have that among my key items!
+2148	あったとしても譲らない。	Even if I did, I wouldn't hand it over. 
+2149	そういうアングラな情報が欲しいなら、\nやっぱ裏通り。	If you want that kind of underground info, you'll have to troll the side\nstreets.
+2150	行って聞き込みしてこいです。	Go! Before you curse us all!
+2151	情報は靴をすり減らして獲得しないとね、やっぱり！	As they say, the journey of a thousand miles begins with a single step.\nTake your first step outside into the world of information!
+2152	なっ、なによ！\n「おまいうｗ」なんて顔しないでよ。\nにぃにのばか！	What's that, "Look who's talking? （￣ー￣）" look? If that is a thinly\nveiled criticism towards me, I won't hear it, and I won't respond to it.
+2153	にぃになんて、フ～ンだ！\n何か知ってても教えてあげないヨ～だ！	... ... ... ...\nHpmh! See if I care, Brockhead! Even if I did know something, there's\nno way I'd tell you now!
+2154	え！？\nにぃに、本当に見つけたんだ！	Huh? You actually found it!
+2155	優秀な妹に似て、にぃにもちょっとだけ\n優秀ってことにしておく。	I suppose excellence runs in the family genes. I am a stupendous\nlittle sister, and it seems you're a pretty resourceful big brother to\nmatch.
+2156	なんだ、またお前か。	Oh, it's you.
+2157	サダコのビデオカードだと！	Sadako's Video Card?!
+2158	そんなものに手を出しているのか。	You're trying to find it?
+2159	オレは知らんが「秋葉原公園」にいる\n自由人に聞いてみろ。	I may not know of its whereabouts, but you can try asking the\nhomeless dude at Akihabara Park.
+2160	合言葉は……	The password is...
+2161	「三郷」	Misato.
+2162	「霊」	Rei. 
+2163	「飛鳥」	Asuka.
+2164	「神事」だ。	Shinji. 
+2165	忘れんことだな。	Don't forget it.
+2166	まさかとは思うが、合言葉を忘れたのか？	I'm sure you know it already, but just in case, do you need a refresher?
+2167	まあいい、もう一度教えてやるから忘れるな。	Just in case, I'll say it one more time. Don't forget it.
+2168	もう忘れないようにな。	Make sure not to forget it.
+2169	例のブツを手に入れたようだな。	Seems like you got the goods.
+2170	誰に頼まれたかしらんが、そんな物騒なものは\nサッサと手放したほうがいいぞ。	I don't know who asked for it, but you should get rid of that thing as\nsoon as possible.
+2171	ん？	Hm?
+2172	またおぬしか。\nふぉふぉふぉ。	You again. Heh heh. 
+2173	今度はなんじゃ？	What is it this time?
+2174	サダコのビデオカード！？	Sadako's Video Card?!
+2175	また、えらいもんを探しておるな。	What is up with you? Always looking for the craziest things...
+2176	さっさと合言葉を言え、合っていれば\n教えてやらんでもない。	Hurry up and say the password. If it's right, then I might have something\nfor you. 
+2177	美郷	Makoto. 
+2178	三郷	Misato.
+2179	味里	Mikasa. 
+2180	（最初のワードは……）	(The first word was...)
+2181	零	Aoi. 
+2182	霊	Rei.
+2183	麗	Reiner. 
+2184	（２番目のワードは……）	(The second word was...)
+2185	明日香	Akane. 
+2186	明日鳥	Armin. 
+2187	飛鳥	Asuka. 
+2188	（３番目のワードは……）	(The third word was...)
+2189	神事	Shinji. 
+2190	新二	Sasha. 
+2191	心事	Sayaka. 
+2192	（４番目のワードは……）	(And the fourth word was...)
+2193	残念ながら合言葉が間違いじゃ。	Sorry, but that's the wrong password. 
+2194	出直してくるんじゃな。	Try again later.
+2195	ふぉふぉふぉ。	Heh heh heh. 
+2196	わしゃ、寝るのに忙しいからの。\n合言葉をもう一回確認してくるのじゃな。	I'm gonna sleep. Get the password straight and come back later. 
+2197	またおぬしか。	You again. Heh heh heh. 
+2198	正解じゃ！	Correct!
+2199	ほれサダコのビデオカードをやろう。	Here's Sadako's Video Card.
+2200	サダコのビデオカードを受け取った	[ I received Sadako's Video Card. ]
+2201	墓まで持っていくつもりだったが、\nお主なら大丈夫じゃろ。	I was planning to take it to the grave, but I feel I can entrust you\nwith it.
+2202	不思議なオーラを持っておるからの。	You got some aura on you, kid.
+2203	それじゃあ、気をつけてな。	Whelp, take care.
+2204	さて、もう一眠りと。	Time for me to get some shut-eye.
+2205	Ｚｚｚ……Ｚｚｚ……	Zzz... Zzz...
+2206	アキバにいるカワイイメイドの\n写真が欲しい。	I require photographs of cute maids in Akiba.
+2207	にぃに的にポイントが高い\nメイドの写真を、五枚ほど\n撮ってくるといい。	Get about five shots of maids that you think look cute.
+2208	ミッション達成の暁には、\nお駄賃をくれてやります。	I'll give you a reward when you complete the mission.\nIf you complete it to my satisfaction, anyway.
+2209	自分が行けばいいのに	Go do it yourself.
+2210	一緒に行こうぜ	Let's go together!
+2211	自分で見たほうがよくね？	Don't you want to see them in person?
+2212	（さてどう答えようか……）	(How should I answer?)
+2213	……あまり外には……出たくない。	...I don't...wanna go outside...
+2214	いいから早く行くです。\n五人ぶんの写真を撮ったら戻ってきて。	Just hurry up and go! Come back when you have five pics.
+2215	にぃに、五人ぶんの写真が\n揃ってないと見ないよ。	Brotographer, if you don't have all five pics, I'm not going to look at\na single one of them. It's all or nothing. Now go!
+2216	にぃに、聞いたよ。	I heard something very interesting. 
+2217	メイドマニアに絡まれて、逃げ出して\nきたんだってね。	You were tangled up with some maid otaku and had to fall back. 
+2218	メイドさんが「カッコワルイ」って\n言ってたよ。	The maids said you were 'uncool'. 
+2219	さて、撮ってきた写真を見せてね。	Now, hand over those pictures.
+2220	メイドマニアからメイドさんを\n助けたんだってね。	You saved a maid from the maid otaku.
+2221	メイドさんが感謝してたよ。	She was apparently very appreciative.
+2222	メイドマニアに絡まれて、お金を払って\n許してもらったんだってね。	You were tangled up with some maid otaku, but you paid them off and\ngot their forgiveness. Like a lowly sewer rat.
+2223	あ……撮ってきてくれたんだね。	Oh... You got the pictures.
+2224	では拝見。	Let me see...
+2225	ほうほうふむふむ。	Hmm... Yes, yes...
+2226	結論。	I have come to a conclusion!
+2227	私の見立てでは、アキバで一番\nカワイイメイドはカティであると再確認。	I firmly proclaim that the cutest maid in all of Akihabara is still Kati!
+2228	それがわかっただけでも\n今回のミッションには価値があった。	Knowing that alone made the price tagged to this mission all worth it. 
+2229	にぃに、褒美をとらす。	Here is your well-deserved reward. 
+2230	下がるといいよ。\nにぃにに用はない。	You can leave now. I no longer require your assistance. 
+2231	二つ名：「メイドマニア」を獲得した	I've earned the 'Maid Maniac' title!
+2232	うむ、にぃい。\nよく来た！	Bro! Nice of you to show!
+2233	とても可愛くてキュートな妹から\nにぃに話がありやがります。	Your ultra cute sister has something to tell you.
+2234	１枚目のベストショット	First Place Pic.
+2235	２枚目のベストショット	Second Place Pic. 
+2236	３枚目のベストショット	Third Place Pic. 
+2237	４枚目のベストショット	Fourth Place Pic. 
+2238	５枚目のベストショット	Fifth Place Pic. 
+2239	よろしくお願いします～。	Good luck.
+2240	あの人、いつもここでニヤニヤしながら写真撮ってて、\nちょっと怖かったんです。	That man always giggled rather...sadistically whenever he was taking\nphotos. I must admit, it was uncomfortable. 
+2241	追い払ってくれて、\nありがとうございました☆	Thank you for taking care of him. ☆
+2242	見てましたよ。	I was watching.
+2243	お金払って許してもらうなんてサイテー！	Paying them money for forgiveness is pathetic!
+2244	きゃっ！	AAH!
+2245	ちょ、ちょっと！	He-hey!
+2246	オタク、なにやってんのかな！？	What are you doing?!
+2247	さ、さっきからボクが見つけた撮影スポットに\n来て邪魔するな！	This is MY spot! It's the ultimate location for maid photography.\nAnd I've turned maid photography into an ART FORM. 
+2248	こ、ここも他の場所もボクが見つけた\nメイドさん撮影スポットなんだぞ！	Th-that spot too! And that one! ALL of them are MINE. Only I can take\nphotos there!
+2249	撮影の邪魔になるからな。\nトーシローは他に行ってもらおうか。	You're gonna get in the way of my shoot. Why don't you hit the road, noob?

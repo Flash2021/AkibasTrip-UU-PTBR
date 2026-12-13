@@ -1,0 +1,62 @@
+# 3D886D20.bin JP 92C8B24C.bin
+0	Master	1949	で？　提案ってのは何だ？	Okay, so, what's this about a proposal?
+1	Shion	2707	入団早々、いきなりみんなに召集かけちゃってごめんね。	Sorry to call you all together so soon after joining the team.
+2	Shion	2708	例の組織と、大師本製薬の関係について、よ。	But this is regarding the connection between the\norganization and Daishihon Pharmaceuticals, so I figured\nyou wouldn't mind.
+3	Shion	2709	私の見立てでは、大師本製薬は資金を提供する代わりに、\n組織から何らかの見返り……	I've deduced that Daishihon is funding the organization,\nand receiving some form of compensation in return.
+4	Shion	2710	たとえば、魔骸者の体組織を利用した薬剤やワクチンの開発など、\n間接的な技術供与を受けてると思うの。	If I had to guess, I'd say the Synthisters' unique biological\nproperties are being used to create an experimental\nmedicine or vaccine, or some other such thing.
+5	Shion	2711	やっぱり、組織と大師本製薬の関係を分断しておくには、\n早いにこしたことはないわ。	And if we're to expose the truth, I think we'd best do it\nsooner rather than later.
+6	Yuto	457	それに関して、霞会さんには何か考えが？	Do you have any thoughts on how to accomplish that,\nthough?
+7	Shion	2712	ええ。そのために集まってもらったの。	I do. That's the main reason I've called you here.
+8	Shion	2713	きっと坂口くん……あ、専務のことね。\n彼は姿をくらました私の行方を追っているはず。	I'm certain that Sakaguchi -- er, the managing director from\nbefore -- must be searching high and low for me right now.
+9	Shion	2714	今、秋葉原に何が起こっているのか。	Presumably because...well, if what's occurring in Akihabara\nwere to become public knowledge...
+10	Shion	2715	加えて、魔骸者の実体を公表されたら、\n彼が想定しているであろうビジネスは破綻するわ。	...and especially if the Synthisters were to come to light,\nit wouldn't bode well for his best-laid plans.
+11	Master	1950	向こうさんとしては、志遠を野放しにしておきたくないってワケか。	So basically, you're too much of a threat to be allowed to\nrun free.
+12	Shion	2716	そこで、提案なんだけど……	Exactly. And that's where my proposal comes in.
+13	Shion	2717	私が囮になって、坂口くんをおびき寄せるわ。	I'll serve as bait, leading Sakaguchi right into our hands.
+14	Shion	2718	彼さえ押さえてしまえば、計画は鈍化するはずなの。	If we can pin him down, it should halt the enemy's plans for\na bit.
+15	Kaito	279	囮作戦か……上手くいくかねぇ。	The old bait-and-switch, huh? You really think it's gonna \nwork?
+16	Rin	4976	霞会さんだけでは、危険かもしれませんわね。	It could be dangerous, Ms. Kasugai. You shouldn't try it on\nyour own.
+17	Rin	4977	ここはひとつ、あたしも協力させて頂きますわ。	Let me go with you.
+18	Rin	4978	坂口は、内情を探っていたあたしの身柄も追っているはず。	I'm a target too, aren't I? Sakaguchi knows I've been\nsnooping around.
+19	Rin	4979	危険人物ふたりが一緒にいることを知ったら、\n向こうも穏やかではいられませんわ。	If he finds out his two biggest threats are out in the open\ntogether, he'll show up for sure.
+20	Tohko	937	そっか、霖ちゃんも大師本製薬から追われてたのよね。	Oh, yeah, I guess Daishihon would still be after you too,\nhuh...?
+21	Rin	4980	あたしがぽつりに、ゲリラライブの情報を流しますわ。	I'll start plipping that there's going to be a street concert.
+22	Rin	4981	ライブに乗じる形で、霞会さんも坂口とコンタクトをとるんですわ……\nそうすれば……	And Ms. Kasugai, as long as the concert's going on, you can\ntalk to Sakaguchi all you want.
+23	Rin	4982	ライブ中は、大師本製薬側も迂闊に手を出せないと思いますし……	Even Daishihon wouldn't start a fight in the middle of a\nhuge crowd.
+24	Rin	None	あたしを狙う側と霞会さんを狙う側、リスク分散もできて好都合ですわ。	Plus, with two separate targets instead of just one, we'll each\nonly take half the risk.
+25	Rin	None	悪くない作戦だな。	That's...not a bad idea, actually!
+26	Rin	None	そう簡単にいくかねぇ。	You really think it'll go that smoothly?
+27	Rin	None	じゃあ、俺ライブのほうを観に行くわ。	All right. And I'll attend that concert!
+28	Rin	4984	当然ですわ！\nねえさま譲りの知略をとくとご覧あれ、ですわ！	Of course not! I've learned a thing or two from my dear\nsister over the years, after all.
+29	Shizuku	4374	……	...
+30	Rin	4985	なんですの、その疑問系の眼差しは？	What's with that doubtful look in your eyes?
+31	Rin	4986	下僕の分際であたしの考えた作戦に\n意見するなんて、十万光年早いですわ！	You're about a million light years too young to be shooting\ndown one of MY plans, minion!
+32	Yuto	458	……光年は時間の単位じゃない気が。	I...don't think light years work that way.\nThey measure distance, not--
+33	Rin	4987	そこっ！　うるさい！	Hey! ...Shut it.
+34	Yuto	459	……はい。	...As you wish.
+35	Rin	4988	自分の身は自分で護れますわ。	I can take care of myself.
+36	Rin	4989	<player>はねえさまと一緒に、霞会さんの警護をしなさいっ！	So I want you and Sis to look after Ms. Kasugai.
+37	Rin	4990	いかがかしら、霞会さん。この作戦でいくというのは？	So, what do you think? Have we got a plan, or what?
+38	Shion	2719	異存はないわ。むしろお願いしたいくらい。	No objections here, and thanks for the support.
+39	Shion	2720	Ｒｉｎにも迷惑かけちゃってごめんなさいね。	And forgive me for burdening you with my problems, Rin.
+40	Rin	4991	謝る必要はないですわ。	No, I should be the one to apologize.
+41	Tohko	938	いいっていいって！　そんなに責任感じなくても！	Okay, okay, let's not get into apology wars here. You both\nfeel guilty, we get it!
+42	Tohko	939	そこは持ちつ持たれつだよ、\n今はもう、あたしたち、みんな仲間なんだし！	Friends give and take, and all that junk. And we're all\nfriends here, so let's just move on!
+43	Kati	1376	そうですよー。\nワンフォオールオールほわわん、ですよネ。	That's right! One for all and owl for one!
+44	Kaito	280	なんだその微妙なミステイクは……	...What a strangely specific error...
+45	Shizuku	4375	じゃあ、私が志遠さんの護衛を……	I'll serve as your escort, then, Shion.
+46	Shizuku	None	<player>君も一緒に……それで良い？	<player>, would you care to join us?
+47	Shizuku	None	ああ、任せとけ！	Sure thing. Just leave all the baddies to me!
+48	Shizuku	None	望むところよ！	I wouldn't miss it!
+49	Shizuku	None	社長には指一本触れさせない！	They shan't lay a finger on you, Ms. President!
+50	Shion	2721	あら？　ずいぶんとたくましくなったわね。	My, my, when did you become such a dependable\nwarrior?
+51	Kati	1593	<player>センパイ、やる気まんまんですネー。	<player> is always so very eager.
+52	Rin	4992	口だけは立派ですわね！	Yeah, except it's all just talk!
+53	Rin	4993	あたしは「秋葉原駅前にてゲリラライブ敢行」の\n情報をぽつりに流しますわ。	Anyway, I'm plipping right now that I've decided to stage an\nimpromptu street concert in front of Akihabara Station.
+54	Shion	2722	じゃあ、坂口くんとはＵＤ＋前でコンタクトを取ってみるわね。	All right. I'll see if I can arrange a rendezvous with Sakaguchi\nat the stairs to UD+.
+55	Tohko	1160	坂口さんが来たら、捕まえて警察に引き渡すの？	If he comes, are you gonna, what, citizen's arrest him and\nturn him over to the police?
+56	Shion	2723	そこまでしなくても大丈夫よ。彼は肝っ玉が小さい男なの。	I doubt I'll need to go that far. Sakaguchi is a weak-willed\ncoward.
+57	Shion	2724	坂口くんに組織との関係を問いただすだけでも、\n十分な抑止力になると思うわ。	All I have to do is start asking him questions about his\nconnection to the organization. That should shake him up\nenough to slow their operation.
+58	Master	1951	背後関係を鮮明にしておくだけでも、\nビビって動きづらくなるだろうしな。	So you're just gonna tell him what you know and what you're\ncapable of doin' with that info, and let his own panic take\ncare o' the rest...
+59	Shion	2725	じゃ、私は先に電気街口の広場に移動しておくわ。	Okay. I'm going to go ahead to the rendezvous point in the\nplaza at the Electric Town exit.
+60	Rin	4994	それじゃ、作戦開始ですわよ！	Gotcha. Let's get this little espionage plan of ours\nunderway!

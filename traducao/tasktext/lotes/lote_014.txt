@@ -1,0 +1,250 @@
+3500	ん～、欲しいストプリのキャラが出ないな～。\n別の場所でガチャるか。	Huh. I can't seem to get my favorite Striprism character. Maybe they're\nout here. I'll try somewhere else. 
+3501	今日はいい天気ねー。	What great weather we're having!
+3502	さて、疲れもとれてきたから、買い物を\n再開しようかしら。	Ahh, I'm suddenly feeling a new burst of energy here. Back to shopping!
+3503	歩き通しだったから足がパンパンだわ。	I've been walking around all over today. My legs are cramping up!
+3504	へー、あそのこのお店であんなものを\n売ってるのね。	Wow, that store sells some...interesting things. 
+3505	やっぱりスマフォより大きい画面の方が\n見やすいわよね。	It's so much better to see it on the big screen rather than a smartphone.
+3506	こうやって外で動画を見られるなんて\nいい時代になったわねー。	Amazing how you can just walk outside and all of a sudden there's this\nhuge TV where you can watch whatever's playing, huh?
+3507	さてと、ぽつりの確認をしようかな。	Now then, let's get to checking Pitter...
+3508	GPSって便利だけど、どういう原理なのかしら？	GPS is useful, sure, but how are you ever going learn anything if you\nspend so much time relying on it?
+3509	うひゃ！ちょっと！！まって！	Wow! Wait! Hold on!
+3510	あっ！！ダメ！それは避けられない！	AH! No! I don't have time for this!
+3511	もう、邪魔しないで！	Don't bother me right now!
+3512	これは、さすがに無理ゲーよ！無理無理。	No, no.... This game is impossible!!
+3513	うーん、遅いなー。\n待ち合わせ時間はもう過ぎているのに。	Hmm... It's getting late. It's already past the scheduled time.
+3514	待ち合わせ場所は、ここで\n合ってるはずなんだけど。	I think I'm at the right spot...
+3515	待ち合わせ場所には来ないし、\n携帯にかけてもつながらないし。	She doesn't show up on time, she won't pick up her phone...
+3516	待ち合わせ時間に来ないから、\nもう帰っちゃおうかな。	There's no sign of her anywhere. I guess... I guess I should go home.
+3517	あれー？\nこの辺りで待ち合わせのはずなんだけどなー。	Huh? I'm waiting for someone here. 
+3518	もう、待ち合わせ時間過ぎちゃったよー。	It's way past the time we're supposed to meet, though...
+3519	待ち合わせ場所、この辺のはずなんだけど。\nあたし方向音痴だから間違えたかな？	We should be meeting up around here. I'm no good with directions,\nso was I the one who messed up?
+3520	携帯をウチに忘れちゃったから、連絡とれないし。\n待ってるだろうなー。	I forgot my phone at home, so it's not as if I can call her. I wonder if\nshe's waiting for me somewhere else...
+3521	んもう！\n来ないから帰ろうかと思ってたんだよ！！	...ARGH! C'mon! She's not coming! I might as well go home!
+3522	あたし、コスプレ衣装欲しいなー。	I want a cosplay outfit.
+3523	裏通りへ行って、メイドさん眺めようよ！	I'll go to the side streets and check out the maids!
+3524	アナタっていつも遅れてくるんだから！\n今日の昼ごはんはあなたのオゴリだからね！	You're always late! As punishment, lunch is on you!
+3525	ホント、ごめん！\n家に携帯を忘れてきちゃって\n連絡できなかったのよ。	I'm SO sorry! I forgot my phone at home so I couldn't call you.
+3526	さてさて、どこ行こうか。\n中央通りをブラブラしてみる？	Moving on... Where do you want to go? Do you want to look around\nMain Street?
+3527	せっかくだから、アキバっぽい\nスポットへ行ってみようよ。	Since we're here, let's go to a spot that says, "This is Akiba!" 
+3528	コスプレ衣装探しに行きたいねー。	I want to go look for some cosplay.
+3529	<last>！？\nあなたを排除するわ！	<last>?! See ya, sucker!
+3530	あなたが噂の<last>……\n敵ね！	You must be the rumored <last>... It's time to du-du-du-du-duel!
+3531	<nick>の<last>。\nあなたの存在が邪魔なのよ！	<last> the <nick>... *hiss*\nYou've been a thorn in our side since day one!
+3532	あなたは我々の邪魔なのよ。\n消えてもらうわ。	You're in our way! 
+3533	見つけたわよ、<last>！\n覚悟なさい！	I found you, <last>! Let's fight like gentlemen!
+3534	……ウフフフ。\n<last>、消してあげる。	...Hee hee hee!\nAm I sure I want to delete <last>'s data? Hell yeah, I'm sure!
+3535	<last>さんですよね？\nわたし達のために消えてもらいますね。	You must be <last>.\nI'll erase you the same way an eraser...erases things.
+3536	うっそ、<last>！？\nぶっ潰してあげる！	So YOU'RE <last>?! I'll crush you!
+3537	<last>！？\nお前を排除する！	<last>?! Engaging the enemy!
+3538	貴様が噂の<last>……\n敵だな！	You must be the rumored <last>...\nI think it's time someone took out the trash. 
+3539	<nick>の<last>。\nお前の存在が邪魔なんだよ！	They call you <last> the <nick>.\nI think <last> the Pain in My Ass suits you better!
+3540	貴様は我々の邪魔なのだ。\n消えてもらう。	Today's not going to be a good day for you, my friend.
+3541	お前があの<last>か……\n<nick>の力、見せてもらうぞ！	You must be that <last> guy... Just the thought of bearing witness\nto the <nick>'s power gets my blood pumping!
+3542	障害は排除しなければならない。\n例外は無いぞ、<last>！！	A <last> draws near! Command? 
+3543	<last>っ！？\nお前を排除するゼ！	<last>?! You're dead meat, pal!
+3544	貴様が噂の<last>か……\n敵っ！	You must be the rumored <last>... You're my sworn enemy!
+3545	<nick>の<last>っ！\nお前の存在が邪魔だよ！	What will SYNTHISTER do?\n[ FIGHT ]              SYNTHISTER\n  ITEM                  RUN
+3546	お前の存在は我々の邪魔だ。\n消し去ってやる。	You're just getting in our way, <last>!\nSorry, but it's the end of the road for you!
+3547	お、お前、<last>だな！\nな、仲間たちのため、消えてもらう！	Y-you're <last>! I must fight you for the sake of my friends!
+3548	あなたが<last>ですか。\n僕が塵にしてあげますよ！	You must be <last>.\nYou'll be sizzling to a crisp once I'm done with you!
+3549	<last>さん。\nやっぱりカッコイイ！	<last>... You're so cool!
+3550	噂の<last>さん。\n憧れるわぁ！	It's the rumored <last>. I really admire that guy!
+3551	さすが<last>さんね。\n<nick>の２つ名を持つだけのことはあるわね。	<last> never fails to meet my expectations.\nHe has every right to be called "<nick>".
+3552	<last>さん、立ち振舞からしてカッコイイ。	The way you move, <last>... You're just too awesome! 
+3553	<last>さんだ……\n……ぽ。	It's <last>... *blush*
+3554	あっ、<last>さん。\nお見合いしてくれないかしら。	Oh, <last>. Can we...go out some time?
+3555	あっ！<last>くんだ。	Oh! It's <last>.
+3556	<last>くん、今度一緒に遊びに行こうよ！	We should go hang out together whenever you're free, <last>!
+3557	<nick>の<last>くんだー。	It's <last> the <nick>!
+3558	アキバを代表する<nick>……\n<last>くん、輝いてるわー。	It's the <nick>, the hero Akiba deserves...\n<last>, you're practically a star around here!
+3559	えっ、マジもんの<last>！？\nラッキー♪	Huh, is that the real <last>? Like, for real-for real?! I'm so lucky. ☆
+3560	<last>さんだ。\nやっぱりカッコイイ！	It's <last>. Looking good, as usual!
+3561	噂の<last>さん。\n憧れるなぁ！	I've heard rumors about <last>. He's just... AAAH!! I'm a huge fan!
+3562	さすが<last>さんだ。\n<nick>の２つ名を持つだけのことはある。	Impressive, <last>.\nI see why you're called the "<nick>".
+3563	アキバ一の<nick>……\n雰囲気でてるぜ。	Akiba's <nick>... You're seriously badass, you know? 
+3564	おっ、<last>さん！\n今日も頑張るね～。	Oh, it's <last>! Working hard today as usual, I see.
+3565	お？<last>さんだ。	Oh? It's <last>.
+3566	あれが噂の<last>さんか。	Is that the rumored <last>?
+3567	やっぱり<last>さんは貫禄があるなぁ。	<last>'s the hero of Akiba!
+3568	<nick>の<last>さん、カッコイイ！	<last> the <nick>...\nSign my butt with this marker, please!!
+3569	<nick>の<last>さん……\n弟子入りさせてくれないかな？	<last> the <nick>...\nWould you allow me to study under your tutelage?
+3570	あ、<last>さんだ！\n友達に自慢しよう！	Oh, it's <last>! I'm gonna brag to all my friends about this!
+3571	<last>！？\nこの嫌われ者め、アキバから出て行け！	<last>?! Worthless scum. Get the hell out of our city!
+3572	<last>……\nこの街から追い出してやるわ！	<last>... Why can't he just leave Akiba already?
+3573	<nick>の<last>。\nあなたはアキバにいてはいけないの！	<last> the <nick>...\nYou don't deserve to live here!
+3574	あなたはアキバの為にならないわ。\n力づくでも追い出すわ。	You're a stain on Akiba's name. I'll take you out myself if I have to!
+3575	あなたのせいでアキバは……\nわたしが追い出して見せる！	It's because of you that Akiba's... I'm gonna throw you out myself!
+3576	あんたは<last>！！\nこれ以上は我慢できない、消えて！	You're <last>...! I can't hold it in any longer. Just... Just disappear!
+3577	<last>！？\nアキバから出て行け！	<last>?! BOOOOOOOOOO. 
+3578	<last>……\nこの街から追い出してやる！	<last>...\nThis'll be your last night in this city if I have anything to say about it!
+3579	あなたの噂は聞いているわ！\nアキバから追い出してやる！	I've heard what you've been doing! You don't deserve to be in Akiba!
+3580	<last>……　ネットの通りね。\nこの聖地にふさわしくないわ！	<last>...\nSo the internet was right about you. About time someone kicks your ass!
+3581	<last>！？\n貴様はアキバにふさわしくない！	<last>?! How dare you trample upon such sacred land!
+3582	お前が悪名高き<last>……\nアキバの敵だな！	So, you're the infamous <last>...\nAn enemy of Akiba is an enemy of mine!
+3583	<nick>の<last>。\nお前はアキバから出て行け！	<last> the <nick>.\nI think it's best if you leave this place. Or else...
+3584	お前はアキバの敵だ！\n出て行って貰う。	You're an enemy of Akiba! Please, just get out of here!
+3585	あんた、<last>だな。\nオレがこの街から追放してやる！	You must be <last>. I'll fight for the honor of my city!
+3586	アキバを覆う黒い影……\nそれがあんただ、<last>！！	The black sheep of Akiba... Couldn't be anyone but you, <last>!!
+3587	<last>！？\n貴様はアキバにふさわしくないぜ！	<last>?! You're not worthy of living in Akiba!
+3588	お前が悪名高き<last>か……\nアキバの敵だなっ！	It's the infamous <last>... Akiba's immortal enemy!
+3589	<nick>の<last>か。\nお前はこのアキバから出て行けっ！	<last> the <nick>...\nI'm afraid I'll have to ask you to leave. 
+3590	貴様はアキバの敵だっ！\n出て行って貰うぜ！	You're an enemy of Akiba! You'll never be able to set one foot back in\nhere again once I'm done with you!
+3591	<last>だな……\n恨みしかないぜ。　追い出してやる！	<last>... No hard feelings, man, but you gotta go!
+3592	………………\n……ここから出ていけ！	... .... ...Just leave this place!
+3593	<last>！？ に、逃げなきゃ。	<last>?! I-I gotta get outta here.
+3594	<last>！ ごめんなさい！	<last>?! I'm sorry!
+3595	<nick>の<last>！\n追って来ないで～！！	<last> the <nick>! P-p-please don't chase me!!
+3596	<last>！？ なんでここに。\n怖い！逃げなきゃ！	<last>? Why is he...? Oh, shit, I have to get outta here!
+3597	ひっ！？　<last>！！\nち、近寄らないで！	Eek! <last>?! Don't get anywhere near me, dude!
+3598	えっ？　<last>……\nい、いや……　来ないで！	Huh? <last>... N-no... Don't come any closer!
+3599	<last>！？　マジ無理～！	<last>?! Oh, HELL no!
+3600	あ、あきらめちゃダメ！\nわたしなら逃げ切れる！	<last>? Aw, crap... I feel like I'm in one of those escape room\npuzzles where I can't seek a way out...
+3601	<last>！？ 勘弁してくれ！	<last>?! Please, forgive me!
+3602	<last>だと！？ 逃げるが勝ちだ！	<last>? Well, I know when I'm beat!
+3603	<nick>の<last>！\n追って来るな！	<last> the <nick>? Stay away from me!
+3604	うわ、<last>だ！？ なんでここに。\n怖ぇぇ！さっさと逃げなきゃ！	<last>?! Crap! We gotta go!
+3605	げぇ！？　<last>！！\n急いで逃げねば……！	Aw, no... It's <last>!
+3606	<last>だ！　<last>がいたぞ～！\n逃げろ～～～！！	It's <last>! <last> has come! Everybody, RUUUUUUN!
+3607	<last>！？ 勘弁して～！	<last>?! Please forgive me!
+3608	<last>だと！？ 逃げるが勝ち！	<last>?! You don't have to tell me to run twice!
+3609	<nick>の<last>！\n追って来るな～！	<last> the <nick>!\nD-don't you come any closer!
+3610	ひっ、ひぃぃぃぃ！\nく、来るなぁぁぁぁぁ！！！	Ee-eeeeeeeek! S-stay awaaaaaaaaay!!!
+3611	な、なんて威圧感だ……\n<last>から逃げなきゃ……	W-what an incredible power level... <last> is terrifying.
+3612	あっ、<last>！？\n嫌なヤツを見かけちゃったわ。	<last>? Whelp, that was someone I totally didn't want to see. 
+3613	うわっ、<last>！\n目を合わせたらしめられるわ。	Don't look at him! If we make eye contact, I'm done for.
+3614	<nick>の<last>！\nなんでこんなヤツがここにいるの？	<last> the <nick>? Why's he here?
+3615	<last>！？ \nこっちに来ないで。	<last>? I want nothin' to do with that guy. 
+3616	……<last>。\nこっち見ないで！ 　いやらしい！	...<last>! D-don't look at me, you perv!
+3617	あら？　<last>だわ。\nほんと、ハレンチなやつね。	Oh, it's <last>. What a disgrace. 
+3618	うわっ、<last>だ。\n今日の運勢は最悪ね。	Ugh, it's <last>. My luck is absolute shit today. 
+3619	あれ、<last>？\nまだこの街にいたんだ。　	Huh, <last>? You're still in this city?
+3620	あっ、<last>！？\n嫌なヤツを見ちゃったよ。	<last>? Not exactly at the top of my list of people I wanted to see...
+3621	うわっ、<last>！\n目を合わせたらシメられるぞ。	Whoa, it's <last>! I'm dead if I look him in the eyes.
+3622	<nick>の<last>！\nなんでこんなヤツがここにいるんだよ！	<last> the <nick>!\nWhy the hell is he here?
+3623	<last>！？ \nあっちいけよ。	<last>?! Get outta here!
+3624	<last>かよ。 \n向こう行けよ。　飯がまずくなる。	It's you, <last>.\nStep off. You're making my food taste like crap.
+3625	……<last> だ。\n同じ方向に来るなよ……	...It's <last>. Please, please don't walk in the same direction as me...
+3626	うわ、<last>だ。\n近づかないようにしよう。	Ugh, it's <last>. Time to test out those stealth techniques of mine...
+3627	いたたたた、腹が痛くなってきた……\n<last>を見たからかな……	Ow ow ow ow, my stomach hurts all of a sudden...\nI think <last> cast a poison spell...
+3628	<last>ですネ！\nアナタをデリートしまス！	<last>! Delete, delete, delete!
+3629	アナタが噂の<last>……\nセップクさせてあげマス！	You're that <last> everybody talks about... Do us all a favor and\nkill yourself. Maybe we'll even forgive you if you commit seppuku. 
+3630	キミが<last>だな？\nハイジョする！	You're <last>? Maybe if I play dead, he'll...
+3631	僕が日本で生きるために\n<last>……　消えてもらう！	Japan won't feel safe until you're gone, <last>!
+3632	<last>はベリービューティフルですネ。	<last> is so very beautiful...
+3633	あれが<nick>。\nアキバが彼を育てたんですネ！	That's the <nick>...\nTo think, Akiba raised that man...
+3634	<last>！\n今日もイケてるね！	<last>! Lookin' good!
+3635	<last>はスバらしい。\nジャパニメーションの主人公みたいだ！	<last> is so great! He like main character from anime!
+3636	<last>！！\nアキハバラはわたしがマモりまース！	<last>!! I will protect Akihabara!
+3637	アナタが<last>ですカ？\nアキバから出て行きなサイ！	You <last>? Please, leave Akiba!
+3638	……<last>だな。\nアキバのピーポーのため、セイバイしてくれる！	...It's <last>. In the name of Akiba, I will punish you!
+3639	ヘイ！　<last>！\nミーのカタナの錆にしてあげるヨ！	Hey! <last>! My sword shall taste your blood!
+3640	<last>！？　み、みのがしてくださーイ！	<last>?! P-please, let me gooo!
+3641	へ、ヘルプ！　ヘルプミー！	H-help! Help meeeee!
+3642	<last>！？ \nすぐにエスケープしなくては！	<last>?! I have to get outta here!
+3643	まさか、<last>！？\n異国の地で果てるワケには……	It can't be...<last>?! I don't wanna die in a foreign country!
+3644	オ-、<last>！？\nサイアクな気分でーす。	Oh, <last>?! He's like a dark cloud that just follows you around, huh...
+3645	<last>じゃないデスか。\n目障りヤツですネ！	Is <last>. You so annoying!
+3646	うわっ、<last>！？\nまさか日本にきて、こんな思いをするとわ……	Ugh, <last>?! I came to Japan to get AWAY from all my problems...
+3647	あれが<last>か。\nまるでデビルだ。	That's <last>? That guy's practically the devil!
+3648	アナタが<last>ですネ！\nお命、頂戴するネ！	You <last>! I have come for your life!
+3649	アキバで噂の<last>……\nワタシが倒すネ！	You Akiba's rumored <last>... I defeat you!
+3650	……<last>アルね。\nワタシの技で仕留めてやるネ！	You <last>. I stop you with my moves!
+3651	<last>！！\n我々の邪魔をした罪、その命で贖うネ！	<last>!! You will pay for your insolence! 
+3652	<last>さん、いい人。\n国につれて帰りたいヨ。	Oh, <last>! You gonna get taken home!!
+3653	<last>さんのおかげで\n今日も平和ネ。	Thanks to you, <last>, peace has returned to Akiba.
+3654	<last>さんはカッコいいネ。\nワタシも見習うヨ！	<last>, you're so cool. I've learned so many things from you!
+3655	あれが噂の<nick>。\nいい面構えネ。	The <nick>, eh? Nice ass. 
+3656	アナタが<last>！？\n早くアキバから出て行くネ！	You <last>?! Please to leave Akiba as soon as possible!
+3657	アナタみたいな人は\nアタシが追い出してやるネ！	I am to throw out people like you!
+3658	<last>は目障りね。\nアキバから追い出してやるヨ！	You annoying, <last>. I to throw you out of Akiba!
+3659	<last>……\n　噂以上のヤツネ。\n性根をたたき直してやるネ！	<last>... Just as rumors say. I fix your character!
+3660	<last>……　噂以上のヤツネ。\n性根をたたき直してやるネ！	<last>?! So scary!
+3661	<last>！？ 　おっかないネ！	S-stop! Don't follow me!
+3662	や、やめるネ！　ついて来ないでヨ！	Y-you're <last>?! Stay away from me!
+3663	お、お前は<last>！？\nこっちに来るんじゃないヨ！	Y-you <last>?! Don't come over here!
+3664	ワタシにかまっても良いことないヨ！\nだ、だから見逃すネ！	Nothing good if you with me! S-so please, let go!
+3665	<nick>の<last>！？\n噂どおりのやつネ！	<last> the <nick>?!\nHe's as bad as the rumors say...
+3666	アタシの国にも\n<last>みたいなのはいないネ。	No one else like <last> exists, even in my country.
+3667	あー、<last>ネ。\n嫌なやつを見てしまったヨ。	Oh, it's <last>.\nDon't make eye contact. Just turn around, and walk away...
+3668	うわっ、<last>がいるヨ。\nさっさとどこかに行くネ。	Ugh, <last>... I, uh...have to go somewhere.
+3669	アキハバラ観光に来ましタ。\nアナタの命をお土産にします。	I came to see Akihabara. I have your head as souvenir.
+3670	アナタが噂の<last>……\nアキバで眠りなサイ！	You are the legendary <last>... Akiba will be your grave!
+3671	キミが<last>カナ？\nジャマ物には消えてもらう！	You <last>? You need go! Erase!
+3672	フホホホホホ！\n<last>……\n　消えろ！	Oh ho ho ho ho! My dear <last>... Die!
+3673	フホホホホホ！\n<last>……　消えろ！	Oh ho ho ho ho! My dear <last>... Die!
+3674	あ！\nアキハバラ名物の<last>さん。\n	Ah! It's Akihabara's legendary Mr. <last>.
+3675	噂の<last>さん。\nツーショット取りたいな～。	You're that <last> guy everyone keeps talking about!\nLet's take a selfie together!
+3676	あ！\nアキハバラ名物の<last>さん。	Ah! It's Akihabara's legendary Mr. <last>.
+3677	<nick>の<last>か……\nワタシのボディーガードにしたいほどだ。	<last> the <nick>\nIf I had to go on a pilgrimage, I'd ask him to be my guardian. 
+3678	噂の<last>を見れるとは。\n気分が良いナ。　フホホホホホ。	Who knew I get chance to see <last> in flesh!\nBest day ever! Heh heh heh. 
+3679	アナタが<last>ですネ？\nこれ以上アキハバラは汚させナイ！	You <last>? I no longer allow you to taint the Akihabara!
+3680	クニに帰る前に、<last>！\nアナタをこの街から追い出してヤル！	Before I go back to country, <last>...I make you expire!
+3681	きさま、<last>！！\nワタシの街から出て行け！	You...<last>!! Run! Run away, and never return!
+3682	キミが<nick>の<last>ダナ。\nアキバの敵め！　カクゴ！	You <last> the <nick>?\nYou enemy of Akiba! Prepare!
+3683	あ、あれは、<last>！？\nそ、そうだ、クニに帰らなきゃ……	I-is that <last>?! Oh, yes, I have to return to my country...
+3684	<last>！？　タ、タスケテ……	<last>?! H-help...
+3685	うわっ！？　<last>！？\n近寄らないでクレ！	Enemy unit spotted!
+3686	ワタシ、お金持って無い！\nお、追わないでクレ！	I have no money! P-please, don't come near me!
+3687	キャッ！？　<last>が写真に……\n削除しなくチャ。	Ah! There a <last> in picture... I must delete him.
+3688	アレは<last>……\nホント、観光の邪魔ね。	That's <last>... Oh, User, this sucks...
+3689	あっ、<last>！？\nクニに帰るまでに忘れよう……	Oh, <last>?!\nI'm just gonna pretend this little encounter never happened...
+3690	フホホホホ……\nハァ～。　<last>に会うなんて……	*sigh* Why'd I have to see <last>, of all people.
+3691	うぃ～～……\n夜勤明けの酒は体にしみるぁ～～なぁ～～	*hic*\n...Ending the night shifph with shome booze really hiths the shpot...
+3692	ひっく……\n昼から酒を飲んでてわぁるいかぁ～～	*hiccup*\n...Ihs there ssshomethinng wrong with drinking during the -*hic*- day?
+3693	やっぱり食後の一服はうまい！	Ain't nothing better than a good, long smoke after a meal.
+3694	タバコの値段上がりすぎだよ。\nこれ以上、値段が上がる前に\nタバコ辞めるか……	The prices on the cigarettes are too damn high... I guess I should quit\nbefore the prices get any higher.
+3695	禁煙禁煙うるさいよ。\n俺達は税金多く払っているんだから\n少しは優遇してくれよ。	No smoking, no smoking...shut up. We pay our taxes like anyone else,\ndon't we? Give us a break, here. 
+3696	路上喫煙禁止は面倒だな。	I hate how I can't have a cigarette on the street. 
+3697	喫煙所は心のオアシスだ！	The smoking section is like an oasis for the heart!
+3698	フー！\nコーヒーとタバコで至福のひととき。	Whew! Coffee and cigarettes! Those're all I need in this life. 
+3699	昼飯は食べなくても、やっぱり\nこの一服だよな。	Even if I don't eat lunch, a few cigarettes do me just fine. 
+3700	喫煙家は肩身が狭い世の中になってきたヨ。\nほんとに。	Smoking sections are getting smaller and smaller these days. Sucks...
+3701	タバコの煙で輪っか作るの流行ったよね。	I remember it used to be cool to make rings out of cigarette smoke.
+3702	煙の匂いがついて嫌だけど、やめられない！	I hate the smell of the smoke, but I just can't quit!
+3703	ルール違反して吸うバカがいるから\nルールを守って吸ってる俺たちまで\n白い目で見られるんだよ。	It's all thanks to those morons who break the smoking laws that us\nrule-abiding smokers get the cold shoulder. 
+3704	百害あって一利なしなんて言われるけど\n心が落ち着くんだから一利ありって感じさ。	People keep saying, "Cigarettes'll do nothin' but kill you!" but it relaxes\nme, so I don't think they're all that bad. 
+3705	ここに何かあるの？	What's over here?
+3706	魔骸者は私が……	Leave the Synthisters to me.
+3707	どうしたの？　早く行きましょう。	What's wrong? Let's hurry. 
+3708	この街の雰囲気って独特よね……	There's something about this city that make it stand out, somehow...
+3709	秋葉原にどうしてこんな施設が……	Why would an establishment like this be in Akihabara?
+3710	いつ見ても賑やかな感じね	This city always feels so alive. 
+3711	この街の未来は私が必ず……！	I'll make sure to protect the future of Akihabara. 
+3712	ずっとこっちを見てるけどどうしたの？	You've been staring for quite a while. Is something wrong?
+3713	そんなに見つめられると恥ずかしい……かな。	It's embarrassing for you to keep staring at me like that...
+3714	ま、待って……	W-wait...
+3715	少し……近いかな。	You're...a little too close.
+3716	あ、霖……。	Oh, Rin...
+3717	あ、登子……。	Oh, Tohko...
+3718	あ、カティ……。	Oh, Kati...
+3719	あ、志遠……。	Oh, Shion...
+3720	あ、妹……。	Oh, <sister>...
+3721	ごめんなさい、次は気をつけるわ。	I'm sorry. I'll make sure to be more careful next time.
+3722	なかなか手強い相手だった……	That was more difficult than I'd expected it to be. 
+3723	勝った……の……？	Did...we win?
+3724	これで……私たちの勝ち……	We... We won...
+3725	ふぅ。これで一段落ね。	Finally, we can take a little break. 
+3726	処理完了。次に行きましょう。	We're done here. Let's move on to the next one.
+3727	さあ、前に進みましょう。	Now, let's keep moving forward. 
+3728	「モグラ」という場所はUD+の方だったわね。	MOGRA's just past UD+.
+3729	「闘技場」に行きましょう。	Let's go to the Outdoor Battle Arena.
+3730	「モグラ」に戻りましょう。	Let's go to MOGRA.
+3731	「ジャンク通り」に行きましょう。	Let's go to Junk Street.
+3732	「裏通り」に行きましょう。	Let's go to the side streets.
+3733	パトロールしましょう。	Let's go on patrol.
+3734	「秋森神社」に行きましょう。	Let's go to the Akimori Shrine.
+3735	「中央通り北西」に行きましょう	Let's go to Main Street Northwest
+3736	「ヨドバシカメラ周辺」に行きましょう。	Let's go to YODOBASHI AKIBA. 
+3737	「秋葉原公園」に行きましょう。	Let's go to Akihabara Park.
+3738	「中央通り南東」に行きましょう。	Let's go to Main Street Southeast.
+3739	「ラジオ会館周辺」に行きましょう。	Let's go to the Radio Kaikan area.
+3740	「秋葉原駅広場」に行きましょう。	Let's go to the Akihabara Station Plaza.
+3741	「ラジオ会館」に行きましょう。	Let's go to the Radio Kaikan.
+3742	何？	What?
+3743	無理はしないで。	Don't push yourself.
+3744	他の敵とは違うわ！　油断せずに！	This isn't your average brawl... Don't drop your guard!
+3745	……手強いわね……	Ngh... This isn't as easy as I'd hoped it would be.
+3746	あと少しでいけそう！	Just a little bit more!
+3747	分かってると思うけど、手強いわよ！	I'm sure you know already, but this won't be an easy battle!
+3748	今までとは少し違う！？　気をつけて！	This fight is on an entirely different level from last time! Be careful!
+3749	ここで決着をつけましょう！	Let's finish this right here!

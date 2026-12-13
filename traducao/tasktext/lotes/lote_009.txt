@@ -1,0 +1,250 @@
+2250	その理屈はおかしい	Something's wrong with that logic.
+2251	指図されるいわれはない	I don't take orders from anyone.
+2252	お金を払いますから勘弁して下さい	I'll pay you money, so please forgive me!
+2253	（なんて言い返そうか…）	(How should I respond?)
+2254	おっおっ、いいのかな、\nそんな身の程知らずな口を聞いて。	I see. So that's how you live. That's how you CHOOSE to live.
+2255	ボクはねぇ、通信教育で\n大宇宙空手を学んでるんだぞ！	I've been taking karate classes online. I'm a black belt, you know.\nYou really sure you should be talking to me like that?
+2256	君みたいな無作法な人間には\n肉体言語で教育してやろう。\nかかってこい、叩きのめしてやる！	I'll teach rude people like you with my muscles. Come on, I'll beat the\nsnot out of you!
+2257	ふ、ふんっ。\nお金で何でも解決できるわけじゃないけどね。	Hmph. Don't go thinking you can solve all your problems with money.
+2258	１０００円を渡した	[ I handed over ¥1,000. ]
+2259	そんな端金なんていらないよ！	I don't want your loose change!
+2260	今日のところは許してやるから、\n二度とこのポイントに近づくなよ！	I'll forgive you for today, but don't ever get near this spot again.
+2261	ひ、ひいっ！	Ee...eek!
+2262	わ、わかった、撮影を許可しよう！\nだからこれ以上は勘弁しちくり～。	Okay... Okay! You can use my spot. Just...please! L-let me go!
+2263	にぃに、頼みがあります。	Bro... I have a request for you.
+2264	メイド喫茶のグランヴァニアで売ってるケーキが、\n非常にイケてると最近評判です。	The maid café, Granvania, is selling a cake that's been getting really\npopular lately. 
+2265	ぜひとも食してみたいので、\n私のために買ってくるといい。	I'd like to try some, so go buy it for me.
+2266	自分で買いにいけばいいのに	Go buy it yourself. 
+2267	一緒に食べに行くか？	Let's go eat it together!
+2268	店で食べたほうがよくない？	Don't you want to eat it there?
+2269	前にも言ったと思うけど……\nあまり外には出たくない。	I thought I told you before, but...I don't want to go outside.
+2270	いいから早く行くです。\nケーキ、崩れないように持ってきてね。	Just hurry up and go. Make sure it doesn't get all messed up in the\npackaging on the way home. Don't jostle it too much.
+2271	グランヴァニアのケーキ、頼んだよ。\n崩れないように持ってきてね。	Remember. Cake. Granvania. No damage. 
+2272	買ってきてくれたんだね。	You were able to bring me some cake, I rightfully assume?
+2273	では、早速味見を。	Let's take a look...
+2274	ほうほう。	Hmm...
+2275	これはなかなか……	Not bad.
+2276	そういえばめいどりーみんでもケーキが売ってるみたい。\n食べ比べてみたいから買ってきて欲しい。	While we're on the subject, maidreamin is also selling a new and popular\ncake. I'd like some of that too, so I can compare it to Granvania's.
+2277	では、早速味見を……	Make with the cake.
+2278	にぃに、これはどういうことかな？\n崩れないように持ってきてって言ったよね？	...You clumsy, broafish dork! What's the meaning of this? I thought I told\nyou to be careful with it!
+2279	早く新しいケーキを買ってくるといい。	Hurry up and buy another piece of cake. Presentation is half the battle,\nafter all!
+2280	めいどりーみんのケーキ、頼んだよ。\n崩れないように持ってきてね。	Remember. Cake. maidreamin. No damage. 
+2281	んまい。	Great!
+2282	さっき調べたら三月兎でも新しいケーキが出たらしいから\n買ってきて欲しい。	By the way, I only just found out about this myself, but it looks like\nmarch-rabbit's also released a brand new cake. Go buy that one for\nme too.
+2283	三月兎のケーキ、頼んだよ。\n崩れないように持ってきてね。	Remember. Cake. march-rabbit. No damage. 
+2284	最近の口コミは大抵ステマだけど、\nこれはホンモノだった。	I always thought that all these word-of-mouth rumors were just a bunch\nof shills, but I have to say, each of these cakes was very good. 
+2285	満足した。\nありがとう、にぃに。	I am satisfied. Thanks, Bro. 
+2286	にぃににも一口あげよう。\nあーん……	Here's a bite just for you, Brofectionery. Say, 'Aah!'
+2287	おいしい？\nそれはよかった。	Tastes good? Hee hee. 
+2288	二つ名：「ケーキマニア」を獲得した	I've earned the 'Cake Maniac' title!
+2289	とても可愛くてキュートな妹から\nにぃに話が……	Your supremely cute sister has something to tell you.
+2290	って、にぃにみんなからいろいろ頼まれてるんだ。\n終わるまで待ってあげることにします。	But it looks like you've got a lot of other stuff going on right now.\nI'll ask once your plate's a little less full.
+2291	感謝するといいよ、にぃに。	You should thank me, Broverloaded.
+2292	ケーキが崩れてしまった…。	The cake in your bag has been jostled.
+2293	いらっしゃいませー。\n何にいたしましょう？	Welcome, Master. How may I serve you?
+2294	メイドお手製ふんわり\nホームメイドケーキですね。\n１２００円となります。	One fluffy home-MAID cake. That will be ¥1,200, please.
+2295	買う	Buy. 
+2296	（さてどうしようか……）	(What should I do?)
+2297	1200円支払った	Paid ¥1,200 for the cake. 
+2298	ありがとうございましたー。	Thank you very much.
+2299	お客様、お支払いが足りないようですね。	I'm sorry, Master, but I am afraid you do not have enough.
+2300	そうですか。\nまたのご利用をお待ちしています。	I see. We eagerly await your return.
+2301	ケーキ、崩れないように持ってきてね。	Cake. No damage. 
+2302	ん……？	Hm...?
+2303	そこのお前ッ！　\n例の激ウマケーキを持ってるな！？	You there! Is that...'THAT'? You know what I mean by THAT, don't you?!
+2304	限定のケーキ……\n俺より先に買うとは許せん！	They only make so many of these cakes per day... I'll never forgive\nanyone who bought some before I could!
+2305	それをこっちによこしな！\nイヤだと言っても力づくで\n奪い取るけどな！	Hand it over! Even if you say no, I'll just take it by force!
+2306	待てぃ！　逃がさんぞ！	Stop! You won't get away!
+2307	そのケーキを置いていけ！\nさもなくば死、あるのみ！	Drop the cake. Should you fail to comply, a painful death awaits you. \nAIEEEEEEE...!!
+2308	貴様、おちょくりやがって！	Are you frickin' kidding me? AGAIN?! 
+2309	これだけの仲間を揃えたんだ、\nもう逃がさんぞ！	Look at who I've got on my side this time. You can't possibly escape!
+2310	最初に必要なのはＵＳＢメモリ。\nソフマップに売ってるです。	The first thing I need is a USB memory stick.\nThey sell them at the sofmap store.
+2311	はやく行くです。	Hurry up and go!
+2312	んむ、ご苦労。	Hmm, good job.
+2313	次に必要なのはおでん缶の空き缶。	The next thing I need is an empty oden can.
+2314	中身は食べてもいいので、\n空き缶だけ持ってくるです。	You may eat the contents, but leave the can.
+2315	次に必要なのは真空管。\n一番安いのでかまわない。	The next thing I need is a vacuum tube. Any cheap tube will do.
+2316	駅前のパーツショップを探せば\n見つかるはず。	Check the parts shop in front the station and you should find one.
+2317	最後に必要なのがオネエの髪の毛。	And the last thing I need is some hair from a woman who exudes\nmaturity. 
+2318	思い当たる人物といえば……\n闘技場の支配人？	The only person I can think of is...the manager of the battle arena,\nmaybe?
+2319	何とかもらってきて。\nよろしく。	Go get it. I care not about the methods. Good luck. 
+2320	ごくろう。\nこれで材料はすべて集まった。	Excellent work. With this, I have all the materials I need in my hand. 
+2321	すぐ作るから。\nちょっと待ってて。	I'm going to make a special item with these right away. Hold on a sec.
+2322	ごそごそ。	*shuffle* *shuffle*
+2323	……完成した。	...It's done.
+2324	はい、これ。にぃににあげる。	Here. You can have it. 
+2325	不慮の事故から身を守る\n効果があるらしいよ。	This charm will protect you from any unfortunate events. 
+2326	私は自警団の……にぃにの手伝いは\nできないけど。	I know I'm not much help to the Freedom Fighters...or to you, Bro. 
+2327	安全だけは祈願しておきます。	But I can at least hope with all my heart for your safety.
+2328	……大事に使ってね。	Keep this with you, always.
+2329	<sister>のお守りを受け取った	[ I accepted <sister>'s charm. ]
+2330	二つ名：「お守りマニア」を獲得した	I've earned the 'Charm Maniac' title!
+2331	ネットで非常に効力が高い\nお守りの作成法を見つけました。	I found a site that tells you how to make highly effective charms.
+2332	作ってみたいので、\n素材を集めてきて欲しい。	I want to make one too, so I need you to gather the materials. 
+2333	お守りって何に使うんだ？	What are you going to do with it?
+2334	お守りでひきこもりを治すのか？	Will the charm help you actually go outside?
+2335	おっ、恋愛成就のお守りか？	Is it a good luck charm for a boy you like?
+2336	そんなことはどうでもいいです。	That doesn't matter one bit. Stop wasting time.
+2337	いらっしゃいませ。\nご不明な点がありましたら\n遠慮なく聞いてください！	Welcome. If you have any questions, please don't hesitate to ask!
+2338	こちらのＵＳＢメモリですね。\n５００円となります。	One USB memory, correct? That'll be ¥500.
+2339	５００円支払った	[ I paid ¥500. ]
+2340	お客様、所持金が足りないようですね。	I'm sorry, but it seems you don't have enough.
+2341	（おでん缶の自販機だ、２００円か……）	(It's a vending machine that serves canned oden. ¥200, huh?)
+2342	おでん缶を手に入れた	[ I bought some canned oden. ]
+2343	らっしゃい。何をお探しで？	Welcome. What'll it be?
+2344	一番安い真空管？\nこっちの１０００円のヤツだな。	The cheapest vacuum tube? This one right here's only ¥1,000.
+2345	１０００円支払った	[ I paid ¥1,000. ]
+2346	まいどあり！	Thanks!
+2347	おいおい、金が足りないみたいだな。	C'mon, now, you don't even have enough money for that?
+2348	そうかい。\nまた気が変わったら来てくれよ。	I see. Well, if you change your mind, come back.
+2349	あらボクゥ、今日もなにか御用？	Oh? What brings you here today?
+2350	え？　ワタシの髪の毛が欲しい？\n何に使うのかしら？	You want my...hair. And what exactly will you be needing it for?
+2351	ネットで話題の御守りを作るのに使う？	...For a charm that's popular on the internet?
+2352	……ああ、だから先日から、\n私の髪を欲しいってガイズが\nタクサン来るのね。	So that's why those guys from the other day wanted my hair...
+2353	でもォ、ただで渡すわけには\nいかないわァ	But I can't just give it to you for free. 
+2354	髪の毛がほしいなら……\nワタシと戦って勝ち取りなさい。	If you want my hair...you'll have to earn it by defeating me in battle. 
+2355	シャッハ！　ハイ！\nかかってこいやオラァ！	Hyahh! Ha! Bring it on!
+2356	イヤーン！　負けちゃったわァ。	Aaaah! ...I lost.
+2357	さすが、ワタシが見込んだコね。\nオネエの服も容赦なく剥ぐなんて、\n恐ろしい子……！	I expected no less from you. But you stripped my clothing without any\nhesitation! You're a dangerous one, you are. 
+2358	約束は守るわ。\nハイ、一本でいいかしら。	I'll abide to my promise. Here you are; one lock should be enough.
+2359	何なら別の部分の毛も……\nえ？　いらない？　失礼しちゃうわ！	Or, do you perhaps want one from down sou-- Oh, you don't have to\nreject the idea so adamantly. How rude. 
+2360	……ああ、だから先日から、\n私の髪を欲しいってガイズが\nタクサン来るのね	So that's why those guys from the other day wanted my hair...
+2361	髪の毛がほしいなら……\nワタシと戦って勝ち取りなさい	If you want my hair...you'll have to earn it by defeating me in battle. 
+2362	私がひいきにしている同人作家、\n「ジョイナス高林」を知ってますか？	Do you know about Joinus Takabayashi, one of my favorite fan comic\nartists?
+2363	「ストプリ」の薄い本において\n数々の名作を世に送り出した、\n一部から熱い支持を受ける作家です。	He's an author who's made several Striprism fan comics, and he's\ngained a lot of recognition among fans. 
+2364	だけど……しばらく前から、\nジョイナス高林は姿を消してしまった。	Unfortunately, a while back, Joinus Takabayashi disappeared without\na single trace.
+2365	ぽつりの情報によると、\nジョイナス高林はアキハバラの\nどこかにいるらしいです。	According to Pitter, Joinus Takabayashi is somewhere in Akihabara.
+2366	にぃに、ジョイナス高林を見つけ出して、\n同人活動を再開させて下さい。	Detective Broshoe, find Joinus Takabayashi and tell him to continue\nmaking new fan comics for his adoring fans.
+2367	探せといわれても、場所がなあ	Can't you give me a clue or something?
+2368	人探しは苦手なんだよな	I don't know if I can find him that easily...
+2369	まかせておけ！	Leave it to me!
+2370	まずはジョイナス高山に近い人物……\n同人ショップで聞き込みをするのが\nいいかもしれない。	First, you'll have to find someone close to Joinus Takabayashi.\nIt might be good to investigate at the fan comic shops.
+2371	とりあえず、「とらのあな」に\n行ってみるのがいいのではないか説。	For now, I think you should head to TORANOANA's Akihabara Store A. 
+2372	では、頼んだ。	I'm counting on you.
+2373	捜査はすすんでおるかね。\nアケチ君。	How's the investigation going, Sherlock?
+2374	にぃにの活躍に期待しているぞ。	I'm counting on you.
+2375	捜査は進展しておるかね。\nアケチ君。	How's the investigation going, Sherlock?
+2376	ふむふむ。	Hmm... Hmm...
+2377	今までの話から考えるられる結論は……	From what you've told me, I think the next course of action should be...
+2378	「めいどりーみん」に行ってみるのが\nいいのではないか説。	...maidreamin. Go there. 
+2379	にぃにのさらなる活躍に期待しているぞ。	I'm expecting great things from you, Brotective. 
+2380	わかった！	I got it!
+2381	「秋葉原公園」に行ってみるのが\nいいのではないか説。	Maybe you should try Akihabara Park. 
+2382	にぃにの今後の活躍にご期待ください。	Let's hope this pays off!
+2383	それで、にぃには逃げてきたのですか。	And that's why you ran all the way here?
+2384	とんだ腰抜けのスットコどっこいですね。	Thank you, Chiyodan.
+2385	とっとと戻って、先生を助けるです。	Get back there and help him!
+2386	なにをこんなところで油をうってるですか？	What are you doing wasting time here?
+2387	せっかく先生を助けたのだから、\nとっとと戻って説得するです。	You saved the guy, so hurry up and get to persuading!
+2388	説得できるまで出禁！	You're not allowed to come back until you've convinced him to embrace\nthe artist he truly is!
+2389	おかえり、にぃに。	Welcome back!
+2390	さっき、ジョイナス高林先生の\nブログが久しぶりに更新された。	Joinus Takabayashi's blog updated for the first time in ages.
+2391	先生、復活するらしい。\nこれって、にぃにが\n説得してくれたからだよね。	It seems he's back in business. This is all thanks to you turning on the\ncharm.
+2392	これでまた、ジョイナス高林先生の\nストプリ同人誌が読める……	And with that, I can finally read more of Joinus Takabayashi's Striprism\nfan comics.
+2393	サンキューチヨダン。\n褒美をとらす。	Thank you, Chiyodan. Here's your reward.
+2394	下がるといいよ。\n今はにぃにへの用事はない。	You can leave now. I don't need you anymore. 
+2395	二つ名：「スマート本マニア」を獲得した	I've earned the 'Doujin Maniac' title!
+2396	……おかえり、にぃに。	Welcome back.
+2397	さっき、ジョイナス高林先生の\nブログが久しぶりに更新された……	Joinus Takabayashi's blog updated for the first time in ages.
+2398	先生、同人からしばらく離れて\n実家に帰るらしい。	It seems he's going to step away from fan comics for a while and\nreturn to his hometown.
+2399	やる気が戻ったら、再開するって……	"I'll pick up drawing fan comics again someday," he says. 
+2400	少し悲しいけど、ジョイナス高林先生の\nやる気が戻るのを待つしかない。	I'm a little bummed out, but I guess all we can do is just wait for\nJoinus Takabayashi to come back on his own.
+2401	にぃにが先生の為に努力してくれた\nことは評価する。	You made a valiant effort, Bro. I respect that. 
+2402	よって、にぃにに褒美をつかわす。	Just for that, here's your reward.
+2403	にぃい、よく来てくれやがりました。	Bro! You came just in time.
+2404	キュートでプリティな妹から\nにぃにに重要な話があります。	Your cute and pretty little sister has something important to tell you.
+2405	はぁ……やっぱり、気分が乗らない。	*sigh*...Just as I thought... There's no feeling at all!
+2406	もう、同人作家は引退かなぁ。	Retiring from fan comics already?
+2407	え？　あ、あのっ、そのっ	Huh? Uh...Um...
+2408	そ、そんなこと言われても……	W-when you put it that way, I...
+2409	おいやめろ	Hey, cut it out.
+2410	ユーは何しにアキハバラへ？	What are you doing in Akihabara?
+2411	無理強いはよくない	It's not good to force yourself.
+2412	（先生を助けなきゃ……）	(I have to help him!)
+2413	あ、ありがとうございます。\n助かり……ました。	Th-thank you very much. You...saved me.
+2414	ジョイナス高林先生ですか？	Are you Joinus Takabayashi?
+2415	お名前を伺っても？	May I ask who you are?
+2416	所属と姓名を名乗れ	State your affiliation.
+2417	（僕は尋ねた……）	(Guess there's no going back now!)
+2418	あの……私……\nしがない同人作家の\nジョイナス高林と言います。	I... I'm just a poor fan comic artist. My name is Joinus Takabayashi.
+2419	あ、でも……\n同人作家　“だった”　と\n言ったほうがいいかもしれません。	Well.... It might be better now to say I "was". 
+2420	私、秋葉少女ストプリズムという\n作品が好きで、同人誌を\nたくさん描いていたんですけど……	I love the Akiba Squad Striprism series and drew tons of fan comics\nfor it... One after another...
+2421	今ではもう、\n描けなくなってしまったんです。	But I can't do it anymore. I just can't draw. 
+2422	どうしてですか？	Why's that?
+2423	描けないというのは甘え	That's just an excuse. 
+2424	三百人委員会の圧力か？	Are you being pressured by the Illuminati?
+2425	（何と言って声をかけよう……）	(How should I respond?)
+2426	そ、それは……	U-Um, well--!
+2427	そ、そうなんですか！？	R-really?!
+2428	い、いえ、そんなわけでは。	No, it's nothing like that.
+2429	ある読者からもらったメールに、\n「ピンクリズムはこんな台詞を言わない」と\n指摘と理由が書いてあって……	A reader sent me an email about one of my comics telling me,\n"Pinkrism would never say something like that!" They explained why\nand everything.
+2430	それがとっても、的を射ていたんです。	And it really hit me hard, you know?
+2431	同人作家として、\n作品をリスペクトして描くのは\n当然にして当たり前のこと。	Fan comics are meant to be the purest form of respect to a series.
+2432	私にはそれができていなかった。\nそう思うと、ペンが握れなく\nなっちゃって……	I couldn't hold true to that. That guilt started creeping into the forefront\nof my mind, so much so that I could barely hold my pen. 
+2433	こうして、いくあてもなく\nアキハバラをウロウロする\n毎日が続いているわけ……です。	Now, day after day I aimlessly roam Akihabara. To think, this would be\nmy fate...
+2434	諦めるなよ！	You can't give up!
+2435	アンタは間違っている！	You're wrong!
+2436	オワッティールな	Yeah, retiring sounds about right.
+2437	（どういう言葉をかけよう……）	(How should I say this?)
+2438	え、ええっ！？\nそ、そんなこと言われても……	Wh...what?! Look, I know what you're saying, but--
+2439	自分が描きたいものを描くのが同人誌	A fan comic is all about what YOU want to draw!
+2440	受け手の数だけ解釈がある	There are as many interpretations of characters as there are fans. 
+2441	やる気がないならやめちまえ！	Seriously, dude, just turn in your nerd card. 
+2442	（僕はこう言った）	(I got it!)
+2443	自分の描きたいものを描くのが……\n同人誌……	A fan comic is...something that...I want to draw...
+2444	受け手の数だけ……解釈がある。	There are as many interpretations of characters as there are fans. 
+2445	アナタの作品を待ってる人がいる	You have too many fans who adore you, and are waiting for you!
+2446	自分の信じる道を行くといい	Follow the path that you believe in. 
+2447	ストプリ愛を貫くのがジャスティス	Your love for Striprism is the purest form of respect there is. 
+2448	（こう言って説得する）	(I feel like I explained things well enough...)
+2449	ありがとうございます。\nおかげで、目が覚めました。	Thank you... I know what I have to do now, and it's all because of you. 
+2450	私、頑張ってみます。\n描きたいです、ストプリの同人誌！	I want to draw Striprism fan comics! I'll do my very best!
+2451	ストプリが好きだから、私は同人誌を\n描き始めたんですよね……	I started to draw fan comics because of my love for Striprism...
+2452	その原点となった気持ちを、\n曇らせてはいけなかったんです。	Somewhere along the way...I forgot that. 
+2453	でも、読んでくれる皆さんと\n少しでも多く感動を共有したいから……	But now, I want to share that love with as many people as I can. 
+2454	原作に対するリスペクトを忘れずに、\n精進しようと思います！	I want to devote myself to my own vision while still respecting the\nworld of Striprism!
+2455	こうしちゃいられない……\n帰って、作業を再開しないと。	What am I even doing here? I have to get back home and start working\nas soon as possible!
+2456	アドバイス、\nありがとうございます！	Thank you so much! I'll never forget you!
+2457	そ、そうですよね……\n私なんか、どうせ……	You... You're right... I'm nothing but a...
+2458	実家に帰って、\n家事見習いでもすることにします。	... ... ... ...\nI think I'll go back to my hometown and do some housekeeping.
+2459	しゅーん……	*sigh*
+2460	よーし、がんばるぞ～！	All right, here I go!
+2461	やめてください。	Please stop!
+2462	おっおっ、アンタもしかして、\nジョイナス高林先生じゃね？	Oh, oh, are you Joinus Takabayashi?
+2463	やっぱそうだったか！	Just as I thought!
+2464	おい、何で筆を止めてんだよ！	Hey, why'd do you stop working?!
+2465	お前のストプリ同人誌、\n続きが読めねーじゃねーか！	I can't wait read your next Striprism fan comic!
+2466	邪魔するんじゃねぇ！\nテメエから畳んじまうぞオラァ！	You stay outta this! Don't make me take you out first!
+2467	新刊が……読みたかった……ぜ……	I wanted...to read the latest...issue...
+2468	え？　ジョイナス高林が\nどこにいるか知らないかって？	Hm? Do I know where Joinus Takabayashi is?
+2469	姿を消しちゃって、うちも\n困ってんだよ～。	He disappeared. We're worried, too.
+2470	ジョイナス高林の本は\n売れ筋なんだけど、もう同人誌の\n在庫が切れちゃってるんだよね。	Joinus Takabayashi's works are bestsellers, so unfortunately,\nall of his fan comics are out of stock. 
+2471	ジョイナス高林本人は\nアキハバラに住んでる\nらしいんだけどさ。	I do believe Joinus Takabayashi lives in Akihabara, though.
+2472	メイド喫茶がお気に入りで、\nよく「めいどりーみん」でネームを\n切ってるって話を聞いてたよ。	I heard he likes maidreamin. He's been seen there working on his\nrough drafts. 
+2473	ジョイナス先生が見つかったら\nウチにも教えてね。	If you find Joinus Takabayashi, let us know too, okay?
+2474	いらっしゃいませ～。	Welcome.
+2475	え？　ジョイナス高林先生を\nお探しなんですか？	Hm? You're looking for Joinus Takabayashi?
+2476	確かに、以前はウチのお店を\nごひいきにしていただいてましたが……	It's true he comes by our shop regularly. However...
+2477	最近は見えられてませんね。\nなんでも、スランプに\n陥っていらっしゃるとか。	I have not seem him in quite some time. He looked so sad when I last\nsaw him...
+2478	そうですね……前に聞いた話では、\nネタに詰まると、よく駅前の公園で\n気分転換されてたみたいですよ。	Let's see... From what I've heard, if he ever needs inspiration for his\nwork, he goes to the park in front of the station. It helps clear his mind. 
+2479	今もいらっしゃるかどうかは\nわかりませんが、\n行ってみてはいかがでしょうか。	I'm afraid I wouldn't know if he's there or not right now, but it wouldn't\nhurt to try.
+2480	ジョイナス高林先生、心配ですね。	I'm worried about Joinus Takabayashi.
+2481	今暇か？	Are you free right now?
+2482	オールウェイズ忙しい	I'm ALWAYS busy. 
+2483	暇とはなんだ失敬だな君！	How dare you think I have free time!
+2484	マネージャーを通してくれ	Let me see your manager.
+2485	まあそう言うな。\nちょっと、お使いを頼みてえんだよ。	Now, don't say that! I just want to ask you a favor.
+2486	入り口のところの電球が切れててな。\nひとっ走り行って買ってきてくれや。\nソフマップにでも行けば揃うだろ。	The light bulb by the entrance is out., so could you go out and get one?\nThey should be available at sofmap.
+2487	これ、金と電球の指定を書いた紙な。\n落とすんじゃねえぞ。	Here's the money and a memo of what type of bulb to get. Don't lose it.
+2488	おう、らっしゃい。	Hello, welcome!
+2489	ん？　珍しく若い客だな……	Hm? You sure are young for a customer...
+2490	おっ、あんたら、<sister>の友達か？	Oh, are you <sister>'s friend?
+2491	<sister>、今はいねえみたいだな。\n外をほっつき歩いてるんじゃないか？	<sister>'s not here right now. Maybe she's wandering around outside?
+2492	何なら、戻ってくるまで待つかい？	You want to wait until she comes back?
+2493	なんだァ？　ずいぶんとせわしねえな	What? You sure are fidgety.
+2494	うーん、ひょっとしたら、\n<sister>の様子がヘンなのと、\n何か関係あんのかな。	Hmm. Does it have something to do with <sister> acting a little weird?
+2495	大体、なんで<sister>は\n突然ヒキコモリなんか始めたんだよ。	Actually, why did <sister> suddenly become a shut-in, anyway?
+2496	夏休み前までは、\nフツーに学校に行ってたのにな。	Before the summer break, she was going to school like any other kid.
+2497	ま、あの年頃の女の子は\n何考えてるのかわかんねぇ\nところもあるけどよ……	But, at that age, I guess you can't tell what these girls are thinking...
+2498	相談に乗ってやりな。\nおめえ、たったひとりの\n兄貴なんだからさ。	You should talk to her. You're her only brother in the world, after all. 
+2499	その前に、\nとりあえず買い物のほう、\nよろしくな。	But before that, you got some shopping to do.

@@ -1,0 +1,250 @@
+0	ふーむ……	Let's try a little something that'll get everybody talking!
+1	魔骸者の被害者は、\n私たちの手で減らさないと……	Here's to keeping the number of Synthister victims to a minimum. 
+2	もう、こんな時に喧嘩？真面目にやって。	Fighting at a time like this? Get real.
+3	魔骸者……！\n加勢します！	Synthisters...! Let me help you!
+4	成敗完了……\nお疲れ様。	I think that's all of them.
+5	くっ……\nごめんなさい……\nここは引きます……	Ugh... I'm sorry... I need to rest for a bit. 
+6	そんなに怖い顔して一体どうしたの……？	Now that's a scary face if I've ever seen one. 
+7	ぶつかったー	SMAAAAASH!
+8	たーげっとはっけん！	Target locked on!
+9	つぶやきを出す実験だぜ	All right! Everybody's gonna plip about this!
+10	プレイヤーを認識	Player confirmed.
+11	あいつが……噂の……	Isn't that guy the one everyone's been...?
+12	リア充爆発しろー	Oppose reality!
+13	喧嘩してる	They're fighting....
+14	おまえは最高のパートナーだ	You're the best partner I could ask for. 
+15	なんだ、やんのかこるぁー	The hell? You wanna go?!
+16	いーけないんだ　いけないんだー	Oooh, this is your fault. It's all your fault!!
+17	よくもやったなっ！	Now you've done it!
+18	ぶるぁぁぁぁぁぁぁぁぁぁぁ	ORAAAAAAAA!
+19	いったーい！	Owww!
+20	なにすんだよー。やめろよー。	The hell? Knock it off. 
+21	戦争をする奴なんか、ぶっ殺してやる！	Any idiot that wants to try to start a war'll do it over my dead body!
+22	あい　あむ　でっどっ・・・	I...am...dead. 
+23	さーてぃーないんふぉーえばー	Thirty...nine...forever.
+24	博士！お許しください！	Oh, Professor! Please forgive me!
+25	秋葉原故致し方無し	It's Akihabara. I mean, what can you do?
+26	元気ですかー！	What's up?
+27	その後、私を見たものは誰もいなかった・・・	And I never saw anyone again...
+28	セーブしてないー！	Whoops! Haven't saved yet. 
+29	経験値がっ・・・	Experience points...
+30	雫に声をかけた	Talk to Shizuku
+31	一緒に見回る	Patrol together
+32	（どうしようか？）	(What should I do?)
+33	一人で見回る	I should patrol by myself
+34	一緒に見回る（現パートナー：<heroine>）	Let's patrol together! (Current partner: <heroine>)
+35	また今度ね。	See you later. 
+36	一人で見回ることにした	You decided to patrol by yourself. 
+37	そう、気をつけてね。	I see. Well, be careful.
+38	いきましょう。	Let's go.
+39	雫と一緒に見回ることにした	You decided to patrol with Shizuku.
+40	魔骸者を\n駆逐するためにも、\nがんばりましょう。	Let's do our best to drive away the Synthisters.
+41	空腹なところ悪いけど、\n付き合って下さい。	Sorry to have you to do this on an empty stomach, but come with me.
+42	早く行きましょう。\nこうしている間も\n被害者が出るかもしれない。	Let's hurry. The victims are growing with each passing moment.
+43	……ごめんなさい。\nアイドルとか、よくわからないの。	...I'm sorry. I don't know too much about idols.
+44	アプリ、\n無事に使えたみたいね。	Looks like the app works perfectly.
+45	「ジャンク通り」、だったわね。\n行きましょう。	Junk Street, was it? I'm ready whenever you are. 
+46	天羽 禅夜……\n彼を倒さないと、先には進めない。	We'll have to face Zenya Amo eventually.\nNow's the best time to prepare for it.
+47	私たちは「ジャンク通り」だったわね……\n行きましょう。	We're patrolling Junk Street, right? Let's go.
+48	電気街口の北の広場……\n急ぎましょう……	The northern plaza of the Electric Town exit... Let's hurry!
+49	そう、わかったわ。	I understand. 
+50	……そんなに時間は取らせないわ。	I won't be a bother for long, promise. 
+51	素晴らしい物語だった……\n思い出すだけで涙が……　う……	What a beautiful story...\nJust thinking about it brings tears to my eyes... *sniff*
+52	……カラオケボックスという所にいけば\nストプリの曲が歌えるのね……	Maybe we can sing the Striprism theme song if we go out for karaoke...
+53	あ、いや、なんでもないわ。	It's nothing. Don't worry about it.
+54	……ごめんなさい。\n私のせいで、自警団にも迷惑を……	I'm sorry for causing so many problems for the Freedom Fighters.\nJust one after another...
+55	天羽 禅夜……\nいつかは倒さなくてはいけない相手……\nいきましょう、「闘技場」へ。	We have no choice but to fight Zenya Amo. Let's go to the arena.
+56	宗牙が何をしようとしているのか……\n本当の目的を探らなくては。	We must find out Soga's true intentions. 
+57	霞会さんのメールが本当なら\n急いだほうがいいでしょう。	Ms. Kasugai's email is worrisome. We need to hurry!
+58	碧海リリ……\n楽しみ……	(I can't wait... My very own Lili Oumi...)
+59	霞会さんの作戦……\nうまくいくといいけど……	I hope Ms. Kasugai's plan goes smoothly. 
+60	（ストプリ……　かわいい……）	(Striprism is so adorable...)
+61	スマホ……\n最初は難しかったけど\n霖に教わって、すこし慣れてきたわ。	I can't say it's been easy learning how to use a smartphone, but Rin's\nbeen a big help in figuring it out. 
+62	気をつけてね。	Be careful.
+63	一緒に行きましょう！	Let's go together!
+64	……霸。\nカティをさらって、\n一体何を企んでるの……	Why would Haku kidnap Kati...?
+65	特訓の成果が出るといいわね。\nそれじゃ、モグラに戻りましょう。	I'd like to see the results of your training sometime, but let's head back\nto MOGRA for now. 
+66	きらめく純真、ブルーリズム！\nフフフ……	Glistening with purity, I am Sapphrism! Hee hee.
+67	……宗牙。\nカティをさらって、\n一体何を企んでるの……	Why would Soga kidnap Kati...?
+68	宗牙……\n何を考えているの……	Soga... What could you possibly be planning?
+69	霖に声をかけた	Talk to Rin
+70	楽しかったわ下僕。	I actually had fun, my dear sheepling. 
+71	そうね！一人でいくといいわ！	Whatever! Go by yourself then. See if I care!
+72	ま、足手まといにならないようにね。	Just don't hold me back, okay?
+73	霖と一緒に見回ることにした	You decided to patrol with Rin.
+74	下僕！！\nねえさまに何かあったら承知しませんわよ！	I'll never forgive you if something happens to Sis, got it, minion?!
+75	まあ、気をつけていくことね！	Don't do anything too crazy, okay?
+76	さ、参りますわよ下僕！\nあたしの手となり足となり、\nキリキリ働いてもらいますわ！	You shall forever be my little minion. Now, onward! Hee hee.  
+77	霞会 志遠……\n本当に信用できるのかしら。	Can we really trust someone like Shion Kasugai? 
+78	ねえさまのお供ですの？\n調子に乗って指一本でも\n触れようものなら……　許しませんわよ。	Do you know Sis? I swear, if you so much as lay a finger on her, you won't\nlive to see the sun rise. 
+79	なにやらイヤな予感がしますわ。\nあたしのあねさまセンサーが\n危機を告げてますの！	My Sis senses are tingling. That can't be good. 
+80	ふふん、久々のライブで気合が入りますわ。\n作戦のほうもバッチリ成功させて\nみせますわよ。	I guarantee our plan will go off without a hitch. It's been some time\nsince I've been this eager to perform, after all. 
+81	あたしもねえさまと一緒に\nこの自警団にお世話になりますわ。\n以後、よしなに。	Looks like Sis and I will be officially joining the Freedom Fighters. \nThanks for having us. 
+82	マネージャー、\nアクセサリーを買いに行きますわよ。\n「裏通り」にあるショップですわ。	We're off to purchase some accessories! I know a few shops on the\nside streets that would be perfect. 
+83	鷺坂さんが心配ですわね……\n「ジャンク通り」に急ぎますわよ！	I'm worried about Ms. Sagisaka... Let's hurry to Junk Street!
+84	ふふん、\nねえさまのアドレス帳の\n一番は、もちろんあたしですのよ。	Hmph. Obviously the first person in Sis' contact list is me. 
+85	カティは必ず助け出しますわ。\nあたしが全身全霊をかけてでも……！	I'll put everything I have into rescuing Kati!
+86	あなたたちの連携、\nしかと見極めましたわよ。	I'm impressed by your ability to coordinate. 
+87	トーコに声をかけた	Talk to Tohko
+88	また誘ってね！	Let's hang out again!
+89	わかった！気をつけてね！	Got it. Take care!
+90	おっけー、行こう！	Okay, let's go!
+91	登子と一緒に見回ることにした	You decided to patrol with Tohko.
+92	わかってるだろうけど、\n雫に迷惑かけるんじゃないわよ？	Pretty sure you already know this, but don't be a pain to Shizuku. 
+93	ほら、さっさと行くわよ。	Hurry it up, let's go!
+94	怪我するんじゃないわよ！	Don't do anything I wouldn't do!
+95	Rinの曲は全部買ってるんだー。\n勉強のお供に聞いてるよ。	Rin's music is perfect for studying. Whenever a new song comes out,\nI've gotta buy it right away!
+96	Ｒｉｎのライブ、\n今度はもっとちゃんと\n聞きたいなあ～。	I hope we can actually stay and LISTEN for the next Rin concert,\nyou feel me?
+97	「ソフマップ本店」は、\n「中央通り北東」だったわよね。\nさ、行くわよ。	The sofmap store was on Main Street Northeast, right? Let's get going!
+98	アンタを魔骸者に改造したのも\n天羽ってヤツなんでしょ？\nボコボコにして責任とらせてやるんだから。	Amo's the name of the guy that turned you Synthister, right?\nI'd like to give him a proper introduction to my fists. 
+99	天羽を倒す特訓、\n役に立ってたんだねー。	All that training really came in handy, you know? Amo's a goner for sure!
+100	うーん、雫が人間じゃなくて\n夜咬とかいう種族がいて……\n何だかこんがらがってきちゃった。	So Shizuku's not human? She's a... What was it? Nighteater? I'm getting\nmore and more confused by the minute...
+101	なんだか雫が別人みたい……\n大丈夫かな……	Shizuku's acting weird... I wonder what's up. 
+102	組織のアジトがどこにあるのか\nわかるだけでも、すごく\n助かるんだけどなー。	It'd be great if we at least had a clue where the hell the organization's\nhideout could be. 
+103	ん？　散歩でもしてくるの？\nあまり遅くならないようにね。	Hm? You going out for a walk? Don't stay out too late.
+104	まさか、魔骸者事件に\nＲｉｎまで絡んでくるとは\n思わなかったなー。	Who would've guessed Rin of all people would be knee-deep in all this\nSynthister crap too? 
+105	さらに人を傷つけようなんて許せないよ！\nあたしの分まで\nけちょんけちょんにのしてきなさいよね！	I won't let them get away with hurting any more innocent people!\nKnock 'em dead for me, got it?
+106	うん！気をつけてね！	Gotcha! Stay safe!
+107	霞会さんにはお世話になってるからね。\nアキバ自警団出動だよ！	We owe a ton to Ms. Kasugai. Akiba Freedom Fighters, move out!
+108	買い物かあ。　あたしも、\n新しいシューズでも見に行こうかなあ。	Shopping, huh? Maybe I should go check out some new shoes.
+109	さっき、霞会さんと雫\n仲良さそうに話してたけど、\nいつのまに仲良くなったんだろ。	Ms. Kasugai and Shizuku are acting all buddy-buddy,  it seems.\nSince when did they get so friendly?
+110	専務のおじさん、\n気が弱そうな感じだったけど……\n実は腹黒だったってワケね。	I knew that director was pretty weak, but who knew he was such a\nscumbag on top of it?
+111	こ、コスプレは、そのっ、\n付き合いでやってるだけだからっ！	I-I'm only cosplaying because they asked me to!
+112	魔骸者を操ってるのが誰であろうと、\nこの街を守るために\n頑張らなきゃいけないよね！	I don't give a damn who's controlling the Synthisters. I'll do everything\nI can to protect this city!
+113	「中央通り」のソフマップだったよね？\n行ってみよ！	The sofmap on Main Street, right? Let's check it out!
+114	カティ、電話もつながらないし、\nメールも返ってこない……\n大丈夫かな、ちゃんとご飯食べてるかな。	I really hope Kati's okay... I can't get a hold of her by phone and my\nemails just keep bouncing back. 
+115	アキバはあたしたちが守らなきゃね！	We have to protect Akiba ourselves!
+116	なになに、喧嘩？	Oooh, what's this? A fight?
+117	魔骸者！\n加勢するよ！	Synthisters! I got your back!
+118	成敗完了！\nお疲れ！	Elimination complete! Great job!
+119	きゃ……\nごめん……\n一旦引くね！	Aah... I'm sorry... I'll have to fall back!
+120	怖い顔してどうしたの？	What's with that scary look on your face?
+121	う～ん。\nアプリも正常に動いているようだし、\nこの辺に怪しい人はいないみたい。	Hmm... The app seems to be working just fine, and I don't see anyone\nsuspicious around here.
+122	魔骸者！\n加勢するよ！	Synthisters! I'll back you up!
+123	あたしたち、何か変なこと\n言ったかな……？	Did we say something weird?
+124	時は来た！\nうう～緊張してきた！	The time has finally come... Man, am I really feeling the pressure here!
+125	さ、特訓も終わったことだし\nモグラに戻ろうよ。	Training's all done, so let's get our butts back to MOGRA. 
+126	アキバは\nあたしたちの手で守らなきゃね！	We have to protect Akiba with our own two hands! 
+127	アキバは安全平和が売りだからね。\n悪さするヤツは許せないっ。	Akiba's supposed to be a place to feel safe and secure. Anybody that\nthreatens that deserves an ass-kicking! 
+128	ああ、３人前でしょ。\nだいじょぶだいじょぶ、\n任せといてよ。	Oh, a serving of 3, is it? Don't sweat it; leave it to me!
+129	みんなにさっきのことを報告しないと！\nモグラに戻るわよ。	Let's get back to MOGRA and fill everyone in on what happened. 
+130	雫はコスプレにハマったみたいだけど……\nあたしはやっぱり慣れないなぁ……	Looks like Shizuku's taken a liking to cosplay. I just don't get it...
+131	……宗牙さんはアキバを\nどうするつもりなんだろうね？	I wonder what Soga's really up to here. Doesn't seem like your average\nguy in Akiba. 
+132	魔骸者を操ってたのが\n雫たちの知り合いだったなんて……\nなんか、フクザツな感じね。	Who would've guessed the one controlling the Synthisters was someone\nShizuku knows... This really complicates things. 
+133	その……　ゴメンっ！！\n迷惑かけて……	Ugh...I'm sorry! I'm dead weight here...
+134	霞会さんに声をかけた	Talk to Ms. Kasugai
+135	また頼むわね。	I'll be counting on you. 
+136	気をつけて行きなさい。	Do take care. 
+137	わかったわ、行きましょう。	I understand. Let's go.
+138	志遠と一緒に見回ることにした	You decided to patrol with Shion.
+139	この店、なかなか面白いゲームを\n置いてるのね。いいセンスだと思うわ。	MOGRA carries quite the selection of games. I have to say,\nthe owner has exquisite taste.
+140	カティに害を加えることはないとは思うけど、\n彼女を魔骸者たちの近くにおいておくのは\n喜ばしくはないわね。	I don't believe Kati will come to any harm, but being in close contact\nwith Synthisters for so long is unnerving all the same. 
+141	さて、\nホテルの予約は……　と。	I suppose I should take care of that hotel reservation before I forget.
+142	あら、早く行かないと、\n霖がすねるんじゃないかしら？	I can only imagine the little pout on Rin's face if we aren't on our way soon. 
+143	坂口くんの性格からすると、\n必ず姿を現すと思うの。\n私の動向が気になってしょうがないはずよ。	Sakaguchi's the type of man who won't be able to sleep at night unless he\nknows exactly what I'm doing. He'll show himself soon enough.
+144	お疲れさま。\n報告も兼ねて、一旦\nモグラに戻りましょうか。	I'm impressed. Let's head back to MOGRA and report, shall we?
+145	喧嘩しているの？	Are they fighting?
+146	魔骸者！	Synthisters!
+147	排除完了したわ。	I believe that's all of them. 
+148	クッ……\n一旦引くわ！	Ugh... I need to fall back. 
+149	怖い顔してどうかした？	My, why the scary face?
+150	ちょっと厄介なことになっちゃってね……\nありがとう、来てくれて助かったわ。	That was more trouble than I'd anticipated. Thank you for coming.
+151	魔骸者！\n	Synthisters!
+152	カティに声をかけた	Talk to Kati
+153	ハイ、またおつきあいしますー。	Yes, I will tag along with you!
+154	ハイ、センパイ気をつけてくださいネ！	Until next time, see ya!
+155	オトモさせていただきマス。	I will accompany you.
+156	カティと一緒に見回ることにした	You decided to patrol with Kati.
+157	センパイ、\nふぁいとふぁいと～！	GO FIGHT!
+158	トーコさんには\nちゃんと頼んでおきましたヨー。	I put in a proper request with Tohko.
+159	しかしセンパイ、ゴハンたくさん食べても\n体型変わりませんネ。\nどこに入ってるんでショ？	You have a huge appetite, yet your body doesn't grow at all.\nWhere does everything go?
+160	アキバに現れて半年なのに、\n一気にニンキモノになるなんて……\nRinちゃんはスゴイです！	It's been six months since Rin came to Akiba and her popularity has\nsearocketed! She's quite amazing, isn't she?
+161	センパイ、\n気をつけてくださいネ！	Please be careful!
+162	雫サン、何か様子がヘンでしたネ？	Something was odd about Shizuku, don't you think?
+163	センパイ、気をつけて下さいネ。\nピンチをチャンスに変えるのが\nストプリ的な展開ですヨ！	Please be careful. Making a comeback is what Striprism is all about!
+164	センパイ！　今度ぽつぽつ動画に\n“魔骸者を退治してみた”動画を\nウプしてみませんカ？	Oh! Have you considered uploading the 'I've defeated a Synthister'\nvideo onto PlipStream?
+165	だ、ダイジョーブですよ！\nセンパイ、きっと人間に\n戻れる日がきますヨ！	D-don't worry! You'll be human again one day. I'm sure of it!
+166	コスプレフェスタの主役は、ワタシたち、\nアキバ少女ストリプリズムが頂きデスよー！	Did you know? The main act for the Cosplay Fest will be us!\nAkiba Squad Striprism, go!
+167	んん……最近、気のせいか\nセーフクの部分がキツくなってきまシタ。	I wonder if it's me imagining things, but my uniform feels tighter\nthese days.
+168	そうだ、店のタマゴが切れてまシタ。\n買い足しておかないとですネー。	Oh, yes! We are out of eggs at the shop. I have to remember to bring\nsome back. 
+169	センパイ、Ｒｉｎチャンと\nオハナシしたときに、\nサイン貰わなかったんですカ？	Did you manage to get Rin's autograph? 
+170	センパイ！！\n気をつけていってきてくだサイね。\n影ながら応援してマス！！	Oh! I would like it very much if you would be careful while you're out.\nBut no worries! I will always support you from the deep, dark shadows.  
+171	センパイ、お願いがありマス！	Listen! I have a request.
+172	最新号の衝撃ポニーステーションにストプリの\n限定アイテムが付いてくるのデス。	The latest issue of Shougeki PonyStation has a limited Striprism item\nbundled with it.
+173	どうしても欲しいのデスが\n忙しくてなかなか買いに行けません…。	I want to purchase it, but I'm so very, very busy. It makes me sad...
+174	なので代わりに買ってきて欲しいんデス。	So I would like to request that you buy me one. Will this be okay? 
+175	これ、衝撃ポニーステーションの代金デス。\nよろしくお願いしますネ。	Right! Here's the money for the Shougeki PonyStation.\nPlease go pick one up for me.
+176	衝ポニ、よろしくお願いしますネ。	Thank you again for picking up Shougeki for me!
+177	びっくりシマシタ！\n前に駅前であったイワークありげな人が\n宗牙サンだったんですネ。	I was surprised! So that oddish man we saw in front of the station was\nMr. Soga.
+178	霞会サン、困ってるみたいデス！\n助けてあげてくだサイ！	Ms. Kasugai seems to be in trouble! We need to help!
+179	雫サンとは、\nよくストプリの話で\n盛り上がるんデスヨー！	I always love talking about Striprism with Shizuku!
+180	フィンランドでも日本製の\nアニメが放送されているんですヨー。\n数は少ないですけどネ。	In Finland, they air Japanese anime. Although it's only a tiny bit.
+181	サクセン、うまくいくといいですネー。\n成功を祈っておりマス！	I hope the plan goes well. I pray for your success!
+182	むふー☆\n霖チャンの変身、楽しみデス！	Eh hee hee. I can't wait for Rin's transformation!
+183	スマホのゲームなら、\n「ロードラ」がおもしろいデスよー。	"Road to Dragons" is a super-mega fun smartphone game, if you are looking\nfor suggestions!
+184	レッツパトロール！\n怪しいヒトを見かけたら、\nセンパイたちにツーホーしますネ！	Let's patrol! If I see someone weird, I'll let you know!
+185	異常ナシでありマス！！	All is well here!
+186	センパイ、喧嘩してますカ？	Hey, are you fighting?
+187	魔骸者ですネ！	Synthisters! Let's kick! Punch! It's all in the mind!
+188	倒しましたネ。	You fought so well! Great job!
+189	キャ……\n一回着替えてきマス！	Ah... I'm going to go change!
+190	センパイ、怖い顔してマス。	Your face is really frightening...
+191	頑張って自警団のお役に立ちマス！	I'll do my best to support the Freedom Fighters!
+192	魔骸者ですネ！\n	Synthisters!
+193	「Ｒ」のコスプレできる日が待ち遠しいデス！\nじゃあ、トロフィー置きにモグラに戻るですよ～。	I can't wait until we cosplay R next!  Now, come on! We have to find a\nnice spot in MOGRA to put our new trophy up on display!
+194	最近どう？	How are you?
+195	（カティに声をかけた）	(I want to talk to Kati)
+196	びっくりシマシタ！\n前に駅前であったイワークありげな人が\n霸サンだったんですネ。	I was surprised! So that oddish man we saw in front of the station was\nMr. Soga.
+197	志遠サン、困ってるみたいデス！\n助けてあげてくだサイ！	Shion seems to be in trouble! Please go help her!
+198	・カティ\n・3章　雫ルート　Phase　650\n【会話メッセージなし】	- Kati\n-Chapter 3 Shizuku Route Phase 650\n[No Dialogue Message]
+199	・カティ\n・3章　霖ルート　Phase　650\n【会話メッセージなし】	- Kati\n- Chapter 3 Rin Route Phase 650\n[No Dialogue Message]
+200	「闘技場」……\nってことは、やっぱり\nチャンピオンとかいんのかな？	The arena... You think a champion'll be there?
+201	ま、トーコなら\n途中で買い食いしてても\nおかしくねーけどな！	How much you wanna bet Tohko's buying a ton of food on the way\nback?
+202	荷物持ちかー。\n俺も頼まれたいぜ、\n二次元の子にな！	Man, I want to be asked to serve a cute 2D girl... Lucky!
+203	そんなことより野球やろうぜ！	Screw everything else! Let's play some baseball!
+204	……うそです。\n雫ちゃんを探そうじゃないか。	...I'm lying. Let's go look for Shizuku.
+205	ぱぱっと修業して、終わり！\nお前なら大丈夫さ！	Let's just get this training over with! You'll do fine!
+206	天羽の野郎もぶっ飛ばしたし、\nこれでアイツらも少しは\n大人しくなるかな。	You were able to K.O. that Amo bastard, so they should be lying low\nfor a while.
+207	眷属かぁ……\n名前だけはカッコいいけど、\nでもなあ、でもなぁ……	Nighteaters, huh? The name sounds cool and all, but I dunno...
+208	え、なんだよそれ？\n超レアものじゃねぇの！？\nいいなーいいなー俺も欲しいぜ！！	What the hell?! That's like, super rare! Dude, share the wealth!
+209	俺は「ジャンク通り」のパーツ屋に行ってくるぜ！\n今なら客も少ないだろうから、漁り放題だしな！\nにししし……	I'm gonna head over to a parts shop on Junk Street. Don't think it's\ntoo crowded right now, so I can just browse and browse to my heart's\ncontent! Heh heh.
+210	くっそ……最近、レアカードの\n引きが悪いのもコンビニクジが当たらないのも、\n全部魔骸者のせいに違いない！	Seriously, my luck has been ass lately. Not one rare card out of all\nthose booster packs... It's the fault of all those damn Synthisters!
+211	最近の深夜アニメ、\n謎の白い光が入り過ぎィ！	All the late-night anime this season's been filled with white flashes,\nblack bars, steam from the baths... You can't see half of what's going on!\nHope none of that's in the Blu-ray box sets...
+212	もういっそのこと、\nＲｉｎも自警団に引き込んじまえば\n話は早いんじゃね？	Wouldn't it be awesome if Rin joined the Freedom Fighters?
+213	俺たちも見回りを強化しねぇとな！\nアキバの平和は\n俺たちアキバ自警団が守るぜ！！	We have to strengthen our patrols! Akiba's peace will be protected by\nthe Akiba Freedom Fighters!
+214	のこのこ出て行って、\nかかったなアホがーッ！　とかなったら\n悲惨だよなぁ。罠じゃねーといいけど。	Even an idiot can totally see how sketch that email is! You're walking\nright into a trap. Well, I sure hope it's not. For your sake... 
+215	なにっ！？　フィギュア！？\nだったら俺のおすすめは、\n……え、聞いてない？	What?! A figure?! Then may I sugges-- Hey, are you even listening?
+216	そろそろ部屋のガレキラックが\n限界なんだよなァ。\n貸し倉庫の出番かもしれん。	I think I've fit all the garage kits I can here. Think I should rent out a\nstorage space or something?
+217	おれ、この作戦が成功したら\n田舎に帰って幼なじみに告白して\n用水路の様子を見てくるんだ……	When this is all over, I'm going to move back to the countryside,\nconfess to my childhood friend, and gaze quietly down the river...
+218	コスプレは、キャラになりきる\n気持ちが大事だよな！	If you're going to cosplay, make sure you're in character, too!
+219	（携帯の極秘二次元フォルダだけは\n誰にも見せられないぜ……）	(I can't let anyone see my secret 2D folder on my phone...)
+220	お前に雫ちゃん、霖ちゃん、カティと……\n実はアキバ自警団って、人間以外が\n半分近くもいたんだな……	Between you, Shizuku, Rin, and Kati, the Akiba Freedom Fighters're now officially 50% human, 50% non-human. Huh. 
+221	最近のアキバアイドルじゃ、\nRinが一人勝ちって感じだよな。	Rin's the number one idol in Akiba these days, you know?
+222	……はっ！　あれは、\n去年のイベント限定フィギュア！？	...What the-- Is that the exclusive figure from last year's event?!
+223	おっと、喧嘩かよ？	Ooh, a fight?
+224	ふー、魔骸者か！\n	Synthisters!
+225	ふん、楽勝！楽勝！	Hmph, Too easy!
+226	ちょま……\n先に帰るから、あとよろしく！	Ho... hold on... I'm gonna head home early, so I'm leavin' the rest to you!
+227	ずいぶん厳しい表情してるな。	You got some look on you right now.
+228	アキバを狙う謎の敵、\n守る正義の味方……これってまんま\n“ストプリ”の構図だよな。	A mysterious villain who targets Akiba, a protector of justice...\nThis is straight out of Striprism.
+229	ふー、魔骸者か！	Synthisters!
+230	天羽の野郎、見つけ次第\nバックスクリーンに\n叩き込んでやるぜ！	When I get a hold of that bastard Amo, I'm gonna kick his sorry ass so\nhard he'll kiss the moons!
+231	やったな！\n天羽のヤツを撃退できたし、\n特訓したかいがあったな！	You did it! Guess all that training paid off if you were able to beat a guy\nlike Amo, right?
+232	ちょっと、喧嘩かい？	Wha-- a fight? Now?
+233	魔骸者なのか！\n	Synthisters!
+234	どうにか撃退できたね。	Looks like you kicked some ass!
+235	うわっ……\nごめん、先に戻るよ！	Man... Sorry, but I'm heading back!
+236	怖い顔してるね、どうしたんだい？	Whoa, what's with the face?
+237	俺たちにできることを一つ一つ\nこなしていこうぜ！\nとりあえず、モグラに戻って報告だ！	Even doing a little bit at a time makes a huge difference in the end.\nC'mon, let's head back to MOGRA and report!
+238	ついに黒幕の登場か……\nところで、パンチラに効果音がつく\nアニメをどう思う？	So, the mastermind finally takes the stage... That's cool and all, but\nwhat's your opinion on anime that does some weird, sparkly sound\neffect every time you get an upskirt shot?
+239	アキバにしか無い物って何だ？\nオタクかなぁ？\nでも何オタか、皆違うしなぁ……	What's something that exists only in Akiba? Otaku, maybe? But it's not\nlike you can be an otaku for just anime and games. You can be an otaku\nover just about anything. And there's so many different kinds here...
+240	くれぐれも無理はしないようにね。	Don't push yourself too hard.
+241	怪しいヤツら……か。\n気になるね。	Those suspicious individuals have certainly caught my attention. 
+242	カティちゃんなら、\n「裏通り」に行ってるよ。	Kati's at the side streets.
+243	雫ちゃん、まだアキバに\nそんなに慣れてないからね。\n独りでいると迷子になるかもよ？	Shizuku's still not used to Akiba. She might get lost if she's on her own,\nremember?
+244	うーん……\n天羽 禅夜から、何か情報が\n引き出せるといいんだけどね。	I admit, it would be convenient to extract all the information we could\nout of Zenya Amo. Hmm...
+245	うーん……\n天羽禅夜から、何か情報が\n引き出せるといいんだけどね。	I admit, it would be convenient to extract all the information we could\nout of Zenya Amo. Hmm...
+246	最近魔骸者騒動で\n大学のレポートが滞ってたし、\nこの隙に進めておこうかな。	With all the recent Synthister cases, I haven't had any time to finish\nmy reports for university. Now's a good a time as any, I suppose. 
+247	魔骸者騒動以来、たいていのことに\n耐性がついたような気がしてたけど、\nまだまだ驚くことは多いね。	One would think nothing could surprise me after learning about Synthisters,\nyet something new always manages to crop up. 
+248	なんだかものすごい盛り上がりだったね。\n僕には分からない世界だ……	That was...interesting, to say the least. Truly, a world I still\ndon't understand...
+249	コスプレフェスタも気になるけど、\n僕は兄貴と一緒に行くよ。\n放っておくと何をしでかすか……　はぁ……	I'm curious about the Cosplay Fest, but I'm mostly going for my brother.\nIf I leave him alone, who knows what he'll do... *sigh*

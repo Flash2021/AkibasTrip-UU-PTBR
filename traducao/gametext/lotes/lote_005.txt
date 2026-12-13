@@ -1,0 +1,150 @@
+750	空きカン	Larrycrat
+751	これでいい野田	Moepublican
+752	コスモ	Alyzzabeth
+753	ユーフォリア	Maddyceine
+754	ニコラ	Rainbow Dreams
+755	エビゾー	Ebizo
+756	グンジ	Gunji
+757	キヌ	Kinu
+758	ああああ	AAAA
+759	あああい	AAAB
+760	あああう	AAAC
+761	麻衣たん	Mai-tan
+762	直樹きゅん	Naoki-kyun
+763	翔也きゅん	Shoya-kyun
+764	亮太きゅん	Ryota-kyun
+765	彩乃たん	Ayano-tan
+766	龍崎	Ryuzaki
+767	鷲塚	Washizuka
+768	蛸八	Takohachi
+769	イモゴリラ	Emo Gorilla
+770	岩本	Iwamoto
+771	佐久間	Sakuma
+772	和泉	Izumi
+773	サキ	Saki
+774	陽子	Yoko
+775	唯	Yui
+776	錠治	Joji
+777	大陸	Tairiku
+778	桃カブト	Peach Helmet
+779	ブチ山	Buchiyama
+780	猛者	Mosa
+781	コンゴウ	Kongo
+782	ヒエイ	Hiei
+783	ハルナ	Haruna
+784	桃園スズ(自称)	Suzu Touen (allegedly)
+785	碧海リリ(自称)	Lili Oumi (allegedly)
+786	黄澄トウカ(自称)	Touka Kisumi (allegedly)
+787	ヤミー(自称)	Yamee (allegedly)
+788	ヨミー(自称)	Yomee (allegedly)
+789	高偏差値メイド	Highly Intelligent Maid
+790	ジョイナス高林	Joinus Takabayashi
+791	魔骸者	Synthister
+792	一同	All Present
+793	沙紀	Sayuki
+794	優美	Yumi
+795	アクワイアスタッフ	ACQUIRE Staff Member
+796	ゲームホッパースタッフ	Gamehopper Staff Member
+797	ゼロデフォスタッフ	Zero Default Staff Member
+798	フランソワ林	Francois Hayashi
+799	ピンクリズム	Pinkrism
+800	ブルーリズム	Sapphrism
+801	イエローリズム	Ambrism
+802	女子高生風メイド	Schoolgirl Maid
+803	ファン	Fangirl
+804	暴走するＪＫ魔骸者	Ornery Schoolgirl Synthister
+805	みなぎる青年魔骸者	Rising Young Synthister
+806	強気なオタク魔骸者	Strong Otaku Synthister
+807	荒ぶる青年魔骸者	Violent Young Synthister
+808	いきがる学生魔骸者	Snobby Student Synthister
+809	禅夜の仲間？	Zenya's Ally?
+810	友人１	Friend #1
+811	友人２	Friend #2
+812	オタ芸人	Expressive Fan
+813	ステルスシャッター	Secret Photographer
+814	形子	Nariko
+815	久美17歳(自称)	Kumi, 17 Years Old (allegedly)
+816	荒暮	Arakure
+817	米苦	Ayashi
+818	ワイバーンマスター	Wyvern Master
+819	総武	Sobu
+820	妄想少女	Delusional Girl
+821	ふじょ子	Yaoi Fangirl
+822	レイヤーを母に持つ者	Embarrassed Teen
+823	広場常連者	Plaza Regular
+824	アキバ民	Akiba Resident
+825	ストプリマニア	Striprism Maniac
+826	スイーツ男子	Dessert Hipster
+827	スイーツ女子	Dessert Hipster
+828	さとゆう	Satoyu
+829	なし	Nameless
+830	ナナシ	Nanashi
+831	ナナ	Nana
+832	ダークカティ	Dark Kati
+833	闇妖精に魅入られしカティ	Kati, Bewitched by the Dark Fairy
+834	ダーク雫	Dark Shizuku
+835	嫉妬に囚われた雫	Shizuku, Prisoner of Jealousy
+836	マーヒネン	Maahinen
+837	お得意さん	Regular Customer
+838	無表情なエージェント	Expressionless Agent
+839	生真面目なエージェント	Serious Agent
+840	熱血エージェント	Passionate Agent
+841	坂口の側近	Female Agent
+842	様子がおかしな女性	Strange Lady
+843	迫りくる魔骸者たち	Creeping Synthisters
+844	アキバ自警団員	Akiba Freedom Fighter Member
+845	トーコ＆カティ	Tohko and Kati
+846	江口厨二	Chuuni Eguchi
+847	事情に通じた店員	Understanding Clerk
+848	地下に詳しい店員	Underground Clerk
+849	古からの店員	Vintage Clerk
+850	碓氷峠 英一	Eiichi Usuitoge
+851	股崎 チギリ	Chigiri Matasaki
+852	ヤミー	Yamee
+853	ヨミー 	Yomee
+854	鑑定眼を持つ店員	Appraisal Clerk
+855	鳳凰ＩＮ客間	Kyakuma IN Houou
+856	ゆりＣ	YuriC
+857	アマゲーマー真一	Amateur Gamer Shinichi
+858	CPU推しの店員	Clerk With Excellent CPU Tips
+859	グラボ推しの店員	Clerk With Graphics Card Tips
+860	メモリー推しの店員	Clerk With Memory Tips
+861	イントルマニア	Intol Maniac
+862	ADMラバー	ADM Lover
+863	プリプリぷり子	Puriko Puri Puri
+864	河合 エミ	Emi Kawai
+865	綺麗菜 声音	Koene Kireina
+866	心乃 いやし	Iyashi Kokorono
+867	ポール・オタンヌ	Paul Otanne
+868	真面目な警官	Honest Officer
+869	強そうな警官	Strong-Looking Officer
+870	善良なファン	Good-Natured Fan
+871	熱心なファン	Passionate Fan
+872	口の悪いファン	Foulmouthed Fan
+873	瞳が綺麗なファン	Fan with Nice Eyes
+874	ガッカリしたギャラリー	Disappointed Crowd
+875	オタサーの姫	Otaku Club Princess
+876	お金持ちの青年	Rich Young Man
+877	真面目な青年	Honest Young Man
+878	おばあちゃん思いのJK	Nostalgic Student
+879	陽気な店員	Lively Store Clerk
+880	パーツマニアな店員	Hardcore Parts Clerk
+881	外国人コレクター	Foreign Collector
+882	古物バイヤー	Vintage Buyer
+883	絵本に詳しい店員	Knowledgeable Picture-Book Clerk
+884	夢見 瞳	Hitomi Yumemi
+885	夢見るコスプレイヤー	Ambitious Cosplayer
+886	声優を目指すメイドさん	Aspiring VA New to the City
+887	うつつ みのり	Minori Utsutsu
+888	借金取り	Debt Collector
+889	純朴な女子高生	Plain Schoolgirl
+890	マジメが取り柄なOL	Earnest Office Lady
+891	冷たい笑みの婦人警官	Officer with a Cold Smile
+892	貸田金 戒収	Kaishu Kashitakane
+893	裏グッズ製造者	Underground Merch Maker
+894	アイドルグッズ店員	Idol Merch Store Employee
+895	アイドルグッズマスター	Idol Merch Master
+896	腕に覚えのある若者	Skillful Youngster
+897	界隈で有名な猛者	Famous Local Veteran
+898	桜田門の協力者	Collaborator at Sakuradamon
+899	綺麗な模様の人	Beautifully-Dressed Person

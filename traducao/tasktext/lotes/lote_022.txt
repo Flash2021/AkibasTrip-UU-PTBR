@@ -1,0 +1,250 @@
+5500	追加の奉納を行えば\n青年は更にSTRP神に愛される事となるだろう……	If you make another offering, you will be loved by Lord STRP\neven more.
+5501	世界中にSTRP神の教えを広めるためには\nいたしかたないことなのだ……	This is the only way we can spread Lord STRP's teachings throughout\nthis wretched, uncleansed world.
+5502	それに偉大なるSTRP神の加護を\n受けられる事を考えるならば……	If you should think of this offering as an exchange for Lord STRP's\ndivine protection...
+5503	さぁSTRP神を讃えよ、STRP神を崇めよ。\n輝かしい未来は青年の目の前にあるのだ……	Now praise Lord STRP, worship Lord STRP. Your shining future is right\nin front of your eyes...
+5504	STRP神よ。\nこの暗愚で無知で浅慮な若者を許したまえ……	Lord STRP, please forgive this tainted, worthless, impudent mortal. 
+5505	青年よ。\n寛大なSTRP神は全てをお許しになられた。	Young one. The great Lord STRP has forgiven everything.
+5506	STRP神に感謝し、\n正しき道に目覚めたらまた来くるのだ……	Thank Lord STRP for His mercy and, if you are awakened to the true\npath, come back into His arms. 
+5507	STRP神をその辺の有象無象の神と\n一緒にしてはいけない……	Do not place Lord STRP in line with other insignificant gods you find\nout there in this world. 
+5508	STRP神こそ究極にして至高、\n絶対の存在なのだ……	Lord STRP is mighty and powerful. He is the ultimate existence...
+5509	STRP神を信仰しない事、\nそれはすなわち世界の理へ背くことと同じ。\n青年はあらゆる災難にさらされることになるだろう……	Not devoting your faith to Lord STRP is akin to turning your back to\nthe world and your future. You will suffer the from the great calamity.
+5510	おお、青年はSTRP神の御力を試そうと言うのか。	Oh, so you choose to test Lord STRP's divine powers?
+5511	だがそれも無知ゆえならば仕方あるまい……\nSTRP神の偉大さを知れば考えも変わるだろう……	But if that is ignorance speaking, then that is how fate has guided you.\nOnce you know of Lord STRP's greatness, you will change your ways...
+5512	では刮目するがいい！\nSTRP神の御力を！	Now witness! The powers of Lord STRP!
+5513	もちろんSTRP神が本気を出せばこの程度ではない……\nあらゆる天変地異、超常現象が思いのままなのだ……	Of course, this is not Lord STRP's true power. This was just a\nsupernatural phenomenon.
+5514	どうだ？\nSTRP神の御力理解できたのではないか？	So? Do you now understand the divine powers of Lord STRP?
+5515	STRP神よ。\nこの哀れな青年に救いを与えたまえ……	Lord STRP, please save this lost, pathetic young child.
+5516	おお、青年よ。\nSTRP神を信仰する気になったかね？	Oh, young one. Have you decided to believe in Lord STRP?
+5517	初心を思い出したい。	Let us start from the beginning once again. 
+5518	奉納は２万円から受け付けている……	An offering is but a mere¥20,000...
+5519	受け取るといい	I'm such a sucker for divine protection!
+5520	STRP神の\nご加護があらんことを……	I'd actually like to lose my virginity someday, thanks.
+5521	初心か……	Young one...
+5522	STRP神に２万円の\n奉納をするのだ……	Offer our Lord STRP a mere ¥20,000.
+5523	そうすれば、\n声が届く……	Should you do so, your voice may reach Him. 
+5524	<first>よ……\nこれを……	<first>... This...
+5525	今一度、\nこれを身につけることで	Come. Wear this. Wear it, and...
+5526	はじめた頃を\n思い出すといい……	...remember what it was like when everything first began. 
+5527	さあ、行きたまえ……	Now, go forth. 
+5528	おい、馬鹿、やめろ！\n第一信徒である我に歯向うと言う事は\nSTRP神の加護を放棄すると言う事なんだぞ！	Listen, you fool! You will stop! Going against me, the first disciple,\nwill revoke your divine protection from Lord STRP!
+5529	持ち物がいっぱいのようだ……	It seems you're carrying too much...
+5530	以上だ。	That's all.
+5531	センパイ！　今度ニッコリ動画に\n「魔骸者を退治してみた」動画を\nウプしてみませんカ？	Oh! Have you considered uploading the 'I've defeated a Synthister'\nvideo onto Niccori Douga?
+5532	指示された食べ物の看板の写真を撮った	Awesome! That's just the food ad I needed. 
+5533	指示されたストプリの看板の写真を撮った	Awesome! That's just the Striprism ad I needed. 
+5534	私の見立てでは、アキバで一番\nカワイイメイドはライコっちであると再確認。	I firmly proclaim that the cutest maid in all of Akihabara is still Kati!
+5535	久しぶりにカラオケでも行きたいな～。	It's been a while since I went out for karaoke.
+5536	ヨドバシカメラ周辺	Yodobashi Camera Area.
+5537	（どこだろう？）	(I wonder where it is?)
+5538	秋葉原公園	Akihabara Park.
+5539	ラジオ会館周辺	Radio Kaikan Area.
+5540	電気街口広場	Electric Town Plaza.
+5541	献血にご協力下さい～！	Please, donate blood!
+5542	「O型」の血液が不足しております。\n献血にご協力下さい～！	We're running low on blood type O. If you can help, please donate!
+5543	「B型」の血液が不足しております。\n献血にご協力下さい～！	We're running low on blood type B. If you can help, please donate!
+5544	「A型」の血液が不足しております。\nぜひ献血にご協力下さい～！	We're running low on blood type A. If you can help, please donate!
+5545	「AB型」の血液が不足しております。\nぜひ献血にご協力下さい～！	We're running low on blood type-AB. If you can help, please donate!
+5546	なんだよ、無視かよ～	What, you're ignoring us?
+5547	ワタシの愛する人は置いてマセンデシタ……	My beloved... She was out of stock...
+5548	アッタアッタ、タイガーホールってホールに\n行けば会えるラシイ。	Here, here. Go to place called TOROYESANO and I can meet.
+5549	タイガーホール、\nドコだかワカリマスカ？	Do you know where TOROYESANO?
+5550	オーシンセツな人。\nまわってミタケド、タイガーホールわからナイ……	Oh, nice person. I look around but don't know TOROYESANO...
+5551	まぁソレヨリモ、\nタイガーホールここジャないミタイ……\nオネガイ！モ一度オシエテ！	But besides that, TOROYESANO not here... Please! Teach me again!
+5552	コレで胸を張ッテ\nマイワイフを持って帰れルヨ。	Now I finally can take waifu home. 
+5553	エート、名前はタシカ……	Umm... Name was...
+5554	……ブキヤ？\nイヤ、この字はマエに見たことがアル……	...Buki-ya? No, that is weapon shop. I see word before...
+5555	ソウダ！\n思い出しマシタ！	Yes! I remember!
+5556	スシヤです！一文字足りないケド。\nスシヤはドコにあるかワカリマスカ？	Sushi-ya! Is just few letters different. Do you know where can find\nSushi-ya?
+5557	オカゲ様でワタシも目的を達成できテ\nこれからタクサンの新しいワイフと暮らせマス！	Thanks! I can live with all many waifus once again. 
+5558	グウゼンとはいえアキバハラ中を回れたのも\nスゴク楽しかったヨ。	I not mean to look around Akihabara so much, but still very fun.
+5559	今日のオレイと言ってはナンダケレドモ、\n今回一緒にニポンに連れてきた\nマイワイフの一人をサシアゲマス！	As appreciation, I give waifu that I brought with to Japan!
+5560	ワカレルのは少しサミシイけれども、\n<first>サンにならタクセマス！\n受け取ってクダサイ！	Is sad to separate, but I can trust with you, Mr. <first>!\nPlease take!
+5561	ちなみに追加の奉納は３万円から\n受け付けている……	It would do you well to offer another ¥30,000.
+5562	奉納は３万円から受け付けている……	The offering is but a mere ¥30,000...
+5563	おめでとう。\nキミに闘技場の覇者たる覇王の称号を与えるワ。	Congratulations! You have earned the title of "Supreme Ruler"\nthrough your tireless efforts at the battle arena!
+5564	闘技場制覇おめでとう！\nまた来てネ。待ってるワ⑭	Congratulations on conquering the coliseum! Come back again.\nI'll be waiting. ⑭
+5565	あら、<first>君じゃない。\nごきげんよう。	Oh, it's <first>. How do you do?
+5566	あら、<first>君じゃない。	Oh, it's <first>.
+5567	ウフフ……\nこの闘技場を制覇したキミになら\nあげても良いけれど……	*giggle* I wouldn't mind giving in --I mean, that-- to the one who\nconquers this coliseum. 
+5568	残念だけど、ここのチャンピオンである\nキミを満足させてくれそうな相手はいないわネ。	Unfortunately, there are no more challengers that will satisfy one such\nas yourself.
+5569	だめネ。\nいくら<first>君だろうと戦う気はないわ。	I'm sorry. Even after all you've conquered, I've no interest in\nfighting you.
+5570	次は、中央通り南東のラムタラに\n行きましょうデス！	Next, let's go to LAMMTARRA on Main Street Southeast!
+5571	ラムタラはまだデスカ？	Are we at LAMMTARRA yet?
+5572	「ソフマップ本館」は、\n「中央通り北東」だったわよね。\nさ、行くわよ。	The main sofmap store is located on Main Street Northeast.\nLet's go. 
+5573	今年で社会人５年目なんだけど\nまだ新人扱いされちゃうのよね。\n童顔だからかしら。	This year will be my fifth year working at the office, but they still\ntreat me like I'm some kind of intern in training. Is it because I have\na baby face?
+5574	ジョイナス高林の説得に成功した	I succeeded in reviving the great Joinus Takabayashi!
+5575	結果を妹に報告しよう	Time to report back to my sister.
+5576	ジョイナス高林のやる気を削いでしまった	I destroyed all sense of hope in Joinus Takabayashi. 
+5577	結果を妹に報告なければ……	Time to report back to my sister...
+5578	アキ通の１ページを獲得したのは\nアクワイアに決定！	ACQUIRE has claimed the feature in Akitsu!
+5579	カラオケ行きたいな～	I wanna go do some karaoke.
+5580	よしっ、カラオケ行ってから、仕事行こ！	All right! First it's a round of karaoke, then it's off to work!
+5581	スッキリした～。さぁ、帰って寝るか！	That felt great. Now, time to go home and sleep!
+5582	危なそうなら下がること。	If it gets too dangerous, it's all right to escape. 
+5583	あかつきの水平線に勝利を刻むべし！	[ You, too, can have your own win quote for the low, low price of ¥500! ]
+5584	にぃにの歴史がまた１ページ……。	The pages of history turn for my brother yet again...
+5585	私、秋葉少女ストリプリズムという\n作品が好きで、同人誌を\nたくさん描いていたんですけど……	I love the Akiba Squad Striprism series and drew tons of fan comics\nfor it... One after another...
+5586	オレ、アキバの地に立つ！	I'm going to leave Akiba!
+5587	アキバも変わったな～	Akiba has...changed.
+5588	うう……。今月はゲームに金を使いすぎて\n財布の中身がレバー入れ大ピンチだぜ……\nとほほほ……	Ugh, I spent too much money on games this month. My wallet is\nseriously low on HP... *sob* *whine*
+5589	でたーーーーーーー！\n１番のくじで、ののはちゃんフイギュア\nでたーーーーーーー！	YEEEEEEEEEEES! Estelle nendo get!! YEEEEEEEEEEES!
+5590	デュフフフ……\nついにねんがんのアイスソーディアスのカードを\nてにいれたぞ！	Pfffu fu fu fu fu... I have finally obtained the Ice Sword card!
+5591	あ！　あなたアキバ自警団の人ですか？\nぽつりで知りました！\n人の服を剥ぐＨＥＮＴＡＩなんですよね？	Oh! You're an Akiba Freedom Fighter? I learned about them from Pitter!\nSo you must be that pervert who tears off everyone's clothes, right?
+5592	家は浅草のほうにあるんです。\n秋葉原まで歩いて\n１５分くらいで着けるんですよね。	My home's in Asakusa. I can walk to Akihabara in fifteen minutes or so.
+5593	へんたい、へんたい、へんたい～	Pervert, pervert, pervert!
+5594	お？　<last>さんだ	Oh? It's Mr. <last>.
+5595	あれが噂の<last>さんか……	That's the <last> we all know and all!
+5596	あ！\nアキハバラ名物の<last>さん。	Mr. <last>...\nHe'll be in my next fan comic for sure...
+5597	けしからん！　もっとやれ～	How outrageous!
+5598	なんだなんだ！　……<nick>！？	What the?! ...Is that the <nick>?!
+5599	ケンカ！？　ぽつり。っと。	A fight?! Dude, I've gotta plip this!
+5600	あっ！　なにかあったの！？	Aah! Why's a fight breaking out?!
+5601	なになにっ！　なにかおもしろいこと！？	What crazy thing's going on here now?!
+5602	派手にやってるわね～！	You're not some cat drowning in a puddle! Fight! FIIIIIIIIGHT!
+5603	やべ～　<nick>だ～	Oh, crap! It's the <nick>.
+5604	あっぶね～な～！	That's way too close!
+5605	わっ！　<nick>！	Holy crapola! It's the <nick>!
+5606	こんなところでケンカ！？	Fighting at a place like this?!
+5607	<nick>の\n<name>だ！　マジ勘弁！	It's <name> the <nick>!\nSuppose it's time to say my good-byes to the waifu and our children...
+5608	<nick>の\n<name>だわ！　　勘弁して！	It's <name> the <nick>!\nDon't hurt me!
+5609	いたっ！	Ow!
+5610	っ！	Ah!
+5611	なにすんだっ！	The hell you doing?!
+5612	なにすんのよ！	What are you doing?!
+5613	なにやらイヤな予感がしますわ。\nあたしのねえさまセンサーが\n危機を告げてますの！	My Sis senses are tingling. That can't be good. 
+5614	脱衣競技大会参加者かい？\nこれで選手がそろったみたいだね。\nそれじゃあ大会を開始しよう。	You a competitor in the Striptastic Tournament? Looks like we got all\nthe players assembled, then. Let's begin the tournament.
+5615	<nick>の\n<last>だ！　マジ勘弁！	It's <last> the <nick>!\nPlease forgive me!
+5616	<last>！\nお前なんかに関わりたくない！	It's <last>...!\nIf only I hadn't lost my trusty Kill Note...
+5617	<nick>の\n<last>だわ！　　勘弁して！	It's <last> the <nick>!\nPlease! Have mercy!
+5618	<last>！\nこんなヤツに関わりたくないわ！	It's <last>...!\nIf only I hadn't lost my trusty Kill Note...
+5619	まわり敵だらけね……	There are enemies everywhere...
+5620	「ジャンク通り」は、中央通り北西の裏だ。\n宜しく頼むぜ。	Junk Street is right behind Main Street Northwest.\nI'm counting on you.
+5621	にいさまは、吸血鬼特有の精神感応……\n一種のマインドコントロールが得意ですの……\nならば、カティも陽の光に弱いはずですわ！	Our brother has telepathic abilities, and is particularly adept with mind\ncontrol. Though his weaknesses do pass on to those he controls, so...\nThat means Kati is weak to sunlight!
+5622	お前に雫ちゃん、霖ちゃん……\n実はアキバ自警団って、こんなに\n人間以外がいたんだな……	Our brother has telepathic abilities, and is particularly adept with mind\ncontrol. Though his weaknesses do pass on to those he controls, so...\nThat means Kati is weak to sunlight!
+5623	なにを～！	What are you...?!
+5624	許せん！	Not cool!
+5625	生意気な！	You cheeky little...!
+5626	ムカッ！！	Dammit!
+5627	キィー！！	EEEEEEEK!!
+5628	調子のらないで！	Don't get cocky, you little...!
+5629	何してるの？	What's up?
+5630	オッス！　オッス！	Yo, yo! What up, Shiz-dawg?!
+5631	運命的な出会いですね！	I feel it's destiny that we've met here!
+5632	（雫だ）	(It's Shizuku...)
+5633	うん、ちょっと散歩……	I'm just out for a stroll...
+5634	気分転換がてらに\n秋葉原の状況を、ね。	I felt like the atmosphere had changed,\nbut never expected that it literally had...
+5635	……お、おっす？	...H-Hi?
+5636	変わった挨拶ね。	That's an odd way to greet someone.
+5637	……えっと、運命？	...Ummm, destiny?
+5638	秋葉原にいるのは\nわかってるんだから。	You realize we're in Akihabara right now, right?
+5639	運命も何もないと思うけど……	I don't think destiny has anything to do with anything.
+5640	それにしても\nここは賑やかな街ね。	I have to say, though, this town sure is lively.
+5641	私の知らない世界が\n広がっている。	A whole new world is spread out before me.
+5642	よかったら案内しようか？	You want me to show you around?
+5643	驚くのはまだ早い！	You ain't seen nothin' yet!
+5644	（街に興味があるのだろうか？）	(Is she interested in learning more about Akiba?)
+5645	……ありがとう。	...Thank you.
+5646	でも、今はまだいいわ。	But I'm okay for the moment.
+5647	もう少し状況が落ち着いたときが\nいいかな。	Maybe when things calm down a bit.
+5648	どういうこと？	Oh? Is there something happening?
+5649	深淵への入り口に過ぎないのだ！	Just the formation of a gateway to the abyss. No biggie...
+5650	どういうことだろ？	That's what I'd like to know!
+5651	（えーっと……）	(Ummm...)
+5652	そうなの？	Really?
+5653	……やっぱり外の世界は\n知らないことばかりね。	The outside world truly is full of new things!
+5654	前から少しは興味あったけど\nより興味が出てきたわ。	I've been fascinated by it for the longest time,\nbut now I'm more fascinated than ever...
+5655	冗談です	I'm just kidding.
+5656	ごめんなさい、冗談です	Sorry, I'm just kidding.
+5657	それをこれから見ていけばいいさ！	Just keep your eyes open, and you'll be fine!
+5658	（この空気はやばい……）	(Well, this is just getting awkward now...)
+5659	あ、冗談……	Oh, a joke...
+5660	ごめんなさい、\nあまり冗談とかに慣れてなくて……	Sorry, I'm not used to jokes yet.
+5661	なんて返して良いのか\n分からなかったの。	So I have no idea how to respond to them.
+5662	そ、そうよね。	Yes, I suppose that's true.
+5663	せっかく外の世界に\n出てきたんだし、そうする。	I'm a stranger in a strange land here,\nso that seems like the best approach.
+5664	それじゃあ、\n私はもう少しこのあたり見て回るから	I think I'm going to continue investigating\nthis area just a little bit longer.
+5665	私はこのあたりを見たら\n戻るから。	I'll head back after I'm satisfied.
+5666	キミはやることあるんじゃないの？	You have something you need to be\ndoing right now, don't you?
+5667	あら？	My, my!
+5668	偶然だな	Well, now, fancy meeting you here!
+5669	（霖だ）	(It's Rin...)
+5670	ふん。	Hmph.
+5671	気安く話しかけないで\nもらえるかしら！	I'll thank you not to address me so casually!
+5672	何でもいいでしょう。	Did you need something?
+5673	アイドルのあたしと\n親しげに話してたら	I'm an idol, remember. If you speak to me in such a familiar fashion...
+5674	変な噂とか流されちゃうじゃない！	...rumors are instantly going to spread about us.
+5675	あたしは、今の仕事に誇りを\n持ってやっているの。	I take my job very seriously.
+5676	変な理由なんかで\n評判が落ちてほしくないですわ。	And I don't want my reputation going down\nthe drain for no good reason at all.
+5677	だから、どこか行きなさい。	So go away!
+5678	どこへ行けばいい？	Where should I go?
+5679	そうか、分かった	Okay. If that's what you really want.
+5680	（うーむ）	(Hmmmm...)
+5681	知らないですわ！	I don't know, and I don't care!
+5682	とにかく、あたしの傍から\n離れなさい！	Just make sure it's far away from me!
+5683	まったく、もう……	Honestly...
+5684	あら。	Good!
+5685	少しは聞き分けが\n良いようですわね。	That's a good little sheepling.
+5686	さ、早く行きなさい。	Shoo, now! Shoo!
+5687	あたしはこう見えて\n新曲の構想を練ってるんだから。	I may not look it, but I'm working on a new song at the moment.
+5688	邪魔は許さないですわ！	And I will not tolerate any interruptions!
+5689	まだ、いましたの？	You're still here?
+5690	どこか行きなさいと言ったでしょ！	Didn't I tell you to leave me alone?!
+5691	お、やっほー。	Hey! Yoohoo!!
+5692	やっほー	YOOHOO!!
+5693	こんなところで何してるの？	What are you doing in a place like this?
+5694	……どちら様でしょう？	...Who...are you again?
+5695	（トーコだ）	(It's Tohko...)
+5696	あんたがここにいるってことは\n何かこのあたりで問題とかあるわけ？	I guess since you're here, that means there must\nbe something going on in the area, right?
+5697	そんなことはないから大丈夫	No, everything's fine.
+5698	ポニーテールの野獣が暴れてると……	There's a ponytailed beast going on a rampage...
+5699	（問題とな）	(Something...going on?)
+5700	そっか。	Good.
+5701	それならよかったけど。	Glad to hear it.
+5702	ポニーテールの……	A...ponytailed...?
+5703	へぇ……	Huh...
+5704	それは一体誰のことを\n言っているのかなぁ？	I wonder who you could be talking about...
+5705	たまには外に出てないと\n落ち着かなくってさ。	Sometimes, I just go stir crazy and have to get out for a little.
+5706	体を動かしてたら\n落ち着くっていうか	It's like, I need to move my body in order to relax, you know?
+5707	小難しい状況だけど\nポジティブになれるっていうか	It gets kind of annoying sometimes, but I try to turn it into\na positive and use it as an excuse to get some exercise.
+5708	ま、そんな感じ。	So, that's what I'm doing!
+5709	また、ベタなボケを……	...The question is, what sort of crazy thing are you up to?
+5710	思い出せないと言うなら\nちょーっと、荒療治が必要かな？	If you've conveniently forgotten, maybe I can jog\nyour memory with a swift kick to the rear!
+5711	骨がなるわね、ふふふ……	My bones are just ringing with excitement. Heh...
+5712	ごめんなさい、トーコさま	Didst my question offend thee? My apologies, Lady Sagisaka!
+5713	エロ同人誌みたいに乱暴する気？	You plannin' to go all nuts on me? Like, balls out?!
+5714	（これは危険な感じが……）	(The mood's shifted. I may be in danger...)
+5715	うん、分かればいいのよ。	As long as you understand, we're good.
+5716	し・な・い・わよ！	Um, no. No, I'm not. What does that even mean?
+5717	あたしを何だと思ってるのよ、\nまったく。	Man, how violent do you think I am?!
+5718	それはそうと、	Anyway...
+5719	これから何があるのか\n分からないんだから、	We have no idea what's going to happen from here on out.
+5720	あんたも少しは\n体を動かしておきなさいよ。	So maybe you should move your body a little too!
+5721	とっさに体が動かない、\nなんてことないようにね。	It's not like you've been suddenly paralyzed or something, right?
+5722	そうだな	You're right.
+5723	トーコはどうなんだ？	How about it, then, Tohko? You wanna rumble?!
+5724	（運動か……）	(Exercise, huh?)
+5725	無理なレベルで動かして\n逆にへばらないようにね。	Just don't push yourself beyond your limits and get\nexhausted before the real workout's even begun, okay?
+5726	ま、そうなったらそうなったで\nあんたらしいかも、だけど。	...Not that that would really be too surprising,\nhonestly...considering who we're talking about...
+5727	あたしは大丈夫！	Oh, I'm totally rearin' to go!
+5728	むしろ、普段から体動かしてないと\n体がうずいちゃって……	See, for me, if I go too long without exercising,\nI start to get some serious muscle aches.
+5729	いつ、何があっても\n見事対処してみせるわ！	So I'm ready for anything, any time! Bring it!\n...Well, maybe not right now. But any other time!
+5730	じゃ、あたしはもう少し\nこのあたりぶらついてるから。	I think I'm gonna hang around here a little longer.
+5731	何かあったら連絡してね。	If anything comes up, you know where to find me!
+5732	おや～？	Hmmm?
+5733	センパイじゃないですか！	It's you!
+5734	なんだ？　いつもの物色か？	What's up? Still on the hunt?
+5735	もっと親しみを込めて呼ぶが良い！	Put a little more affection into your greeting, Ms. Maid!
+5736	む！　グレートなおっぱい！	Awww yeah! The twins are out, in all their bountiful glory!
+5737	（カティだ）	(It's Kati...)
+5738	そうなんですよー！	Yes, yes, Master!
+5739	シャポンのサブカル的な魅力が\nワタシの心をわし掴み！	The subcultural charms of Jipang have wrestled\nmy heart and captured it in a headlock, you see...
+5740	なのですよ。	...and I must now live with their arms around my neck\nforever, bathed in the glow of this great country!
+5741	良いものでもあった？	Did something cool happen, then?
+5742	何でもできる膨らみを掴まれただと！	So you're saying you found the whole package and grabbed on tight?
+5743	（わし掴み……）	(A...headlock...?)
+5744	んー。	Mmmm...
+5745	あ、そうそう！	Yes, yes!
+5746	すごくキュートな\nストプリのレイヤーさんがいましたよ。	There was an amazingly cute Striprism cosplayer!
+5747	ストプリを愛する者として\n負けてられないですよね！	And as someone who loves Striprism, her sight set me\naflame. I cannot lose to her! I must cosplay better!
+5748	もー、センパイったら\n何を言ってるんですか！	I think you're speaking of dirty things.
+5749	心ですよ、ハート。\nバストじゃないですよ！	But I'm talking about the heart, here.\nThe thing inside the bust, not the bust itself!

@@ -1,0 +1,250 @@
+750	道に迷ったんですか？	Are you lost?
+751	何かお探しですか？	Are you looking for something?
+752	ノーノー！ワタシエイゴダメ！	No, no! I no speaky the English!
+753	エエ、ソウナンデス！\nミチに迷ってしまいましタ。	Yes, you right! I am lost.
+754	エエ、ソウナンデス！\nドウシテモ見つけなけレバならないノデス。	Yes, you right! I have to find no matter what.
+755	ダイジョーブ。\nワタシ少しならニポンゴできマス。\nニポンゴでオケ！	Is okay. I can speak Japanese a bit. Japanese OK!
+756	ジツハ、ワタシ少し前に\nニポンのテレビジョンを見まシタ。	The other day, I saw Japanese TV.
+757	ナニを隠そう、ワタシそこに出てイタ\nキュートな女の子にヒトメボレしてシマッタノデス……	And I fall love with cute girl I saw on TV...
+758	ナノデ、そのカノジョに\nなんとかワタシのワイフになって貰えナイカト	And now, I want girl to be wife.
+759	もうヒッシにニポンゴ勉強してココマデ来まシタ！	I study Japanese very hard and come here!
+760	オット……\n少しコウフンしてシマッタ……	Oh... Blood rush. I got too excited...
+761	ワタシ早くカノジョを迎えに行きタイ。\nデモ、アキバのミチ、フクザツ……	I want to see girl quickly. But Akiba streets like maze...
+762	行きたいショップの名前は調べてアリマス。	I looked up names of shops I want go.
+763	エート……エート……	Um... Um...
+764	コレコレ、\nブリッジ！カメラブリッジ！	This, this! Bash! YOUDOBASHYOU AKIBA!
+765	カメラブリッジ、ドッチにアリマスカ？	Where is YOUDOBASHYOU AKIBA?
+766	ジャンク通り	Junk Street.
+767	中央通り南西	Main Street Southwest.
+768	昭和通り口北	North Showa Street.
+769	オーアリガトアリガト！\n待っテテネ、マイワイフ！	Oh, thank you, thank you! Wait for me, my wife!
+770	オーサッキの人。\nカメラブリッジ見つからナイヨ……	Oh, person from earlier. I can't find YOUDOBASHYOU AKIBA. 
+771	モシカシタラ、ここジャないのカモ。\nオネガイ！モ一度オシエテ！	Maybe not here. Please. Teach me again!
+772	空中闘技場	Outdoor Battle Arena.
+773	オーサッキの人。\nココはニポン的なフインキがいいトコロデスネ。	Oh, person from earlier. This place has Japanese style and is very nice.
+774	デモ、カメラブリッジはここジャないミタイ……\nオネガイ！モ一度オシエテ！	But, Camera Bridge not here... Please! Teach me again!
+775	アァ……\n先程はドーモ、アリガトゴザイマシタ……	Aah...Thank you for earlier...
+776	ワタシの愛する人はイマセンデシタ……	The person I love not there.
+777	ニポンのフレンドに話シタラ大笑いされマシタ。\nこのショップで会えるわけナイって。	I talk to Japanese friend and he laughed loud. He said I won't see her\nat this shop.
+778	そのフレンドにココへ行けば会えるト\nショップを教えて貰っタヨ。	That friend teach me go this shop and I can meet her.
+779	エート、ドレダッタカナ……	Um... Which one was it...?
+780	アッタアッタ、ティガーホールってホールに\n行けば会えるラシイ。	Here, here. Go to place called TOROYESANO and I can meet.
+781	ティガーホール、\nドコだかワカリマスカ？	Do you know where TOROYESANO?
+782	中央通り北西	Main Street Northwest.
+783	中央通り北東	Main Street Northeast.
+784	秋葉公園	Akihabara Park.
+785	アリガトアリガト！\n今度コソ行くゾ！	Thank you, thank you! I go here now!
+786	オーシンセツな人。\nまわってミタケド、ティガーホールわからナイ……	Oh, nice person. I look around but don't know TOROYESANO...
+787	ラジオ会館前	In front of Radio Kaikan.
+788	オーシンセツな人。\nコノ建物エイセイ落ちて工事中ナノカナ？	Oh, nice person. Is construction because satellite crashed into this\nbuilding?
+789	まぁソレヨリモ、\nティガーホールここジャないミタイ……\nオネガイ！モ一度オシエテ！	But besides that, TOROYESANO not here... Please! Teach me again!
+790	オーまた会いマシタネ！\nシンセツな人！	Oh, we meet again, nice person!
+791	ツイニ！\nワタシはカノジョに巡り合う事ができマシタ！	Finally! I meet girl of my dreams!
+792	コレで胸を張ッテ国へ帰れルヨ。	Now I can go back to homeland with pride.
+793	デモ、友人が教えてクレたショップは\nもう一つあるんダヨネ。	But friend teach me one more shop.
+794	せっかくアキバに来たのダカラ\nソッチのショップにも行ってミタイ……	I came all way to Akiba so might as well go to shop...
+795	今度は見たコトある字ダカラ\nバッチシ読めルヨ！	This time, I see this character before so I can read it!
+796	スシヤです！\nスシヤはドコにあるかワカリマスカ？	It's Sushi! Do you know where Sushi is?
+797	駅前北広場	North Plaza in front of the station.
+798	裏通り	Side streets.
+799	中央通り南東	Main Street Southeast.
+800	ナルホド！\nサッソク行ってみるヨ！	I see! I go look now!
+801	オー<first>サン。\nタシカニここはオスシヤサンだけれども、\nオスシはヘルシーでスキだけれども、	Oh, <first>. This is sushi but... I mean, I like sushi and is healthy...
+802	タベモノ屋さんにカノジョはイナイヨ……\nオネガイ！モ一度オシエテ！	But girl not here at food place... Please! Teach me again!
+803	ココジャナイ、\n別のスシヤはドコにあるかワカリマスカ？	Do you know another sushi place?
+804	ＵＤ＋	UD+.
+805	オー<first>サン。\nスシヤはこの辺りじゃナイみたいダネ。	Oh, <first>. Sushi place not around here.
+806	ニポンゴ勉強したトキに見たコトあったから\n間違えてイナイとオモウんだケド。	I saw it before when studying Japanese so should not be wrong.
+807	ウーン……\nスシヤはドコにあるかワカリマスカ？	Hmm... Do you know where sushi place?
+808	コンニチハ、<first>サン！	Hello, <first>!
+809	コノ辺りならアナタに会えると思ってタヨ。\n一言センキュー言いたくて。	I knew I meet you around here. I want say thank you.
+810	コノタビは何度も話を聞いてクダサリ\nどうもアリガトウゴザイマシタ。	Thank you very much for listening my story and helping me during trip.
+811	オカゲ様でワタシも目的を達成できタシ\nスゴク楽しかったヨ。	Thanks to you, I complete purpose and was very fun.
+812	アキバハラはシンセツな人が多くてトテモイイトコ\n国に帰ったらマイフレンドにも教えるヨ！	Akihabara is place that has many friendly people. When I go back to\nhomeland, I teach friend about here!
+813	今日はもうコレデ戻ることにスルヨ。\nニポンのフレンドの家にホームステイ中ナンダ。	I will go back now. I homestay with Japanese friend's house.
+814	ステーションは、エート……エート……	Station was... Um... Um...
+815	スリーボックス、スリーライン駅……ダネ！\nウン！	I don't know how to say, but it looks like three box and three line.\nShe No Got Wah, or something. Okay! Yes!
+816	まぁアキバハラ駅で\n駅員サンに聞いてミルヨ！	I will ask person at Akihabara Station to make sure!
+817	シーユーアゲインスーン！\nソウルフレンド！	Bye bye, mi amigo!
+818	オー……\nニホンジンツメタイ……	Oh... Japanese people cold.
+819	オー！\nニポン怖いトコネー！	Oh! Japan scary place!
+820	本官は\n街をパトロール中です。	I am presently patrolling the town.
+821	<last>さん。\nおかげさまで異状なし。\n平和ですね。	Thanks to you, Mr. <last>, there haven't been any problems.\nNice and peaceful, just the way it should be. 
+822	<last>だな……\n変なマネはするなよ。\n目を光らせているからな。	Oh, Mr. <last>? Don't try anything funny. I can see that look that\nyou got in your eyes there. 
+823	今日も平和だな。	Today's been another peaceful day.
+824	ちょっと\nそこの君！	Hey, you there!
+825	身柄を確保する！	I'm taking you in!
+826	署までご同行願います。	You'll be coming with me to the station.
+827	<last>さん……\nとりあえず署まで来てもらいます。	Mr. <last>... You're coming to the station with me. 
+828	<last>！！\nようやく尻尾を掴んだぞ。	<last>!! I finally found you.
+829	署で詳しく\n話を聞くよ。	Let's talk more at the station.
+830	何するんだ！	What are you doing?!
+831	公務執行妨害で逮捕するぞ？	Do you want to be arrested for obstruction of justice?
+832	公務執行妨害で逮捕する！	You're under arrest for obstruction of justice!
+833	今日も平和ですね。	Today's been another peaceful day.
+834	ちょっと、ちょっと\nそこの君！	Hey, you! You there!
+835	身柄を確保します！	I'm taking you in!
+836	<last>！！\nようやく尻尾を掴んだわよ。	<last>!! I've finally found you.
+837	署で詳しく\n話を聞くわよ。	Let's talk more at the station.
+838	いったい何！？	What's going on?!
+839	公務執行妨害で逮捕されたいの？	Do you want to be arrested for obstruction of justice?
+840	公務執行妨害で逮捕します！	You're under arrest for obstruction of justice!
+841	よく来たね。\n脱がしの極意をご所望かな？	You came! Would you like to learn the secrets of stripping?
+842	ご所望です。	Hell yeah!
+843	寄るな変態。	Back off, pervert.
+844	あんたと戦いたい。	I want to fight you.
+845	罵ってほしそうな目でこっちを見ている。	You're looking at me with eyes that say you want it. You want it bad. 
+846	おぉっと。言葉責めとは嬉しいね。\nもっと言ってくれ。	Hold on. ... ... ... ... ... ... ... ... ... ... ... ... ... ...\nI like where this is going. Call me that again.
+847	残念だがそれには100光年ほど早そうだ。	Sorry, but you're a hundred light years too early.
+848	そうこなくっちゃな。	Right on.
+849	この闘技場では\n君に三回戦勝ち抜きで勝負をしてもらう。	When you win three consecutive rounds at this arena, I'll fight you. 
+850	<first>君のグレードは<grade>だな。	<first>, your current rank is <grade>.
+851	準備はいいかい？	You ready?
+852	いつでも来い！	Bring it anywhere, anytime!
+853	きゅ、急にお腹が……	M-my stomach...
+854	そうか。\nまた来なさい。	I see. Come back again.
+855	よくよく考えたら君はちゃんぴょんじゃないか。	Now I think about it, you're already the champion.
+856	もう<first>君にかなう奴はいないな。	There's no one that can stand up to you, <first>.
+857	認めよう。君がNo1だ。	I'll admit. You're number one.
+858	第一回戦……\n<nick> <first> VS ……	First round... <first> the <nick> VS...
+859	チーム なんとかかんとか！	Team Something-Something!
+860	さぁ。くんずほぐれず煌めきの世界を僕に見せてくれ！	Now show me that steamy, wild, glittering world of yours!
+861	一回戦クリア！	First round cleared!
+862	次は第二回戦！\nチーム なんとかかんとか！	Next is the second round! Team Something-Or-Other!
+863	さぁ。どんどん行こうぜ！	Now, let's keep it rolling!
+864	二回戦クリア！	Second round cleared!
+865	流石だな！三回戦開始！\nチーム なんとかかんとか！	Impressive! Commence the third round! Team Nobody-Cares!
+866	これでラストだ！気を抜くな！	This is the last one! Don't drop your guard!
+867	三回戦クリア！	Third round clear!
+868	素晴らしいな！\n<first>君がグレード<grade>に昇格することを許可しよう！	Wonderful! I believe you've finally earned rank <grade>.
+869	次の対戦相手を呼んでおくから\nまた後で来なさい。	I'll have to seek out your next opponents first, so come back later.
+870	まさかこのランクまでクリアしてしまうとはな……	Who would've guessed you would clear this rank as well...
+871	この闘技場を制覇した以上\n<first>君がアキバ最強であることは疑うべくもないだろう。	Completely conquering this coliseum would make <first> the most\npowerful person in all of Akiba.
+872	おめでとう。\n君にちゃんぴょんの称号を与えよう。	Congratulations. You have earned the champion title.
+873	君がここまで成長してくれて\n私は今猛烈に感動している……	You've grown so much during this time. I'm touched by your ferocity. 
+874	悪いね。\nここはまだ準備中なんだ。	I'm sorry, but we're still in the middle of preparations.
+875	また後で来なさい。	Come back later.
+876	悪いね。\nまだ次の相手が用意できていないんだ。	Sorry, but your next opponent isn't ready yet.
+877	おお、君はちゃんぴょんじゃないか。	Oh, you're a champion.
+878	勝負だ！	Let's battle!
+879	やったるでー	I'll take you on.
+880	New Year！	New Year!
+881	負けない！	I won't lose!
+882	うーわ うーわ うーわ	Ooh... Ooh... Oooooh!
+883	とつげきー！	Charge!
+884	ばかなーーー！	Impossible!!
+885	ああ、よくぞいらしてくれました。	Oh, thanks for coming by.
+886	ワタクシの願いを聞いてくださいませ。	Please, if you could, listen to my request. It concerns...
+887	どうかワタクシを愛しいロリ男様に\n逢わせて欲しいのです。	I would like to meet my beloved, Lolio.
+888	ワタクシのキャピ家とロリ男様の\nモンド家は、旧来からの宿敵……	My family, the Capurettos, and his family, the Montokyus, have been\nrivals for an eternity. 
+889	家の者達の目を盗んで逢瀬を\n重ねていたのですが、ついに\n家の者達にバレてしまいました。	We did our best to hide our relationship from our families...but we\nwere eventually discovered. 
+890	怒ったお父様は、ワタクシたちを\n引き離そうとしてきたのです。	My father was livid, and he tried to separate us.
+891	二度と会えなくなるのであれば、\nいっそ駆け落ちをしようと二人で\nここまで来たのですが……	We were afraid we would never see each other again! It was then that\nwe decided to run away together and come here...
+892	家の者たちに見つかり、両家の\n手下たちが対峙してしまい、\n身動きが取れなくなってしまいました。	But we were seen by our families, and they've now confronted each\nother in anger once again. We can't move. 
+893	ロリ男様は、「ＵＤ＋」の奥でモンド家の\nボディーガードに匿われています。	Lolio is being held captive by the Montokyu family's bodyguards\nin UD+.
+894	お願い致します。\nどうかロリ男様を救い出して、\nワタクシたちを合わせて下さいまし。	I beg of you, please rescue Lolio and let us see each other.
+895	ああ、ロリ男様、ロリ男様！\nなぜあなたは、ロリ男様で\nいらっしゃいますの？	Oh, Lolio, Lolio! Wherefore art thou Lolio?
+896	ロリ男様、どうかご無事で。\nお慕いしております。	Please be safe, Lolio. I long to meet you so.
+897	家の者たちを追い返していただき\n助かりました。	Thank you for driving away our families. 
+898	これでロリ男様と駆け落ちを\nすることができます。	I can run away with Lolio and be with him forevermore. 
+899	少しばかりのお礼ですが、\n受け取ってください。	This may not be much, but please accept this as my thanks.
+900	報酬として５０００円を受け取った	[ I received ¥5,000 as a reward. ]
+901	さあ、ロリ男様\n追手がまた来ないうちに行きましょう。	Now Lolio, let us go before anyone else makes an appearance.
+902	あぁ、ロリ男様。	Oh, Lolio.
+903	押さないで下さい	Please, do not push.
+904	大阪の日本橋にも行ってみたいなぁ……	I would love to see Nihombashi in Osaka...
+905	まだ何か用か？	You need something?
+906	キャピ家の手下　７／８	Capuretto Family's Henchmen left: 7/8.
+907	キャピ家の手下　６／８	Capuretto Family's Henchmen left: 6/8.
+908	キャピ家の手下　５／８	Capuretto Family's Henchmen left: 5/8.
+909	キャピ家の手下　４／８	Capuretto Family's Henchmen left: 4/8.
+910	キャピ家の手下　３／８	Capuretto Family's Henchmen left: 3/8.
+911	キャピ家の手下　２／８	Capuretto Family's Henchmen left: 2/8.
+912	キャピ家の手下　１／８	Capuretto Family's Henchmen left: 1/8.
+913	キャピ家の手下はいなくなった	The lowly henchmen now humble themselves before you!
+914	モンド家の手下　７／８	Montokyu Family's Henchmen left: 7/8.
+915	モンド家の手下　６／８	Montokyu Family's Henchmen left: 6/8.
+916	モンド家の手下　５／８	Montokyu Family's Henchmen left: 5/8.
+917	モンド家の手下　４／８	Montokyu Family's Henchmen left: 4/8.
+918	モンド家の手下　３／８	Montokyu Family's Henchmen left: 3/8.
+919	モンド家の手下　２／８	Montokyu Family's Henchmen left: 2/8.
+920	モンド家の手下　１／８	Montokyu Family's Henchmen left: 1/8.
+921	モンド家の手下はいなくなった	The lowly henchmen now humble themselves before you!
+922	ロリ男様には指一本触れさせん！	You won't lay a finger on Lolio!
+923	私たちの結束力をなめないでね	Do not underestimate the power of the bond we two share!
+924	きゃー！！！！！	Aaaaaaah!!
+925	ちょっと邪魔しないでよ！	Don't try to stop me!
+926	痛いわね！\nもう許さないわよ！！！	That hurt! You won't get away with that, asshole!
+927	モンド家のボディーガードを１人倒した	You dueled to victory against a Montokyu Bodyguard!
+928	モンド家のボディーガードはいなくなった	The lowly henchmen now humble themselves before you!
+929	おう、モンド家のクソども！	Oh, look. The Montokrap Family.
+930	おめーのところのクソ坊主が、\nウチのお嬢をたぶらかしてる\nそうじゃねーか。	It seems that shitty-ass punk of yours is messing with one of our own.
+931	ふざけんなよ。\nひき肉にしちまうぞ、オメーら。	Don't mess with us. You want us to make mincemeat outta you, huh?
+932	はぁ？なに寝ぼけたことを言っているんじゃ。	Huh? What the hell are you talking about?
+933	ウチのボンに色目を仕掛けてしたのは\nお前の所のメス猫じゃ。	The one who put the moves on first was that slut of a woman from your\nfamily.
+934	ウチの純情なボンは、コロっと\n騙されて可哀想に……。	He's such an innocent boy, y'see? Never even knew he was only siftin'\nthrough a dumpster when he met that girl. Breaks our hearts. 
+935	もう、許さんぞ！！	That's it! You ain't goin' home alive!
+936	それはこっちのセリフじゃ！	Right back at ya!
+937	そして、戦いの火蓋が切られたのである	With that, the two families broke out into all-out war. 
+938	モンド家のボディーガードを倒せ！	Defeat the Montokyu Family's bodyguards!
+939	来ていただいて助かりました。	Thank you for coming.
+940	電気街口の北口で暴動が起きてしまっているのです。	There seems to be an uprising of sorts taking place at the north\nElectric Town exit.
+941	いくら労働環境がブラックだからって、ファンで\nある僕らの前で暴れなくたっていいじゃないですか。	Geez. Just because your work environment sucks doesn't mean you\nhave to go all batshit in front of your fans...
+942	僕は、あんな彼女たちの姿を見たくないんです。	You'll see what I mean. It sucks. I don't want to see the girls\nacting this way.
+943	お願いです、暴れている彼女たちを鎮めてください。	Please, could you stop them? Calm them down or something?
+944	受ける	Sure, why not. 
+945	引き受けない	Nope, not my problem.
+946	（この依頼を……）	(Quite the request...)
+947	彼女たちは「電気街口北側広場」の劇場前に\nいます。	The girls are in front of the theater at the plaza just past the north\nElectric Town exit.
+948	彼女たちをよろしくお願いします。	Please help them.
+949	残念ですが、わかりました。	I understand. Sorry to take your time.
+950	そのかわり、引き受ける気になったら\n僕に話しかけて下さい。	If you're ever willing to help, please come talk to me.
+951	待ってます。	I'll be waiting.
+952	彼女たちは「電気街口北側広場」の劇場前に\nいます。\nよろしくお願いします。	The girls are in front of the theater at the plaza just past the north\nElectric Town exit.
+953	ありがとうございました。	Oh, man, thanks. Really, I can't thank you enough.
+954	彼女たちもこれで少しは\n落ちついてくれると良いのですが…。	I hope the girls have calmed down a bit now.
+955	少ないですけど、お礼です。	It may not be much, but please accept this.
+956	報酬として１万円を受け取った	[ I received ¥10,000 as a reward. ]
+957	二つ名：「アイドルバスター」を獲得した	I've earned the 'Idol Buster' title! 
+958	<last>さん、引き受けてくれるんですか？	Mr. <last>, will you accept?
+959	なんだ、違うんですね。	Oh, my mistake.
+960	ここで待ってますから、引き受ける気になったら\n僕に話しかけて下さい。	I'll be waiting right here, so if you'd like to accept, come talk to me. 
+961	押さないで下さい。	Please don't push.
+962	そうだ、そうだ！	Yeah, yeah!
+963	あなたは誰？\nあなたには関係ないでしょ！	Who are you? This has nothing to do with you!
+964	悲しんでいるファンもいるって？\nそんなの知ったこっちゃないわ。	Some fans are upset? BOO FREAKIN' HOO. I don't give a shit!
+965	私たちを止めたいなら力づくで止めるのね。	If you want us to stop, then make us stop.
+966	ただし、こっちは４８人もいるのよ。\n覚悟することね！	That means ALL forty-eight of us. Hope you know what you're up\nagainst!
+967	止める	Damn right I know! Let's do this!
+968	あきらめる	I give up.
+969	（僕はどうすれば……）	(What should I do?)
+970	止められるなら、止めてみなさい！！	If you think you can stop us, then come on, baby!
+971	フフフ、恐れをなして諦めたようね。	Hee hee, now there's a smart boy.
+972	私たちの結束力をなめないでね！	Never underestimate the power of forty-eight women scorned. 
+973	まだ何か用？	You still need something?
+974	残り４７人	47 idols still on a SUGAR RUSH. 
+975	残り４６人	46 idols still on a SUGAR RUSH. 
+976	残り４５人	45 idols still on a SUGAR RUSH. 
+977	残り４４人	44 idols still on a SUGAR RUSH. 
+978	残り４３人	43 idols still on a SUGAR RUSH. 
+979	残り４２人	42 idols still on a SUGAR RUSH. 
+980	残り４１人	41 idols still on a SUGAR RUSH. 
+981	残り４０人	40 idols still on a SUGAR RUSH. 
+982	残り３９人	39 idols still on a SUGAR RUSH. 
+983	残り３８人	38 idols still on a SUGAR RUSH. 
+984	残り３７人	37 idols still on a SUGAR RUSH. 
+985	残り３６人	36 idols still on a SUGAR RUSH. 
+986	残り３５人	35 idols still on a SUGAR RUSH. 
+987	残り３４人	34 idols still on a SUGAR RUSH. 
+988	残り３３人	33 idols still on a SUGAR RUSH. 
+989	残り３２人	32 idols still on a SUGAR RUSH. 
+990	残り３１人	31 idols still on a SUGAR RUSH. 
+991	残り３０人	30 idols still on a SUGAR RUSH. 
+992	残り２９人	29 idols still on a SUGAR RUSH. 
+993	残り２８人	28 idols still on a SUGAR RUSH. 
+994	残り２７人	27 idols still on a SUGAR RUSH. 
+995	残り２６人	26 idols still on a SUGAR RUSH. 
+996	残り２５人	25 idols still on a SUGAR RUSH. 
+997	残り２４人	24 idols still on a SUGAR RUSH. 
+998	残り２３人	23 idols still on a SUGAR RUSH. 
+999	残り２２人	22 idols still on a SUGAR RUSH. 

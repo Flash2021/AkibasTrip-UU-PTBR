@@ -1,0 +1,250 @@
+5250	うpキボンヌ	Totally gonna upload this to MeTube later.
+5251	外道が！	You filthy scum!
+5252	キー！	ARRRGH!
+5253	あぼーん	Curses! I've been defeated!
+5254	ド外道が～！	You sick, filthy scum!
+5255	キィ……	It's...
+5256	キマシタワー！！！	We... We did it!!!
+5257	使命を遂行する……	Execute mission!
+5258	やっておしまい！	Done and done!
+5259	おれには撃てねぇ……	I can't do it...
+5260	覚えてなさい！	Don't you forget it!
+5261	勝負の世界は待ったなし……\n試合中はリングからは降りれないワ。	There are no time-outs in a real fight. You cannot leave the ring during\na match.
+5262	アタシなんか気にしていないで\n対戦相手に集中なさい。	Don't worry about me. Just focus on your opponent.
+5263	勝負の世界は待ったなし……\n試合中はリングからは降りれないから注意してネ。	There are no time-outs in a real fight. You cannot leave the ring during\na match. Be careful, all right?
+5264	さぁ、アタシを熱くさせてちょうだい⑭	Now, light my fire. ⑭
+5265	し、心配、してたんだよ？\n<sister>ちゃん、ヒキコモリに\nなっちゃったんじゃないか、って。	W-we're worried about you. You've practically become a shut-in.
+5266	<sister>ちゃんも沙紀ちゃんも、\nうまく自分の気持ちを\n伝えきれてないと思うの。	I think communication's not really <sister>'s nor Sayuki's strong suit.
+5267	何なのよ！	What the hell?!
+5268	（オレは尋ねた……）	(Felt good to ask.)
+5269	（オレはこう言った）	(I think that was succinct enough.)
+5270	（声をかけてみる？）	(I wonder if it's possible to ask...)
+5271	ん？　いつもと服が違う？\nあぁ、これから帰るところだったから\n私服に着替えたのよ。	Hm? It's not what I usually wear? I just wanted to be in something a\nlittle more casual on the way home, is all. 
+5272	それで、何か御用かしら？	Anyway, do you need me for something?
+5273	この拳から熱意を感じてくれ	Then feel the passion radiating from my fists!
+5274	くっ……。ストプリへの情熱が拳に……	Tch. To think, I'll have to punch a fellow Striprism fan.
+5275	わかった。拳で語り合おう	All right. Let's talk with our fists, then. 
+5276	ついに、ついに……\n目標金額に到達したのよ！	Finally... Finally! I have everything I need! 
+5277	ふふふ、これで我が教団悲願の\n計画が実行できるわ！！！	Hee hee hee...hee hee! I can fulfill the wishes of the Order!!
+5278	さあ、我々をバカにしていた愚民ども。\n恐怖におののくがよいわ！！	May all those pathetic fools who mocked quiver in fear at our might!
+5279	（プルル……プルル…）	(*ring* *riiiing*)
+5280	何よ、人が浸ってる時にうるさいわね。	Hmph. What useless mortal dares to interrupt my victory speech?
+5281	ハイハイ、誰ですか？	...Yes, what is it?
+5282	え！？あ、教祖さま……	Wha--?! Oh! Uh, Your Majesty...
+5283	はい……\n……はい……	Yes... Yes...
+5284	えぇ！？\n足りない？　……全然？	What?! Not enough? ...Not even close?
+5285	いや……でも…・…	No... But...
+5286	私たちも一生懸命に……	Well, we did everything we could, and...
+5287	もっと頑張れ……\n信心が足らない……ですか。	Do more? Not... Not faithful enough, you say? 
+5288	はい、はぃ……\n教団の為に頑張ります。	Yes... Yes, of course. Everything I do is for the Order. 
+5289	ハァァァァァァァァァ……	*haaaaaaaaaaaaaaah*...
+5290	きょ、今日の所は許してあげるんだからねっ！	I- I will let you off for today. But just for today!
+5291	おっ、覚えてなさいよ、愚民ども。	Do not forget my kindness, you pitiful fools. 
+5292	募金にご協力くださーい！	Please donate!
+5293	ご協力ありがとうございました～！	Thank you for your generosity!
+5294	お兄さん、どうもありがとうございました。	Thank you very much, sir.
+5295	<sister>ちゃん……	<sister>...
+5296	お兄さんのおかげで仲直りできました。\nありがとうございます。	Thanks to you, everything worked out in the end. Really, thank you. 
+5297	君！ 大人しくしなさい！	You! Sit still!
+5298	どうも他のお店でも買い占めて\n回っているみたいですね。	Seems someone's been running around buying all the issues in stock.
+5299	先ほどいらっしゃったお客様が\n残り全てを購入されましたので……\n申し訳ございません。	The last customer who came by up and purchased all the remaining\nstock. I am terribly sorry.
+5300	先ほどいらっしゃったお客様が\n残り全てを購入されましたので……	The last customer who came by up and purchased all the remaining\nstock.
+5301	我がうちに封印されし力、\n龍波動がうずいている！	The sealed power within me, Dragon Force, is...pulsating!
+5302	サンキューにぃに。\n褒美をとらす。	Thanks, Bro. Here's your reward.
+5303	衝撃ポニーステーション、\nよろしくお願いしますネ。	If possible, please purchase the newest Shougeki PonyStation for me. 
+5304	ミッション：カワイイメイドさんを\n撮ってきてください。	Mission: Become <first>, maid photographer extraordinaire!
+5305	ミッション：可愛い妹の\nボディーガードをしてください。	Mission: Become <first>, bodyguard of cute little sisters!
+5306	ミッション：お守りの材料を\n集めてきてください。	Mission: Become <first>, charm material collector!
+5307	ミッション：キュートな妹に\nケーキを買ってきてください。	Mission: Become <first>, cake delivery boy!
+5308	ミッション：ジョイナス高林を\n説得してください。	Mission: Become <first>, Joinus Takabayashi stalker!
+5309	あ、トーコさん……。	Oh, Ms. Tohko...
+5310	ごきげんよう、トーコさん。	How do you do, Tohko?
+5311	こんにちは、トーコさん。	Hello, Tohko.
+5312	トーコネェがいる。	Tohko's there.
+5313	トーコと一緒に見回ることにした	You decided to patrol with Tohko.
+5314	<last>ね……\n変なマネはしないでよ。\n目を光らせているわよ。	Oh, <last>... Don't try anything funny. I know that look in your eyes.
+5315	今日も平和ね。	Today's another peaceful day.
+5316	公然わいせつ罪で逮捕する！	You're under arrest for public indecency!
+5317	<last>さん、なんて格好で……\nとりあえず署まで来てもらいます。	Mr. <last>, what in the worl-- You're coming with me!
+5318	<last>！！\n何を考えているんだ。	<last>! What the hell are you thinking?
+5319	<last>！！\n何を考えているの。	<last>! What is going on with you these days?
+5320	そのサングラスなんなの！？\nあー、もうイライラする！！！	What's with those sunglasses?! You look like a total douchebag!
+5321	一等が当たれば１０万円ゲット！\nあなたもBIGドリームを狙ってみてはいかがです？	You could even win ¥1,000,000! Will you aim for the BIG DREAM?
+5322	今のお勧めはコレ！\n一等賞金額なんと１０万円！\nウチからも一等出したことあるんだよ！	Check this out! Win and get ¥1,000,000! We've had a winner here before,\nyou know. 
+5323	やること忘れたらTODOを見ましょう。	If you forget what you're supposed to do, check the TO DO app.
+5324	「組織アジト」に行きましょうか。	Why don't we go to the Organization's Hideout?
+5325	「ラジオ会館」に行きましょうか。	Why don't we go to the Radio Kaikan?
+5326	サダメに抗いし者が集う魔都……\nこの街に課された宿命を\n貴方は知ることになる……	...You are but one of many in this swirl of malice; one of many who\nfights to overcome their fate. It will be fascinating to see what destiny\nhas in store for those in this city...
+5327	集めて欲しいのは「水色のメイドブラウス」\n「水色のメイドスカート」、\n「メイドのヘッドドレス」の３つです。	I want a 'Blue Maid Blouse', a 'Blue Maid Skirt', and a 'Maid's Headdress.'
+5328	賞金２０００００円を受け取った	[ I received ¥200,000 as a reward. ]
+5329	にぃに……。	Bro...
+5330	モグラのみんなが心配してたよ。	Everyone at MOGRA's worried. 
+5331	何があったかは知らないけれど\n私はいつでもにぃにの味方だからね。	I don't know what happened, but I'll always be at your side, Bro. 
+5332	お疲れじゃありませんか、ご主人様？	Are you tired, Master?
+5333	雄斗に声をかけた	Talk to Yuto
+5334	女の子たちの好感度について聞く	Ask how you're regarded by the others
+5335	みんなからのお前への\n好感度について教えてあげるよ。	Being the observant type, I think I have a good idea how others feel\nabout you. Particularly, the girls.
+5336	雫の好感度は……	Looks like Shizuku...
+5337	トーコの好感度は……	Looks like Tohko...
+5338	霞会さんの好感度は……	Looks like Ms. Kasugai...
+5339	Rinの好感度は……	Looks like Rin...
+5340	霖の好感度は……	Looks like Rin...
+5341	そこそこな感じだな。	...doesn't care much about you either way. 
+5342	気になっているようだな。	...trusts you, at least a little. 
+5343	信頼を寄せているようだな。	...has complete faith in you. 
+5344	その中でも雫と一番親しい感じに見えるな。	Of all the girls, you're closest with Shizuku. 
+5345	その中でもトーコと一番親しい感じに見えるな。	Of all the girls, you're closest with Tohko.
+5346	その中でも霞会さんと一番親しい感じに見えるな。	Of all the girls, you're closest with Ms. Kasugai. 
+5347	その中でもRinと一番親しい感じに見えるな。	Of all the girls, you're closest with Rin.
+5348	その中でも霖と一番親しい感じに見えるな。	Of all the girls, you're closest with Rin.
+5349	どうやらお前の中でも決まったようだな。	All right, then. 
+5350	お前への好感度について\n教えてあげるよ。	I'll explain how the girls feel about you. 
+5351	その中でも雫と\n一番親しい感じに見えるな。	For the moment, it seems Shizuku likes you the most. 
+5352	その中でもトーコと\n一番親しい感じに見えるな。	For the moment, it seems Tohko likes you the most. 
+5353	その中でも霞会さんと\n一番親しい感じに見えるな。	For the moment, it seems Ms. Kasugai likes you the most. 
+5354	その中でもRinと\n一番親しい感じに見えるな。	For the moment, it seems Rin likes you the most. 
+5355	その中でも霖と\n一番親しい感じに見えるな。	For the moment, it seems Rin likes you the most. 
+5356	最初に必要なのはＵＳＢメモリ。\nソフマップに売ってます。	The first thing I need is a USB memory stick.\nThey sell them at the sofmap store.
+5357	はやく行ってきて。	Hurry up and go.
+5358	次に必要なのはおでん缶の空き缶。\nただし自動販売機限定の\nレアなおでん缶の空き缶ね。	The next thing I need is an empty oden can. But it can't just be any old\ncan; it has to be a rare one from the vending machine. 
+5359	ジャンク通りに自動販売機があるはず。\n中身は食べてもいいから、\n空き缶だけ持ってきて。	The vending machine should be located on Junk Street. You can\neat it but just leave the can.
+5360	そんなことはどうでもいい。	I don't care about that.
+5361	次に必要なのはおでん缶の空き缶。\nただし自販機限定のレアな\nおでん缶の空き缶ね。	The next thing I need is an empty oden can. But it can't just be any old\ncan; it has to be a rare one from the vending machine. 
+5362	裏通りに自販機があるはず。\n中身は食べてもいいから、\n空き缶だけ持ってきて。	You can find a vending machine that has those on the side streets.\nYou can eat the contents, but be sure to keep the can for me. 
+5363	そこの君！\nそんな恰好で何をしている！？	You there! What are you doing in that outfit?!
+5364	喧嘩なんてしたらダメじゃないか。	No fighting!
+5365	もうしません……	I won't do it again...
+5366	わたしの歌を聴けー！\n……一度言ってみたかったんです。	Listen to my song!! ...I've always wanted to say that. 
+5367	確保です！	Gotcha!
+5368	<last>さん……\nとりあえず署まで来てもらいますよ。	Mr. <last>, I'm going to have to take you down to the station.
+5369	そこのあなた！\nなんて恰好をしているの！？	You there! What are you doing in that uniform?!
+5370	ちょっと、ちょっと\nそこのあなた！	Hey. Hey! You there!
+5371	暴力はよくないわよ。	There's nothing good about violence.
+5372	他に何か用はある？　にぃに。	What else you got going on, Bro?
+5373	おっ！ケンカだ、ヒューヒュー！	Ooh! A fight! Yeah, let's go!
+5374	ケンカだ！どっちも頑張れ～！	A fight! Do your best, both of you!
+5375	ここは遠巻きに見学だ！	This is the part where we stand around and watch for no reason!
+5376	あっ！喧嘩よ！	Ooh! A fight!
+5377	ヒューヒュー、喧嘩よ、ケンカ！	Yeah, it's a fight! A real fight!
+5378	喧嘩だわ、どっちも潰し合え～！	Fighting? FIGHTING?!
+5379	ケンカは勘弁！	NOOOOOO FIGHTING. 
+5380	ちょっと、危ない！	Hey, watch it!
+5381	こんなところでケンカするな！	Don't be fighting up in here, yo!
+5382	わっ！喧嘩はヤメてよ。	Whoa! Stop! Fighting is bad, sillykins!
+5383	ちょっと、危ないでしょ！	Man, that was too close!
+5384	こんなところで喧嘩はヤメて！	Please, don't fight here!
+5385	<nick>の\n<name>だ！！　　勘弁！	It's <name> the <nick>!\nI have to get out of here!
+5386	<nick>かよ！\n相手になんかしてられるか！	The <nick>! Is this one of those battles where\nit's impossible to win but the game doesn't tell you so you use up\nall of your healing items? Because those suck.
+5387	<name>！\nお前なんかに関わりたくない！	It's <name>!\nGame over, man! Game over!
+5388	<nick>の\n<name>だわ！！　　勘弁して！	It's <name> the <nick>!\nMy therapist said you were the source of all my gray hairs...
+5389	<nick>だわ！\n相手になんかしてられないわよ！	The <nick>! Is this one of those battles where\nit's impossible to win but the game doesn't tell you so you use up\nall of your healing items? Because those suck.
+5390	<name>！\nこんなヤツに関わりたくないわ！	It's <name>! *sigh*\nIt's like running into a boss when you haven't saved for three hours...
+5391	戦艦被弾しました！	We've sunk their battleship!
+5392	戦いを宣言してみる	This means war. 
+5393	我々一人で２、３師団にも\n相当すると知ってか！	Though you are well aware that each of us has the power of two--\nno, three-- division units, you still dare to challenge us?!
+5394	喧嘩ですの？\n全く、こんなときに……	A fight? Now? Really?
+5395	魔骸者ですわね！\nやりますわよ、下僕！	It's the Synthisters! It's time we finished them off, minion!
+5396	まぁ私にかかれば\nこんなものですわ！	Now you see what it's like to be me. 
+5397	まさか、私が遅れをとるなんて……\n後は任せましたわよ、下僕！	How could I lose...? I leave the rest to you, minion!
+5398	そんなに怖い顔して一体どうしたんですの……？	What on earth is with that scary look on your face?
+5399	魔骸者……かな？\nとりあえず加勢するわよ！	Are they...Synthisters? Let me help you fight!
+5400	魔骸者ですネ！	They're Synthisters!
+5401	魔骸者……ですカ？\nとりあえず加勢シマス！	Are they...Synthisters? Let me help you fight!
+5402	ふー、魔骸者か！	Wha--! Synthisters?!
+5403	魔骸者……なのか？\nわからんが加勢するぜ！	Are they...Synthisters? I don't know why they're here, but let's fight!
+5404	魔骸者なのか！	Synthisters, huh?
+5405	魔骸者か……？\nとりあえず加勢するよ。	Synthisters? Allow me to assist you!
+5406	魔骸者なのか！	Synthisters, huh?
+5407	なんとかなったな。\nお疲れ！	And I was only just getting warmed up, too. Excellent work. 
+5408	バケモノと戦っているという君に\n取っておきの攻略法を送ろうじゃないか。\n「ここは気合で抜けよう」！	Since you're fighting against monsters, let me give you some advice: \n"Life is a game. So fight for survival and see if you're worth it."
+5409	いわゆる「アキバ」って「中央通り」のことを\n指すんだと思ってたけど「昭和通り」のほうも\n面白いお店がたくさんあるのね。	When you say, "Akiba," people usually think of Main Street,\nbut Showa Street's got a lot of interesting Akiba-like shops too. 
+5410	女性のご主人様ももちろん歓迎ですよ。\nその場合は「お嬢様」という\n呼び方をさせていただくんですけどね。	We welcome female patrons as well. 'Mistresses,' I suppose would be\nthe right word.
+5411	さっきコンビニで「オベントウ」かってみたネ。\nその場で温めてくれるなんて\nとてもオドロキまシタ！	I just bought lunch box at convenient store. They warm them up there!\nGreat surprise from me. 
+5412	フーム。この街に住んでる人も\n「エドッコ」って呼んじゃっても\nいいんデスか？	I learn to call people born to Tokyo "Edokko" because Tokyo was Edo.\nIs true? 
+5413	伝説のアイテム「ウスイホン」を探してマス！\n売っている場所を知っていたら\nティーチミープリーズ！	I am looking for the legendary item, the fan comic! Doujin! If you know\nstore, tell me, please!
+5414	あげぽよ～	Hee! I'm so excited!
+5415	悠斗に声をかけた	Talk to Yuto
+5416	あ、悠斗君……。	Oh, Yuto...
+5417	やっほー、悠斗！	What's up, Yuto?
+5418	悠斗さん、ハロー。	Hello, Mr. Yuto.
+5419	こんにちは、悠斗君。	Hello, Yuto.
+5420	GameTextのデバッグモードです。\nイベント変数701と702の設定を確認してください。	This is the debug mode for the GameText. Please check the\nsettings for the event variables 701 and 702.
+5421	デバッグを開始します。	Begin Debug.
+5422	テキストが最大に達しました。	This is the maximum amount of text.
+5423	まだそう遠くには行ってないだろ。\n早く探しにいってやれ。	She couldn't've gone far. We need to get a search party goin'.
+5424	痛っ！	Ow!
+5425	痛！	Oww!
+5426	や、やめろよ！	C-cut it out!
+5427	暴力反対！	I'm against violence!
+5428	ひぃぃぃ！	Eeeeeeeek!
+5429	やっ、やめて！	S-stop!
+5430	暴力反対っ！	I'm against violence!
+5431	ここからでも「新型電波塔」は見えるんですネ。\nアサクサとアキハバラは\n結構近い場所にあるとは知りませんでシタ。	I can see the new electric tower from here. I didn't realize just how\nclose Asakusa and Akihabara were to one another.
+5432	(カップルが言い争いをしている……)	(That couple is arguing...)
+5433	望むところだ！\n負けても泣いたりするんじゃないぞ！	Bring it on! This'll be a breeze. 
+5434	それはこっちのセリフよ！\n終わってから悔やしがっても遅いんだから！	I could say the same to you. There's no backing out now!
+5435	じゃあ私から行くわよ！\nよく聞きなさい！	Then I'll be the one going first! Listen well!
+5436	地味めな生地の上に華やかさを与える装飾！\nそれらによって自身は後ろに控えながらも\n確実にその存在をアピールするの！	This accessory provides glamour and polish to even the most\nunfortunate looking of beings! With it, self-esteem issues become a\nthing of the past, and your true sex appeal may finally reveal itself!
+5437	宝とは普段隠されているからこそ\n価値があるというのに。	Some things are beautiful because they cannot be obtained. 
+5438	衣服が作り出す凛とした空気感！\nその中に漂う妖艶なオーラ！\n沈魚落雁閉月羞花とは正にこれの事！	With a quiet dignity that projects an aura of sophistication and\nsexuality so beautiful that nature hides its creatures from exposure\nto such light lest they never care to mate with their own kind again...
+5439	そして歩くたびに裾から見え隠れする柔肌！\n隠された物を覗き見るという感傷！\nスリットこそ言うに及ばぬ究極の美！	And that tease from the slit on the side as she's walking! That rush of\nblood you get from trying to get even the faintest peek into forbidden\nterritory! The most valuable, unobtainable treasure...
+5440	ぐぬぬ……	Ugh...
+5441	し、しかし……	B-but...
+5442	まだ抵抗するというの？\n夢中になりすぎて周りが見えていない様ね。	Must you continue to deny the truth? Hmph. I see that you have\ndelved far too deep into your delusions to accept the reality before you.
+5443	この人をよく見てみなさい！\nこれこそが本物のメイ道よ！	Pay close attention! THIS is the true path of the maid!
+5444	こ、これは……！！	T-this is...!!!
+5445	美しい……	...beautiful...
+5446	……ハッ！？	...Huh?
+5447	フフフ……\n認めたわね。	He heh heh... You've finally admitted it.
+5448	く……\n仕方がない。\n今回は確かに俺の負けだ。	Tch... Fine. Today, the loss was fine. 
+5449	まぁキミが作った衣装ならば\n何だろうと素晴らしいに決まっているからな。\nメイド服、楽しみにしているよ。	Hee hee. Leave it to me. I'll become the most shy, innocent, elegant\nmaid the world has ever seen!
+5450	うふふ。\n任せておいて、最高のものを仕上げてみせる。	Hee hee. Leave it to me. I'll sew best maid uniform ever!
+5451	ありがとう！\nこれで彼に最高のメイド服を作ってあげられるわ。	Thank you! I can finally sew the maid uniform of my dreams. 
+5452	……最終的には彼の希望通りにしてあげようと\n思って準備しておいたんだけど……	I had a cosplay prepared just in case we couldn't decide...
+5453	あなたのおかげでいらなくなっちゃった。\nもし良かったら使ってちょうだい。\nきっと似合うと思うから。	...but thanks to you, I don't need it anymore. If it's all right with you,\nyou can use it. You'll look really cute in it, I bet!
+5454	いや、まだだ！\nこれは俺の伝達能力が低かっただけで\nチャイナが敗北したわけではない！	No, not yet! My powers of persuasion were merely at level one!\nIt is not the fault of the mighty cheongsam...
+5455	……やはりあなたを説得するには\n言葉だけではダメみたいね……	...It seems I'm not going to get you to see the light\nwith words alone.
+5456	何か決定的な物があれば……	If only there were something we could both agree on...
+5457	うーん。\n考えすぎてなんだか疲れちゃった。\nコーヒーでも飲んで落ち着きましょう。	Man, all this debating has drained my energy. What say you to getting\na cup of coffee?
+5458	そうだな。\nどこか適当なお店に入ろうか。	Not a bad idea. I know a good coffee shop close by. 
+5459	で、でも……	B-but...
+5460	諦めが悪いな。\nキミの目は節穴か？	Hmph. So stubborn. So blind. 
+5461	よく見るといい！\nこの人こそ真のチャイナーだ！	Take a look! They are the EMBODIMENT of the cheongsam!
+5462	ふっふっふ……\n今、トキメいたろう？	Hee hee hee... You were all twitterpated just now, weren't you?
+5463	あ……！？	N-No, I...!
+5464	うう……\n仕方ないわ。私の負けね。	...Ugh... Fine. I lose.
+5465	まぁあなたならば\n何を着たとしても必ずかわいくなるもの。\n最高のチャイナ服を作って見せるわ。	You already look cute in anything you wear, so this will only make\nyou sexier. Leave it to me. I'll work my cheongsam magic on you!
+5466	ありがとう！\nどうやら彼女にもチャイナ服の魅力を\n理解してもらえたみたいだ。	Thanks! Looks like you've helped recruit yet another lover of the\ncheongsam. 
+5467	……これは自分が折れるしかないと思って\n用意していた物だが不要になってしまった。	...This here was meant to be in case I had no choice but to give in to\nthe dark side. Thankfully, I no longer need it. 
+5468	君ならば十分着こなせるだろう。\n今回のお礼として受け取ってくれ。	I think you'd look pretty good in it, actually. Please, take it as thanks. 
+5469	いいえ、まだよ！\nこの位じゃ私のメイド心は滅びない！\n何度でもよみがえるわ！	My maid spirit will never die! My heart will forever strand firm with the\nMaid Alliance!
+5470	ううむ。\nやはり彼女にチャイナを認めさせるには\nまだ足りないか……	Hmph. I see that you've yet to reach that stage in your character\ndevelopment where you begin to accept the TRUTH... And that truth\nis that cheongsams will always top maid uniforms. 
+5471	彼女も納得する何かがあればいいんだが……	If only there was something we could both agree on...
+5472	ふぅ。\nなんだか疲れちゃった。\nコーヒーでも飲んで落ち着きましょう。	Seriously, I'm bushed. Let's go perk ourselves up with some coffee,\nokay?
+5473	おいおい……\n君は俺たちの話を聞いていなかっ……	C'mon now... Weren't you not paying attention to our convo...
+5474	ま、まさかそれは！？	I-is that?!
+5475	荘厳かつ流麗な雰囲気……\n神に仕える者としての圧倒的な存在感……	With that solemn, graceful aura; with that twinge of guilt as you step\ninto the territory of a higher power, blurring the line between man and\ngod...
+5476	小袖と袴のコントラスト……\nその上に映える緑の黒髪……	With that red and white contrast, that mix of color representing purity\nand temptation; with long, glossy black hair flowing and glowing on a\nmoonlit night...
+5477	ううん……\nむしろこの場で出会えた事こそ奇跡……	No... This meeting should be considered the miracle of miracles...
+5478	……あなたも同じことを考えていたのね……	It seems we are of like mind...
+5479	と、いうことは君も？	Then that can only mean that...you, too?
+5480	ええ。\n私も用意してあったの。\nこの人のおかげでいらなくなっちゃった。	Yes. I also came prepared to lose. But thanks to our referee here,\nlooks like we didn't need to be quite that prepared after all. 
+5481	もし良かったらこれも使ってちょうだい。\nきっと似合うと思うから。	If you'd like, please, take this. I think you'll look pretty good in it. 
+5482	おいおい……\n君は俺たちの話を聞いていなかったのか？	C'mon, now... Weren't you paying attention?
+5483	結局この人も言葉の通じない人だったか……	I guess you're the type to tune things out after a while. 
+5484	もういいわ。\n呼び止めてごめんなさいね。\nさようなら。	Well, sorry to bother you. See ya. 
+5485	いったい何なの！？	What's going on?!
+5486	そ、その服は！？	Th-that outfit...!
+5487	我は全世界の創造主たるSTRP神の遣い……	I am the messenger of the creator of all worlds, Lord STRP.
+5488	全能なるSTRP神は\n近々この街に大いなる災いが降りかかると\n予言しておられる……	The almighty Lord STRP has spoken: He will soon bring great calamity\nto this city.
+5489	慈悲深いSTRP神はこの街の民を救わんと\n自らの忠実なる僕の中でも最高位に位置する\n我を遣わしになられたのだ……	The merciful Lord STRP has spoken: He will not spare the people of\nthis city. He has dispatched the person with the highest faith, which is\nme.
+5490	青年よ。STRP神へ信仰を捧げよ。\nさすれば青年はあらゆる厄災に対して\nSTRP神の加護を得ることができるだろう……	Young one. Devote your faith to Lord STRP. When you do, Lord STRP\nwill offer you divine protection from the great calamity.
+5491	STRP神を信仰します！	All hail Lord STRP!
+5492	それではまず、STRP神へと奉納するための\n５万円を持って来るがよい……	Now, in order to be truly loved and saved by Lord STRP, please bestow\nupon Him an offering of ¥50,000.
+5493	今足りないからといって恐れる心配はない……\nSTRP神へ奉納すればその加護によって\n瞬く間に返済することが可能であろう……	You need not concern yourself with not having the full amount for the\nmoment. Should you offer enough to Lord STRP, it is possible that He\nwill reveal Himself before you in an instant as divine protection.
+5494	よろしい……\nこの奉納金は我が責任を持って\nSTRP神へと届けよう……	Very well... I will be the one responsible for this offering and will deliver\nit to Lord STRP personally. 
+5495	たった今から青年は今までの青年ではない……\nSTRP神の祝福により新たな命として転生したのだ……	From now on, you are no longer just an ordinary young man.\nYou are now reborn from the grace of our lord and savior, Lord STRP...
+5496	おめでとう	Congratulations.
+5497	奉納金の特典として\nこれをやろう	As a special bonus for your offering, you shall receive:
+5498	STRP神からのお恵みだ	A blessing from our Lord STRP.
+5499	ちなみに追加の奉納は２万円から\n受け付けている……	By the way, you must soon present another offering of ¥20,000.

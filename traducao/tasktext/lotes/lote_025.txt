@@ -1,0 +1,250 @@
+6250	既に数日かけて秋葉原のショップを回り、\nあらかた見て回ったが手がかりは無かった。	I've already wasted the past few days traversing as many shops as\npossible in Akihabara, as I've found nary a trace of the PC!
+6251	正直に言うと、完全に手詰まりの状態だ。	I've hit a dead end, I'm afraid. The trail is cold and I have no leads.
+6252	そこで一緒に秋葉原を回り、\nIPM5100の手がかりを見つけ出そうではないか！	This is where you come in: together we will roam Akihabara to find\nclue as to the whereabouts of the IPM5100!
+6253	さあゆくぞ！　働き如何によっては、貴様らも\n古代ガジェット研究所の一員にしてやろう！	Let's go! Oh, if you do well, this may serve as your induction as a\nmember of the Ancient Gadget Workshop!
+6254	さあゆくぞ！　秋葉原を巡り\nIPM5100の手がかりを見つけ出そうではないか！	Now, come! Let's stroll through Akihabara and find clues on\nthe whereabouts of IPM5100!
+6255	おお、あそこにいるのは、マゲＣではないか。\nよお、バイトの時間か？	Oh, is that MageC over there? Yo, working right now?
+6256	あ、タナカリンだ。うん、バイトなの～。\nタナカリンは、お買い物？	Oh, Tanakarin. Yup, working as usual. Are you shopping?
+6257	ああ、そうだな。\nお買い物と言えばお買い物かもしれん。	Yeah, sure. You could say that.
+6258	先日、お前にも話しただろう。\nセレソの野望を打ち砕くための…	I explained everything the other day. In order to stop CERESO's\nplot--
+6259	なんだっけ、古いパソコンだよね？\nICBMだか、アムラームだとか…。	What was it again? Some old PC, right? ICBM or AMRAAM...
+6260	なんだ、戦争でもおっぱじめるのか？\n物騒な物ならべおって。	Are you crazy?! We don't want to start a war!
+6261	IPM5100。40年近く前の古いパソコンだ。\n重量は25kgあるが、IPM初のポータブル機だ。	IPM5100. It's an old PC that dates back nearly 40 years. It's IPM's\nfirst portable machine, even though it weighs 25kg.
+6262	そうそう、タナカリンは、\nそれで世界秩序を守る為に戦うんだよね～。	Ah, right. And with that, you'll maintain the world's order.
+6263	って、付き合ってらんねぇよ。\nもういい年なんだから、もう、中二病治せよ。	...Hold up. I can't keep going along with this act. At your age, you\nreally need to cut that delusional shit out.
+6264	は？　マゲＣ　いったい何を言って…？	Huh? MageC? What are you talking abo--
+6265	大人しく、人質だとかメイドだとか言って\n中二病に付き合ってきたけど限界なのよ！	I just let you do your thing when you told me I'm your hostage and\nmaid, but I can't take it anymore!
+6266	待ってくれ！　それではセレソは！\nゲルトマトは？　世界線はいったいどうなる？	Hold on! Then what about CERESO?! Gel Tomato? What would\nhappen to the world line?!
+6267	それも全部、お前が見たアニメの影響じゃ！\nUFOも秋葉原に落ちてきちゃいねぇんだよ！	That's all from some anime you watched! A UFO didn't even crash\ninto Akihabara!
+6268	そ、そんなはずはない…そんなはずは無いんだ。\nそうか、これは機関による私を貶める…	Th-That's not possible... It just can't be. Wait, I get it... This is all the\norganization's scheme to try to change me...
+6269	だから、そんな機関はねぇって言ってんだよ！\nちっとも治らないから、実家の両親、泣いてたぞ！	There's no such thing! You're so far into your delusions that your\nparents are at their wits' end! They cry every night about you!
+6270	わ…わわわっ！　キミっ！\n君ならわかってくれるはずだ！　セレソの野望が！	Ah...AAAH! You! You understand me, right?! You know about CERESO's plans?!
+6271	わかります、中二病です。	Sure do. I'm also a delusionist.
+6272	わかります、マゲＣの気持ちが。	I understand why MageC is pulling her hair out over you.
+6273	わかります、私が機関です。	Of course. I'm with the organization.
+6274	わ、私は中二病などではないっ！\n私はマッドサイエンティスト、鳳凰ＩＮ客間だっ！	I-I'm not delusional! I'm Mad Scientist Kyakuma IN Houou!
+6275	自分からマッドなんて言う時点でおかしいんだよ！	You do know that calling yourself "mad" is proof you've already\nlost it!
+6276	そうだ、私はおかしいのだ。故に真理にたどり着いた！\nこうなれば、実力で認めさせるまで！　ゆくぞ！	That's right! I lost it! In fact, I'm lost in all the truth! If that's\nthe case, then I'll show it you, first-hand! Here comes!
+6277	おお、解ってくれるか…ってマゲＣの気持ちの方か！	Wait, not me? You understand her?!
+6278	確かに、周りから白い目で見られるし、\n大学にもロクに通わず単位はヤバイ事になっている…	Sure, everyone around me gives me the cold shoulder and all\nright, I barely go to my college classes so my grades are awful...
+6279	だが、ここで俺が折れるわけにはいかんのだ！\n折れてしまっては、俺のアイデンティティが保てん！	But I can't fall here! If I do, my entire identity will collapse!
+6280	キミ達と決裂してしまったのは残念だが、\nこうなれば実力を行使するまで！　ゆくぞ！	I'm sorry for cutting off our partnership, but I have to show you\njust what I'm capable of! Here it comes!
+6281	なっ、まさか、キミ達が機関から送り込まれた\nエージェントであったとはっ！	Wha?! To think you were an agent that was sent by\nthe organization!
+6282	むむむ…この展開は予想だにしていなかった…。\nこんな時、私はどうしたらいいのだっ！	Urg... I could never have anticipated this. What am I supposed to\ndo?!
+6283	無理してタナカリンに付き合う必要は無いんだよ。\nどうせ、依頼を受けたってだけの関係でしょ？	Why are you playing along with him? You only crossed paths \nbecause he sent in a request, right?
+6284	せっかく、彼らが私の設定に乗ってくれたのに\nなんで、そんな冷たい言い方しかできんのだ？	Just when they were on board with my premise, you go and say\nsomething that cold. How could you?
+6285	アンタがいつまでも夢ばっかり見て、\n現実を見てないからでしょ。	It's because all you do is make stuff up and never look at reality.
+6286	ええぃ、キミ達！こうなったら協力してマゲＣを\n倒すぞ！　共に勝利を勝ち取ろうではないか！	Augh! Dammit! Hey, what do you say to teaming up and taking MageC\ndown?
+6287	むうっ、キミ達も拒否をするというのだな…。\nこうなっては仕方ない。実力行使だ。ゆくぞ！	Urgh, to think you would reject me too... Fine then. I have no choice\nto but to use force. Here I come!
+6288	ううう…負けてしまった。私の完敗だ。	Urk...I lost. I surrender.
+6289	は～っはっはっはっ！　負けてしまえば\n意外とさっぱりする物だな。	HA HA HA HA! Who would've guessed that losing would feel\nsurprisingly refreshing.
+6290	これに懲りたんなら、これからは真面目に\n大学に通って、両親を安心させてあげなさい。	If you learned your lesson, then straighten yourself out and go to\nyour classes so your parents stop worrying about you.
+6291	ふふふ…それならば心配には及ばん。\nもうすでに今年の単位は落とした！　留年確定だ！	Hehehe... There's no need for that. Because I dropped all my\ncredits! I'm repeating!
+6292	そんな事、自慢げに言うなっ！　留年が決まっても、\n来年の事も考えて、ちゃんと授業を受けなさいっ！	Don't boast about that! Okay, fine, even if you are repeating, you\nshould think about next year, you know!
+6293	まったくごめんね…。\nタナカリンが迷惑をかけちゃったみたいで。	Geez. I'm terribly sorry... Seems like Tanakarin really caused some\ntrouble.
+6294	ふふふ、迷惑などではないよな。我々は報酬に\nよって繋がれたビジネスパートナーでしかないからな。	Hehehe. I'm not causing trouble, right? Because of our reward,\nwe're now considered as business partners.
+6295	迷惑かけて、そんなえらそうな態度をとるなっ！	You're being a nuisance, so don't try to act all high-and-mighty!
+6296	ともかく、私は目が覚めた。依頼はここまでにしよう。\n騒ぎに巻き込んでしまい、すまなかったな。	Either way, I'm awake. My request is officially rescinded. Sorry\nabout getting you caught up in all this commotion.
+6297	おお、やっと来たか。俺の名前は＜アマゲーマー真一＞。\nゲーム大好き（上手いとは言っていない）男だ！	Oh, you finally came. My name is Shinichi, aka the Amateur Gamer.\nI love games! (Note, I didn't say I was good at them.)
+6298	実は、俺は悩んでいるんだ。親父からお古のPCを\nもらったんだが古くて、ゲームが動かねぇ！	So, there's something on my mind. I got a hand-me-down PC from my\ndad, but it's so old that no games will run on it!
+6299	だから、PCのパーツを交換して\nバリバリにパワーアップしようと思っている。	I'm thinking I could swap out computer parts and gradually improve\nits performance.
+6300	そう思っているんだが、残念なことに\n俺はPCの事はちっともわからねぇ！	But there's a problem: I'm lost in technology's sea when it comes\nto PCs!
+6301	そこで、どのパーツを交換するのが良いか\n俺の代わりに店員からお薦めを聞いてきてほしい。	So I'd like you to get recommendations from clerks about what the\nbest parts are and share that info with me.
+6302	ジャンク通りなら、自作PCに詳しい店員がいる筈だ。\n早速話を聞いて来てくれ！	There should be some clerks on Junk Street who are good with\ncustom PC's. Now go out there and get some answers!
+6303	どうだ、ジャンク通りで話は聞いてきたか？\nそれじゃ早速、お薦めのパーツを教えてくれ！	So, how'd it go? Get any answers from Junk Street? Let me hear\ntheir recommendations!
+6304	CPUでインテリジェンス体験！	An intelligence upgrade is what you need!
+6305	グラボでパワーゴリゴリ！	Punch it up with a better graphics card!
+6306	堅実にメモリー拡張でしょ。	Memory for days!
+6307	CPUがオススメだって？　やっぱり、パソコンの\n頭脳であるCPUが重要なのか。	A CPU? Makes sense to focus on the PC's brain.
+6308	確かに、CPUを交換して処理速度が上がったら、\nゲームも快適に遊べそうな気がするな。	If the CPU is upgraded and speeds up the processing power,\nI can probably game more smoothly.
+6309	ゲームをするなら、グラフィックボードが良いって？\nそうだよな、グラフィックって大切だよな。	If I'm a gamer, then it's all about the graphics card? Yeah,\ngraphics are pretty important.
+6310	せっかくのゲームも、グラフィックがカクカクじゃ、\n全然楽しめないもんな。	You definitely can't enjoy a game if the graphics are all jagged.
+6311	そうか、メモリーの拡張かぁ。\n地味ではあるが、確かに大切なポイントかも。	I see, expanded memory, huh? Seems kinda boring, but I guess\nit's important.
+6312	言うように、スロットが空いてるのは\n気持ち悪い気がするしね。	But that person's right. Empty slots definitely feel gross.
+6313	う～ん…でもなぁ…、それだけのお金出すなら、\nゲーム機でゲームする方が良い気がしてきた。	Hm... But... If I'm going to dish out that much money, I feel I might\nas well play games on a console.
+6314	だって、パーツ交換にかかるお金で\n何本もゲームが買えちゃうからね。	Because with how much I'd have to spend to upgrade one part, I\ncould buy multiple games.
+6315	聞いてきてもらって悪いけど、\n俺はパーツ買わないでゲーム買って帰るよ。	Sorry, I know you worked hard to get me that info, but I'm just gonna\nbuy games and head home.
+6316	コンシューマーゲーム最高！！　イエーイ！\nせっかくのアキバだ、レアなゲームを探すぞ！	Console games are the best! HELL YEAH! Since I'm here in Akiba,\nI'm gonna go dig up some rare games!
+6317	いらっしゃいませ。何をお探しですか？\nえ、PCのパワーアップにオススメのPCパーツですか？	Welcome. Can I help you with anything Huh? Recommended parts\nfor improving PC performance?
+6318	そうですね…私のオススメは、ずばりCPUですね。\n何をおいても、まずはCPUのパワーアップでしょう。	Hmm, let's see... I would say the number one thing is the CPU. That\nshould be the first thing to upgrade.
+6319	いうなれば、CPUはPCの頭脳。頭の悪いヤツは\n何をしても上手く行かない。それはPCも同じ。	In short, the CPU is the PC's brain. A person who is ignorant always\ngets things wrong until they are taught. It's the same for PCs.
+6320	高速CPUの産み出すインテリジェンスな体験こそが、\nPCの真骨頂。エクスタシー体験なのです！	A PC's true value is in its intelligent computational ability, which\ncomes from having an ultra-fast CPU. It's life-changing!
+6321	是非、そのPCパーツ購入を考えているお客様に、\nCPUの買い替えを薦めて下さい！	So, if the customer is considering buying PC parts, replacing the\nCPU is their best option!
+6322	一緒にオーバークロックしようぜ！\n焼けたって泣くんじゃないぞ！	Overclock it to the max! But don't blame us if it burns out!
+6323	よおっ、何かパーツを探してんのか？\nえ、PCのパワーアップのためのパーツを探してるって？	Looking for parts? Oh, you want to improve a PC's performance?
+6324	そんなの、グラフィックボードに決まってるだろ！\nグラボこそパワー！　パワーこそ力なんだぜ！	Then it's definitely the graphics card! It's all about the power!\nPower equates to strength!
+6325	そのお客さん、ゲーマーって名乗っているぐらいだから、\nもちろん、ゲームをするんだろ？	You say the customer's a gamer, right?
+6326	それなのにカクカク、ショボショボのグラフィックじゃ\nちっともゲームを楽しめないぜ！	Sub-par graphics make it so you can't enjoy a game at all!
+6327	どうだい？　ちょっと値は張るが、\nでかくて、重くて、熱いグラボなんて最高だぜ！	Don't you agree? It's a bit of a price sink, but a big, heavy-duty, top\nof the line graphics card is worth it!
+6328	是非、そのお客さんにグラボを薦めてくれよな！\nグラボこそパワー！　パワーこそ力なんだぜ！	Please recommend that person a graphics card! It's all about the\npower! Power equates to strength!
+6329	あはは～いらっしゃい。今日は何をお探しかな？\nえ、PCをパワーアップできるパーツを探しているの？	Haha, welcome! What can I help you with today? What's that?\nYou're looking to improve a PC's performance?
+6330	えっと、ボクならメモリーがオススメかな。\nPC全体に余裕が出て、動作が軽くなるからね。	Hmm, I'd suggest expanding the memory. The more memory, the\nlighter the load on the PC itself.
+6331	詳しい説明は省くけれど、\nメモリーは多ければ多いほどいい。不安が消える。	The technical details are a lot, but basically upping the memory\nclears up a ton of issues.
+6332	だいたい、スロットが空いてるのって気持ち悪くない？\nまだ挿せる場所があるのに空いてるなんてムダムダ！	Not to mention, doesn't it feel kinda gross that there are empty\nslots? It feels such a waste to leave them open!
+6333	とりあえず、空いてるなら挿しちゃいなよメモリー。\n今なら、お安くしておくからさっ。	Either way, if you have the space, why not insert some memory?\nI'll give you a deal if you buy now.
+6334	是非、そのお客さんにも\nメモリーの拡張を薦めてほしいなっ！	It would be great if you could recommend that customer to expand\ntheir memory!
+6335	大丈夫ですか？　あなたの頭の中、\nイントル入ってないんじゃないですか？	Are you right in the head? You're acting like you have an Intol chip\nin there.
+6336	イントルなんて入ってるわけねぇだろ！\nあんなクソ石入れるぐらいなら酢味噌の方がマシだ！	The hell?! Are you trying to insult me? I'd rather have miso vinegar\nsloshing in my head than that shitty rock!
+6337	ああ、酢味噌が入ってるからAMBなんていう、\nヨワヨワなCPUがスキだったりするんですね～！	Oh, since you have miso for brains, now it makes sense why you'd\nprefer some weak-ass CPU like an AMB!
+6338	お前は頭カチコチだから、AMBのロマンが\n解んねぇんだよ！　男ならロマンだろうが！	Your stubbornness is keeping you from recognizing the dream\nmachine an AMB is! A real man would understand dreams!
+6339	何でケンカになったかって、そんなのイントル派の\nこいつがAMBをバカにしてきたからですよ！	Gah, we're fighting because this Intol bozo started trash talking\nAMB!
+6340	何言ってくれちゃってるん？　イントルのCPUを\nアツアツの焼肉プレートだって言ったのはお前だろ！	The hell are you going on about? YOU started it by claiming an Intol\nCPU is nothing more than a heated grill plate!
+6341	だって、熱くなるのは事実じゃねぇか！\nタン塩なら数秒で食べごろになるだろ！	I mean, am I wrong?! It gets so hot that you can grill some beef\ntongue in just a few seconds!
+6342	その分、熱対策されてるから問題ねぇんだよ！\nそれよか、AMBなんて強いのはベンチマークだけだろ！	Well, that's just a bonus feature as it deals with heat like a dream.\nBut AMB is only strong with its benchmark!
+6343	ベンチマークだけ強くて何が悪い！\nパソコンの醍醐味はベンチマークじゃねぇか！	What's wrong with just the benchmark being strong?! The real\ncharm of the PC is the benchmark!
+6344	あれあれ？　パソコンでゲームや仕事は\nしないんですか？　実際に使ってなんぼでしょ？	Huh? So then you keep your PC as decoration since you can't use it\nfor gaming or work?
+6345	楽しみ方は、人それぞれだろ！\nこちとら、オーバークロックに人生かけてんだよ！	People can enjoy whatever they want! For me, it's all about\nthe overclock!
+6346	もう、こいつに何か言ってやって下さいよ。\nCPUと言えばイントル！　イントルが最高だって！	C'mon, let this man now. When you hear CPU, it has to be Intol!\nIntol is the best!
+6347	いやいや、こいつにこそ言ってやってくださいよ。\nAMBはロマン！　ロマンを追う男のCPUだって！	No, no. Tell this man the right answer. AMB is the CPU for men\nwho chase their dreams!
+6348	俺はイントル入ってる！	Intol for life!
+6349	AMBで最高のベンチ体験！	AMB is the ultimate benchmark experience!
+6350	とりあえず、二人ともぶっ飛ばす。	Look, I'll just beat up the both of you.
+6351	ほらみろ、やっぱりイントルが最高なんじゃねぇか！\nAMBなんて、ロマン石でしかないんだよ～ん。	See? He gets it! Just goes to show that Intol is superior!\nAMB only wishes it could be as good!
+6352	ぐぬぬぬ…もう怒った。\n俺の怒りもオーバークロックだっ！	Grrr... That's it. Even my rage is overclocked!
+6353	うううっ、負けてしまった…\n俺のAMBへの愛は間違っていたのか…。	Ugh, I lost... Did my love for AMB lead me astray?
+6354	そうだよ、バーカ！\nイントルが最高なんだよ！	That's right, you idiot! Intol is the best!
+6355	ほらみろ、AMBのロマンが解る人が居るだろ！\nイントルなんて、石焼きビビンバの器なんだよ！	See? There are those who share the same AMB vision! Intol is\nnothing more than a container to hold stone-cooked bibimbap!
+6356	ぐぬぬ、もう怒った！　もう許せん！\n俺の怒りはCPUみたいに熱く燃え滾っているぞっ！	Graaah! Okay, now I'm pissed! Your trash talking is exhausting!
+6357	うううっ、負けてしまった…。\nイントルこそ最高のCPUだっていうのに…	Urk, I lost... Intol is supposed to be the best CPU...
+6358	最高なんかじゃねぇよ！\nバカには、イントルがお似合いみたいだけれどね～	The best? Please. It seem Intol matches the intelligence of its\nuser base.
+6359	じゃあ、アンタはどっちの味方なんだよ！	Which side are YOU on, then?!
+6360	そうだ、はっきりさせてもらおうじゃないか！	Yeah, spit it out!
+6361	どちらも素晴らしいCPU…。\n互いの良さを認め合う事が大切…。	They're both great CPU's...? It's best to acknowledge each other's\npoints...?
+6362	そうだよな、イントルとAMBは互いに\nライバルとして切磋琢磨しあったから今があるんだ。	Well, I suppose it is true we're here now because we work well\ntogether. Friendly rivalry does lead to innovation.
+6363	俺達は、自分が好きな物にとらわれ過ぎて、\n相手を認める事を忘れていたのかもしれない…。	We were so caught up in defending our position that we forgot to\nacknowlege the other's strengths...
+6364	よし、互いに認め合おうじゃないか！　イントルは\n最高の焼肉プレートだ！　タン塩うまく焼けよ！	All right, then we should do that now! Intol excels at being the \nultimate grill plate! Cook that beef to perfection!
+6365	あはは、AMBこそ、ベンチマークだけ最高だよな。\nこれからも、ベンチマークだけがんばれよ！	Hahaha, AMB is only the best at benchmarks. Keep being the best\nat only that!
+6366	あはははは…	Ha ha ha ha ha ha...
+6367	（ケンカはおさまったようだが…不穏だ…。）	(They've stopped fighting, but...this is not reassuring...)
+6368	わあっ！　暴力反対っ！\nいきなりバトルなんて無理無理っ！	Whoa, whoa! Violence is not cool. There's no way I could do that!\nCan't we let bygones be bygones?
+6369	そうも言ってられん様だ！\n仕方ないAMBラバー、ここは共闘するぞ！	I think we're way past that at this point. Listen up, AMB Lover.\nWe've gotta work together here!
+6370	ああ、そうみたいだな。\n仕方ない、一緒に戦うぞ！	Looks like you're right. We've got no other choice. Okay, I'll tag team\nwith you!
+6371	ううう、負けてしまった。\nいきなりバトルなんて酷過ぎる…。	Urk, we lost. A sudden fight is just too cruel...
+6372	何でこんな、乱暴な事をするんだ？	How could you do such a thing?
+6373	え、互いを協力させるためにバトルを挑んだって？	Huh? You challenged us so we would work together?
+6374	そうか、好みのCPUでいがみ合っていても、\nこういう時には互いに協力し合える…。	I see. CPU disagreements aside, we feel the same at times like\nthese.
+6375	そうだよな。お互い好きなCPUは違っていても、\n裸になれば二人ともただのパソコン好きだもんな。	Yeah, even if our favorite CPU's are different, if you strip us down,\nwe're both just PC lovers.
+6376	お前の好きなCPUをベンチマークだけの\nロマン石なんて言って済まなかった。	Sorry I said your ultimate machine was only good for passing\nbenchmarks.
+6377	俺こそ、お前の好きなCPUをカルビが焼ける\n焼き肉プレートだなんて言って済まなかった。	Same here. Sorry for saying yours can only be a grill plate for\nroasting kalbi.
+6378	いやぁ、AMBのCPUは最高だなぁ。\nロマンだけは溢れているもんな！	Man, AMB's CPU is seriously great. It's the very definition of\n"in your dreams."
+6379	それほどでもないさ。イントルのCPUなんて、\n熱すぎて家まで燃やす勢いだもんな～凄いよ。	Aw, c'mon, you're too nice. Don't forget Intol's CPU can heat a home\nall winter. That's damn impressive.
+6380	やっと来たわね。\n私を待たせるなんていい度胸ね。	Finally. You've got some nerve, keeping me waiting.
+6381	まあ、今日は私がアイドルになる日。\n機嫌がいいから大目に見てあげるわ。	But since today is the day I become an idol, I'm in such a great\nmood that I'm willing to look the other way this time.
+6382	私、プリプリぷり子！　プリティ王国から\nやって来たアイドルを夢見る14歳の女の子！	I'm Puriko Puri Puri, a young girl from the Prettie Kingdom! I've\nalways dreamed about being an idol!
+6383	私、アイドルになる為、日本にやってきたの！	And I've come to Japan to become one!
+6384	なんで、アイドルになりたいかって？\nそんなの決まってる。アイドルはステキだからよ！	You want to know why I want to become an idol? That's easy. Idols\nare beautiful!
+6385	ねえ、あなた。\n私、アイドルになれると思う？	Hey. Do you think someone like me can become one?
+6386	きっとなれるよ！	I'm sure you can!
+6387	なれるんじゃね？	I guess? Maybe?
+6388	無理なんじゃないかなぁ	I don't think that's possible.
+6389	そうよねっ、きっとなれるわよね！\n私、頑張っちゃうんだからっ！	Of course! I know I can! I'm going to do my best!
+6390	よ～し、気合入れてがんばるわよ！	All right! I'm ready to go!
+6391	何よその投げやりな態度は。\n私は依頼主よ。真剣にやりなさいっ！	That was a pathetic, lackluster response. I'm the client. Put more\neffort into it!
+6392	まあ、あなたが何と言っても\n私はアイドルになるんだけどね	Well, regardless of what you say, I'm going to be an idol.
+6393	なんて事言うのよ。\nなんだって頑張れば夢はかなうのっ！	How dare you! Dreams come true if you work hard, they\nalways say!
+6394	だって、この国でアイドルとして働くため、\n就労ビザもちゃんと取得済みなんだからっ！	Since I'll be working in your country as an idol. I made sure to\nobtain a work visa in advance!
+6395	そんなわけで、私がアイドルに\nなる為の協力をしなさい！	Now I just need your help! Please assist me as I become an idol!
+6396	そうね、まず日本のアイドルを見て学びたいわ。\n確か、この付近にいるのよね。	Hmm, I should probably start by studying established Japanese\nidols. There must be a few around here.
+6397	まずは、駅前広場に居る\nアイドルのところへ私を連れて行って	I'd like you to take me to observe the idols hanging around the\nstation plaza.
+6398	ねえ、聞きたいことがあるんだけど\n少し良いかな？	Hi. There's something we'd like to ask you. Can we have a bit of\nyour time?
+6399	プリプリぷり子ちゃんはアイドルに\nなりたいって言ってたけど、どうして？	You mentioned that you wanted to be an idol. Why is that?
+6400	アイドルになって叶えたい夢とかあるのかな？\n良かったら聞かせてくれない？	Is there a dream that you want to achieve by becoming an idol?\nIf it's all right with you, could you tell us?
+6401	私の生まれた国、プリティ王国は南の海に浮かぶ\n小国で、大した産業も無い貧しい国なの。	I was born in Prettie Kingdom, a small country floating in the\nsouthern seas. It's not very rich and has no major industries.
+6402	国民の多くは、その日の糧を得るために\n汗水を垂らしながら働いているわ。	Most of the citizens work themselves to the bone just to make\nenough to get by day after day.
+6403	プリティ王国って名前なのに、\n全然プリティな感じがしないね…	It doesn't exactly sound like your kingdom lives up to its name...
+6404	だから姫である私には、国民を幸せに、\n笑顔にする責任があるのよ！	That's why, as its princess, I have a duty to bring smiles to my\nbeloved citizens!
+6405	そうか、それでアイドルなのね！\n国民を元気づける歌を届けるのね！	I see. So that's why you want to be an idol! You want to deliver\nan energetic song to the people!
+6406	そんな甘っちょろい事で、\n国際社会の荒波を超えられると思っているの？	No, no, no. A dream that small has no chance of shaking the\nfoundations of interational relations.
+6407	私の目的は、自国でのアイドル生産よ！\nアイドル工場を作って大量のアイドルを生産。	No, what I want to do is mass produce idols! I'm going to build an\nidol factory in my country and produce an entire army of idols.
+6408	世界に対してアイドルを輸出できる体制を築き、\n対外貿易で利益を産み出せる産業に育て上げる。	I'll construct an industrial system where idols can be exported to\nthe world and earn profit through international trades.
+6409	それが私の夢！　そして姫としての\n国民に対する責任なのよっ！	That is my dream! And my duty to the people as their princess!
+6410	そんなの、ダメ！　ダメに決まってるじゃない！\nアイドルをなんだと思っているの？	No, you can't do that! No way! What do you think idols are?
+6411	え～っと…産業？	Uhhh... An industry?
+6412	違う、違うよぉ！　アイドルはキラキラで、\nもっとかわいくて、優しい物なのっ！	No way! Idols are sparkling, cute beings of effervescent joy and\nkindness!
+6413	プリプリぷり子ちゃんと一緒にいるあなたは、\nアイドルの事、どう思っているんですか？	Hey, you there! The one hanging out with Puriko. What do you think\nidols are?
+6414	ぷり子の言う通り産業だ！	An industry, like Puriko said.
+6415	アイドルはキラキラだ！	Idols are sparkling magic!
+6416	俺がアイドルだっ！	Obviously, the one who's an idol is me!
+6417	ええっ、違うよっ！　アイドルは夢。\nみんなを元気にするダンスをしたり	What? No! Idols are about dreams.They dance to share their energy\nwith everyone...
+6418	落ち込んでいる時に、励ます歌を歌ったり	And when people are down, they sing to cheer them up...
+6419	みんなを笑顔にする存在なんです！\n産業なんかじゃありません！	They exist to bring smiles to everyone! They're not a business!
+6420	こうなったら、力づくでわからせてあげます！	We'll make you understand!
+6421	ううう、負けちゃったよぉ…。\n私達、みんなの笑顔を作るアイドルなのに。	Uwu, we lost... But...we're suppose to create smiles for the world.
+6422	どう、これで私が正しい事が解ったでしょ。\nだったら、あなた達は私のいう事を聞きなさい！	Ha, you see? I was right. And now that you understand, all of you\nwill listen to me!
+6423	三人をプリティ王国に連れ帰って、\nアイドル産業樹立の礎にしてあげるわ！	I'm going to take all three of you back to Prettie Kingdom and use\nyou to establish my idol industry!
+6424	えっ、そんなの嫌っ！\nせっかくAKWのメンバーになれたのに	Huh? No! We were just able to become AKW members--
+6425	うるさいわねっ！\nいいから私の言う通りにしなさい！	Shut up! What I say is the law now!
+6426	うわぁん、AKWでセンターに立つ夢がぁ…	Waaah, but my dream of being the lead in AKW...
+6427	おかげで自らアイドルになるまでもなく、\nアイドルを手に入れる事ができたわ。	Because of you, I didn't have to become an idol myself. Now I have\npre-made idols that I can capitalize on instead.
+6428	ありがとう。もし、プリティ王国に\n来る事があったら声をかけて頂戴。	Thank you. If you ever stop by the Prettie Kingdom, don't hesitate\nto contact me.
+6429	その時には、産業化に成功したアイドルの\nショーをたっぷり見せてあげるわ。	I'll make sure to put on a show for you with idols who have\npassed our rigorous production phase.
+6430	ええっ、何を言うのよっ！\nアイドルはキラキラなんかじゃないわ！	Huh? What? Idols aren't magic!
+6431	いいえ、間違っているのは\nプリプリぷり子ちゃんの方よ。	No, you're wrong. They are.
+6432	アイドルは、キラキラの夢。\nアイドルは、キラキラの微笑み。	Idols are all about sparkling dreams. They cast spells to bring\nabout sparking smiles.
+6433	それが解らないプリプリぷり子ちゃんは、\n産業化どころかアイドルになることすらできない！	If you don't understand that, you can't mass produce or even\nbecome an idol in the first place!
+6434	私がアイドルになれない？\nそれは、本気で言っているの？	I can't be an idol? Are you being serious?
+6435	ええ、本気よ！　プリプリぷり子ちゃんは\nアイドルになれないわ！	As a funeral parlor! There's no way you could ever be an idol!
+6436	そう…そんな事言うの…。ねえ、\nそんな事言っていいと思ってる？	I see. So that's your answer. Let me ask you: do you think it's okay to\nsay those kinds of things?
+6437	今の発言は問題よ！　日本と\nプリティ王国の間の軋轢になるわよ？	You're being very impertient! Saying a remark like that could cause\nfriction between Japan and the Prettie Kingdom!
+6438	そんな、よく分からない脅しになんて\n屈しないわ！　だって、私アイドルだもの！	You're just trying to confuse us with threats! We won't back down!\nAnd that's because we're idols!
+6439	ふふふ、良い覚悟ね。そこまで言うなら\n外交問題化してあげるわ。	Hehehe, you got guts. Well, I'll show you how much of a\ndiplomatic problem this is, then.
+6440	今すぐ、在日プリティ王国大使館に連絡して、\n外務省にクレームを入れてやるんだから。	I'm going to contact the Prettie Kingdom embassy in Japan and\nplace a claim with the Ministry of Foreign Affairs.
+6441	わわわっ、なんだかよく分からないけど\n本気みたい！　お願いだから、早く止めて！	Oh gosh, this is all so confusing, but she seems serious! Please\nstop her for us!
+6442	うう、姫である私が負けてしまうなんて…。\nこのままではプリティ王国の未来が…。	Ugh. I'm a princess, so how did I lose? At this rate, the future of\nPrettie Kingdom will be...
+6443	ねえ、産業化なんてやめて、\n普通にアイドルを目指したらどうかな？	Hey, why not give up on your plans for mass production and try to\nbecome a normal idol?
+6444	人の為にどうにかしなくちゃいけないって\n強い気持ちがあったんだから、	It's clear you have strong feelings, that you want to do something\nfor your people.
+6445	きっと、プリプリぷり子ちゃんも、\nステキなアイドルになれるはずだよ！	So I'm sure even you can astonish the world by becoming a\nwonderful idol!
+6446	アイドルになって、歌とダンスと笑顔で\n国民を幸せにしてあげればいいじゃない！	As an idol you can bring happiness to your citizens with songs,\ndances, and smiles!
+6447	ねえ、私達と一緒に、\nAKWで頑張りましょうよ！	Hey, we should all be a part of AKW together!
+6448	プロデューサーさんには\n私達もお願いしてあげるから！	We'll recommend you to our producer!
+6449	うん、わかった。がんばってみる！	Oh, thank you! I'll do my best!
+6450	それじゃ、私達、先に戻っているから\n後から来てね！	Well, we'll be going on ahead so come by later so we can introduce\nyou!
+6451	多少遠回りにはなりそうだけれど、\nおかげでアイドルになる道筋は立ったみたい。	It was quite the detour, but thanks to those girls, I now have a path\nto becoming an idol.
+6452	これから、立派なアイドルになれるように\n頑張るから、お前も陰ながら応援してくれ。	From this moment on, I'm going to work extremely hard to be an\nidol you can be proud of. Be sure to cheer for me in secret!
+6453	それじゃ、サヨナラね。次に私を見かけるのは、\n絶対にステージの上なんだから！	Well, take care. The next time you see me, I will be standing on\ntop of the stage!
+6454	は？　誰がアイドルだって？	You? An idol?
+6455	冗談にしてもつまらなすぎ～。\n全然笑えないんだけど～。	Don't make me laugh. No, seriously, it's not funny. At all.
+6456	言っていい事と悪い事の\n区別ぐらい付かないんですか？	Is it really that difficult for you to know what the right thing to say\nis at a moment like this?
+6457	アイドルを舐めているあなたには、\nお仕置きが必要みたいですね。	If you insist on underestimating us idols, then it seems like we\nneed to teach you a lesson.
+6458	覚悟は良いな！　それではゆくぞ！	Get ready! Here it comes!
+6459	ううう、悔しい…負けてしまうなんて…。	Urk, how awful... We lost...
+6460	たった一回の敗北で終わりなんて事は無い。	A single loss doesn't mean it's all over.
+6461	今日は負けてしまったけれど、次は負けない！	We may have been defeated today, but we won't lose next time!
+6462	だって私達、アイドルだからっ！	And that's because we're idols!
+6463	そうか、この心の強さこそアイドルなのだな…\n私はアイドルの表面しか見ていなかったみたいだ。	This strong spirit... So, this is what defines an idol. My outside\nperspective didn't take look past the surface.
+6464	今までの非礼を詫びたい。\nその上で三人にお願いがある。	Please forgive my actions up until now. And, if I may, I have a favor\nto ask of all three of you.
+6465	私を…キラキラのアイドルを目指す私を\n三人の仲間に加えてくれないか？	I... I would like to become a shiny, sparkling idol, too. Could you see\nit in your hearts to include me in your group?
+6466	そんなの、私はおっけ～だよっ！	Oh, we're totally okay with that!
+6467	でも、プロデューサーには話をしないと。\n勝手にAKWに入れるって訳には…。	But we'd have to talk to our producer. We can't just let anyone in\nAKW...
+6468	しょうがないですね。プロデューサーには\n私からお願いしてみます。	Oh, all right. I suppose we could go speak with him on your behalf.
+6469	それじゃ、私たち、先に行って\nプロデューサーに話をしてくるから、	We'll go on ahead!
+6470	後から、劇場の方に来てくださいね。	Stop by the theater later, okay?
+6471	さっき「俺がアイドルだ」って言ったのは、\n三人との仲を取り持つためだったんだよね？	When you said you're the idol, was that in order to mediate my\nrelationship with those three?
+6472	私が素直になれないのわかったから、\nそうしてくれたんだよね…ありがと。	I can't be honest to myself so you did that for me... Thanks.
+6473	私、お前の為にも立派なアイドルに\nなれるよう頑張るから、応援してくれ。	I'll do my best to become an idol even someone like you can be\nproud of. Make sure you cheer me on!
+6474	それじゃ、サヨナラだね。ステージの上から、\n絶対にお前を見つけるから！	Well, this is goodbye, then. I'll watch for you in the audience when\nI'm front and center on stage!
+6475	はじめまして！　私、AKWでセンターを\n目指して頑張ってる、仙田 立子 です！	Hi there! My name is Tatsuko Senta and I'm doing my best to become\nthe lead idol of AKW!
+6476	メンバーからは「センちゃん」って\n呼ばれています。よろしくねっ！	The other members call me "Sen-chan." A pleasure to meet you!
+6477	ふふ～ん、秋葉原で大人気のAKWのセンターね…\n私のライバルとしては申し分ないじゃない。	Hmmm, the lead in Akihabara's most popular group... You might\nmake a good rival.
+6478	え？　ライバル？\nライバルってどういうことですか？	Hm? A rival? What do you mean by that?
+6479	プリプリぷり子ちゃんっ！\nアイドル同士、仲良くしましょうね！	I'm Puriko Puri Puri! The both of us should get along as idols!
+6480	アンタと私は、ライバルなのよっ！\n仲良くなんてするわけ無いでしょっ！	Though fate has other plans, as you and I are rivals!
+6481	ええ～、残念。プリプリぷり子ちゃんとは、\n仲良くなれると思ったのにぃ…。	Awww, that's too bad. I really would've liked us to be the best of\nfriends.
+6482	ううっ、甘えん坊キャラか…あまりの\n可愛らしさに、思わず優しくしたくなる…。	Oh! So, acting spoiled is part of your image, then? You're making\nme just want to take care of you...
+6483	ダメ！　私は並みいるライバル達を打倒し、\nアイドルの頂点に上り詰めるんだからっ！	No! I'm going to leave my rivals at my feet and aim for the top of\nthe idol summit!
+6484	プリプリぷり子ちゃんとは、ライバルじゃ\nなくて仲良くしたいな。また、声をかけてね。	I'd like to be friends instead of rivals. Come chat with me anytime.
+6485	はじめまして。\n私、AKWの歌雅 ウマ美 です。	Hello. I'm Umami Utaga from AKW.
+6486	幼いころから歌う事が好きで、\nアイドル歌手になる事が夢だったんです！	I've loved to sing ever since I was a child, and always dreamt of\nbecoming a singer in an idol group!
+6487	ふふ～ん、あなたは歌が得意なのね。\nでも、私の美声にかなうかしら？	Hmm, a great singer, are you ? But how does it compare to my\nwonderful voice?
+6488	ええっ、あなたも歌が好きなんですか？\n歌好きのかわいい子に出会えて、うれしいな！	Oh! You love to sing, too? I can't tell you how happy I am to meet\nsuch a cute girl who likes to sing like me!
+6489	か、カワイイなんて言っても何も出ないわよ！\nびろ～～～ん。	J-Just because you praise me doesn't me you'll get any points from\nme! So, nyeh.
+6490	あははっ。舌が出たっ。思ったより長いっ！\nプリプリぷり子ちゃんって、面白いのね。	Hehehe, goodness your tongue is long! You're quite the character,\nPuriko Puri Puri.
+6491	そんな事よりも、あなたに聞きたい事があるわ！\nあなたにとってのアイドルの極意を教えなさい！	Back on topic, there's something I'd like to ask you! Tell me your\nsecret to being an idol!
+6492	アイドルの極意？　う～ん、極意ねぇ…。\nそんな事言われても、よく分からないかな	My secret? Hmm, secret... I'm not quite sure how to answer that.
+6493	だって、私はアイドルとして活動し始めて、\nまだ半年しか経ってないから。	I mean, it's only been six months since my dream life began.
+6494	私よりもスゴイ先輩たちに囲まれて、\n毎日、必死に勉強をしている最中なんですもの。	I get to learn more and more every day from my wonderful seniors.
+6495	模範解答…かなりの真面目ちゃんね。\n男はこういう真っすぐな子に弱いのよね。	Hmph. Predictable and honest... Men are weak to those sorts of\ngirls.
+6496	なるほど、勉強になったわ。	How veeery helpful.
+6497	絶対に、歌と素直さでアナタを超えて見せる！\n今に見てなさいよっ！	Just you wait, I'll be sure to surpass you in both singing and\ninnocence!
+6498	え、あ、うん…。\n何だかわからないけど、がんばってね。	Huh? Oh, uhhh... I don't quite understand, but good luck.
+6499	何だかよく分からないけど、応援しているわ。\nプリプリぷり子ちゃん、がんばってね！	I don't quite understand, but I'm rooting for you. Good luck,\nPuriko Puri Puri!

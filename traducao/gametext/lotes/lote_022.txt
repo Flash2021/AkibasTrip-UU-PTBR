@@ -1,0 +1,150 @@
+3300	残る候補者はあと１人だ。\n~cffd700ff「ラジオ会館周辺」~cffffffffでメイド候補を探そう！！	There's only one candidate left to find. Go to the\n~cffd700ff[Radio Kaikan Area]~cffffffff and see who's got the goods!
+3301	全てのメイド候補を見つけることができた。	You have successfully facilitated the proliferation of maids\nin Akihabara!
+3302	依頼主は受けてくれることを待っている。\n\n~cffd700ff「裏通り」~cffffffffのメイドマスターに会って依頼を引き受けよう。	The client is waiting for someone to accept her request.\nTrack her down somewhere along the ~cffd700ff[Side Streets]~cffffffff and\nsee if there's anything you can do for her.
+3303	依頼主はメイドを育てるため\n足取り軽く去って行った。	The client walks away, an army of viable maids in tow.\nThe collective otaku population of Akiba thanks you.
+3304	依頼主は失望し去って行った。	The client lost all hope and left. Your mission has failed.
+3305	依頼主のフィギュア王に会う。\n依頼主は、~cffd700ff「裏通り」~cffffffffの~cffd700ff「ツクモ　パソコン本店」~cffffffff近辺で\n待っている。\n\n依頼主は、等身大フィギュアに着せる今流行の\nストプリの衣装が欲しいらしい。\n簡単には手に入らないアイテムのようだ。	Your client is best known as the "Figure King." He's waiting\nat the ~cffd700ff[Tsukumo Computer Shop]~cffffffff on one of the ~cffd700ff[Side Streets]~cffffffff.\n\nThe client is looking for a costume from the popular anime\nseries "Striprism" for his life-sized figure. But those sorts of\noutfits are none too easy to get one's hands on!
+3306	どうにも情報不足すぎる。\n自警団の仲間から情報を収集する必要がありそうだ。	There's not enough information. You'll need to gather details\nabout costuming and cosplay from some of your fellow Freedom\nFighters.
+3307	~cffd700ff「ジャンク通り」~cffffffffに有名な\nコスプレ製作者がいるらしい。\n\n聞き込みをして探してみよう。	Seems there's a famous cosplay maker on ~cffd700ff[Junk Street]~cffffffff.\n\nYou'll need to ask around in search of this mysterious figure.
+3308	情報によると~cffd700ff「ＵＤ＋」~cffffffff方面へ向かったことが\n目撃されている。\n\n~cffd700ff「ＵＤ＋」~cffffffffへ向かい製作者を探そう。	From what you've been able to gather, the costumer was last\nseen heading toward ~cffd700ff[UD+]~cffffffff.\n\nYou'll need to head there yourself if you're to complete this\nmission.
+3309	チンピラに絡まれていた製作者を助け出せ。	The costumer is being hassled by street thugs.\nYou have to help him!
+3310	助け出した製作者にお願いしよう。	Now, see if he can make the costume you seek...
+3311	依頼主にコスプレ衣装を届けよう。\n依頼主は~cffd700ff「裏通り」~cffffffffで待っているはずだ。	You'll need to deliver the costume to the client. He should be\nwaiting somewhere along the ~cffd700ff[Side Streets]~cffffffff.\n
+3312	依頼主は憎らしいほどの笑顔で去っていった。	The client leaves with a huge smile on his face. You've made\na very particular man very happy today.
+3313	依頼主の女子高校生に会う。\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffのゲームセンター前にいる。\n\n登下校のたび、駅前にたむろする若者たちに\nナンパされる女子高校生が困っている。\n彼らが二度と戻ってこないよう懲らしめてほしいとのこと。	Your client is a female high school student. She's waiting\nfor you in front of the arcade in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nOn her way home, she always gets hit on, and it's really\nstarting to creep her out. She'd like you to beat up those\nplayboys and make sure they never come back to Akiba.
+3314	女の子が言うには、ナンパしてくる連中は、\n~cffd700ff「電気街口広場」~cffffffffにいるらしい。\n\nナンパ男たちは女性しか相手にしないようだ。\n女性に見えることが大事らしい。	According to her, the guys in question are hanging out in the\n~cffd700ff[Electric Town Plaza]~cffffffff.\n\nThey only associate with women, so it's important to look\nfeminine if one is to lure them out.
+3315	依頼主の女子高校生に結果を報告しよう。\n\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffのゲームセンター前にいる。	You'll need to report the outcome to the client.\n\nShe's standing by the arcade in the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+3316	依頼主は安心して広場に向かった。	The client, visibly relieved, exits toward the plaza, confident\nin the notion that she'll be bothered no more.
+3317	依頼主の由比香に会う。\n依頼主は~cffd700ff「裏通り」~cffffffffで待っている。\n\nなんと、女の子から君に告白したいとの依頼がきた。\n相手の素性はわからないが、\nとにかく依頼主に会ったほうがいいだろう。\n心の準備ができたら指定された場所へ向かってほしい。	Your client's name is Yuika. She's waiting somewhere along\nthe ~cffd700ff[Side Streets]~cffffffff.\n\nAmazingly, a girl wants to confess her love to you! Not much\nis known about her, but how can you refuse an offer like\nthat? Once you've calmed down, you should go meet her.\n
+3318	女の子があなたに告白をしたいと言ってきた！\n女の子が指定した~cffd700ff「秋葉原公園」~cffffffffの周辺の\nビッグエコーの通りにあるビルの１F駐車場へ急ごう！	Someone actually wants to confess her feelings to you! She's\nmeeting you at a certain 1F parking structure down the road\nfrom the ~cffd700ff[BIG ECHO]~cffffffff by ~cffd700ff[Akihabara Park]~cffffffff,\nso what are you waiting for?!
+3319	どうやら、告白は全てどっきりだったらしい……	It seems the whole confession thing was just a joke...
+3320	どうやら、告白は全てどっきりだったらしい……\n\n純情な男心をもてあそんだ彼女たちを\n許すわけにはいかない。\n彼女たちに制裁を加えろ。	It seems the whole confession thing was just a joke...\n\nYou cannot simply forgive these girls for toying with an\ninnocent man's heart. You'll need to apply swift justice!
+3321	依頼主の目的は達成された……	Er...success? Success-ish, anyway. Job well done, and all that.
+3322	オレ達の戦いに安息の日々はない	Heroes Don't Get Vacations
+3323	~cffd700ff「中央通り南東」~cffffffffの\n~cffd700ff「ラムタラ　秋葉原店」~cffffffffへ依頼主を連れていこう。	Take the client to ~cffd700ff[LAMMTARRA Akihabara]~cffffffff on\n~cffd700ff[Main Street Southeast]~cffffffff.
+3324	~cffd700ff「中央通り北東」~cffffffffの\n~cffd700ff「ソフマップ　本館」~cffffffffへ依頼主を連れていこう。	Take the client to ~cffd700ff[sofmap Hon-kan]~cffffffff on\n~cffd700ff[Main Street Northeast]~cffffffff.
+3325	~cffd700ff「ＵＤ＋」~cffffffffのアニメセンターへ\n依頼主を連れて行こう。	Take the client to the ~cffd700ff[Anime Center]~cffffffff in ~cffd700ff[UD+]~cffffffff.
+3326	チンピラが絡んできた。\n依頼主を守るため、チンピラを倒せ。	You got mixed up with a group of street thugs. In order\nto keep the client safe, you have no choice but to fight.
+3327	チンピラを撃退した。\n依頼主に説明してもらおう。	Speak with the client and see what was actually going on here.
+3328	依頼主は満ち足りた表情で去って行った。	The client leaves with a contented look on his face.\nAnother satisfied customer!
+3329	依頼主の俊也に会う。\n依頼主は、~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n女性への告白を手伝ってほしいという依頼。\n服装へのアドバイスなどをしてほしいらしい。	Your client is named Toshiya. He's waiting for you in the\n~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHe needs help confessing his feelings to a woman. Help\nhim select an outfit she might like, then see if you can\ngive him any pointers on what to say.
+3330	依頼主は~cffd700ff「中央通り南東」~cffffffffの\n~cffd700ff「紳士服専門店」~cffffffff前で待っている。\n告白がうまくいくような服装を選んであげよう。	The client is waiting in front of the ~cffd700ff[Gentlemenswear Store]~cffffffff\non ~cffd700ff[Main Street Southeast]~cffffffff. You'll have to help him\nselect an outfit that will increase his chances of success.
+3331	依頼主は~cffd700ff「ＵＤ＋」~cffffffffで待っている。\n彼女への告白を手伝ってあげよう。	The client is waiting in ~cffd700ff[UD+]~cffffffff. He needs your expertise.
+3332	依頼主は爆発しても構わなそうな\n幸福に満ちた表情で駆けて行った。	The client skips away with the biggest grin you ever did see\nstretched across his face. You did it!
+3333	わざとじゃない\n依頼主は一人さびしく帰路についた。	You really didn't mean to ruin his once-in-a-lifetime chance.\nBut, what's done is done. The client, lonely and dejected,\nglumly strolls back home.
+3334	依頼主のマギに会う。\n依頼主は~cffd700ff「ジャンク通り」~cffffffffにいる。\n\n極秘研究の材料を集めてほしいようだ。\nかなりレアな素材をほしがっているらしい。	Your client is named Magi. She hangs out on ~cffd700ff[Junk Street]~cffffffff.\n\nHer request is for you to find her a rare item to be used as\nresearch material. It's not going to be easy to locate, though!\nSpeak with her directly for details.
+3335	困ったことに手掛かりすらない。\n確か、悠斗がパソコンに詳しかったはずだ。\n~cffd700ff「モグラ」~cffffffffへ行ってみよう。	You have almost no clue where to find this stuff. But Yuto's\npretty good with computers! Maybe he could help! Head back\nto ~cffd700ff[MOGRA]~cffffffff and see what you can learn.
+3336	悠斗から貰った情報によると、\n~cffd700ff「中央通り北東」~cffffffffに出没する\n自由人のおじさんが情報を持っているらしい。\n\n~cffd700ff「中央通り北東」~cffffffffに向かってみよう。	According to Yuto, there's -- of all people -- a homeless man\non ~cffd700ff[Main Street Northeast]~cffffffff who may be able to help.
+3337	じゃんけんに勝って教えてもらった情報によると、\n~cffd700ff「裏通り」~cffffffffにいる元エージェントが\n何かしらの情報を持っているようだ。\n\nおじさんに教えて貰った合言葉は「カゲヤシ」。\n~cffd700ff「裏通り」~cffffffffへ急ごう。	After winning a round of Rock-Paper-Scissors, you've\nlearned that there's a former agent who hangs out along\nthe ~cffd700ff[Side Streets]~cffffffff and may hold the information you seek.\n\nWith the password "Mr. Tiddles" in hand, it's time to find\nthis mysterious figure!
+3338	ついに「呪われた電源」を手に入れた。\nこの品から、なにやら不気味な気配を感じる。\n早めに依頼主に渡してしまおう。\n依頼主は~cffd700ff「ジャンク通り」~cffffffffで待っているはずだ。	You finally got the ~cffd700ff[Cursed Power Supply]~cffffffff, but man is it ever\ncreepy! The sooner you get rid of it, the better. Head back\nto the client on ~cffd700ff[Junk Street]~cffffffff to rid yourself of it.
+3339	依頼主の目的は達成された。	The client's request has been completed. Now it's time to\nput some distance between you and her, because who knows\nwhat she's up to?
+3340	依頼主のマスターに会う。\n\n自警団らしく秋葉原の道徳的啓蒙活動をおこなう。\n具体的な活動内容はマスターからの説明を聞いてほしい。	Go meet up with Pops. He says the Freedom Fighters are\ngoing to be holding a moral awareness program in Akihabara.\nLet's see what he means by that.
+3341	マナー違反な連中に注意を促していこう！\n\n中央通りの北西、北東、南西、南東の各所をパトロールして、\n道徳的啓蒙活動を行うのだ！	Those who are behaving immorally must be punished!\n\nPatrol Main Street Northwest, Northeast, Southwest\nand Southeast, and enforce the moral awareness\nprogram in each location.
+3342	道徳的啓蒙活動を全て達成！\n依頼主のいる~cffd700ff「モグラ」~cffffffffへもどろう。	The moral awareness program was a smashing success!\nTime to head back to ~cffd700ff[MOGRA]~cffffffff and celebrate.
+3343	依頼主の目的は達成された。	Pops' request has been completed. Hooray!
+3344	依頼主の観光協会長に会う。\n依頼主は~cffd700ff「ラジオ会館周辺」~cffffffffのカレー屋付近にいる。\n\n秋葉原観光協会の依頼。\n親切キャンペーンの一環で、\n観光客の写真を撮ってあげてほしいとのこと。	Your client is the president of the Tourist Association.\nHe's near the curry shop in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nHis request is to take photographs of Akiba that paint the\ntown in a good light, to be used as materials for future\ntourism advertisement. For more information, seek him out\ndirectly.
+3345	秋葉原を散策して、観光客の記念撮影を手伝ってこよう。\n\n重点的に見まわって欲しいのは下記の場所らしい。\n・~cffd700ff「電気街口広場」~cffffffff\n・~cffd700ff「裏通り」~cffffffff\n・~cffd700ff「ジャンク通り」~cffffffff\n・~cffd700ff「秋葉原公園」~cffffffff\n・~cffd700ff「ラジオ会館周辺」~cffffffff\n\n十分撮影したら、依頼主のいる~cffd700ff「ラジオ会館周辺」~cffffffffへ戻って\n報告しよう。	Time to get some good pictures from all over Akihabara!\n\nHere are the main areas that I need to cover:\n- ~cffd700ff[Electric Town Plaza]~cffffffff\n- ~cffd700ff[Side Streets]~cffffffff\n- ~cffd700ff[Junk Street]~cffffffff\n- ~cffd700ff[Akihabara Park]~cffffffff\n- ~cffd700ff[Radio Kaikan Area]~cffffffff\n\nOnce you have the requested shots, you'll need to report back\nto the client in the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+3346	依頼主の観光協会長は、あなたが\n依頼を引き受けてくれるのを待っている。	The Tourist Association president is still waiting for you to\naccept this request.
+3347	依頼主の目的は達成された。\n依頼主は非常に満足した表情で去って行った。	The client's request has been completed. He has a visible\ngrin on his face as he strolls away. A job well done!
+3348	依頼主の勤め人に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n高級絵画のキャッチセールスにだまされた。\n悔しいので懲らしめてほしいという依頼。\n相手は口達者で相当手ごわいらしい。	Your client is an office worker in the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHis request is about Artliens -- a slang term for art dealers\nwho accost you on the street and forcefully sell you their\nworthless goods. It's from a young man who was tricked into\nbuying an expensive piece of art from one particular Artlien\nand wants his revenge. But be careful: They're silver-tongued\ndevils, they are!
+3349	エウリアンを探して懲らしめよう。\n彼女は、~cffd700ff「ラジオ会館周辺」~cffffffffに出現するようだ。	Find the Artliens and rough them up. They tend to congregate\nin the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+3350	依頼主のところへ報告にもどろう。\n依頼主は~cffd700ff「電気街口広場」~cffffffffにいる。	Report back to the client with the results of this battle.\nHe's still in the ~cffd700ff[Electric Town Plaza]~cffffffff.
+3351	エウリアンの超絶話術の前に屈してしまった。\n断腸の思いで依頼主に報告にしよう。	You fell prey to the Artlien's uncanny salesmanship. Time to\nface the music and admit to the client that you lost.
+3352	依頼主の目的は達成された。	The client's request has been completed, and the streets are\nnow a little bit safer...from a different sort of threat.
+3353	依頼主のワンに会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n秋葉原で買い物をしたいが、\n１人では心細いので用心棒になってほしいとの依頼。	Your client is a guy named Wang. He's waiting for you in the\n~cffd700ff[Electric Town Plaza]~cffffffff.\n\nThe client wants to do some shopping in Akihabara. However,\nhe's not very sure of himself, so he's requesting your accom-\npaniment. The mission here is to make sure he doesn't get\ninto any trouble along the way.
+3354	~cffd700ff「ヨドバシカメラ周辺」~cffffffffの\n~cffd700ff「ヨドバシアキバ」~cffffffffへ依頼主を連れていこう。	Take the client to ~cffd700ff[YODOBASHI AKIBA]~cffffffff in the\n~cffd700ff[Yodobashi Camera Area]~cffffffff.
+3355	~cffd700ff「ラジオ会館周辺」~cffffffffの\n~cffd700ff「トキワムセン」~cffffffffへ依頼主を連れていこう。	Take the client to ~cffd700ff[TOKIWAMUSEN]~cffffffff in the\n~cffd700ff[Radio Kaikan Area]~cffffffff.
+3356	やつらはＧか！？	Somebody Call For an Exterminator?
+3357	依頼主のアキバ防犯協会員に会う。\n依頼主は~cffd700ff「中央通り南東」~cffffffffにいる。\n\n秋葉原でマナーの悪い一団がかなり増えているらしい。\n安全に楽しくこの街を観光するために\n徹底的にマナー違反者を取り締まってほしいという依頼。	Your client is a member of the Akiba Crime Prevention\nCommittee. Meet him on ~cffd700ff[Main Street Southeast]~cffffffff.\n\nIll-mannered groups have been on the rise in Akihabara lately,\nand the client wants you to help set them on the right track\nwith EXTREME prejudice in order to make the city safer and\nmore enjoyable for tourists.
+3358	いたちごっこ	Game of Cat-and-Mouse
+3359	大量摘発	Grand Exposure
+3360	マナー違反者を取り締まった。\n依頼主に報告しに行こう。	You've annihilated the ill-mannered. Go to the client and\nmake your report.
+3361	今日の平和は守られた	...For Now
+3362	依頼主の目的は達成された。	The client's request has been completed...but the fight\nnever truly ends.
+3363	アキバ大戦	Great Akiba War
+3364	魔骸者の進撃	Invasion of the Synthisters
+3365	はじめのいっぽ	The First Step
+3366	カップル成立	Couple Formation
+3367	依頼主は幸せそうに駆けて行った。	The client walks away feeling pretty good overall.
+3368	アキバの誇るお人好し	The Akiba Softy
+3369	依頼主の目的は達成された。\n依頼主は納得した表情で去って行った。	The client's request has been completed. You seem to have\ndone well.
+3370	一般人	Regular Joe
+3371	依頼主の目的は達成された。\n依頼主は残念そうな表情で去って行った。	The client's request has been completed, but you get the\nfeeling that didn't go quite as well as you would've liked.
+3372	信じていたのに	I Trusted You
+3373	ヒカワ	Hikawa
+3374	ミソギ	Misogi
+3375	ヤスダ	Yasuda
+3376	ヨツイ	Yotsui
+3377	コグレ	Kogure
+3378	オザキ	Ozaki
+3379	拾う<pickupkey>	Pick Up <pickupkey>
+3380	選択② 	Select ② 
+3381	キャンセル① 	Cancel ① 
+3382	妹の目的は達成された……\n妹は見るからに落ち込んだ表情をしていた。	Your little sister's request has been completed...\nbut she doesn't look happy.
+3383	に入る	Enter 
+3384	実兄だけどＬＯＶＥがあれば……	Siblings or No, As Long As There's Love In Our Hearts...
+3385	妹の目的は達成された……\n妹はさみしそうな表情をしていた。	Your little sister's request has been completed...\nbut she looks a bit wistful.
+3386	にぃに、お前もか！？	Et Tu, Brother?!
+3387	妹を倒してしまった。\n妹の目的は達成された？	You defeated your little sister. Does that mean her request\nwas successfully completed, or not?
+3388	ほんの出来心だったんです……	It Was But a Passing Fancy
+3389	妹の目的は達成された。\n妹に少し嫌われてしまった。	Your little sister's request has been completed, but she\ndoesn't seem happy. In fact, she kinda seems to hate you!
+3390	ミッション　タイムアウト！	Mission Timeout!
+3391	ミッション　タイムアウト！\n依頼を断られてしまった。\nミッション失敗。	Mission timeout! The request was refused. You have failed.
+3392	オタの執念を見た	Tenacious O(taku)
+3393	依頼主の目的は達成された。	Kati's request has been completed. Yaaaay! Uniting a maid and\nher gaming magazine is always a win.
+3394	二つ名に設定④ 	Select Nickname ④ 
+3395	その後、<player>を見たものはいない…	After that, no one ever saw <player> again...
+3396	タイトルへ戻る	Return to title screen
+3397	目的地：「ラジオ会館」　パートナー条件：「霞会さん」	Destination: Radio Kaikan / Partner Required: Ms. Kasugai
+3398	目的地：「ラジオ会館周辺」　パートナー条件：「自分ひとりで」	Destination: Radio Kaikan Area / Do Not Bring Partner
+3399	「サブミッション請負」	Side Mission Contracts
+3400	選択⑬ 	Select ⑬ 
+3401	TODO③ 	TO DO ③ 
+3402	少しの時間、自由に戦ってみましょう！	Try to fend them off!
+3403	魔骸者と戦いましょう！	Fight the Synthisters!
+3404	<INPUTACTION#ATTACK_UP>：上段、<INPUTACTION#ATTACK_MD>：中段、<INPUTACTION#ATTACK_LW>：下段、服のある部位を攻撃！	<INPUTACTION#ATTACK_UP>: High Attack <INPUTACTION#ATTACK_MD>: Mid Attack <INPUTACTION#ATTACK_LW>: Low Attack / Attack clothed areas!
+3405	服が点滅したら、<INPUTACTION#ATTACK_UP>か<INPUTACTION#ATTACK_MD>か<INPUTACTION#ATTACK_LW>を長押しでストリップ！	When a clothing item is blinking, hold <INPUTACTION#ATTACK_UP>, <INPUTACTION#ATTACK_MD> or <INPUTACTION#ATTACK_LW> to strip!
+3406	相手の服を脱がして~c05d30aff連ストリップ~cffffffffを決めましょう！	Remove a clothing item and try for a ~c05d30affChain Strip~cffffffff!
+3407	ゲージを溜め、方向キー上で~c05d30affユニゾンストリップ~cffffffffを決めましょう！	Build your meter and press the up button to perform a ~c05d30affUnison Strip~cffffffff!
+3408	ウインドウ非表示④ 	Hide Window ④ 
+3409	強化値	Boosted Stat
+3410	威力	Strength
+3411	%d等 %d円が当たりました。	#%d wins! You've gained ¥%d.
+3412	はずれ	Not a winner.
+3413	年を考えろと……	A Little Old For That
+3414	依頼主のおかんがコスプレをして秋葉原に繰り出しているらしい。\n依頼主のためにも本人のためにもおかんを止めよう。\nどうやら~cffd700ff「電気街口広場」~cffffffffにいるようだ。	The client's mom is cosplaying and heading out to Akihabara.\nStop the client's mom, for both his and her sake. It seems\nshe's made it as far as the station's ~cffd700ff[Electric Town Exit]~cffffffff.
+3415	軽くホラーなその見た目	The Horror!
+3416	脱がせてその見た目で外に出るのが\n間違っていることを教えてあげよう。	Get that costume off and let her know how embarrassed\nher son is.
+3417	さよなら高年齢レイヤー	Goodbye Cosplay Mom
+3418	依頼主の目的は達成された。	The client's request has been completed successfully.\nYou can't help but wonder if you did the right thing, though...
+3419	小さな親切大きなお世話	One Part Sweet, A Million Parts Annoying
+3420	過剰なオタ芸で迷惑をかけている奴がいるようだ。\n少しおとなしくするよう話そう。\n情報によると~cffd700ff「ラジオ会館周辺」~cffffffffとのことだ。	There's an otaku cheering for anyone and everyone,\nand apparently, he's been creating quite the ruckus.\nAsk him to tone it down. According to eyewitnesses,\nhe's currently in the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+3421	喜んでる人いないぞ？	Understand That No One Appreciates That
+3422	どうやら自分のオタ芸が迷惑だとは思っていないようだ。\nどれくらい迷惑しているか、こぶしで教えてあげよう。	He sees nothing wrong with his enthusiasm.\nUse force to convince him otherwise.
+3423	駅前の平穏は保たれた	Peace Has Arrived At Akiba Station
+3424	依頼主の目的は達成された。	The client's request has been successfully completed.\nThat poor guy was just...misguided. He meant well, though!
+3425	ストーカーか何かか？	What's a Stalker?
+3426	依頼主によれば誰かに見られている気がするとのこと。\n場所は~cffd700ff「裏通り」~cffffffffだ。\n早速向ってみよう。	The client feels someone is spying on her. She believes this\nis occurring somewhere along the ~cffd700ff[Side Streets]~cffffffff. Hurry over\nand see if she's correct!
+3427	盗撮、だめ、絶対	Vo-yeur In Some Deep Trouble
+3428	依頼主が感じていた視線はこいつのものだった。\n依頼主のためにも少し懲らしめてやろう。	This is the guy. Let's teach him a lesson...
+3429	写真は削除いたしました	All Photos Deleted
+3430	依頼主の目的は達成された。	The client's request has been completed successfully.\nThank goodness!
+3431	健全な秋葉原のために	For A Safer Akihabara
+3432	最近お店の勧誘で過激なことをしてくる女性が多いとのこと。\n健全な秋葉原のためにも取り締まろう。\n特にキャッチが多い~cffd700ff「裏通り」~cffffffffに向ってみよう。	A lot of the "attract mode" women who stand outside shops\nand try to entice people in are apparently resorting to extreme\nmeasures these days. In the interest of keeping Akiba from\ndevolving into a pit of sin and lust, these women must be\nstopped! ...Or so the client says. The most severe cases are\non the ~cffd700ff[Side Streets]~cffffffff, so let's have a look-see...
+3433	それは犯罪じゃない？	Isn't That a Crime?
+3434	過激な勧誘をやめるつもりはないようだ。\n懲らしめて改心させよう。	She has no intention of stopping. Discipline her to make\nher change her ways.
+3435	少しはクリーンになったかな？	Have You Cleaned Up Your Act?
+3436	依頼主の目的は達成された。	The client's request has been completed successfully.\nIt was a job...well done?
+3437	横暴な行い	Tyrannical Action
+3438	広場で横暴な行動を繰り返している奴がいるとのこと。\nみんなの大事なレアモンを守るため、説得をしに行こう。\n場所は~cffd700ff「ヨドバシカメラ周辺」~cffffffffだ。	There's a particularly in-your-face gamer terrorizing the plaza\nby forcefully making people trade away their rare in-game\nitems. In order to safeguard everyone's precious virtual cargo,\ngo talk to him. He's in the ~cffd700ff[Yodobashi Camera Area]~cffffffff.
+3439	聞く耳もたぬ	In One Ear and Out the Other (To Level 2)
+3440	どうやら話を聞く気はないらしい。\nそれならこぶしで語り合おう。	He has no interest in your words, so let's see what\nhe thinks of your fists...
+3441	ゲームはみんなで楽しく	Remember When Games Were All About Fun?
+3442	依頼主の目的は達成された。	The client's request has been completed successfully,\nand the virtual space is safe again. But...for how long?
+3443	まさかの挑戦状	A Challenge
+3444	まったく見ず知らずの奴から挑戦状をもらってしまった。\n依頼されたからには行くしかないだろう。\n依頼主は~cffd700ff「ＵＤ＋」~cffffffffにいるようだ。	You received a challenge from a person you've never seen\nor heard of before. But, the gauntlet has been thrown,\nso you can't really back down, right? The client is at ~cffd700ff[UD+]~cffffffff.
+3445	闇の炎に……	The Flames of Darkness...
+3446	どうやら宿命の対決的な設定らしい。\n闇の力でちゃっちゃと倒してあげよう。	It sounds like you're involved in some sort of long-fated\nbattle for supremacy. How exciting! Use your "powers\nof darkness" (er...) to subdue his righteous ass!
+3447	本人は満足したようだ	Bloodlust: Quenched
+3448	依頼主の目的は達成された。	The client's request has been completed successfully,\nand the Dark Black Knight will live to see another day\ndawn over his evil empire...
+3449	秋葉原の食事事情について	Akiba foodstuffs!

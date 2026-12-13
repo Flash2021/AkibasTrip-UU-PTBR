@@ -1,0 +1,150 @@
+2850	中身はおいしくただたきました	Only a Can Between One and Perdition
+2851	古き良き姿	Old But Still Good
+2852	こんな安物で大丈夫か……	Can Anything This Cheap Be Worthwhile?
+2853	必要なのは髪の毛	That's Not Creepy At All
+2854	あなたのお守りはちょっと……	Nope Not Creepy I Swear
+2855	にぃになんて全く好きじゃないんだからね	It's Not Like I Like You or Anything, Brother!
+2856	危急の任務	Emergency Mission
+2857	薄い本の聖地へ	To the Holy Land of Doujin Comics
+2858	憩いの場へ	To the Place of Rest
+2859	木が生えてるだけだけど	From Tee-Hee To Tree, He
+2860	次の即売会のためにも！	For the Next Comic Convention!
+2861	即売会が楽しみだ	Can't Wait for That Convention
+2862	いとも簡単に行われた心ない行為	Where Words Fail Blunt Objects Win the Day
+2863	自慢のにぃに	My Brother is the Best Brother
+2864	信じていたのに裏切られたの……	I Believed in You, Brother
+2865	ヘイ、ガイズ！	Hey Guys!
+2866	まさかのパシリ	Errand Boy
+2867	通りすがりのお兄ちゃん	Brother In Passing
+2868	さっそう登場！	Dashing Entrance!
+2869	兄貴の務め	A Brother's Responsibility
+2870	ＬＥＤでよかった？	Is LED Okay?
+2871	マスター暇そうなのに……	Pops Seems So Bored...
+2872	致命的な致命傷	Lethally Fatal Wound
+2873	妹至上主義	Sister Supremacism
+2874	兄の判決を言い渡す！	Feel the Wrath of the Brotagonist!
+2875	兄の尊厳	A Brother's Dignity
+2876	兄の言うことを聞きなさい！	Listen to your Brother!
+2877	教育的指導	Ruler to the Hand, Switch to the Face
+2878	ジャッジメント！	JUDGMENT!
+2879	本気は損気	You Have Chosen...Poorly
+2880	妹の最高の友達	Little Sister's Biggest Fan
+2881	１ページの重さ	The Weight of a Single Page
+2882	戦わなければ手に入れられない	You Don't Get It If You Don't Fight
+2883	脱衣バトルロワイヤル	Strip Battle Royale
+2884	脱がして、脱がして、脱がし抜いて……	Strip, Strip, Strip!
+2885	依頼主の目的は達成された。	State of Stripping
+2886	依頼主の目的は達成されなかった。	Stripped of the Title
+2887	魔骸者討伐作戦	Operation Synthister Hunter
+2888	街の平和を守れ	Protect the Peace of the Town!
+2889	少しは平和になったかな	Increase of Peace In the Stree's
+2890	討伐完了	Hunt Complete
+2891	パトロール開始	Begin Patrolling
+2892	正義の鉄槌	Rule with an Iron Fist
+2893	悪は許さん	Zero Tolerance For Evil
+2894	オレ達の戦いはこれからだ	Our Battle Has Just Begun
+2895	死活問題	A Matter of Life and Death
+2896	そんなにストプリが好きかー！！	Feel the Beat of the Striprism!
+2897	なん…だと……	Huh? Seriously?!
+2898	いつから買えると錯覚していた	Did XSEED Announce A New Game Or Something?
+2899	地の果てまでも追いかける	By The Gods I Will Own Thee!
+2900	最終手段	Last Resort
+2901	もう、走れません	I Can Run No More
+2902	依頼主は元エージェント\n依頼主は~cffd700ff「ジャンク通り」~cffffffffにいる。\n\n最近、街の魔骸者が多くなっているらしい。\n街の魔骸者を滅殺してほしいという依頼。	Your client is a former agent. He's on ~cffd700ff[Junk Street]~cffffffff.\n\nRecently, there's been a notable increase in Synthister\nactivity, and he wants you to help erase them.
+2903	秋葉原にいる人々の中から魔骸者を見つけ出し、討伐しろ。\n一般人と間違えないよう、必ずカメラで確認すること。\n今回の依頼は４体の討伐だ。	Search for Synthisters posing as regular Akihabara residents\nand defeat them. Make sure to use the smartphone app so you\ndon't mistakenly attack any "normies." This request requires\nyou to defeat four Synthisters.
+2904	魔骸者を滅殺した。\n依頼主に報告しよう。	Synthisters eliminated! Report back to the client.
+2905	滅殺完了	Elimination Complete
+2906	依頼主の目的は達成された。	The client's request has been completed successfully.\nYou showed great form out there!
+2907	依頼主は元エージェント\n依頼主は~cffd700ff「ジャンク通り」~cffffffffにいる。\n\n最近、街の魔骸者が多くなっているらしい。\n街の魔骸者を撃滅してほしいという依頼。	Your client is a former agent. He's on ~cffd700ff[Junk Street]~cffffffff.\n\nRecently, there's been a notable increase in Synthister\nactivity, and he wants you to exterminate their ranks.
+2908	街の平和を死守しろ！	Secure the Peace of the Town!
+2909	秋葉原にいる人々の中から魔骸者を見つけ出し、討伐しろ。\n一般人と間違えないよう、必ずカメラで確認すること。\n今回の依頼は６体の討伐だ。	Search for Synthisters posing as regular Akihabara residents\nand defeat them. Make sure to use the smartphone app so you\ndon't mistakenly attack any "normies." This request requires\nyou to defeat six Synthisters.
+2910	アキバに自警団あり！	None Other than the Akiba Freedom Fighters!
+2911	魔骸者を撃滅した。\n依頼主に報告しよう。	Synthisters terminated! Report back to the client.
+2912	魔骸者を衰退させました。	Well done. There are now fewer Synthisters in town.
+2913	依頼主の目的は達成された。	The client's request has been completed successfully.\nYou showed impeccable form out there!
+2914	依頼主の勤め人に会う。\n勤め人は~cffd700ff「電気街口広場」~cffffffffの回転寿司の近くにいるらしい。\n\n彼女はメイド服を買いに来たが、\n売っているお店を見つけることができなかったらしい。\n彼女の代わりにメイド服を手に入れてほしいという依頼。	Your client is an office worker. She'll be waiting for you\nnear the revolving sushi bar in the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nShe set out to buy a maid outfit, but couldn't find a store\nthat actually sells them. Her request is for you to track one\ndown on her behalf.
+2915	未来のために種をまく	Plant a Seed for the Future
+2916	「水色のメイドブラウス」\n「水色のメイドスカート」\n「メイドのヘッドドレス」\nを手に入れて依頼主に渡そう。	Obtain the following items for the client:\n- Light Blue Maid Blouse\n- Light Blue Maid Skirt\n- Maid's Headdress
+2917	あらたなる戦士	A New Challenger Enters the Ring
+2918	依頼主はわくわくしながら去って行った。	The client walks away excitedly, unaware of just how grand\nher life will be from here on out. You've done a great deed\nhere this day!
+2919	スーパーフリーダムの男	Super Freedom Man
+2920	依頼主の「フリーマン」に会う。\n依頼主は~cffd700ff「裏通り」~cffffffffをねぐらにする自由人。\n\n秋葉原の珍名所巡りをしたいのだが、動くのが面倒なので\n写真を撮ってきて見せてほしいという依頼だ。	Your client calls himself "Freeman." He's that free spirit\n(read: bum) who sleeps along the ~cffd700ff[Side Streets]~cffffffff.\n\nHe's apparently hungry, but not for actual food -- no, he\njust wants to see what food is available to the good people\nof Akihabara. But since he's too lazy to go see for himself,\nhe wants you to go take pictures of food signs for him.
+2921	珍名所巡り　～食べ物編～	Famous Spots: Food Edition
+2922	頼まれた４箇所の食べ物関係の写真を撮ってこよう！\n写真が撮れたら、依頼主に報告しよう。\n\n依頼されているのは次の写真だ。\n・~cffd700ff「中央通り南東」~cffffffffの~cffd700ff『パセラのハニートースト』~cffffffff\n・~cffd700ff「秋葉原公園」~cffffffffの~cffd700ff『ホットドック』~cffffffff\n・~cffd700ff「空中闘技場」~cffffffffの~cffd700ff『団子』~cffffffff\n・~cffd700ff「中央通り南西」~cffffffffの~cffd700ff『ゴーゴーカレーのゴリラ』~cffffffff\n\n全体が写るよう少し離れて撮ろう。	Take photos of the four food-related things listed below.\nAfter all have been taken, report back to the client.\n\nThe requested pictures are as follows:\n- ~cffd700ff[Pasela's Honey Toast]~cffffffff on ~cffd700ff[Main Street Southeast]~cffffffff.\n- The ~cffd700ff[Hot Dog]~cffffffff in ~cffd700ff[Akihabara Park]~cffffffff.\n- ~cffd700ff[Dumplings]~cffffffff at the ~cffd700ff[Outdoor Battle Arena]~cffffffff.\n- The ~cffd700ff[GO!GO!CURRY Gorilla]~cffffffff on ~cffd700ff[Main Street Southwest]~cffffffff.\n\nBe sure to shoot from a distance so everything fits in frame!
+2923	依頼主は受けてくれることを気長に待っている。\n~cffd700ff「裏通り」~cffffffffの自由人に会って依頼を引き受けよう。	The client is waiting patiently for someone to accept his request.\nYou should head to the ~cffd700ff[Side Streets]~cffffffff and meet with him.
+2924	霞だけで生きられるのなら	If Only One Could Subsist on the Ether...
+2925	依頼主は満足して雑踏のなかに消えて行った。	Satisfied, the client disappears into the crowd...
+2926	面倒くさがりな男	Lazy Man
+2927	依頼主の「フリーマン」に会う。\n依頼主は~cffd700ff「裏通り」~cffffffffをねぐらにする自由人。\n\n秋葉原の各所にあるストプリの看板が見たいが、動くのが面倒なので\n写真を撮ってきて見せてほしいという依頼だ。	Your client calls himself "Freeman." He's that free spirit\n(read: bum) who sleeps along the ~cffd700ff[Side Streets]~cffffffff.\n\nSomehow or another, he's familiar with Striprism and wants\nto see images of it from the various signs all over Akiba.\nBut he's too lazy to move, so...well, you know the drill!
+2928	ストプリの写真を求めて	Striprisming
+2929	頼まれたストプリの看板の写真を撮ってこよう！\n写真が撮れたら、依頼主に報告しよう。\n\n依頼されているのは、次の場所にあるストプリの\n看板の写真だ。\n・~cffd700ff「中央通り南西」~cffffffffの~cffd700ff『ソフマップ』~cffffffff\n・~cffd700ff「中央通り北東」~cffffffffの~cffd700ff『とらのあな　秋葉原A館』~cffffffff\n\n全体が写るよう少し離れて撮ろう。	Freeman is looking for Striprism signs. Once all the photos\nhave been taken, report back to the client.\n\nThe requested Striprism signs can be found on or around\nthe following shops:\n- ~cffd700ff[sofmap]~cffffffff on ~cffd700ff[Main Street Southwest]~cffffffff.\n- ~cffd700ff[Toranoana Akihabara A Shop]~cffffffff on ~cffd700ff[Main Street Northeast]~cffffffff.\n\nBe sure to shoot from a distance so everything fits in frame!
+2930	その気になったら	When I'm in the Mood
+2931	走行距離：	Running Distance
+2932	レコード	Record
+2933	累計プレイ時間	Total Play Time
+2934	最短のクリア時間	Fastest Play Time
+2935	ゲームクリア回数	Times Cleared
+2936	ゲームクリア率	Game Clear Percentage
+2937	脱がした服の数	Clothing Items Stripped
+2938	破いた服の数	Clothing Items Torn
+2939	灰にした魔骸者	Synthisters Turned to Ash
+2940	裸にした一般人	Citizens Stripped Bare
+2941	最大所持金額	Highest Fundage
+2942	累計使用金額	Total Money Spent
+2943	最大ダメージ数	Highest Damage
+2944	最大チェイン数	Biggest Chain
+2945	最大連ストリップ数	Highest Consecutive Strips
+2946	ひっぱりあい連打回数平均	Average Button Presses During Struggle
+2947	カウンター回数	Counterattacks
+2948	カウンターストリップ回数	Counter Strips
+2949	ユニゾンストリップ回数	Unison Strips
+2950	とどめストリップ回数	Strip Finishers
+2951	喧嘩を売った回数	Fights Picked
+2952	コーディネート数	Coordinated Outfits
+2953	サブミッションクリア種類 （DLC含まず）	Completed Side Missions (Excluding DLC)
+2954	サブミッションクリア率 （DLC含まず）	Side Mission Completion Rate (Excluding DLC)
+2955	合成回数	Fusions
+2956	合成金額	Total Cost of Fusions
+2957	合成カンスト数	Maxed-Out Fusions
+2958	お気に入りのパートナー	Favorite Partner
+2959	雫といた時間	Time Spent with Shizuku
+2960	霖といた時間	Time Spent with Rin
+2961	トーコといた時間	Time Spent with Tohko
+2962	カティといた時間	Time Spent with Kati
+2963	志遠といた時間	Time Spent with Shion
+2964	<sister>といた時間	Time Spent with Your Sister
+2965	じぶん一人の時間	Time Spent Alone
+2966	お気に入りの使用モデル	Favorite Character Model
+2967	お気に入りのモデル使用時間	Time Spent with Favorite Model
+2968	<sister>と会話した回数	Talks with Your Sister
+2969	逮捕された回数	Arrests
+2970	累計視聴者数	Total Viewers
+2971	累計コメント数	Total Comments
+2972	累計登場視聴者数	Total Participating Viewers
+2973	禅夜といた時間	Time Spent with Zenya
+2974	不幸なアキバの恋人	Starman-Crossed Lovers
+2975	アイドル活動はプライスレス	iDOL dIS@STER
+2976	公園に集う「不」のオーラ	Uneasy Aura in the Park
+2977	代理名所観光	Proxy Attractions
+2978	インドアーズＸＰ争奪戦	The InDoors XP Challenge
+2979	つぶやきにはご注意を	Beware the Power of the Plip
+2980	メイドカフェオープニングスタッフ募集！	Maid Café Help Wanted
+2981	等身大のアンリアル	The Realest Unreal
+2982	大事なのは見た目	Look But Don't Touch
+2983	それなんてエロゲ	Like the Start of a Hentai Game
+2984	アキバナビゲーター	Akiba Navigator
+2985	オタク、ビフォーアフター	Otaku: Before and After
+2986	マギの秘密研究   	Magi's Secret Experiment
+2987	公衆マナーは守って	Common Courtesy
+2988	記念撮影カメラマン	Akiba In a Good Light
+2989	エウリアン・ウォーズ	Artlien Wars
+2990	アイドル活動はプライスレス２	iDOL dIS@STER 2
+2991	大事なのは見た目２	Look But Don't Touch 2
+2992	アキバナビゲーター２	Akiba Navigator 2
+2993	マギの秘密研究 ２	Magi's Secret Experiment 2
+2994	マギの秘密研究 ３	Magi's Secret Experiment 3
+2995	ミッション：シスターズウィッシュ	Mission: Sister's Wish
+2996	ミッション：シスターズウィッシュ２	Mission: Sister's Wish 2
+2997	ミッション：シスターズウィッシュ３	Mission: Sister's Wish 3
+2998	ミッション：シスターズウィッシュ４	Mission: Sister's Wish 4
+2999	マスターからの呼び出し	Favor For Pops

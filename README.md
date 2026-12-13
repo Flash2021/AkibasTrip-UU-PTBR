@@ -1,0 +1,60 @@
+# Akiba's Trip: Undead & Undressed — Tradução PT-BR
+
+**Tradução PT-BR: Flash21** · versão 1.0 · para a versão Steam do jogo
+
+## Baixar
+
+👉 **[Baixe o instalador na página de Releases](https://github.com/Flash2021/AkibasTrip-UU-PTBR/releases/latest)** (`AkibasTrip_Traducao_PTBR_v1.0.exe`).
+
+1. Feche o jogo.
+2. Execute o instalador. Ele encontra o jogo sozinho (ou selecione o executável na pasta do jogo).
+3. Abra o jogo pela Steam.
+
+Se a Steam restaurar os arquivos do jogo, é só executar o instalador de novo. Para remover, desinstale pelo Windows (Configurações > Aplicativos). Mais detalhes no [LEIAME](instalador/LEIAME.txt).
+
+## Sobre a tradução
+
+Retradução completa para português do Brasil, feita do zero a partir do **texto japonês** (o inglês serviu só de referência).
+
+- Menus, itens, missões, mensagens e tutoriais
+- Todas as cenas da história, incluindo a rota da Kati (DLC)
+- Falas de rua dos NPCs e comentários dos parceiros
+- Títulos de tela que eram imagens e a tela "CARREGANDO"
+
+Piadas, memes e referências otaku foram mantidos, assim como os honoríficos (-san, -chan, -kun, -sama, senpai, nii-nii...). Nomes japoneses na ordem do Japão (sobrenome primeiro).
+
+## Apoie o tradutor
+
+A tradução é **gratuita**. Se ela te ajudou e você quiser apoiar o trabalho (totalmente opcional):
+
+**LivePix: https://livepix.gg/flash21**
+
+<img src="apoio_livepix.png" alt="QR code do LivePix de Flash21" width="220">
+
+## O que tem neste repositório
+
+| Pasta | Conteúdo |
+|---|---|
+| `traducao/` | Tradução: `gametext/`, `cenas/`, `tasktext/` (`pt/*.tsv`) e os lotes com o texto original; `texturas/titulos.tsv` |
+| `dados/` | Textos originais extraídos (cenas, tabelas, falas pareadas JP/EN, TaskChangeText) |
+| `DOCUMENTACAO_PERSONAGENS_E_ESTILO.md` | Vozes dos personagens, glossário e regras de estilo |
+| `texturas/` | Texturas com texto: `original_en/` e `pt/` (PNG, para comparar) |
+| `ferramentas/` | Scripts Python (`volume.dat`, cenas, tabelas, texturas Phyre DXT5, build) |
+| `instalador/` | Script do Inno Setup, patcher em C# (`patcher/AkibaPTBR.cs`), LEIAME e imagens |
+
+Os arquivos `.tsv` são texto puro (UTF-8): uma linha por texto, `\n` marca quebra de linha.
+Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
+
+## Como gerar a tradução a partir do código
+
+Requer Python 3.12 e o jogo instalado.
+
+1. `build_gametext.py`, `build_cenas.py`, `build_tasktext.py` (em `ferramentas/`) — geram os textos em `build/patch`.
+2. `build_texturas.py` — gera as texturas (Pillow, numpy, scipy, opencv-python-headless, quicktex).
+3. `build_instalador.py "<pasta do jogo>\volume.dat"`, compile `instalador/patcher/AkibaPTBR.cs` (csc do .NET 4) e `instalador/AkibaTrip_PTBR.iss` no Inno Setup 6.
+
+## Aviso
+
+Tradução feita por fãs, gratuita e sem vínculo com as empresas detentoras do jogo.
+Os direitos do jogo, dos textos originais e das imagens originais pertencem a ACQUIRE Corp. / XSEED Games.
+Este repositório não contém o jogo: é preciso ter a versão Steam original.

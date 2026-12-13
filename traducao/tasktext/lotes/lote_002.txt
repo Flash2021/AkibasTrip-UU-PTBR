@@ -1,0 +1,250 @@
+500	たくさんの\nご協力ありがとうございます～。	We greatly appreciate your help. 
+501	え、こんなに募金していただいて\nいいんですか！？	Goodness! Are you sure you would like to donate such a large sum?
+502	これだけの金額、本当に\nよろしいんですか！？	Goodness! Are you sure you would like to donate such a large sum?
+503	ご協力ありがとうござ……\nって、持ってないじゃない！	Thank you for your gener-- Hey, you don't have single yen on you!
+504	お疲れじゃありませんか、ご主人様？	Are you not tired, Master?
+505	是非とも私たちのお店に立ち寄って、\n癒されていってくださいね。	Then why not stop by our café? We can help ease all your troubles. 
+506	女性のご主人様を歓迎致します。\nあ、その場合は「お嬢様」という\n呼び方をさせていただきますね。	We welcome female patrons as well. 'Mistresses,' I suppose would be\nthe right word.
+507	でも、女性の方を「ご主人様」とお呼びするのも……\n趣きがあって、なかなか良いかもしれませんね。	Though referring to female patrons as 'Master' has a nice ring to it as well,\nwouldn't you agree?
+508	メイド喫茶に寄っていく	Go to the maid café.
+509	だが断る	No way, no how!
+510	（メイド喫茶か、どうしよう……）	(Maid café, huh? What should I do?)
+511	改めまして。\nお帰りなさいませ、ご主人様。	Welcome back, Master.
+512	それではご案内致します。	Please follow me.
+513	改めまして。\nお帰りなさいませ、お嬢様。	Welcome back, Mistress. 
+514	いってらっしゃいませ、ご主人様。	Please take care, Master. 
+515	いってらっしゃいませ、お嬢様。	Please take care, Mistress. 
+516	あら、残念ですわ。	Oh, that's too bad.
+517	お時間があるときに是非お立ち寄り下さいね。	I'd love it if you stopped by when you have the time. 
+518	メイド喫茶でーす。\nドリンク割引券配布中でーす。	Welcome to the maid café. Here are your drink coupons.
+519	男には興味ないんだわ。	Man, I got no interest in dudes. 
+520	ごめんね、邪魔だから\nあっちへ行ってくれる？	Yo, you're kind of messing with the vibe here, so could you get lost?
+521	いーじゃん、いーじゃん。\nちょっとそこでお茶しようよ。	Don't be shy, cutie. It's aaall good. C'mon, let's just get something to\ndrink right over there and get to know each other. 
+522	えー、でもなー。	What? Um, let me think about it...
+523	ん？なんだお前。\n邪魔すんなよ！	Your breath smells like a used toilet brush. Go away!
+524	個展やってまーす。	Any interest in having your mind blown?
+525	絵画に興味がおありですか？	Do you, perchance, have a deep-rooted love for art, like all good,\ncultured individuals should?
+526	是非お立ち寄り下さい！	You simply must stop and take a look!
+527	さあさあ、こちらです！	Come, right this way!
+528	お店に行く	I guess it couldn't hurt to look.
+529	少し考える	Hmm... I don't know...
+530	断る	Aww, hell naw. 
+531	まあ、そう言わずに見るだけでも見てださい。\n当然、見るのは無料ですから！	Come, now, no need to say that. It'll only take a moment! And it's free as\na bird. Why not take advantage of this once-in-a-lifetime opportunity to\nsee some of the best objects d'art in all of Japan?
+532	一度見れば、必ず気に入りますよ！	Once you see what we have on offer, I guarantee you'll fall in love!
+533	もう少し考える	Let me think about it a little more.
+534	絵を見ると心が癒されて、明日への\n活力になりますよ。	Seeing these pictures will soothe your soul and replenish your energy for\nall the difficulties tomorrow may bring. You'll be nigh unstoppable!
+535	座れる椅子もあるので、ゆっくりと絵を\n鑑賞してください。	We even have a chair you can sit in, to relax and appreciate our art on\na deeper level. Sitting is the great leveler, after all! From the mightiest\nPharaoh to the lowliest peasant, who doesn't enjoy a good sit?
+536	行くかバーカ	Get outta my face, you damned pusher!
+537	（本当にどうしよう……）	(I'm really not sure what to do here...)
+538	まあまあ、そんなことは言わずに。	Now, now, be nice!
+539	お店の個展には、素晴らしい絵が\n沢山ありますよ。	Our exhibit is large and in charge.
+540	きっと気に入る絵が見つかるはずです。	I guarantee you'll find a picture to call your very own!
+541	本当に良い絵が沢山あるんですよ。	We have so many wonderful works to choose from...
+542	今日という日を逃したら、二度と\n出会えない可能性もあるんです。	If you ignore this exclusive offer today, you'll regret it for the rest of\nyour natural existence and beyond, into every reincarnated form you\never take for the rest of time.
+543	せっかくのチャンスを逃さずに\n一度見ていってはどうですか？	Don't let this stupendous opportunity slip through your fingers!
+544	わかりました。	I understand.
+545	そこまでして断られるなら\nしょうがありません。	If you're so steadfast in your refusals, you clearly have no appreciation\nfor beauty. Which is fair -- we can't all have an eye for art!
+546	せっかく素晴らしい絵に出会える\nチャンスだったのですが、無理は\n言いません。	I think you're making a big mistake, but...I won't say another word.
+547	それでは、さようなら。	Farewell, and have a nice life.
+548	人が下手に出てればいい気になって！	You think you're a hot, sculpted masterwork, don't you?
+549	そんなわからず屋には、お仕置きが\n必要ですね。	Maybe it's time to teach Mr. Know-It-All a lesson.
+550	一名様、ご案内～！	One customer, coming in!
+551	部屋に絵かざってる人って\n素敵だと思うなー	I think it's a wonderful thing to have art around the house.
+552	そうですかねー？	Don't you agree?
+553	おう！\nにーちゃんなんや？	What's up, kid?
+554	自分から借金を返しにくるとは、\nいい心がけやないけ。	You really came back to pay off your debts, huh? You're an honest kid.
+555	所持金全てを払った……	I paid with all the money I had. 
+556	どれどれ。	Lemme see here.
+557	ひー、ふー、みー、よー、\nいつ、むー、なな、\nちゅうちゅうタコかいな…と。	One, two, buckle my shoe; three, four, open the door; five, six, pick up\nsticks; seven, eight, lay them straight...
+558	うん、きっちり完済や。	Yup, everything's been accounted for.
+559	ええ勉強になったやろ。	You learn your lesson?
+560	ほなまたつこうたってや。	Well, come back again.
+561	おう、あんちゃん！\n借りたもんは、きっちりと返さんとあかん。	Hey, kid! Make sure you return every yen you borrowed.
+562	まだ借金は残ってるんや。	You still have some debt to pay off.
+563	さあ、きっちり返してくれへんか？	Now, lemme see how much you can pay.
+564	財布を差し出す	Just take my wallet. 
+565	無一文なんです	I'm broke.
+566	お前に払う金はない	I got nothin', man. 
+567	財布を差し出すとは、立派な心掛けやな。	You're a good kid, handin' me your wallet and all.
+568	って、中身が入って無いやんけ。	Nothing's in here. 
+569	ええ度胸やな。	Really? You got a lot of balls, pullin' that kinda shit on me. 
+570	世の中の仕組み、きっちり教えたるわ！	I'm gonna have to teach you how the real world works, kid!
+571	あ～、ダルぃ～。	Huh. Well that sucks. 
+572	そこのあんちゃん。\nちょっと待ちなはれ。	Hey, kid. Hold on a sec.
+573	どないなとこ\nほっつき歩いんとんねん。	Just where the hell do you think you're walking?!
+574	ワシら\nさがしまわっとったんやぞ。	I was lookin' all over for you.
+575	払うもん\n払ってもらおうか？	Pay up whatever you can right now.
+576	財布を差し出した	You handed over your wallet. 
+577	所持金全てを持っていかれた……	An elementary schooler beat me up and took all my money.
+578	借金取り討伐完了	I think he's done debt collecting for today!
+579	またね。	Later.
+580	え？え？	Huh? Huh?
+581	ま、まさか本当に人間じゃなかったなんて……	W-who would've known it wasn't even human...
+582	もしかして今のが\n最近ぽつりで噂になってる化物……？	Could you be that monster Pitter's been plipping about?
+583	だとすると\nこのまま付き合ってたら私……	Then that must mean...if we keep hanging around you...
+584	あ、あの、\nさっきは変なこと言ってごめんなさい。	Uh... Uh... Sorry. I'm babbling on and on like an idiot right now. 
+585	助けてくれてありがとうございました。	Thank you very much for helping me.
+586	あ、あの……これ……	U-um... Here.
+587	私の電話番号とメルアドとぽつりIDです……	Here's my phone number, email, and Pitter handle.
+588	今回のことでお礼がしたいので、\nもしよかったら連絡ください。	I owe you one, so I'd like to return the favor whenever you need it.\nContact me any time. 
+589	なんでもしますので……	I'll do anything.
+590	今日は失礼します。\nありがとうございました。	Well, if you'll excuse me. Thanks again. 
+591	何度も何度もうるさいな！\n一体何なんだキミは！\n何か言いたいことでもあるのか！？	You're really starting to piss me off, bro! You got something to say?!
+592	そうよ！\n私たちの時間を邪魔しないで！	That's what I thought. Now fuck off. 
+593	リア充爆発しろ！	It's time to go blasting off again! Thunderbolt!!
+594	俺も混ぜてください。	Let me in on this.
+595	公衆の面前で破廉恥であるぞー！	You guys are just embarrassing yourselves in public!
+596	（このバカップルに言ってやるべきだ……）	(I'm glad I told that stupid couple how I felt!)
+597	うわぁ……	Uuhhh...
+598	アキバとはいえ\n本当にこんな事言うヒトいるんだ……	You're...not normal. Even for Akiba.
+599	頭のおかしい奴は放っておいて\n場所を変えよう。	Let's go somewhere else and leave this weird-ass dude in the dust. 
+600	う、うん。\nそだね。	Uh...yeah. You're right.
+601	そうだ。せっかくだしこの後ウチへおいでよ。\n家なら誰も邪魔は入らないからさ。ね？	Hey, you wanna come to my place later? No one'll bother us there.\nIt'll be just the two of us. 
+602	え？\n家に……？	Huh? Your place?
+603	わ、わかったわ。\n行きましょう。	O...okay. Let's go.
+604	よし！\nじゃあ行こう！	FUCK YEAH! Let's go, babe!
+605	へっ。\nチョロいね。	Hmph. Too easy.
+606	な、何言ってるのこの人！\n信じらんない！	I can't believe he just said that... 
+607	真性の変態かコイツ……	Would you look at that. A real, live pervert. 
+608	頭の残念な奴は放っておいて\n場所を変えよう。	Let's go somewhere else and leave this weird-ass dude in the dust. 
+609	う……\nや、やっぱりそうかな……？\n私も最初は恥ずかしいって言ったんだけど……	Oh my god, you think so?! I said it was embarrassing at first too!
+610	そ、そんなことないさ！	N-No way!
+611	それよりも！\n雰囲気ぶち壊しだし場所を変えようよ。ね？	Well, whatever. The mood's all ruined, so let's go hang out somewhere else,\nokay?
+612	ご、ごめん。\n今日はちょっと帰るね。	I-I'm sorry. I'm going home today.
+613	あ！ちょっと！	Wha--? Hold on!
+614	……ちっ。\nテメェあと少しだったのに\nよくも邪魔してくれやがったな。	...Tch. I was this close. THIS close. You're a real dick, getting in my way\nand all, bro. 
+615	次やったら覚えてやがれ。	You try that one more time and see what happens. 
+616	自分から声かけてきたのにダンマリとか\nキモイわぁ……	Coming up to me like you want to talk and then not saying anything...\nIt's creeping me out, bro. 
+617	そうだ。せっかくだしこの後ウチへおいでよ。\nウチなら誰も邪魔は入らない。	Hey, you wanna come to my place later? No one'll bother us there.\nIt'll be just the two of us. 
+618	その男は人間じゃない！離れるんだ！	That man isn't human! Get away from him!
+619	（俺は言い放った……）	(I said it!)
+620	……え？	...Huh?
+621	人間じゃないとか何言ってるの？\nいくら嫉妬してるからって酷過ぎるよ。	What are you even talking about? Not human? That's a pretty messed\nup thing to say just because you're jealous!
+622	ね。\nマコトさん。	Right, Makoto?
+623	……マコトさん？	...Makoto?
+624	確かに人間じゃないとか\n言いがかりも過ぎるな。	Calling someone inhuman to their face is one hell of an accusation. 
+625	これは懲らしめる必要があるな。	Looks like you need to be taught some manners.
+626	行くぞ！\nサヤカ！	Let's go, Sayaka!
+627	さぁ！\nあなたは一体どっちを選ぶの！？	Now! Which will you choose?!
+628	そ、その手があったかー！	Th-That's an option I hadn't considered!
+629	アリね……	Not bad, I must say...
+630	開けてもいいかもね。	This might just work!
+631	行きましょう。	Let's go.
+632	このわからず屋！	You dumbass! How can one man be so wrong?!
+633	キミの方こそ！\nどうしてわからないんだ！	I could say the same to you! What's there not to get?!
+634	喧嘩は良くないですよ。	Fighting isn't good, mmkay?
+635	夫婦喧嘩は犬も食わぬ。そっとしておこう。	Back away slowly... Don't make eye contact...
+636	ちょっと聞いて！\nこの人ったらぜんっっぜん話が通じないのよ！	Listen here! This idiot here doesn't understand jack shit.
+637	何を言う！\n間違っているのはキミじゃないか！	What the-- You're the one who doesn't get it!
+638	あなたはもういいわよ！\nそこの人にどちらが正しいか\n判断してもらいましょう！	You know what? We need to settle this once and for all. Let's use this\nguy here to decide who really gets it. 
+639	望むところだ！\n敗者は勝者の要求を必ず飲むこと！\n約束だぞ！	Fine by me! And the loser has to do anything the winner wants. Promise?
+640	ええ、もちろんよ！\n負けても後悔しないことね！	Promise. No backsies when you lose!
+641	それは主人に対する従順さ、\n気品溢れる振る舞いによる高貴さ、\n一見すると相反する属性が同時に存在する衣服！	With trembling innocence yet refined sensibilities; with elegance overflowing\nat every feathery flutter of their skirt; with unquestionable obedience as\nthey impart a demure smile toward their master...
+642	更に黒ニーソと紺スカートの間にある柔肌には\n誰もが一瞬目を奪われること間違いないわ！\n絶対領域は語るに尽きぬ至高の芸術！	Such soft, supple skin peeking out between black thigh-highs and navy\nblue skirts, eliciting stares from would-be patrons. To master the ability\nto show only just enough skin is truly an art form in and of itself. 
+643	つまり	In other words...
+644	\n！！！！！ビバ☆メイドなのよ！！！！！\n	!!!!!VIVA ☆ MAID UNIFORMS!!!!!
+645	だからキミは何も分かっていない\nと言っているんだ……	That's why I said you. Understand. NOTHING. 
+646	宝とは普段隠されているからこそ価値がある。	Some things are beautiful because they cannot be obtained. 
+647	生地に描かれる優雅な紋様！\n着る人に完璧にフィットし表現されるボディラインは\nその立ち姿のクールさとスマートさを強調する！	With an elegant, shimmering pattern; with skin-tight cloth that hugs the\nbody gently-yet-fittingly; with stout posture that demands all who\nsurround her to bow down and worship her beauty and dominance...
+648	そして歩くたびにスリットから見え隠れする柔肌！\n隠された物を覗き見るという感傷！\nチラこそ言うに及ばぬ究極の美！	And that tease from the slit on the side as she's walking! That rush of\nblood you get from trying to get even the faintest peak into forbidden\nterritory.! The most valuable, unobtainable treasure. What I mean is...
+649	\n！！！！！ビバ☆チャイナなのだよ！！！！！\n	!!!!!VIVA ☆ CHEONGSAMS!!!!!
+650	さぁ！\n君は一体どっちを選ぶんだ！？	Now! Who do you believe is the most enlightened?\nWhich do you choose?!
+651	メイド	Maid uniforms. 
+652	チャイナ	Cheongsams. 
+653	巫女	Shrine maidens.
+654	(ビバ☆)	(VIVA!!!! ☆)
+655	ふふん。\nどちらが間違っているか理解できたでしょう。	Hmm... Now we know who's wrong.
+656	ば、ばかな……	Im... Impossible...
+657	これで決まりね。\n次のコスプレフェスで\nあなたにはミニスカメイドを着てもらうわ。	Now that's settled. For the next Cosplay Fest, you'll be wearing\na mini-skirt maid uniform.
+658	く……\n仕方がない。約束だ。	Ugh... Fine. A promise is a promise.
+659	それにキミが作った衣装ならば\n何だろうと素晴らしいに決まっているからな。\n楽しみにしているよ。	Trust me, there's no way it won't look good on you! I'm excited. 
+660	うふふ。\n任せておいて、最高のものを仕上げて見せる。	Hee hee. Leave it to me. I'll become the most shy, innocent, elegant\nmaid the world has ever seen!
+661	それじゃ、生地を買いに行きましょう。	It's off to the fabric shop!
+662	ふっ。\nこれが世界の選択というものだ。	Hmph. So this is what the world has chosen.
+663	そ、そんな……	It....can't be...
+664	これで決まったな。\n次のコスプレフェスで\n僕が着るのはロングチャイナだ。	That settles it. For the next Cosplay Fest, you'll be wearing a long,\nsexy cheongsam.
+665	うう……\n仕方ないわ。約束だしね。	Ugh... Fine. I did promise.
+666	まぁあなたならば\n何を着たとしても必ずかわいくなるもの。\n任せておいて、最高のものを仕上げて見せる。	You already look cute in anything you wear, so this will only make\nyou sexier. Leave it to me. I'll work my cheongsam magic on you!
+667	ああ、楽しみにしているよ。	Sure! Looking forward to it.
+668	く……\nまさかこんなところから\n第三の刺客が現れるとは……	PLOT TWIST.\nWho would've expected that a third challenger would step into the ring?!\nBut...
+669	荘厳かつ流麗な雰囲気……\n神の領域に踏み入る背徳感……	With that solemn, graceful aura; with that twinge of guilt as you step\ninto the territory of a higher power, blurring the line between man and\ngod...
+670	紅と白のコントラスト……\nそれは黒髪によって更に映える物となる……	With that red and white contrast, that mix of color representing purity\nand temptation; with long, glossy black hair flowing and glowing on a\nmoonlit night...
+671	そして和装独特のうなじと鎖骨……	And the traditional revealing of the nape and collar bone...
+672	アリだな……	I can totally see it...
+673	よし！\n次のコスプレフェスで\n僕が着るのは巫女服にしよう！	All right! I'll be wearing a shrine maiden outfit at the next\nCosplay Fest!
+674	気が合うわね！\nちょうど私もそう思っていたところよ！	We agree for once! I was just thinking of the same thing!
+675	早速生地を買って帰って衣装を作らなきゃ。\nふふふ。忙しくなるわ。	We have to go buy the materials now so we can start working on it\nright away! Hee hee. We're gonna be so busy, but it'll be worth it!
+676	ありがとう！\n君のおかげで話がまとまった。\n君は仲裁の名人だな。	Thanks to you, peace has spread across the land once again.\nYou're a true peacemaker.
+677	あなたが趣の分かる人でよかったわ。\nまた会いましょう。	I am relieved we came to you. 'Til we meet again.
+678	ところで袖はどうする？	Hey, what should we do about the sleeves?
+679	なんなんだいったい……	What's going on...?
+680	な、なんだなんだ！？	Wha...what is this?!
+681	よく来たな。迷える青年よ……	Nice to see you, O nomadic one...
+682	何なんだアンタ。	Who are you?
+683	（アブナイ人だ。関わらないでおこう……）	(This guy is weird. I shouldn't get involved.)
+684	待ちたまえ。\nここで会ったのも何かの縁……	One moment. We've only just met, but this must be fate...
+685	我は全世界の創造主たるSPMS神の遣い……	I am the messenger of the creator of all worlds, Lord SPMS.
+686	全能なるSPMS神は\n近々この街に大いなる災いが降りかかると\n予言しておられる……	The almighty Lord SPMS has spoken: He will soon bring great calamity\nto this city.
+687	慈悲深いSPMS神はこの街の民を救わんと\n自らの忠実なる僕の中でも最高位に位置する\n我を遣わしになられたのだ……	The merciful Lord SPMS has spoken: He will not spare the people of\nthis city. He has dispatched the person with the highest faith, which is\nme.
+688	青年よ。SPMS神へ信仰を捧げよ。\nさすれば青年はあらゆる厄災に対して\nSPMS神の加護を得ることができるだろう……	Young one. Devote your faith to Lord SPMS. When you do, Lord SPMS\nwill offer you divine protection from the great calamity.
+689	SPMS神を信仰します！	All hail Lord SPMS!
+690	宗教はのーせんきゅー。	Sorry, I don't need Lord S & M.
+691	素晴らしい……\n青年は青年の人生の中で最も正しい選択をした……	How wonderful... You have made the most important decision in your\nyoung life.
+692	それではまず、SPMS神へと奉納するための\n１００万円を持って来るがよい……	Now, in order to be truly loved and saved by Lord SPMS, please bestow\nupon Him an offering of ¥1,000,000.
+693	今足りないからといって恐れる心配はない……\nSPMS神へ奉納すればその加護によって\n瞬く間に返済することが可能であろう……	You need not concern yourself with not having the full amount for the\nmoment. Should you offer enough to Lord SPMS, it is possible that He\nwill reveal Himself before you in an instant as divine protection.
+694	借金してでも奉納します！	Shut up and take my money!
+695	なんだ結局金かよ。	So, uh, I have to give money no matter what.
+696	奉納します！	Sure, I'll donate something. 
+697	よろしい……\nこの奉納金は我が責任を持って\nSPMS神へと届けよう……	Very well... I will be the one responsible for this offering and will deliver\nit to Lord SPMS personally. 
+698	たった今から青年は今までの青年ではない……\nSPMS神の祝福により新たな命として転生したのだ……	From now on, you are no longer just an ordinary young man.\nYou are now reborn from the grace of our lord and savior, Lord SPMS...
+699	さあ行け。\n新生<first>よ。\nもう青年が恐れる物は何もない……	Now go forth, <first>. You are now reborn. You have nothing to fear.
+700	ちなみに追加の奉納は１０万円から\n受け付けている……	By the way, you must soon present another offering of ¥100,000.
+701	追加の奉納を行えば\n青年は更にSPMS神に愛される事となるだろう……	If you make another offering, you will be loved by Lord SPMS\neven more.
+702	世界中にSPMS神の教えを広めるためには\nいたしかたないことなのだ……	This is the only way we can spread Lord SPMS' teachings throughout\nthis wretched, uncleansed world.
+703	それに偉大なるSPMS神の加護を\n受けられる事を考えるならば……	If you should think of this offering as an exchange for Lord SPMS'\ndivine protection...
+704	この程度の金額安い物であろう……	...the amount is so very little by comparison. 
+705	さぁSPMS神を讃えよ、SPMS神を崇めよ。\n輝かしい未来は青年の目の前にあるのだ……	Now praise Lord SPMS, worship Lord SPMS. Your shining future is right\nin front of your eyes...
+706	疑ってすいませんでした！奉納します！	I'm sorry for doubting you! Take my money. TAKE IT.
+707	お前の力を見せてみろ！	Show me your powers!
+708	お断りします。	Nope. See ya. 
+709	ああ、なんと愚かな……	Oh, how foolish...
+710	SPMS神よ。\nこの暗愚で無知で浅慮な若者を許したまえ……	Lord SPMS, please forgive this tainted, worthless, impudent mortal. 
+711	青年よ。\n寛大なSPMS神は全てをお許しになられた。	Young one. The great Lord SPMS has forgiven everything.
+712	SPMS神に感謝し、\n正しき道に目覚めたらまた来くるのだ……	Thank Lord SPMS for His mercy and, if you are awakened to the true\npath, come back into His arms. 
+713	SPMS神をその辺の有象無象の神と\n一緒にしてはいけない……	Do not place Lord SPMS in line with other insignificant gods you find\nout there in this world. 
+714	SPMS神こそ究極にして至高、\n絶対の存在なのだ……	Lord SPMS is mighty and powerful. He is the ultimate existence...
+715	SPMS神を信仰しない事、\nそれはすなわち世界の理へ背くことと同じ。\n青年はあらゆる災難にさらされることになるだろう……	Not devoting your faith to Lord SPMS is akin to turning your back to\nthe world and your future. You will suffer the from the great calamity.
+716	し、失礼しました。入信します！	F-forgive my impertinence. I'll join!
+717	神なんてうさんくさい。	Still haven't seen any voodoo magic...
+718	あえてNO.	Once again: N. O.
+719	おお、青年はSPMS神の御力を試そうと言うのか。	Oh, so you choose to test Lord SPMS' divine powers?
+720	だがそれも無知ゆえならば仕方あるまい……\nSPMS神の偉大さを知れば考えも変わるだろう……	But if that is ignorance speaking, then that is how fate has guided you.\nOnce you know of Lord SPMS' greatness, you will change your ways...
+721	では刮目するがいい！\nSPMS神の御力を！	Now witness! The powers of Lord SPMS!
+722	はぁ……はぁ……\nどうかな？\nこの人が浮くという奇跡。	*pant* *pant*\nDo you not see?! The miracle is I, becoming afloat!
+723	もちろんSPMS神が本気を出せばこの程度ではない……\nあらゆる天変地異、超常現象が思いのままなのだ……	Of course, this is not Lord SPMS' true power. This was just a\nsupernatural phenomenon.
+724	どうだ？\nSPMS神の御力理解できたのではないか？	So? Do you now understand the divine powers of Lord SPMS?
+725	すごい！御見逸れいたしました。入信します！	So? Do you now understand the divine powers of Lord SPMS?
+726	ト、トリックだ！	It-it's just a trick!
+727	今の俺には理解できない。	Yeeeah, I just don't get it.
+728	ああ、目の前で起きた現実を\n受け入れることができないとは……	Oh? You cannot accept the truth you just saw with your own eyes.
+729	SPMS神よ。\nこの哀れな青年に救いを与えたまえ……	Lord SPMS, please save this lost, pathetic young child.
+730	青年。\n我は道を示すためいつでもここにいる……	Young one. I will always be here, ready to guide you...
+731	正しき道に目覚めたらまた来くるのだ……	When you have awakened to the true path, come back here and into\nHis arms. 
+732	おお、青年よ。\nSPMS神を信仰する気になったかね？	Oh, young man. Have you decided to believe in Lord SPMS?
+733	はい！信仰します！	Yes! I believe!
+734	ありえん。	No! I disbelieve!
+735	ああ、なんと嘆かわしい……\n未だに現実を直視できないとは……	Oh, how regrettable. Still cannot accept the truth, can you?
+736	おお、我が同志よ……\n今日は何用だろうか……	Oh, my brethren... What is it today?
+737	追加の奉納を行いたい。	I would like to make an additional offering.
+738	特に用はない。	Nothing, really.
+739	おお、それは素晴らしい心がけだ……	Such dedication is truly worthy of our savior. 
+740	奉納は１０万円から受け付けている……	Bestow upon Him at least ¥100,000.
+741	やめておく。	I'll hold off.
+742	<first>よ……\n君は素晴らしい信徒だ……\nこれからも頑張ってくれたまえ……	<first>... You are a wonderful apostle. Continue to do His work. 
+743	そうか……\nまた来たまえ……	I see... Come back again soon.
+744	おい、馬鹿、やめろ！\n第一信徒である我に歯向うと言う事は\nSPMS神の加護を放棄すると言う事なんだぞ！	Listen, you fool! You will stop! Going against me, the first disciple,\nwill revoke your divine protection from Lord SPMS!
+745	それでもやる！	Works for me!
+746	冗談ですよ。	Just kidding.
+747	次やったら天罰を与えるぞ！	Do that again and you'll suffer divine punishment!
+748	コンニチハ。	Hello.
+749	ワタシ聞きタイことアリマス。少しダケ。\nイイデスカ？	I have a thing to ask. Just a bit. Listen?

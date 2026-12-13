@@ -1,0 +1,81 @@
+# B264D231.bin JP D3622415.bin
+0	Kati	1247	おかえりなさいませー。	Welcome back!
+1	Tohko	None	おまたせー。買ってきたわよ、頼まれてた牛丼大盛り。\nっしょ……はい、みっつね。	Oh, hey. Got your order right here. A whole family of beef\nbowls! One...two...and three.
+2	Tohko	None	ありがとう、助かるよ。	Thanks. I owe you one.
+3	Tohko	None	つゆだくだくにしてくれたか？	You drown 'em in sauce the way I like it?
+4	Tohko	None	所望した牛丼弁当、紅しょうが山盛りをもて。	Where's my mountain of red ginger, woman?!
+5	Tohko	536	<player>の健康を第一に、タマネギ多めにしといたわよ。	I made sure to order extra onions, though, because\nsomebody's gotta watch out for your health.
+6	Tohko	537	したわよ、したわよ。\nつゆが多いと、自転車で運ぶの大変なんだからね。	Of course, of course! But you know, it's not easy to bike all\nthis way with a stack of beef bowls swimming in sauce...
+7	Tohko	538	……ちょ！　あんたねぇ、もうちょっと庶民感覚で感謝しなさいよ！	God, you're such a piss-ant! Can't you be a little more\ngracious?
+8	Master	1780	ところでだね、君たち……？　仮にもここ、飲食店だぞ……	So, uh, guys? Ya' know we serve food here too, right?
+9	Master	1781	なるべく持ち込みは……たまには店で注文してくれねぇかな……	Might be nice if you'd order from us every now an' again...\nor, at all...
+10	Kati	1248	でもマスター、このお店って……	But, Pops, this bar...
+11	Kati	1249	コーヒーはオイシイけど、オショクジはあまりオイシクないよネ。	Well, the coffee is delicious, but the food items are...not so\ndelicious.
+12	Master	1782	ウッ！　従業員じきじきにサラっと営業妨害な発言はやめんかぃ！	Ooh. That stings me right in the ol' ticker. You're an\nemployee here, y' know! Don't it bother you to tell me our\nfood sucks?
+13	Tohko	539	しっかし……<player>、たくさん食べるようになったわね。	I have to say, though, <player>, your food order is quite a\nbit...bigger than usual.
+14	Kaito	127	いや、「食べるようになった」って、レベルじゃねーぞ。	And that might just be the understatement of the century!
+15	Kaito	128	大食い選手権に出れるくらい、毎日食いまくりじゃねーか。	Your food order is monstrous, man. Like, "eating contest\nworld championship" monstrous! All you've done is eat\nlately.
+16	Yuto	344	やっぱりこれって、魔骸者に改造された影響が出てるのか？	Could this be a side-effect of his transformation into a\nSynthister?
+17	Shizuku	3755	……たぶん。	Most likely.
+18	Shizuku	3757	普通、魔骸者にされてしまった者は、人間を襲って精力を奪うけど。	Those who are transformed typically attack humans and\nfeed on their vitality.
+19	Shizuku	3758	<player>君はそうじゃない。	But that's not the case here.
+20	Shizuku	3759	……だから、生きていくためには、\n人並み外れた食事が必要になるんだと思う……	It seems <player> can still sate his hunger with food, as\nlong as he eats enough of it.
+21	Tohko	540	ふーん、そんな理由があったのね。	Hmm. Hadn't thought of that.
+22	Kati	1250	太陽が苦手だったり、すごくお腹減ったり、なんだか大変ですネー。	So hurt by sunlight and always hungry? That sounds very\nrough!
+23	Kaito	129	けどよ、なんかおかしくないか？	Doesn't it seem kind of weird, though?
+24	Kaito	130	他のやつらは人を襲うのに、なんで<player>は襲わないんだ？\n一応魔骸者なんだろ？	I mean, if every other Synthister attacks people, why\ndoesn't <player>? What makes him different?
+25	Shizuku	3760	それは……	Well, that's...
+26	Master	1783	……	...
+27	Master	1784	ああ、そうだ。<player>がこれからの戦いに備えられるように、\nわしも幾つか、サポート方法ってやつを考えててな。	Oh, yeah, <player>, since you're gonna be fightin' monsters\nfrom here on out, I came up with a few "support plans" for\nya', so to speak.
+28	Master	1785	悠斗、例の説明を頼む。	Yuto, if you would!
+29	Yuto	345	はい！　ほら、ちょっとスマホを貸して。	Right. Can I see your phone for a bit?
+30	Yuto	346	こーして……こーで、うん！　これで良し……と。	Now, where was that again? Ah, here we go. Set the login\ninfo, aaaand...done.
+31	Yuto	347	ほい、<player>のスマホに、\n自警団に寄せられる依頼を受けられるアプリを入れておいたよ。	All right, so what I've done is, I've installed an app on your\nphone that lets us Freedom Fighters read and accept\nrequests for help gathered from locals.
+32	Yuto	348	スマホの画面から、「サブミッション」と書かれたアプリを選んで\n起動することで、使うことができるから、いろいろと試してみてくれ。	The icon that launches it is on your home screen under the\nname "Side Missions," so feel free to try it out at your\nconvenience.
+33	Yuto	349	これで……	Basically, the idea is--
+34	Master	1786	そこから先はわしが説明しよう。正直、魔骸者との戦いでは、\n<player>に多くの負担がかかることになる。	I'll take it from here. The idea is, you got a lot riding on this\nwhole fight with the Synthisters, <player>.
+35	Master	1787	もともとスポーツが得意ってわけでもなく、\n特に喧嘩慣れしてるわけでもなく、格闘技なんてしたことすら無い……	And, well, you kinda suck at sports, you've barely ever\nfought a real battle, and you got nothin' under your belt\nbut some coliseum fightin'.
+36	Protagonista(pensamento)	65535	（……ひどい言われようだな）	(...Real nice, Pops. Hell of a pep talk.)
+37	Master	1788	そんな<player>が、魔骸者との戦いで、\n少しでも有利になるには、多くの人に接すること……	My point is, you wanna have an advantage against the\nSynthisters, you gotta network.
+38	Master	1789	相手の機微をつかむというか……\nとにかくそうやって、他人に慣れるのが早道なんだよ。	You gotta reach out an' touch people in the niceties, gettin'\nto know what makes 'em tick and why it's worth savin' 'em\nfrom these monsters.
+39	Master	1790	今後、<player>にはいろいろな依頼を与えるから……\nどんな依頼をどれだけ請け負うかは、<player>に任せる。\n上手くこなしていってくれ。	So I'm gonna gather up requests and send 'em over through\nthat app, and leave the rest in your hands. Up to you which\nones you wanna tackle.
+40	Master	1791	って事で、パトロールついでに、試してみてくれよ。	It's all in Akiba, either way, so you should be able to knock\nout most of 'em during your patrols.
+41	Kaito	131	んじゃ俺たちは、駅前一帯を見回るぜ。	And speaking of patrols, we're going to head out on ours.\nWe'll take the area around the station.
+42	Tohko	None	<player>たちは、裏通りに行ってみてよ。	<player>, you'll take the side streets.
+43	Tohko	None	そっちも気をつけろよ。	All right. Good luck out there. Be safe.
+44	Tohko	None	一眠りしてからでいい？	Can I take a quick nap first?
+45	Tohko	None	えーー、トーコちゃんと行きたいなー！	Whaaat?! But I wanna go with you, To-chan!
+46	Tohko	542	了解、まかせといて！	Don't worry, I'll be just fine!
+47	Tohko	543	そんな悠長にしてる場合じゃないでしょ！	People are being attacked out there. This is no time to be\nlying down on the job!
+48	Tohko	544	……あんた、そんなキャラじゃないでしょ。	...I think you've been watching too much anime.
+49	Tohko	545	とにかく、何か見つけたら連絡するわね。	Anyway, if you find anything, be sure to report back on it,\npronto.
+50	Shizuku	3761	ごめんなさい……あなた達まで巻き込んでしまって……	I'm sorry...to have dragged you into this.
+51	Kaito	132	気にするなよ！　アキバは、みんなの街だからな。	We wouldn't have it any other way! Akiba belongs to the\npeople, you know?
+52	Master	1792	わしらの手で守れるところは守る、それが自警団の役目だよ。	Whatever we can protect, we will. That's what bein' a\nFreedom Fighter's all about.
+53	Kaito	133	おぉ……さっすがマスター！　漢だぜ！	Yeah, right on, Pops! Way to man up!
+54	Irmã	3349	……そこに痺れぬ。憧れぬ。	I am neither impressed nor inspired.
+55	Irmã	3351	また会いましたね。にぃにと一緒にいたひと。	We meet again, person accompanying Brotaku.
+56	Shizuku	3763	……！！	...!
+57	Kati	1251	<player>センパイのいもーとサンです！	Enter, the sister!
+58	Kaito	134	あー、前に言っただろ、隠れキャラみたいなヤツがいるって。	So, like we were saying before, there's one more person\nin our group who's kind of a secret character.
+59	Master	1793	コイツも、店に勝手に住み着いてる……\nつーか、この店でヒキコモリやってんだよ。	She also found herself livin' in the shop, though in her case,\nit's 'cause she's kind of a hermit.
+60	Master	1794	カウンターの裏に、勝手に小部屋を作ってな。	Her room's the one back behind the bar.
+61	Shizuku	3764	あの……刻風 雫です。自警団にお世話になることになりました。\nよろしくおねがいします。	Umm... My name is Shizuku Tokikaze. The Freedom\nFighters have been a great help to me. It's nice to meet\nyou.
+62	Irmã	3352	存じてます。カウンターの裏で、話は聞いてたから。	I know who you are. I was eavesdropping from behind the\nbar counter.
+63	Irmã	None	まあ、適度によろしく。	And...it's nice-ish to meet you too.
+64	Irmã	None	こら、ちゃんと挨拶しろ。	Come on, now. Don't be rude. Say it properly.
+65	Irmã	None	変わり者だけど、仲良くしてやって。	My sis is weird, but I hope you two get along.
+66	Irmã	None	適度によろしくしてやってくれ。	Be sure you're nice-ish to my sister, Shizuku!
+67	Irmã	3354	にぃにに説教されるいわれはない。	I don't recall asking for a lecture, Brofessor.
+68	Irmã	3355	強制はよくない。	We don't have to. Don't force it.
+69	Irmã	3356	適度といい加減は違うので、そのつもりでよろしく。	Just remember, nice-ish isn't the same as mean. If we're\nclear on that, then I'm okay with nice-ish.
+70	Irmã	3357	……あまり三次元人と話すと、エナジーが減るので、今日はここまで。	...Dealing with you 3DPD people drains my energy,\nso I'm going to go now.
+71	Irmã	3350	話があるからにぃには、あとで私の部屋に来るように。	But there's something I want to discuss with you, Broccoli.\nSo come to my room later.
+72	Kaito	135	ま、この兄あってあの妹アリというか……	Like brother, like sister, huh?
+73	Tohko	546	でも、バカな兄貴と違って、昔はもっとちゃんとしてたよ！	Yeah, but at least there was a time when she had\neverything together. Not so much for her brother!
+74	Kati	1252	いもーとサンはすっごく手先が器用で、\nいろいろな服を作れちゃうんですヨ！	The little sister is very good with her hands, you know. She\ncan make all kinds of clothing!
+75	Kati	1253	アキバ自警団が使っている、オリジナルの護身具も、\nいもーとサンの魔カイゾーのタマモノなんですヨ。	All of the protective gear used by the Freedom Fighters is a\nproduct of her demon arts.
+76	Kati	1254	コスチュームで困ったことがあれば、いもーとサンに相談するといですヨー。	If you have problems with your outfit, all you have to do\nis speak with the little sister, and they will be solved like\nmagic!
+77	Kaito	136	っと、話の途中だった。見回りだよ、見回り。	...Er, so hey, not to interrupt, but...patrols, anyone?
+78	Kaito	137	んじゃ、俺たちは駅前な。	We'll be out around the station. See ya'!
+79	Shizuku	3756	妹さん、話しがあるみたいだし、\nそれが終わるまで私は待ってるから行ってあげたら？	You should go speak with your little sister. Don't worry, I'll\nwait here for you until you're done.

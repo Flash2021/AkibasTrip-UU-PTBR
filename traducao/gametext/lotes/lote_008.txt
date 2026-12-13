@@ -1,0 +1,150 @@
+1200	ストプリハンド	Striprism Hand
+1201	ストプリステッキ	Striprism Wand
+1202	ストプリトレイ	Striprism Tray
+1203	レッドチヨダン	Red Chiyodan
+1204	ミュルクヴィズ	Myrkviðr
+1205	ミスティルテイン	Mistilteinn
+1206	師匠の闘気	The Master's Spirit
+1207	破壊のバール	Crowbar of Destruction
+1208	レインボートリプルサイリウム	Triple Rainbow Glowsticks
+1209	思い出のたい焼き	Commemorative Taiyaki
+1210	抱き枕 碓氷峠カスタム	Body Pillow (Usuitoge Custom)
+1211	ゲル長ネギ	Gel Leek
+1212	エナジーサイリウム	Energy Glowsticks
+1213	パワーアップPC	Powered-Up PC
+1214	ハリセン・フォード	Harisen Ford
+1215	白薔薇	White Rose
+1216	ダブプリラジカセ	DBP Boombox
+1217	ダブプリマイク	DBP Microphone
+1218	サラのほうき	Sara's Broom
+1219	何も装備していない状態。\n感情が高まっても、\n急にうずき出すことはない。	Nothing but fists to protect you from the harsh realities\nof the world. No matter how much spirit you may have,\nspirit will always lose to metal. Or even plastic.
+1220	雫が使っている日傘。\n紫外線は美白の天敵。\n日向に出るときに使用して、肌を守ろう。	Shizuku's parasol of choice. Ultra-violet rays are the\nscourge of beautiful skin, and this is a rather stylish way\nof keeping them in the sky where they belong.
+1221	ギターのように持てるシンセサイザー。\n霖のために用意された特別製。	A synthesizer that can be held like a guitar. Custom-made\njust for Rin. Those pop stars are always getting all the\nperks, aren't they?
+1222	トーコが使っているスポーツ自転車用のグローブ。\nサイクリングで、手の疲れを\n和らげるために使用される。	Cycling gloves used by Tohko. Designed to lessen stress\non the hands during extended periods of cycling.
+1223	カティが使っているトレイ。\n細部まで装飾が施されている。\n殴った時は、さぞ良い音がするだろう。	A tray used by Kati, decorated down to the finest detail.\nNot just for serving, but for beating as well! Sure to make\na really nice "clang" as it connects with an enemy skull.
+1224	志遠が使用しているブランド物のビジネスバッグ。\n見た目と機能性が両立されている。\nお値段については考えてはいけない。	A brand-name business bag wielded by Shion Kasugai.\nStylish and sturdy, it can (and will) take any beating in\nstride. Best not to think about how much it costs, though!
+1225	「アキバ少女☆ストリプリズム」に出てくるアキバの妖精チヨダンのぬいぐるみ。\n妹が常に持ち歩き、ストレス解消に使用されている。\nところどころほつれがあるが、包帯で隠されている。	A plushie of Chiyodan, the fairy character from Akiba\nSquad Striprism. Your little sister's constant companion;\nit's a bit worn and tattered but lovingly bandaged up.
+1226	禅夜が使用する赤い光を放つ魔剣……\nではなく、ただの大きなサイリウム。\n禅夜の自前の品らしい。\n一体だれのライブに行くのか……	Zenya's prized demonic sword. Glows red with the blood\nof hellspawn...or, you know, chemicals, since it's just a big\nglowstick. Was he planning to attend a concert?
+1227	坂口専務が愛用するゴルフクラブ。\nいい道具を使えば、いいスコアが\n出るというわけではない。	Managing Director Sakaguchi's beloved golf club.\nRemember, kids, high quality doesn't necessarily make\nfor a better score!
+1228	宗牙が使用する刀。\nリーチ、威力、速度、どれを\nとっても一級品。	Sword used by Soga. Reach, power and speed alike are all\nabsolutely top-notch. This is one serious weapon.
+1229	宗牙が使用する刀の真の姿。\n元々一級品の刀が、更にパワーアップ。\n最強といっても過言ではない。	The true form of Soga's sword. Yes, this sword is so badass\nit actually has a True Form Change. And the end result is\nbasically perfection.
+1230	マスターが使っている指ぬきグローブ。\n長年使用しているため、マスターの\n汗や思い出が詰まっている。	Fingerless gloves used by Pops for a long, long time.\nThey've accumulated their fair share of sweat and\nmemories over the years.
+1231	戒斗が大切にしている限定版のひまわりちゃんフィギュア。\n武器としても使用されるが一向に破損する様子はない。\n一体何で出来ているのか。	Kaito's priceless, limited edition figure of "Himawari."\nAmazingly, despite being used as a weapon, it appears\ncompletely unscathed. What the hell is it made of?!
+1232	悠斗が使っている指示棒。\n何かと物事を説明することが\n多い彼にはピッタリの武器。	A pointer wielded by Yuto. Perfectly suited to his\npersonality, what with him being Mr. Exposition and all.
+1233	超遠距離の敵をも吹っ飛ばすことができる。\n…が近距離戦では本来の威力を発揮できないことだろう。	Can blow away any enemy from an extremely long range...\nbut from close up? It's basically just a big stick.
+1234	仕事に使う書類や道具もろもろが入っている。\nなくした場合、焦るだけでは済まないものである。	A bag that contains assorted documents and items\nfor work. Known to cause panic when lost.
+1235	教科書やら部活の道具で\n重い。	Filled with textbooks and club equipment.\nIn other words...it's heavy.
+1236	何が入っているのやら\nやたら重い。	Full of...honestly, I have no idea. Dudes don't know what\nchicks carry in their school bags. It's like some weird, alien\nworld to them. But one thing's for sure: it's super-heavy!
+1237	プラスチック製のバット。\n打てるのは精々カラーボールくらい。	A bat made out of plastic. Only meant for smacking tiny,\nhollow plastic balls, so it doesn't pack much of a punch.
+1238	金属製のバット。\nこれなら硬式でも軟式でも、どんとこいである。\n狙え、ホームラン！	An aluminum bat. Whether it be baseball or softball, always\naim for the lights. It just looks so cool when they shatter,\nand usually signifies the end of a great sports film.
+1239	泳げない人が練習に使う板。\n練習中の人から取り上げるようなことは\n決してやってはいけない。	A useful tool for people who can't swim. Never take it away\nfrom a person who's practicing unless you're a total sadist.\nAnd even then, just don't do it. It's too mean!
+1240	木製の募金箱。\n皆様からの募金が\nほどほどに入っている。	A wooden donation box. Has some donations rattling\naround inside.
+1241	鉄製の募金箱。\n皆様からの募金が\nこれでもかというほど入っている。	A metal donation box. Has all manner of donations rattling\naround inside.
+1242	観光地などに売っている木刀。\nお土産にどうぞ。	A wooden sword sold at popular tourist spots.\nMakes a great gift!
+1243	匠によって制作された木刀。\nその出来栄えはお土産用とは\nまるで比較にならない。	A wooden sword prepared by a master carpenter.\nNight and day compared to the mass-produced variety.
+1244	一般的なボクシンググローブ。\n憎いあん畜生の顔めがけて叩きたい。	Ordinary boxing gloves. Just picture the enemy as whoever\nyou hate the most and go to town.
+1245	庭の掃き掃除に使うほうき。\n家の前を誰かが通った時には\n「おでかけですか？」と聞いてみよう。	That type of broom you see people using on the sidewalks\nin front of their houses in anime. When someone passes by,\nbe sure to say something like, "Are you heading out?"
+1246	これさえあればいつでも\nバスの時間を確認できる。\nただしこのバス停にバスが止まってくれるかは別の話。	With this, you can always check when the bus is coming.\nThough unless you're standing exactly where the sign used\nto be, that information is unlikely to be useful to you.
+1247	サイリウムを片手で３つ、\n両手合わせて６つ。\n今こそ特訓を積んだ\nオタ芸を披露する時だ！	Two glowsticks, each one three-pronged, making for six\nindividual points with which to claw at foes. Now is the\ntime to show the world what you're made of! Rave like mad!
+1248	男の子なら誰もが一度は\nロマンを抱くであろう武器。	A weapon that every boy dreams of using.
+1249	エフェクターを使用することで多彩な\n音を出すことができるギター。	Using an effector, you can make all sorts of sounds with\na guitar like this. Give 'em a little "wah wah," then phase\nshift their asses into oblivion!
+1250	欲しい物はなかなか出ない。\n「あと一回だけ…」が止まらない。	You never get the one you want. But you know there's\nalways a chance you will, so you keep saying, "Okay, just\none more ¥100 coin..." But it never stops at one.
+1251	アーケードゲームの基板。\nゲームセンターなどでは筺体内の\n基板を交換することでゲームを切り替える。	An arcade ROM board. Unlabeled, though, so without\ninstalling it in an arcade cabinet, you'll never know what\ngame is contained within.
+1252	電源などを使わず、単体で演奏できるギター。\nアコギとも呼ばれる。	A normal guitar used for twangy, folksy entertainment.\nNo power required.
+1253	一人が何個かを担当して多人数で演奏をおこなう楽器。\n実は一個で最新ゲーム機が買えるくらいなお値段の品もある。	One person can wield a bunch of these and have\na one-man show. But have you seen how much the\nhigh-end ones cost?! You could buy a new game console!
+1254	約30cmの爪状の武装。\nこれで敵の服を切り裂…かず\n頃合いを見て脱がそう。	Foot-long claws. Simultaneously makes you think of a\npopular superhero and a popular band. Lets you tear\nthrough the enemy's clothing...but let's try to avoid that!
+1255	軍隊などで使用される手袋。\n戦闘に向いているミリタリーアイテム。	Gloves used in the military. Specifically made for combat.
+1256	漫才のツッコミ用小道具。\nボケてるやつには片っ端から\nツッコミをくれてやろう。	A tool that can be used to repel bad jokes -- quite\nliterally, a "slap stick." If someone is making a fool of\nhimself, be sure to give him a good whap with this.
+1257	缶切りで開けた後は切り口で怪我をしないよう気をつけよう。\nちなみに容量は１８リットル。	Once it's opened, be careful not to cut yourself (or anyone\nelse!) on the sharp edges.
+1258	メイドカフェの看板。\n萌え萌えな感じの絵や文字で宣伝が書かれている。\n興味がある方は是非どうぞ。	An ad sign for a maid cafe. Alongside the store info is a\ncute, hand-drawn picture. Be sure to stop by if you're\ncurious!
+1259	ケバブの食欲をそそるにおいで相手は集中力を乱す。\n自分も集中力を乱す。	Distract your opponent with the fine smell of a fine kebab.\nJust don't let it distract you, too!
+1260	まだ普通に動くキーボード。\nそんなバカバカ殴ってたら\nすぐ動かなくなるよ。	An ordinary, run-of-the-mill computer keyboard. Pounding\non it will wear it out very quickly, and it attracts crumbs\nlike you wouldn't believe.
+1261	ジャンク品のキーボード。\nもうすでに動くかどうかが\n怪しいから心おきなく殴ることができる。	An old, beat-up computer keyboard. It's a crap shoot\nwhether or not it even works. Ironically, it's probably\nbetter suited as a weapon than as an input device.
+1262	かの有名な軍師も使っていた軍配。\n持っていると「今です！」と言いたくなる。	A special fan used by a certain military general. Makes you\nwant to hold it aloft and say, "Now is the time to strike!"
+1263	カラオケ店などに置いてあるマイク。\n自分の歌を聴いてほしい時などに使おう。	A microphone like the ones used in karaoke venues.\nUse it when you want people to hear you sing.\nDon't use it when you want people to like you.
+1264	とてもいい笑顔のミサイル。\nミサイルではあるが特に\n投射用武器ということはない。	A missile with a smiling face painted on it. You might\nthink it's dangerous to smack people with a missile, but\nit's been disarmed...probably.
+1265	最新の物に比べると若干厚めではあるが十分軽量。\n同じサイズのブラウン管とでは雲泥の差。	A little big compared to the newest models, but still pretty\nlightweight. Certainly a far cry from the tube monitors of\nold.
+1266	あのヴァーチャルアイドルも\n愛用しているという武器。\n最終的にはおいしく頂こう。	A weapon that a certain virtual idol adores.\nJust make sure to eat it once you're done beating people\nwith it! Veggies help you grow, after all.
+1267	最新科学の産みだした長いネギ。\n長い堅い美味い安い、一品。	A long leek created in a lab through acts of science.\nLong, hard and cheap, but tastes great.
+1268	猫の手を模したグローブ。\n肉球がプリティー。\nいっそ殴られたい。	Gloves that look like cat paws. Squishing the pads on the\nbottom is almost therapeutic, to the extent that you kind\nof wish you were on the receiving end of these...
+1269	猫の手を模したグローブ。\n性能は良いらしいが\n安心するのはご用心。	Gloves that look like cat paws. Like the regular Kitten\nMittens, but more...emo.
+1270	持ち運びに便利なノートパソコン。\nこれさえあればいつでもどこでも\n仕事ができるという恐ろしいアイテム。	A computer designed with portability in mind. Now your\nwork can come with you anywhere you go! Oh...goody...
+1271	略してピコハン。\nなんとなく頭を殴りたくなる武器。\nあんまり殴り続けると相手はキレると思うので、ほどほどに。	A hammer that really makes you want to hit people on\nthe head to hear that squeaky sound. Do it too much,\nthough, and you'll stop being invited to parties.
+1272	チアリーダーが応援をするときに使用するアイテム。\nこれを振って誰かを応援するのもいいだろう。	Cheerleaders use these to cheer for their team.\nShake these and you too can cheer for someone.
+1273	アニメやゲームやアイドルなど\n様々なものが描かれている。\nリュックにサーベルのようにさしている光景は\nなかなか見られない。	Does it feature a popular anime? A hot-selling game?\nA super-sexy pop idol? Doesn't really matter, since you're\njust keeping it rolled up and wielding it like a sword.
+1274	手に入れたはいいが貼る場所に困る特大ポスター。\nコレクションだからと、自らに言い聞かせ\nまた一つ押し入れの肥やしに。	My, this is big. Where are you going to put it? You say it's\nfor your collection, but we all know you're just going to\nshove it in the back of your closet and forget it exists.
+1275	昔はあなたも背負ったことがあるはず。\n物差しだのリコーダーだのは刺さっていない。	You probably had one too when you were young (well,\ngame you, not real you, unless you're Japanese). It just\nneeds a ruler and a recorder to complete the image.
+1276	学校でよく使用されるたて笛。\n吹く部分を噛んでボロボロにしないように。	A wind instrument favored by elementary schoolers.\nTry not to ruin it by chewing up the mouth piece.\nAnd no band camp jokes!
+1277	ロボット掃除機。\nある場所は何度も掃除するのに\n別の場所は全く掃除しないなど、ちょっとお茶目な面もある。	A robotic vacuum. It keeps certain areas meticulously\nclean while completely ignoring others. That's...actually\nkind of cute. Seems almost like a "moe" anime archetype.
+1278	新型電波塔の模型。\n塔の高さとしては世界一を誇る。	A model of the latest radio tower, presently considered to\nbe the tallest tower in the world.
+1279	その名の通りサッカーに使用するボール。\n相手のディフェンスを吹っ飛ばすような\nシュートが打ちたいところ。	GOL GOL GOL GOL GOL GOOOOOOOOOOOOOOOOL!!\nCORRE AL GOOOOOOOOOOOOOOL!!!!
+1280	オレンジ色の球形マスコット。\nはたして戦闘の支援はしてくれるのか？	An orange-colored roly-poly mascot. Maybe it can offer\nyou support during your battles?
+1281	お巡りさんが携帯している護身用の武器。\nむやみに振り回したりしてると\n本物のお巡りさんにお世話になってしまうので注意。	A defensive weapon carried around by police officers.\nSwinging it around carelessly will grant you the opportunity\nto meet a real police officer.
+1282	二丁の水鉄砲。\n女の子に撃って服を透かそう\nなどと考えるものではない。	Dual water pistols. Not meant for white t-shirts on hot\ngirls, but hey...do what you gotta do! (Disclaimer: Do not do\nwhat you gotta do.)
+1283	本物そっくりに作られているモデルガン。\n特に弾を打ち出すことはできない。\nコスプレなどで使用する。	A model that looks exactly like the real deal but doesn't\nactually shoot. Thank goodness this is Japan; in the West,\nyou'd be arrested just for walking around with this thing!
+1284	神前に捧げる榊の枝。\nそんなありがたい物で\n人をぽかぽか殴ってはいけません。	A sacred branch offered to the gods by shrine maidens.\nPlease do not strike another with such a holy object.\n(You're totally going to, aren't you?)
+1285	UR総武線の車両の模型。\n上りと下りの２つでワンセット。\nちなみに秋葉原に快速は止まらない。	A pair of scale models fashioned after the UR Sobu Line\ntrains. Note that the express line does NOT stop at\nAkihabara (so feel free to hate on it).
+1286	メイド喫茶で使用されている\nシンプルなトレイ。\n殴るとそこそこいい音がしそう。	A simple serving tray used in maid cafes.\nBeating someone with it results in a satisfying "clang."
+1287	夏の風物詩。\n「祭」と一文字書かれたシンプルなもの。	An item used during the summer to keep cool. Has the\nkanji symbol "matsuri," meaning "festival," written on it.
+1288	コンビニなどで手に入るビニール傘。\n電車から降りるときによく置いていかれ\n取りに来てくれる人はほとんどいない可哀そうな存在。	A plastic umbrella of the sort usually seen at convenience\nstores. People are always forgetting these on the trains\nand never coming back to claim them. How rude!
+1289	魔法のステッキ。\n呪文を唱えて振ったところで魔法で\n攻撃できるわけでも変身できるわけでもない。	A magic wand. Doesn't actually do anything, though...\nor does it?
+1290	工事現場でトラックなどを\n誘導するために使われる棒。	A light baton used to guide trucks in construction zones.
+1291	相手が吹っ飛ぶようなスマッシュが打ちたいところ。\nホームランを打ってはいけない。	Makes you want to smash in your opponents' shuttlecocks.\nJust try to avoid a wood shot in the forecourt.
+1292	「ニトロプラス」のライブマスコットガール\n「すーぱーそに子」風のギター。	A guitar modeled after the custom axe played by the\nNITROPLUS live mascot girl, Super Sonico.
+1293	「衝撃ポニーステーション」のマスコット\n「ポニダン」を模した武器。	A weapon modeled after Shougeki PonyStation's\nmascot, Ponidan.
+1294	ゲーム「魔界戦記ディスガイア」シリーズに登場するキャラクター\n「プリニー」を模した武器。	A weapon modeled after everybody's favorite wood-legged\npenguin from the Disgaea series, the Prinny.
+1295	ゲーム「軌跡」シリーズに登場するテーマパークのマスコットキャラクター\n「みっしぃ」の前足をモチーフにしたグローブ。	Gloves modeled after Mishy, the recent Nihon Falcom\nCorporation mascot character seen in the Trails and\nYs series.
+1296	人気ゲーム「ユングリング サーガ」に登場する\n装備をモチーフにした両手剣。	A broadsword based off a weapon found in the hit\ngame, "Yingling Saga."
+1297	ゲーム「超次元ゲイムネプテューヌ」のキャラクター\n「ネプテューヌ」と「パープルハート」が\n描かれた抱き枕。	A hug pillow featuring images of Neptune and Purple Heart\nfrom the "Hyperdimension Neptunia" series.
+1298	月刊衝撃マホウ\nナウでヤングなオタクに人気の漫画雑誌。\n毎月27日発売。	Monthly Shougeki Mahou\nA popular manga magazine catered towards young and\ntrending otakus. Released every month on the 27th.
+1299	月刊コミックボーズ\n登場人物全員坊主頭という攻めに攻めた漫画雑誌。\n毎月30日発売。	Monthly Comic Borz\nA heavily niche manga magazine where all the characters\nare bald. Released every month on the 30th.
+1300	非常にレアな限定カラー版チヨダンのぬいぐるみ。	A super-rare, limited edition alternate color version of\nthe classic Chiyodan plushie.
+1301	蝶のステンドグラスがあしらわれたデッキブラシ。\n大胆さと繊細さを持ち合わせたその毛先は、\nあらゆる頑固汚れもこそぎ落とすという。	A deck brush adorned with a butterfly in stained glass.\nThe combination of thick and fine bristles allows it to scrub\nout even the toughest stains.
+1302	先端に銀で作られた蝶のレリーフが取り付けられたケイン。\nマーヒネンの伝承によると、この鞭の前には\n人間だけではなく、いかなる魔獣も屈したという。\nどエムの人達は喜びそうな気もするけど……	A cane bearing a butterfly sculpture at the tip. Extends into a\nwhip that, according to the legend of the Maahinen, can subdue\nhumans and beasts alike. Would make the perfect gift for the\nBDSM enthusiast in your life.
+1303	かつて秋葉原を陰から支配したとされる女性の闘気。\n身にまとえば敵をさらに脱がしやすくなるという。	The very fighting spirit of a woman who once controlled\nAkihabara from the shadows. Equipping this makes it even\neasier to strip enemies.
+1304	可愛らしく装飾されたピンク色のバールの様な物。\nその破壊力は、ちっとも可愛らしくない。	An adorable crowbar with a pink accent. Its destructive\npower? Decidedly less adorable.
+1305	七色に光るトリプルサイリウム。\nイベントでこれを使うと、あまりの色の煩さと\n明るさで周囲から顰蹙を買うという。	Glowsticks that glow in all the colors of the rainbow.\nWhip out these excessively vibrant bad boys at a concert\nto immediately make enemies of everyone around you.
+1306	彼と一緒に食べた、思い出のたい焼き。\n中の餡子は甘いのに、思い出はちょっぴりほろ苦い。	This taiyaki brings back memories of time spent with Zenya.\nThough the red bean paste filling is sweet, the memories\nare just a touch bittersweet.
+1307	碓氷峠によってカスタムされた抱き枕。\n碓氷峠の全てがしみついており、においにも味わいがある。	A body pillow custom-made for Usuitoge. Carries the\nindelible scent and various fluids of its owner.
+1308	レンジレンジ（仮）によってゲル化したネギ。\nマイクロブラックホールを通過したのだろうか？	A gelatinous leek transformed by the MicroWave (Name\nsubject to change). Did it pass through a micro black\nhole?
+1309	アイドルの応援して欲しいという願いのこもったサイリウム。\nアイドルには悪いが、装備強化の材料に最適。	Glowsticks just jam-packed with a fan's love and support\nfor their favorite idol. Ignore all of that and use them for\nequipment enhancements.
+1310	ちょっと古いが、パワーに満ちたPC。\nそのまま使うには物足りないが、装備強化の材料に最適。	It's a bit old, but this PC is still full of power. It might not\nbe useful on its own, but it's perfect for equipment\nenhancements.
+1311	昭和の芸風が抜けきらないハリセン。\n日本最古のコスプレイヤーが愛用していた。	A harisen paper fan beloved by old-school theater buffs.\nUsed by Japan's oldest cosplayer.
+1312	AKIBA'S TRIPのヒロイン 文月瑠衣の\n白薔薇をイメージさせる日傘。\n幼い頃、母の日傘に憧れ、\nプレゼントしてもらった思い出の品。	A parasol based off a white rose. It belonged to Rui Fumizuki, \nthe heroine from Akiba's Trip: Hellbound and Debriefed.\nIt was a very cherished gift that reminded her of her mother's\nparasol.
+1313	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田 瀬那のラジカセ。\nメリハリの利いた高音質ながら\n重低音もこなすハイスペック。	A cassette deck that belonged to Sena Kitada, a member\nof Akihabara's famous idol group, Dirty Bloody Princess,\na.k.a. DBP. With kickass specs, it can produce sharp, high\nquality sounds as well as a deep bass.
+1314	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田 舞那のスタンドマイク。\n高感度ながら、武器にも使える\n耐久力を持つ特注品。	A mic stand that belonged to Mana Kitada, a member of\nAkihabara's famous idol group, Dirty Bloody Princess,\na.k.a. DBP. A highly sensitive, custom-made device, it is\nstill durable enough to be used as a weapon.
+1315	正統派メイドカフェ「エディンバラ」の\nメイド長 サラのほうき。\n事件との接点となった教え子から\n送られたもので決意の表れでもある。	A broom that belonged to Sara, the chief maid from Edinburgh,\nthe orthodox maid café. It was sent from her pupil who\nconnected her to the incident. This broom can be considered\nas her sign of resolve.
+1316	カティのヘッドドレス	Kati's Headdress
+1317	マスターのニット帽	Pops' Knitted Beanie
+1318	メイドのヘッドドレス	Maid's Headdress
+1319	決意のバンダナ	Decision-Making Bandanna
+1320	熊のマスク	Bear Mask
+1321	漆黒のヘッドドレス	Pitch Black Headdress
+1322	純白のヘッドドレス	Pure White Headdress
+1323	警官の帽子	Policeman's Hat
+1324	婦警の帽子	Policewoman's Hat
+1325	ガスマスク	Gas Mask
+1326	黒いサンバイザー	Black Sun Visor
+1327	黒いヘッドフォン	Black Headphones
+1328	フルフェイスメット	Helmet
+1329	能面	Noh Mask
+1330	黒い野球帽	Black Baseball Cap
+1331	麦わら帽子	Straw Hat
+1332	警察用ヘルメット	Police Helmet
+1333	ネコ耳	Cat Ears
+1334	赤のリボン	Red Ribbon
+1335	キングスクラウン	King's Crown
+1336	ヤミーマスク	Yamee's Mask
+1337	ヨミーヘッドギア	Yomee's Headgear
+1338	スズのヘッドドレス	Suzu's Headdress
+1339	リリのヘッドドレス	Lili's Headdress
+1340	トウカのヘッドドレス	Touka's Headdress
+1341	白騎士のコスチューム(頭)	White Knight Costume (Head)
+1342	クマちゃんのマスク	Mr. Bear Mask
+1343	NMWのアイドルリボン	NMW Idol's Ribbon
+1344	ぽたみのリボン	Potami's Ribbon
+1345	ぽたるのリボン	Potaru's Ribbon
+1346	そに子のヘッドホン	Sonico's Headphones
+1347	でじこの猫耳帽子	Dejiko's Cat-Eared Hat
+1348	みっしぃサンバイザー	Mishy Sun Visor
+1349	覚悟のバンダナ	Preparedness Bandanna

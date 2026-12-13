@@ -1,0 +1,15 @@
+# DE624EB6.bin JP 322770FA.bin
+0	#31	39	こんな時間に来訪者とは珍しいわネ。\nん？　……キミが、マスターから推薦のあった子ね。	Well, now, it's rare to get customers at this hour. ...Hmm? Oh,\nyou must be the boy Pops was telling me about.
+1	#31	41	見た目はフツーに見えるけどォ……\nきっと、潜在的な何かがあるのかしらねェ。	You look rather ordinary to me, but perhaps there's more\nto you than meets the eye.
+2	#31	43	あら、申し遅れたけど、アタシはここの管理人よ。\nアントワネットって呼んでネ。	...Oh, where are my manners? I'm the manager of this\nestablishment. You may call me Antoinette.
+3	#30	38	オーナーは他にいるんだけどォ……今は旅に出ててね。\nアタシが留守を預かっているのよ。	While I don't own the arena, the one who does is presently\non a journey, so I am in charge for the time being.
+4	#30	40	さっそくだけどォ……この闘技場は己を高め、\nライバルたちと切磋琢磨（せっさたくま）することができる場所なの。	Now then, let's get started, shall we? This facility exists\nto help one achieve his or her full potential. It is a place\nwhere rivals cultivate each other's growth.
+5	#30	42	勝てばファイトマネーなどの見返りもあるし、\nなにより戦いの経験が手にはいるワ。	Those who win do receive reward money, but the true\nreward is the experience itself.
+6	#30	44	だけど、だれでも出場できるというわけじゃないの。\nリングに立つには、それなりの技量が必要よ。	However! Not everyone has the heart of a champion. If you\nwish to stand victorious within this ring, you must first\nprove yourself worthy.
+7	#30	None	少し、キミをテストさせてもらうけどォ。\n……いいかしら？	I will now test that worth, if I may. Are you ready?
+8	#30	None	受けて立つぜ！	I accept your challenge!
+9	#30	None	望むところ。	I was born ready!
+10	#30	None	お手柔らかに。	Please be gentle with me. I break easily.
+11	Shizuku	3744	……私も手伝うわ。	I will be assisting him.
+12	#30	48	んじゃ、さっそくリングに上がってちょうだい。	As you wish. Please, step into the ring.
+13	Shizuku	3745	……頑張りましょう。私も……フォローするから。	Good luck, <player>. I'll follow your lead.

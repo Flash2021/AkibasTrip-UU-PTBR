@@ -1,0 +1,150 @@
+2400	リリの靴	Lili's Shoes
+2401	トウカの靴	Touka's Shoes
+2402	白騎士のブーツ	White Knight Boots
+2403	でじこの猫足ブーツ	Dejiko's White Cat Feet
+2404	太陽の靴	Taiyo's Shoes
+2405	フーラのパンプス	Hula's Pumps
+2406	フーラの靴	Hula's Shoes
+2407	マーヒネンの戦装束（ブーツ）	Maahinen's Battle Attire (Boots)
+2408	邪妖精の拘束具（ブーツ）	Dark Fairy's Bonds (Boots)
+2409	瑠衣のブーツ	Rui's Boots
+2410	瀬那のダブプリブーツ	Sena's DBP Boots
+2411	舞那のダブプリブーツ	Mana's DBP Boots
+2412	サラのパンプス	Sara's Pumps
+2413	特筆すべきことのない普通のスニーカー。	A pair of normal, everyday, utterly unremarkable sneakers.
+2414	雫が履いているミュール。\n派手ではないが雫らしい\nかわいらしいデザイン。	A pair of mules worn by Shizuku. They're not really\nextraordinary or anything, but they are rather cute and\njust a bit unique. They're very Shizuku.
+2415	霖がライブなどで履いているパンプス。	A pair of pumps worn by Rin during her concerts.
+2416	志遠が履いているパンプス。\n完璧に手入れが行き届いておりぴかぴか。\n値段については(ry	A pair of pumps worn by Shion. Cared for and polished\nregularly, giving off a nice, clean shine. Best not to think\nabout how much they must've cost.
+2417	トーコが履いている自転車用シューズ。\n専用のペダルを使用することで足の位置を\n固定し効率的に走ることができる。	A pair of cycling shoes worn by Tohko, with soles specially\ndesigned to lock in place on bike pedals a little more easily\nthan with ordinary shoes.
+2418	カティが履いているパンプス。\nかわいい花のワンポイントが付いている。	A pair of pumps worn by Kati. The best part of them is the\nadorable flower used as an accent on each shoe.
+2419	妹が履いている赤いスニーカー。	A pair of red sneakers commonly worn by your little sister.
+2420	宗牙が履いているロングブーツ。\n隙のない履きこなし。	A pair of long boots worn by Soga. They are Soga's,\ncompletely -- they fit his personality to a T.
+2421	禅夜が履いている\nブラウンのオックスフォードシューズ。\n	A pair of brown oxfords worn by Zenya.
+2422	マスターが履いている草履。\nマスター曰くこれが一番\nしっくりくるらしい。	A pair of sandals worn by Pops. Seems these are what he's\nmost comfortable in.
+2423	戒斗が履いているスニーカー。\n靴自体は黒メインだが赤や黄色など\nカラフルな装飾が入っている。	A pair of sneakers worn by Kaito. Black, but with red,\nyellow, blue and green highlights to add a little splash\nof excitement to the proceedings.
+2424	悠斗が履いているスニーカー。\n悠斗らしい落ち着いた色の\nシンプルな靴。	A pair of sneakers worn by Yuto. Simple, just like him.\n(Don't tell him I said that, though!)
+2425	坂口専務が履いているビジネスシューズ。\n会社上役なだけあって高級な靴ではあるが\nどこかくたびれているようにみえる。	A pair of business shoes belonging to Managing Director\nSakaguchi. They appear to be suitably expensive, but\nseem worn down somehow.
+2426	雫が履いているミュール。\n色違いのバリエーション。	A pair of mules worn by Shizuku. They're not really\nextraordinary or anything, but they are rather cute and\njust a bit unique. (BIZARRO VERSION. Topsy-turbular!)
+2427	霖がライブなどで履いているパンプス。\n色違いのバリエーション。	A pair of pumps worn by Rin during her concerts.\n(BIZARRO VERSION. Topsy-turbular!)
+2428	トーコが履いている自転車用シューズ。\n色違いのバリエーション。	A pair of cycling shoes worn by Tohko, with soles specially\ndesigned to lock in place on bike pedals a little more easily\nthan with other shoes. (BIZARRO VERSION. Topsy-turbular!)
+2429	カティが履いているパンプス。\n色違いのバリエーション。	A pair of pumps worn by Kati. The best part of them is the\nadorable flower used as an accent on each shoe. (BIZARRO\nVERSION. Topsy-turbular!)
+2430	志遠が履いているパンプス。\n色違いのバリエーション。	A pair of pumps worn by Shion. Cared for and polished\nregularly, giving off a nice, clean shine. (BIZARRO VERSION.\nTopsy-turbular!)
+2431	妹が履いているスニーカー。\n色違いのバリエーション。	A pair of off-color sneakers commonly worn by your little\nsister. (Off-color because they're the BIZARRO VERSION.\nTopsy-turbular!)
+2432	タモツが履いている靴。\n特に特徴は無い。	A pair of shoes worn by Tamotsu. There's nothing\nspecial about them.
+2433	マヨが履いている青い靴。\nおそらく動きやすいと思われる。	A pair of blue shoes worn by Mayo. They're probably\npretty easy to move around in.
+2434	にわかが履いている靴。\nちょっと大きいのかもしれない。	A pair of shoes worn by Niwaka. Might be a bit\ntoo big.
+2435	黒いロリータパンプス。\n可愛いデザインでゴスロリの服に\n合わせるのがおすすめ。	A pair of black lolita pumps. Cutely designed and perfectly\nsuited to Gothic lolita types.
+2436	可愛いデザインのハイヒールサンダル。\nハイヒールで足が長く見える。	A pair of high heel sandals with a cute design.\nThe heels really do make you look taller!
+2437	白いビーチサンダル。\n砂浜などでも歩きやすい。\n海水浴のときはぜひどうぞ。	A pair of white beach sandals. Easy to walk around in, even\non sand. The first choice of beach bums everywhere!
+2438	古代ローマの剣闘士が使用していた履物。\n今は女性のファッションアイテムとして人気。	Footwear worn by ancient Roman warriors. Now a popular\nfashion item for the ladies.
+2439	黒いローファー。\n通学用の靴として\n学生に人気がある。	A pair of black loafers. Pretty standard fare for most school\nuniforms.
+2440	シンプルで上品な黒いパンプス。\n働く女性におすすめ。	A pair of simple, elegant black pumps. Highly recommended\nfor the working ladies out there.
+2441	紫色の靴。\n軽くて安くて動きやすい。	A pair of purple shoes. Cheap, light and easy to walk in.
+2442	白い靴。\n一般的な靴で、若者から\nお年寄りにまで人気がある。	A pair of white shoes. Simple and comfortable, these are\na popular seller with everyone from young children to the\nelderly.
+2443	赤い鼻緒の下駄。\n夏のお祭りなどで今でも履かれる。\n浴衣などに合わせて履きたい。	A pair of Japanese-style "geta" with red lacing. Typically\nworn during summer festivals to complement "yukata."
+2444	白いロリータパンプス。\n可愛いデザインでゴスロリの服に\n合わせるのがおすすめ。	A pair of white lolita pumps. Cutely designed and perfectly\nsuited to Gothic lolita types.
+2445	ゴージャスなデザインのハイヒールサンダル。\nハイヒールで足が長く見える。	A pair of gorgeous, white kitten-heel sandals. These can\nmake anyone look good.
+2446	ピンクのビーチサンダル。\n砂浜などでも歩きやすい。\n海水浴のときはぜひどうぞ。	A pair of pink beach sandals. Easy to walk around in, even\non sand. The first choice of beach bums everywhere!
+2447	シンプルで上品な白いパンプス。\n働く女性におすすめ。	A pair of simple, elegant white pumps. Highly recommended\nfor the working ladies out there.
+2448	シンプルで上品な赤いパンプス。\n働く女性におすすめ。	A pair of simple, elegant red pumps. Highly recommended\nfor the working ladies out there.
+2449	紫の鼻緒の下駄。\n夏のお祭りなどで今でも履かれる。\n浴衣などに合わせて履きたい。	A pair of Japanese-style "geta" with purple lacing. Typically\nworn during summer festivals to complement "yukata."
+2450	膝下まで隠れる茶色のブーツ。\nミニスカートやホットパンツなどと組み合わせるのがお勧め。	A pair of brown boots that come up just below the knees.\nWell suited to mini-skirts or short shorts.
+2451	膝下まで隠れる黒いブーツ。\nミニスカートやホットパンツなどと組み合わせるのがお勧め。	A pair of black boots that come up just below the knees.\nWell suited to mini-skirts or short shorts.
+2452	膝下まで隠れるロングブーツ。\nニーソと組み合わせて履きこなしたい。	A pair of long boots that come up just below the knees.\nBest complemented by knee-socks.
+2453	白いスニーカー。\n運動に向いており、ファッション性もあるため\n老若男女を問わず人気がある。	A pair of white sneakers. Good for exercising and fashion\nalike. Popular for all ages.
+2454	黒いスニーカー。\n運動に向いており、ファッション性もあるため\n老若男女を問わず人気がある。	A pair of black sneakers. Good for exercising and fashion\nalike. Popular for all ages.
+2455	赤いスニーカー。\n運動に向いており、ファッション性もあるため\n老若男女を問わず人気がある。	A pair of red sneakers. Good for exercising and fashion\nalike. Popular for all ages.
+2456	エナメル素材の靴。\n乾いた布で磨くだけで光沢が出る。\n結婚式などでも使用できる靴。	A pair of shoes made from enamel. Scrubbing with a dried\ncloth will give them a good shine. Perfect for weddings.
+2457	スーツなどに合わせて\n履かれる靴。	A pair of shoes designed to complement a full-on suit.
+2458	白い外羽根式の靴。\n元々は軍用の靴であるが\n今はファッションアイテムである。	A pair of white derbies. Originally designed for the military,\nbut currently in vogue throughout Akihabara.
+2459	軍隊で使用されるブーツ。\n動きやすくハードな作戦でも\n壊れないよう頑丈に作られている。	A pair of military-issue boots. Designed to trudge through\nanything without sacrificing mobility.
+2460	バイクに乗るときに使用するブーツ。\nそれ以外のときに履いてもいいほど\nデザイン性が高い。	A pair of boots designed for biking. So well-designed,\nhowever, that even people who've never ridden a bicycle\nin their lives can be seen wearing them.
+2461	普通のサンダル。\nちょっとそこまでならこれでも十分。\n会社などで使用する人も多い。	A pair of regular, run-of-the-mill sandals. If you're only\nwalking a short distance, this is the way to go. Makes for\na great "indoor shoe" in Japanese homes and businesses.
+2462	日本の伝統的な履物。\n和風の服に合わせて履きたい。	Footwear that's been worn by the Japanese for centuries.\nWell suited to traditional garb.
+2463	青いスニーカー。\n運動に向いており、ファッション性もあるため\n老若男女を問わず人気がある。	A pair of blue sneakers. Good for exercising and fashion\nalike. Popular for all ages.
+2464	「ｍ’ｓ」のキャラクター\n「視宮ぽたる」の履いている靴。	A pair of shoes designed to emulate those worn by the\n"m's" mascot character, Potaru Shimiya.
+2465	「ｍ’ｓ」のキャラクター\n「視宮ぽたみ」が履いている靴。	A pair of shoes designed to emulate those worn by the\n"m's" mascot character, Potami Shimiya.
+2466	「ニトロプラス」のライブマスコットガール\n「すーぱーそに子」風の靴。	A pair of shoes designed to emulate those worn by the\nNITROPLUS live mascot girl, Super Sonico.
+2467	「アキバ少女☆ストリプリズム」で\n桃園スズが変身するピンクリズムの靴。	A pair of shoes designed to emulate those worn by\nPinkrism, a.k.a. Suzu Touen, a character from the\npopular series "Akiba Squad Striprism."
+2468	「アキバ少女☆ストリプリズム」で\n碧海リリが変身するブルーリズムの靴。	A pair of shoes designed to emulate those worn by\nSapphrism, a.k.a. Lili Oumi, a character from the\npopular series "Akiba Squad Striprism."
+2469	「アキバ少女☆ストリプリズム」で\n黄澄トウカが変身するイエローリズムの靴。	A pair of shoes designed to emulate those worn by\nAmbrism, a.k.a. Touka Kisumi, a character from the\npopular series "Akiba Squad Striprism."
+2470	ゲーム「ユングリング サーガ」に登場する\n「白騎士」の装備をモチーフにしたブーツ。	A pair of boots based off those worn by the White Knight\nfrom "Yingling Saga."
+2471	「ゲーマーズ」のマスコットキャラクター\n「でじこ」が履いている靴。	A pair of white cat feet resembling those worn by the\nGAMERS mascot character, Dejiko, a.k.a. DiGi Charat.
+2472	「大東京トイボックス」に登場するキャラクター\n「天川太陽」が履いている靴。	A pair of shoes resembling those worn by the character\nTaiyo Tenkawa from the series "Dai Tokyo Toybox."
+2473	非常にレアなパンプス。\n高級感ある仕上がり。	A fairly rare pair of pumps. Probably pretty valuable!
+2474	「アキバ少女☆ストリプリズム」で\n赤咲フーラが変身するレッドリズムの靴。	A pair of shoes designed to emulate those worn by\nRubrism, a.k.a. Hula Akasaki, a late entry character from\nthe popular series "Akiba Squad Striprism."
+2475	森に住む妖精の戦装束に合わせたブーツ。	A pair of boots that are the perfect accompaniment for\nthe forest fairies' raiment.
+2476	邪悪な妖精が人を拘束するために生み出したブーツ。	These boots are the dark work of corrupted fairies,\nforged specifically to restrain humans.
+2477	AKIBA'S TRIPのヒロイン 文月瑠衣の靴。\n落ち着いたマットブラックのレザーが美しい。	A pair of shoes worn by Rui Fumizuki, the heroine\nfor Akiba's Trip: Hellbound & Debriefed. The calm\nmatte black and leather is what makes it beautiful.
+2478	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田瀬那の靴。\n白いレザーがステージの躍動感を想起させる。	A pair of shoes worn by Sena Kitada, a member of\nAkihabara's famous idol group, Dirty Bloody Princess,\na.k.a. DBP. The white leather draws out the energy\nrequired to be performing on stage.
+2479	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田舞那の靴。\nチェック柄の裏地がチャームポイント。	A pair of shoes worn by Mana Kitada, a member of\nAkihabara's famous idol group, Dirty Bloody Princess,\na.k.a. DBP. The hidden charm point is the checkered\npattern on the inside.
+2480	正統派メイドカフェ「エディンバラ」の\nメイド長 サラの靴。\n手入れの行き届いたシンプルデザイン。	A pair of shoes that belonged to Sara, the chief maid\nfrom Edinburgh, the orthodox maid café. A simple\ndesign that also showcases how much care was\nput into making them.
+2481	秋葉原のゴミ	Akihabara Trash
+2482	アキバ振興宝くじ	Akiba Raffle Ticket
+2483	プロテクトクリーム	Protective Cream
+2484	おでん缶	Can of Oden
+2485	ラーメン缶	Can of Ramen
+2486	チキンケバブ	Chicken Kebab
+2487	カツサンド	Cutlet Sandwich
+2488	デラシャキ	Bald Bull
+2489	素敵な？　ポストカード	Beautiful (?) Postcard
+2490	優雅な？　版画	Elegant (?) Woodblock Print
+2491	癒される？　絵画	Relaxing (?) Art
+2492	有名？　原画	Famous (?) Art
+2493	芸術的？　名画	Artistic (?) Painting
+2494	入門用はんだごてセット	Soldering Kit for Beginners
+2495	折りたたみ式レフ板	Compact Reflector
+2496	ＤＳＰ版最新OS	Latest OS from DSP
+2497	ガイガーカウンター	Geiger Counter
+2498	刺激の強いガム	Strong Gum
+2499	スマホ改造工具セット	Smartphone Decoration Kit
+2500	初心者向けロボット組立てキット	Robotics Kit for Beginners
+2501	ロボット専門誌	Robotics Magazine
+2502	一世代前のOS	Last-Gen OS
+2503	最新型ＯＳ(家庭用)	Newest OS (Home Edition)
+2504	スマホ用シリコンカバー	Silicone Smartphone Cover
+2505	スマホ用ハードカバー	Hard Smartphone Cover
+2506	低周波治療器	Low Frequency Therapy Equipment
+2507	サビ落としスプレー	Rust Removal Spray
+2508	婦女子向けクッション	Hot Guy Cushion
+2509	光刃型チョップスティックス	Chopsabers
+2510	レトロゲーム(箱なし)	Retro Game (No Box)
+2511	古の攻略本	Old Strategy Guide
+2512	二次絵が描かれた何か	Something with Anime Art
+2513	萌えキャラタペストリー	Cutesy Character Wallscroll
+2514	ＡＫＷまんじゅう	AKW Steamed Bun
+2515	ＡＫＷのＣＤ	AKW CD
+2516	トレーディングカード	Trading Card
+2517	一昔前の携帯ゲーム機	Old Portable Gaming System
+2518	サイクロン掃除機	Cyclone Vacuum Cleaner
+2519	電子辞書	Electronic Dictionary
+2520	スマート本	Indie "Doujin" Comic
+2521	うすくない薄い本	Self-Published Comic
+2522	人気アニメの主題歌ＣＤ	Popular Anime Theme Song CD Single
+2523	アニメイト限定くじ	"animate" Exclusive Raffle Ticket
+2524	グラビアアイドル写真集	Gravure Idol's Photo Book
+2525	さくらいろクラブＸのライブBD	Sakura Iro Club X's Live BD
+2526	徳用お菓子	Economical Confectionery
+2527	着脱式ダンベル	Adjustable Dumbbells
+2528	格ゲー専用ゲームパッド	Fighting Game Pad
+2529	変身できそうなベルト	Transformation Belt
+2530	プライズ抱き枕カバー	Prized Body Pillow Cover
+2531	地下アイドルのＤＶＤ	Underground Idol's DVD
+2532	ゆるかわ２等身フィギュア	YuruKawa SD Figure Set
+2533	プレミアつき同人ソフト	Indie Software (Premium Edition)
+2534	戦隊ヒーローのDVD	Sentai Hero DVD
+2535	推しメンの生写真	Candid Photo of a Pop Idol
+2536	紳士用ベルト	Gentleman's Belt
+2537	防水スプレー	Waterproof Spray
+2538	コンビニ限定ドリンク	Convenience Store's Exclusive Drink
+2539	コンビニ限定お菓子	Convenience Store's Exclusive Dessert
+2540	遊んで学べる子供向けゲーム	Edutainment Game
+2541	ガンアクションゲーム	Shooting Game
+2542	マウスパッド	Mouse Pad
+2543	リモコン型ゲームコントローラー	Remote-Shaped Gamepad
+2544	ゲーマーズ限定くじ	"GAMERS" Exclusive Raffle Ticket
+2545	萌え絵が描かれたお土産	Souvenir with Cutesy Character Art
+2546	アクション映画のDVD	Action Movie DVD
+2547	双眼鏡	Binoculars
+2548	握手券付き写真集	Photo Book with Handshake Ticket
+2549	参考書	Study Guide

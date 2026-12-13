@@ -1,0 +1,150 @@
+150	壁紙鑑賞⑧ 	View Wallpaper ⑧ 
+151	キャラサイズ変更	Change Character Size
+152	好感度変化ヒント	Hint for Affection Changes
+153	依頼主のオタクに会う。\n\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffの\n~cffd700ff「NEWNEYS」~cffffffffの前にいる。\n今度は例の人気アイドルの関西グループが\n抗議活動をしているようだ。\n\nその騒ぎに嫌気がさしたファンから再びの依頼。\n今回も抗議活動を鎮静化してもらいたいらしい。	Your client is a thoroughbred otaku. He's waiting for you in\nfront of ~cffd700ff[NEWNEYS]~cffffffff in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nThe problem has arisen once more, and with the same group.\nThis time, their Kansai constituent has begun protesting, and\nthis dedicated fan is having none of that. He wants you to\nshut down their ill-conceived picketing once and for all.
+154	アイドルグループ「ＮＭＷ」は~cffd700ff「電気街口広場」~cffffffffの\n~cffd700ff「ＡＫＷカフェ」~cffffffffの前で抗議活動をしているようだ。	The idol group NMW are protesting in front of the ~cffd700ff[AKW café]~cffffffff\nin the ~cffd700ff[Electric Town Plaza]~cffffffff.
+155	とても説得が通じる状況ではなかった。\nＮＭＷのメンバーを全員倒すしかない。	They were in no mood to hear you out. You have no choice but\nto prove your determination through fisticuffs.
+156	依頼主のオタクに結果を報告しよう。\n\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffの\n~cffd700ff「NEWNEYS」~cffffffffの前にいる。	You should report the outcome of the battle to your\notaku client. He's waiting in front of ~cffd700ff[NEWNEYS]~cffffffff in the\n~cffd700ff[Radio Kaikan Area]~cffffffff.
+157	依頼主のオタクは、~cffd700ff「ラジオ会館周辺」~cffffffffの\n~cffd700ff「NEWNEYS」~cffffffffの前でまだ待っている。\n\n例の人気アイドルの関西グループが抗議活動しているので、\nやはりそれを鎮静化してもらいたいようだ。	The otaku client is still waiting for you in front of ~cffd700ff[NEWNEYS]~cffffffff\nin the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nIt seems he really wants his favorite pop idols to stop\nprotesting.
+158	依頼主の目的は達成された……	The client's request has been completed. You have\nsuccessfully de-unionized young singers through\nacts of violence. You should be...proud?
+159	依頼主の女子高校生に会う。\n依頼主は~cffd700ff「ラジオ会館周辺」~cffffffffのゲームセンター前にいる。\n\n今度はナンパする若者が\n「ヨドバシカメラ周辺」に現れるようになったらしい。\n今回も彼らが二度とアキバに戻ってこないよう\n懲らしめてほしいとのこと。	Your client is a female high school student who will be\nwaiting in front of the arcade in the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nThose smooth-talking punks have shown their faces again\nin the Yodobashi Camera area, and the client wants you to\ntake off the kid gloves and beat some modesty and restraint\ninto them so they withdraw from Akiba once and for all.
+160	女の子が言うには、ナンパしてくる連中は、\n~cffd700ff「ヨドバシアキバ」~cffffffffの前にいるらしい。\n\nナンパ男たちは女性しか相手にしないようだ。\n女性に見えることが大事らしい。	The client claims the problematic punks hang out in front of\n~cffd700ff[YODOBASHI AKIBA]~cffffffff.\n\nThey only associate with women, so it's crucial to approach\nthem looking like a woman.
+161	依頼主の女子高校生に結果を報告しよう。\n\n依頼主は、~cffd700ff「ラジオ会館周辺」~cffffffffのゲームセンター前にいる。	Report the outcome of battle to the client. She can be found\nat the arcade in the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+162	警察官	Policeman
+163	婦警	Policewoman
+164	警備員	Security Officer
+165	男子高校生	Schoolboy
+166	依頼主の目的は達成された。	The client's request has been completed.\nWell played, you sexy devil you!
+167	(仮題)用心棒になってほしい　２	(Tentative) Be My Bodyguard 2
+168	PROGRESS 10	PROGRESS 10
+169	PROGRESS 20	PROGRESS 20
+170	PROGRESS 30	PROGRESS 30
+171	PROGRESS 40	PROGRESS 40
+172	PROGRESS 50	PROGRESS 50
+173	PROGRESS 60	PROGRESS 60
+174	PROGRESS 70	PROGRESS 70
+175	PROGRESS 80	PROGRESS 80
+176	PROGRESS 90	PROGRESS 90
+177	依頼主の目的は達成された。	The client's request has been completed.
+178	依頼主のマギに再び会う。\n彼女は~cffd700ff「昭和通り改札口」~cffffffffにいる。\n\n研究材料を探してほしいという依頼。\n今回も非常にレアな一品のようで\n情報を収集する必要がありそうだ。\n詳しくは依頼主に会って話を聞くこと。	Your client is Magi again. She's waiting for you at the\n~cffd700ff[Showa Street Exit]~cffffffff from the station.\n\nSeems she needs further research material. And once again,\nthe item she seeks is extremely rare, so you'll need to speak\nwith her directly for details.
+179	やはり見当すらつかない。\n今回も悠斗に確認する方がよさそうだ。\n~cffd700ff「モグラ」~cffffffffへ行ってみよう。	Yeah, as expected, you have no clue what you're being asked\nto find. Like last time, you should go talk to Yuto back at\n~cffd700ff[MOGRA]~cffffffff.
+180	悠斗の仲間すら知らない品とは！\nもしかしたら、妹の<sister>なら知っているかもしれない。	An item that even Yuto doesn't know about?!\nMaybe it's time to consult someone more "ethereal."\nSomeone like...your little sister...
+181	ついに~cffd700ff「注文の多いマザーボード」~cffffffffを手に入れた。\nこの品から不安になる気配を感じる。\n早めに依頼主に渡してしまおう。\n依頼主は~cffd700ff「昭和通り改札口」~cffffffffで待っているはずだ。	You finally obtained the ~cffd700ff[Motherboard of Many Orders]~cffffffff.\nThere's something decidedly off about it, though. You should\ndeliver it to your client at the ~cffd700ff[Showa Street Exit]~cffffffff a.s.a.p.
+182	例のマギは、まだ~cffd700ff「昭和通り改札口」~cffffffffにいる。\n\nどうしても研究材料を探してほしいようだ。	Magi is still waiting for you at the ~cffd700ff[Showa Street Exit]~cffffffff.\n\nShe apparently really wants that research material she's after.
+183	依頼主の目的は達成された。	For better or for worse, the client's request has been\ncompleted.
+184	依頼主のマギに再び会う。\n依頼主は~cffd700ff「電気街改札口」~cffffffffにいる。\n\n研究材料を集めてほしいという依頼。\n今回も非常にレアな一品のようで\n情報を収集する必要がありそうだ。\n詳しくは依頼主に会って話を聞くこと。	Your client is Magi, for the third time. She'll be waiting\nfor you in the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHer request is -- you guessed it -- another obscure and\nhighly disturbing research material. Same as before, the\nitem she needs is exceptionally rare, so you'll need to ask\nher directly for the necessary details.
+185	もはや見当すらつかない。\n今回も悠斗に確認する方がよさそうだ。\n~cffd700ff「モグラ」~cffffffffへ行ってみよう。	As expected, you have no clue where even to begin looking\nfor this item. Better go check with Yuto back at ~cffd700ff[MOGRA]~cffffffff.
+186	悠斗の仲間すら知らないし、知りたくもない品とは！\nもしかしたら、妹の<sister>なら知っているかもしれない。	Yuto didn't know and doesn't want to know! Maybe your sister\ncan help...
+187	さすがの<sister>も持っていないようだ。\nここは<sister>の言うとおり、~cffd700ff「裏通り」~cffffffffで情報を集めてみよう。	<sister> didn't have it, but she suggested going to the\n~cffd700ff[Side Streets]~cffffffff to gather more information.
+188	元エージェントから、情報を貰うことができた。\nどうやら~cffd700ff「秋葉原公園」~cffffffffにいる自由人が知っているらしい。\n~cffd700ff「秋葉原公園」~cffffffffへ向かってみよう。	You were able to get some information from a former agent.\nIt seems there's a homeless man in ~cffd700ff[Akihabara Park]~cffffffff who\nmight know a thing or two about this.
+189	念願の「サダコのビデオカード」を手に入れたぞ！\n\n持っているだけで背筋から寒気がする一品だ。\nさっさと依頼主に渡してしまおう。\n依頼主は~cffd700ff「電気街改札口」~cffffffffで待っているはずだ。	You got ~cffd700ff[Sadako's Video Card]~cffffffff!\n\nJust holding it sends chills down your spine. Best to get rid of\nit as soon as humanly possible. Magi is waiting for it back at the\nstation's ~cffd700ff[Electric Town Exit]~cffffffff.
+190	依頼主のマギは~cffd700ff「電気街改札口」~cffffffffで\nまだ待っててくれているようだ。\n\nどうしても研究材料が欲しいのであろう。	Magi is still waiting at the ~cffd700ff[Electric Town Exit]~cffffffff.\n\nShe apparently really wants this thing, for whatever reason...
+191	依頼主の目的は達成された。	The client's request has been completed. Thank goodness.
+192	 <sister>からミッションを受けた。	You've accepted a mission from <sister>.
+193	メイドを探して携帯のカメラで撮影をしよう。\n５人のカワイイメイドを撮影したら、\n妹の元へともどろう。\n\n狙うべきは……\n・~cffd700ff「中央通り北西」~cffffffffのメイドさん\n・~cffd700ff「中央通り南西」~cffffffffのメイドさん\n・~cffd700ff「ジャンク通り」~cffffffffのメイドさん\n・~cffd700ff「ラジオ会館周辺」~cffffffffのメイドさん\n・~cffd700ff「中央通り南東」~cffffffffのメイドさん	Search for maids and take pictures of them with your phone.\nYour sister is asking for photos of the cutest maids you can\nfind in each of the following five areas:\n\n- ~cffd700ff[Main Street Northwest]~cffffffff\n- ~cffd700ff[Main Street Southwest]~cffffffff\n- ~cffd700ff[Junk Street]~cffffffff\n- ~cffd700ff[Radio Kaikan Area]~cffffffff\n- ~cffd700ff[Main Street Southeast]~cffffffff\n
+194	メイドマニアに絡まれた！\n状況を打破しよう。	A wild maid fanatic approaches! Command?
+195	メイドマニアに絡まれた！\nメイドマニアを退けよう。	You were confronted by a maid fanatic! Do your best to\navoid him.
+196	メイドマニアに絡まれたが、\nどうにか撃退することができた。\n妹のもとに早く戻ろう！	You were confronted by a maid fanatic, but you were able\nto defeat him. Hurry up and return to your sister!
+197	メイドマニアに絡まれたが、\n金銭で解決することができた。\n妹のもとに早く戻ろう！	You were confronted by a maid fanatic, but you were able\nto solve the problem through bribery. Hurry up and return\nto your sister!
+198	％Ｎ。~n耐久力％Ｄ。％Ｐ。％Ｘ用。	％N. ~n Durability ％D. ％P. For ％Ｘ.
+199	女子高校生	Schoolgirl
+200	アキバ男子	Akiba Dude
+201	オタク	Otaku
+202	オタク	Fanboy
+203	カメラ小僧	Photographer
+204	一般男性	Regular Joe
+205	一般男性	Riff-Raff
+206	勤め人	Businessman
+207	一般男性	John Doe
+208	店員	Shop Employee
+209	一般男性	Some Guy
+210	観光客	Tourist
+211	外国人観光客	Foreign Tourist
+212	カップル	Clearly Not Single Guy
+213	自由人	Free Spirit
+214	アキバ女子	Akiba Girl
+215	婦女子	Boys' Love Fangirl
+216	オタク女子	Fangirl
+217	ゴスロリ	Gothic Lolita
+218	メイド	Maid
+219	ギャル	Privileged Skank
+220	一般女性	Jane Doe
+221	勤め人	Office Lady
+222	おばちゃん	Older Woman
+223	カップル	Clearly Not Single Girl
+224	婦人警官	Policewoman
+225	エウリアン	Artlien
+226	募金団体員	Donation Collector
+227	コンパニオン	Promotional Model
+228	店員	Shop Assistant
+229	AKWメンバー	AKW Member
+230	マニア	Maniac
+231	店長	Manager
+232	主任	Head Manager
+233	アルバイト	Part-Timer
+234	購入客	Customer
+235	ナンパな男	Playboy
+236	澪朗	Lolio
+237	珠理江	Yuriette
+238	冷木家の男	Capuretto Family Representative
+239	門戸家の男	Montokyu Family Representative
+240	コウジ	Koji
+241	アキラ	Akira
+242	テツヤ	Tetsuya
+243	リョウ	Ryo
+244	アオネ	Aone
+245	アカイ	Akai
+246	ワカバ	Wakaba
+247	フリーマン	Freeman
+248	奔放な女性	Flustered Girl
+249	ファン	Fanboy
+250	ファン	Collector
+251	オタクイーン	Otaqueen
+252	一般女性	Plain Jane
+253	メイドマスター	Head Maid
+254	フィギュア王	Figure King
+255	コスプレ神	God of Cosplay
+256	セイジ	Seiji
+257	マモル	Mamoru
+258	カオル	Kaoru
+259	サトシ	Satoshi
+260	カツミ	Katsumi
+261	ゴウキ	Gouki
+262	オリバー	Oliver
+263	ジロウ	Jiro
+264	由比香	Yuika
+265	美央理	Miori
+266	律子	Ritsuko
+267	小麦	Komugi
+268	ワン	Wang
+269	カシワギ	Kashiwagi
+270	タカギ	Takagi
+271	俊也	Toshiya
+272	七海	Nanami
+273	マギ	Magi
+274	山下	Yamashita
+275	佐藤	Sato
+276	吉本	Yoshimoto
+277	市川	Ichikawa
+278	岡田	Okada
+279	白鳥	Shiratori
+280	かなめ	Kaname
+281	あけみ	Akemi
+282	ともえ	Tomoe
+283	五代	Godai
+284	小島	Kojima
+285	澤田	Sawada
+286	観光協会長	Committee Chairman
+287	<sister>からミッションを受けた。	You've accepted a mission from <sister>.
+288	~cffd700ff「グランヴァニア」~cffffffffのケーキを買いに行こう。\n\n~cffd700ff「グランヴァニア」~cffffffffのある\n~cffd700ff「中央通り南東」~cffffffffに向かおう。	Go purchase a cake at the maid café ~cffd700ff[Granvania]~cffffffff\non ~cffd700ff[Main Street Southeast]~cffffffff.
+289	「グランヴァニア」のケーキを手に入れた！\n妹に届けよう。	You got the cake from Granvania! Deliver it to your sister\nwithout jostling it around too much.
+290	~cffd700ff「めいどりーみん」~cffffffffのケーキを買いに行こう。\n\n~cffd700ff「めいどりーみん」~cffffffffのある\n~cffd700ff「ラジオ会館周辺」~cffffffffに向かおう。	Go purchase a cake at the maid café ~cffd700ff[maidreamin]~cffffffff\nin the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+291	「めいどりーみん」のケーキを手に入れた！\n妹に届けよう。	You got cake from maidreamin! Deliver it to your sister\nwithout jostling it around too much.
+292	~cffd700ff「ぴなふぉあ」~cffffffffのケーキを買いに行こう。\n\n~cffd700ff「ぴなふぉあ」~cffffffffのある\n~cffd700ff「ジャンク通り」~cffffffffに向かおう。	Go purchase a cake at the maid café ~cffd700ff[PINAFORE]~cffffffff\non ~cffd700ff[Junk Street]~cffffffff.
+293	「ぴなふぉあ」のケーキを手に入れた！\n妹に届けよう。	You got cake from PINAFORE! Deliver it to your sister\nwithout jostling it around too much.
+294	妹の目的は達成された。\n体重が増えないか心配ではある……	Your little sister's request has been successfully completed.\nShe might gain some weight from this, though.
+295	USBメモリを買ってこよう。\n~cffd700ff「ソフマップ　本館」~cffffffffに売っているようだ。	Go purchase some USB flash memory. You can find it at the\n~cffd700ff[sofmap Hon-kan]~cffffffff.
+296	USBメモリを手に入れた！\n妹に届けよう。	You are literally holding memory in your hands. Isn't that weird?\nGo deliver it to your little sister.
+297	おでん缶を買ってこよう。\n~cffd700ff「裏通り」~cffffffffのどこかにおでん缶の\n自動販売機があるらしい。	Purchase a can of oden. There should be a vending\nmachine selling cans of oden somewhere along the\n~cffd700ff[Side Streets]~cffffffff.
+298	おでん缶を手に入れた。\n妹に届けよう。	You got a can of oden. Now deliver it to your little sister.
+299	真空管を買ってこよう。\n~cffd700ff「ラジオ会館周辺」~cffffffffのショップに売っているらしい。	Purchase a vacuum tube. There should be a shop in the\n~cffd700ff[Radio Kaikan Area]~cffffffff that sells them.

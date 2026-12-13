@@ -1,0 +1,75 @@
+# 5F5DB8D6.bin JP B49DFE02.bin
+0	Rin	5229	うふふふー\n次のライブが楽しみですわー☆	Tee hee. I can't wait for my next concert now!
+1	Kati	1624	霖チャン、なんだかノリノリデスネー。	You seem over the moon today, Rin.
+2	Rin	5230	そ、そんなことありませんわ。普通ですわ、ふつう！	No more than usual! This is how I always am. Always!
+3	Rin	5231	ねえさまが衣装を褒めてくれたからといって\n浮かれてなどいませんわ、まったくもぅ。	It's not like I'm having some kind of endorphin rush just\nbecause my sister said she liked my outfit. Nothing like\nthat at all, thankyouverymuch!
+4	Kaito	310	明らかに舞い上がってるじゃねぇか……	Yeah, you're on some kind of rush, all right.
+5	Yuto	481	浮かれているところに水を差すのは悪いけど……	Not to put a damper on your good mood...
+6	Yuto	482	予定しているライブって言うと、\nいつもみたいな野外ゲリラ形式のライブだよね？	But may I ask if the concert you have planned is another\nimpromptu outdoor show?
+7	Rin	5232	ええ、そのつもりですわ。	That's the idea, yes.
+8	Yuto	483	それだったら、しばらく控えたほうがいいかもしれないよ。	In that case, you might want to postpone it, at least for a\nlittle while.
+9	Rin	5233	どうしてですの？　双子の地味なほう……さん。	But why, umm...plain twin?
+10	Yuto	484	うっ……！　確かに自警団の中では地味だとは思うけど、その呼び方は……	Geh! I know that I'm probably the least standout character\namong the Freedom Fighters, but I don't much appreciate\nbeing called out on it.
+11	Rin	5234	ちなみに片割れは、双子のアホなほうとお呼びしようかと……	Well, how about if I call the other one "dumbass twin"?\nFair?
+12	Kaito	311	ひどっ！	What the...!
+13	Kaito	None	<player>も何か言ってやってくれよ！	<player>, are you just going to let her insult us like that?!
+14	Kaito	None	名前くらいはちゃんと呼ぼうよ。	They do have names, you know.
+15	Kaito	None	よう、双子のアホなほう。	Maybe I am, dumbass twin...
+16	Kaito	None	Ｒｉｎ様の言うことは絶対だ。	Rin's will is absolute. I do not question it.
+17	Rin	5235	ふん、わかってますわ。ちょっと戯れただけですの。	Hmph. Fine, then. I was just trying to be friendly.
+18	Kaito	313	……傷口に塩を塗りこむようなことはやめてさしあげろ。	Hey, good guys don't rub salt in their LOYAL FRIENDS'\nwounds, you know...
+19	Rin	5236	あら、<player>もなかなか\n世の摂理というものが理解できてきたようね。	Well, well, it seems you've learned a thing or two about the\nways of the world after all, <player>!
+20	Rin	5237	で、あたしがライブをとりやめたほうがいい理由、\n聞かせてもらえるかしら？	Right, so, postponing the concert, why would I want to do\nthat again?
+21	Yuto	485	それなんだけど……	Ah, well, you see...
+22	Yuto	486	気になるのは大師本製薬の動きだよ。	Daishihon Pharmaceuticals is cause for concern, to say the\nleast.
+23	Yuto	487	これまでも、霞会さんや霖ちゃんを強引な形で狙ってきたけど……	We've already seen that they're hunting you and Ms.\nKasugai relentlessly.
+24	Yuto	488	さらにエスカレートする可能性もあるから、\n今は大師本製薬を刺激するようなことは、\n控えておいたほうがいいと思うんだ。	And it stands to reason that their pursuit will only escalate\nfurther from here. It seems wise not to draw their attention.
+25	Rin	5238	そ、そんな……。せっかくイメチェンを予定してたのに……	But...I was planning to reveal my new image to the\nworld...
+26	Master	1982	まあ、しょうがねえかもな。悠斗の言うことも一理ある。	Yuto's right. Might not be worth it, in the end.
+27	Master	1983	イメチェンを披露したいなら、この店で披露すればいいじゃねえか。	If you wanna show the world how much you've changed,\nyou can always do it right here in my bar.
+28	Rin	5239	それでは意味が無いですわ！\n子羊たちに……ファンに見てもらわないと。	What purpose would that serve? It wouldn't mean\nanything to my little sheeplings...
+29	Shion	2770	なら、見てもらいましょうよ。みんなに。	Then let's show them. Let's show them all.
+30	Yuto	489	霞会さん……！	Ms. Kasugai...!
+31	Kaito	314	な、何言ってんだよ。\nゲリラライブが危ねえって話をしたばっかじゃん。	Wh-What are you saying? We just got done talking about\nhow dangerous a live show would be!
+32	Shion	2771	逆に言うなら、危険だからこそライブをやる意味があるのよ。	And I'm saying that's all the more reason to put one on.
+33	Rin	5240	……どういうことですの？	...What did you have in mind?
+34	Shion	2772	手伝ってほしいのよ。大師本製薬を釣り上げるためにね。	I was hoping you could help me lure Daishihon out of hiding.
+35	Shion	2773	坂口くんに、ちょっと釘を刺すだけで、\n組織への協力体制を突き崩すことができると思うの。	Sakaguchi is extremely weak-willed, so with any\nluck, a mere warning from me is all it'll take to make\nhim second-guess everything he's doing.
+36	Shion	2774	要は、自分が身分不相応な火遊びをやってる……ってことを\n気づかせてやるだけでいいのよ。	I simply need to make him realize he's playing with forces\nbeyond his control, and the rest should be easy.
+37	Yuto	490	それで、組織と製薬会社のつながりに抑止力を生む、ということですか？	So you believe that act alone can put a rift between\nDaishihon and the organization...
+38	Shion	2775	私自身が囮になっても良いけど、警戒されそうだしね。	I don't mind being the decoy for this little sting, but the\nenemy won't come to us easily.
+39	Shion	2776	そこで、Ｒｉｎのライブを使わせてもらいたいのよ。	That's why I want to make use of Rin.
+40	Shion	2777	霖と私……この二人が同じ会場に現れると情報を流す。	If we spread the news that Rin and I will be in the same\nplace at the same time...
+41	Shion	2778	私達の確保のために、彼らは必ず姿を現すわ。	...the guilty party won't be able to resist the chance to\nsecure us both.
+42	Shion	2779	それに、捕らえられて悔しそうな顔をする私の顔を見たいがために……	In fact, I imagine Sakaguchi is simply dying to see the look of\nanguish on my face as he captures me.
+43	Shion	2780	坂口くんはエージェントと共に、いそいそと現場に足を運ぶはずよ。	So I've no doubt he'll be there with bells on. Not to mention\nsome hired goons at his side.
+44	Shizuku	4528	そううまく……いくかしら？	Do you truly...believe it will work?
+45	Shion	2781	坂口くんの小物っぷりは半端ないからね。\n行動パターンは手に取るようにわかるわ。	Sakaguchi is a small-minded individual. His behavioral\npatterns are startlingly easy to read.
+46	Shion	None	私を信じて協力して……としか言えないけれどね。	Of course, this all assumes you trust me well enough to\nlend me your support...which, of course, I'd greatly\nappreciate.
+47	Shion	None	信じてみよう。	I trust you.
+48	Shion	None	危険すぎないか？	Isn't this just way too dangerous, though?
+49	Shion	None	失敗したら水着姿でお詫びを！	Promise you'll beg for forgiveness in a bikini if it fails?
+50	Rin	5241	……<player>の意見はどうでもいいですわ。	Don't speak out of turn, <player>.
+51	Rin	5242	<player>には今回もマネージャーとして、\n無条件に協力して貰いますの。	You're going to help out with whatever I decide to do. That's\nwhat a manager's for.
+52	Rin	5243	そのゲリラライブの作戦、やってみる価値はありますわ。	And I've decided to greenlight this plan of yours, Shion\nKasugai. It's not a bad idea.
+53	Shion	2783	あら……私を信用してくれるのね。どうもありがとう。	Oho, so you've put your faith in me, then?\nHow very gracious. Thank you.
+54	Master	1984	現れた専務に熱い説教、ってわけか……\n専務さんも哀れだねぇ……	So lemme get this straight. Your plan is to give this\nmanaging director guy a stern talking-to? ...Gotta say,\nI feel bad for the poor bastard.
+55	Shizuku	4529	……	...
+56	Shizuku	4530	……もしかして霖……\n作戦に便乗してライブをやりたいだけとか……	Could it be, Rin...that you want to put on your live show so\nbadly, you'd go along with anything?
+57	Rin	5244	んなっ！？	What?!
+58	Rin	5245	べ、別にそんなことありませんわよ？	Th-That's ridiculous! What gave you that idea?
+59	Kaito	315	あからさまに目が泳いでいる件について。	Probably the part where she looked into your eyes for like\nhalf a second and saw that she totally nailed it.
+60	Rin	5246	とととにかく！　細かいことはいいのです！	W-W-W-Well, what does it matter, anyway?! Let's not\nsweat the details!
+61	Rin	5247	ゲリラライブ作戦を決行するなら、\nライブ情報を流さないといけないですわ！	If we're going through with this, we need to leak the time\nand place for the concert online!
+62	Kaito	316	おう！　それなら任せてくれ！　早速ぽつりに情報拡散しておくぜ！	All right, sounds like it's my time to shine, then! I can spread\nanything across Pitter in a matter of seconds.
+63	Shizuku	None	……霖の警護は、<player>君に任せていいかしら。	Would you be comfortable being Rin's bodyguard, <player>?
+64	Shizuku	None	任せとけ！	You bet! Leave it to me!
+65	Shizuku	None	OKボス。	Sure, that'd be fine.
+66	Shizuku	None	成功したら水着姿でお礼を！	Only if she rewards my success with bikini modeling!
+67	Shizuku	4532	……	...
+68	Shizuku	4533	私は、霞会さんの警備に……	I'll look after Ms. Kasugai's safety.
+69	Shion	2784	ふふっ、よろしく頼むわね。何としても成功させましょう。	That's very comforting, although if all goes well, that\nwon't be necessary.
+70	Kaito	317	拡散、終わったぜー。\n久々のゲリラライブだから、結構レスがついてるな。	Cool, we're going viral. Been a while since your last\nlive show, Rin, so we've already got a ton of responses.
+71	Rin	5248	いい感じじゃない。\n子羊たちの期待感が、こちらまで伝わってくるわ。	Well, that's wonderful to hear. I can feel the anxiousness\nof my little sheeplings even now!
+72	Shion	2785	それじゃ、行きましょうか。Ｒｉｎのいつものステージへ。	Everything's set, then. Let's go...to the usual spot.
+73	Rin	5249	了解よ。さあ、秋葉原駅前へ！	Roger that. Come on, everybody! To Akihabara Station!

@@ -1,0 +1,150 @@
+4200	タイプＢ	Type B
+4201	タイプＣ	Type C
+4202	タイプＤ	Type D
+4203	攻撃ボタンを切り替えます。（頭装備③　上服④　下服②）	Change attack buttons: High③ Mid④ Low②
+4204	攻撃ボタンを切り替えます。（頭装備③　上服④　下服①）	Change attack buttons: High③ Mid④ Low①
+4205	⑨画面のサイズを調整	⑨ Adjust Screen Size
+4206	⑫初期設定に戻す	⑫ Reset to Default
+4207	⑪決定	⑪ Looks Good!
+4208	言語を切りかえました。\nゲームを再起動します。	Language settings updated.\nThe game will now restart.
+4209	言語を切り替えました。\nタイトル画面にもどったときに、反映されます。	Language settings updated.\nPlease return to title screen for change to be fully reflected.
+4210	ゲームデータのセーブに失敗しました。	Unable to save game data.
+4211	ゲームデータが壊れています。\nゲームデータのロードに失敗しました。	The game data is corrupted and cannot be loaded.
+4212	こんにちは！	Hello, fellow Akiba enthusiast!
+4213	ライブ視聴サービス、１割引セール！	In honor of the live stream, we're having a 10% off sale!
+4214	ライブ視聴サービス、２割引セール！	In honor of the live stream, we're having a 20% off sale!
+4215	ライブ視聴サービス、３割引セール！	In honor of the live stream, we're having a 30% off sale!
+4216	ライブ視聴サービス、４割引セール！	In honor of the live stream, we're having a 40% off sale!
+4217	ライブ視聴サービス、５割引セール！	In honor of the live stream, we're having a 50% off sale!
+4218	はじめてのライブコメントをもらいました。合成すると＋１追加！	For your first live comment, you get +1 during Synthesis!
+4219	ライブコメントが５０件以上になりました。合成すると＋２追加！	For 50 live comments, you get +2 during Synthesis!
+4220	ライブコメントが１００件以上になりました。合成すると＋３追加！	For 100 live comments, you get +3 during Synthesis!
+4221	ライブコメントが２００件以上になりました。合成すると＋４追加！	For 200 live comments, you get +4 during Synthesis!
+4222	ライブコメントが３００件以上になりました。合成すると＋５追加！	For 300 live comments, you get +5 during Synthesis!
+4223	ライブコメントが４００件以上になりました。合成すると＋６追加！	For 400 live comments, you get +6 during Synthesis!
+4224	ライブコメントが５００件以上になりました。合成すると＋７追加！	For 500 live comments, you get +7 during Synthesis!
+4225	ライブコメントが１０００件以上になりました。合成すると＋８追加！	For 1,000 live comments, you get +8 during Synthesis!
+4226	ライブコメントが２０００件以上になりました。合成すると＋９追加！	For 2,000 live comments, you get +9 during Synthesis!
+4227	新しいデータ	New Data
+4228	おっぱい揺らしが解除されました。\n\n主人公を追尾しているヒロインの胸を揺らすことができます。\nカメラモード起動中に⑧を押しながら⑫に触れると揺らす事ができます。	The ability to initiate a "bust wave" has been unlocked.\n\nWhile in camera mode with one of the heroine characters\nin frame, press and hold ⑧, then touch the touch pad to\nmake her bust rock and roll. ('Cause that's just how they\n"roll" in the 'bara!)
+4229	システムデータがセーブされていません。\nデータを引き継いで、プレイできませんが、\nよろしいでしょうか？	System Data has not been saved.\nThis will prevent you from restarting\nwith enhanced data. Is that okay?
+4230	On/Off③	On/Off ③
+4231	を去る①	Exit 
+4232	ダーク雫　ストリップカットイン	Dark Shizuku's Strip Scene Cut-In
+4233	ダークカティ　ストリップカットイン	Dark Kati's Strip Scene Cut-In
+4234	実況機能	Live Playthrough Options
+4235	実況とワイヤレスコントローラーのサウンド出力に関する設定項目です。	Adjust options pertaining to live play and audio output.
+4236	コメント表示	Display Comments
+4237	コマンド有効	Accept Commands
+4238	登場視聴者リセット	Audience Reset
+4239	ゲーム中に参加している視聴者の登録をリセットします。	Reset registration for audience members participating in play session.
+4240	画面にコメントを表示します。\n※おつかいのブロードキャストサービスに、コメントを表示するシステムのある場合、ＯＦＦにしてください。	Display comments on-screen.\n* Set this to OFF if the broadcast service you're using has its own comment display system.
+4241	特別な効果を及ぼすコマンドコメントを有効化します。	Allow special command comments to be processed by the game.
+4242	ON	ON
+4243	OFF	OFF
+4244	ゲーム中に参加している視聴者の登録をリセットしますか？	Are you sure you want to reset your current audience?
+4245	ゲーム中に参加している視聴者の登録をリセットしました。	The audience has been reset. (Shame this doesn't work IRL, amirite?!)
+4246	コントローラー出力（SE）	Sound Source (SFX)
+4247	コントローラーから SE を出力します。	Toggle TV or DUALSHOCK®4 wireless controller for in-game sound effects.
+4248	コントローラー出力（音声）	Sound Source (Voices)
+4249	コントローラーから 音声 を出力します。	Toggle TV or DUALSHOCK®4 wireless controller for in-game voices.
+4250	コントローラー出力（イベントボイス）	Sound Source (Event Voices)
+4251	コントローラーから イベントボイス を出力します。\n※実況中は、権利的な問題から強制的にコントローラーから再生されます。	Toggle TV or DUALSHOCK®4 wireless controller for in-game event voices.\n* Note that live gameplay requires usage of the DUALSHOCK®4 wireless controller.
+4252	テレビ	TV
+4253	コントローラー	Controller
+4254	TOYBOX MODE	TOYBOX MODE
+4255	ビジュアルエディター	Visual Editor
+4256	プリセット設定	Presets
+4257	キャラの色設定	Character Color Settings
+4258	学生	Student
+4259	レアグッズ集めとオタク的なネタの青田刈り	Collecting rare goods, breaking otaku-related scoops
+4260	なにかにのめりこむこと	Becoming totally absorbed in everything he does
+4261	誰も知らないけど、きっと話題になるもの	Nobody knows but they might pay big money to find out
+4262	先入観と決めつけ	Prejudice and being branded as something he's not
+4263	逢坂 良太	Ryota Osaka
+4264	AKIBA'S TRIP 2 の主人公であり、プレイヤーの分身。\nよくいる特徴もなく、ごくごく普通のオタクの少年。\n\n「報酬は、ご所望の限定グッズ！」という\n怪しいキャッチのアルバイトに参加したが、\nそのアルバイトが人体実験という罠だったことで、\n人造吸血鬼(魔骸者)と化してしまう。\n謎の少女に助けられて脱出するが、\n人間に戻るため、「アキバ自警団」の仲間とともに、\n謎の組織の目的を追う。	The main character of our story and your personal avatar\n(though he's not blue about it). Possesses no special traits\nand is basically just an average male otaku (which, for the\nuninitiated, means "obsessive nerd"). Signed up for a part-\ntime job that claimed to pay in rare character goods, but\nsurprise surprise, it was a ruse and he wound up becoming\na human guinea pig for vampirism experiments. Fortunately,\nhe was rescued from his fate by a mysterious girl and they\nescaped the compound together. Now he works with his\nfriends in the Akiba Freedom Fighters to find out what's\ngoing on, his humanity hanging in the balance.
+4265	刻風 雫 (トキカゼ シズク)	Shizuku Tokikaze
+4266	自称家事手伝い	Self-appointed housekeeper
+4267	読書、空想	Reading, daydreaming
+4268	どこでも寝れてしまう	Sleeping anywhere
+4269	空想	Daydreaming
+4270	化粧、おしゃれ	Makeup and other forms of beautification
+4271	三澤 紗千香	Sachika Misawa
+4272	<player>を助けてくれた謎の少女。\n性格は大人しく、世間について疎い。\n\n里を出て行った一族を探すため、自らも里を出て、\n秋葉原にたどり着いた。\n欲望が肥大化して異形と化した人「魔骸者」を狩るため、\n謎の組織に潜入した所で、<player>と出会う。\n\n自分の目的を抱えつつ、<player>を人間に戻すため、\n秋葉原の街でさまざまな謎を追う。	The mysterious girl who saved <player> from his vampiric\nfate. Has a quiet personality and a general lack of knowledge\nabout society. Left her remote village and came to Akiba in\npursuit of a family member who'd run away from home.\nInfiltrated the "organization" in order to hunt "Synthisters"--\nhumans who've been corrupted by material desires. It was\nduring one such mission that she met <player>. Now she\ninvestigates alongside him and his friends in hopes of finding\nwhom she seeks, undoing the damage inflicted upon the town\nby her enemies and returning <player> back to normal.
+4273	刻風 霖 (トキカゼ リン)	Rin Tokikaze
+4274	アキバ発全国区アイドル	Nationally-ranked pop idol from Akiba
+4275	作詞作曲歌唱、ダンス	Writing lyrics, making music, singing, dancing
+4276	歌を歌うこと	Soulful singing
+4277	自分のファン、バーゲン	Her fans, bargains
+4278	古い風習	Tradition and customs
+4279	金元 寿子	Hisako Kanemoto
+4280	刻風 雫の妹。\n姉と同じく、里を出て行った一族を追って自らも里を出る。\n\n雫とは正反対の攻撃的な性格。\n流行に敏感でお洒落も好きで、アイドルとして成功する。\n周囲の人間には、凛とした姿勢で接するが、姉である\n雫の前では、「ねえさま」と呼びデレデレになってしまう。\n\n雫には自分に目を向けてほしい一心から、\n<player>に対して、けんか腰になりがちである。	Shizuku Tokikaze's younger sister. Left her village in pursuit\nof a missing family member, just as her sister did. Rin, however,\nis far more aggressive than Shizuku, and fits into the Akiba\nlifestyle extremely well due to her sharp instincts for popular\ntrends and her general love of all things hip and vogue. When\ntaking the stage as an idol, she comes across as cool and in\ncharge, but her hard outer shell instantly melts away whenever\nher dear "Sis" is involved. Seems to want to be at the fore-\nfront of Shizuku's mind at all times, and tends to get rather\nhostile toward anyone who challenges her for that spot\n(read: you).
+4281	鷺坂 登子 (サギサカ トーコ)	Tohko Sagisaka
+4282	大学１年生	Freshman in college
+4283	サイクリング	Bicycling
+4284	体力、料理、女子力！(自称)	High stamina, great cooking, feminine wiles (allegedly)
+4285	和菓子 (あんみつ、くずもち)、格闘技	Japanese sweets (anmitsu, kuzumochi), martial arts
+4286	最新ガジェット	Newfangled technology
+4287	斎藤 千和	Chiwa Saito
+4288	秋葉原にある大学に通う大学生。\n<player>のおさななじみであり、お姉さん的存在。\n\n２年前からアキバ自警団にも参加しており、\n今では自警団の中心的存在になっている。\n竹を割ったようなカラっとした性格で、常に前向き。\n世話焼き好きで、困っている人がいるとほっとけない。\n\n魔骸者化してしまった<player>を、\nなんとか人間に戻そうと、助けてくれようとしている。	A student attending college in Akihabara. She's been friends\nwith <player> since they were both little kids, and basically\ntakes on the role of older sister with him, keeping him in\ncheck. She joined the Akiba Freedom Fighters two years\nago and is practically an institution within the group today.\nShe has a clean-cut personality and is always positive. She\nalso loves being involved in the lives of others, and is thus\nunable to resist lending a hand whenever she sees someone\nin need. And now that <player> is a Synthister, he's very\nmuch in need of support...so does she get involved? Of\ncourse she does! That's what I'm Tohking about!
+4289	コスプレ、踊ってみた動画を配信すること	Cosplay, publishing her dance footage on video sites
+4290	秋葉少女ストリプリズムの全セリフ詠唱	Performing any and every line from Akiba Squad Striprism
+4291	納豆 (ふるさとのフィンランドの味と同じなのデス！)	Natto (fermented soybeans -- it reminds her of Finland)
+4292	ホラーゲーム	Horror games
+4293	山崎 はるか	Haruka Yamazaki
+4294	日本のアニメやゲーム(Ｊ－ＲＰＧ)が大好きで、\n勢いあまって留学してきたフィンランド人。\nモグラに来たことで「アキバ自警団」にも参加している。\n\nアニソンとダンスが好きで、ニッコリ動画に\n「踊ってみた動画」を、たくさんアップしている。\nコスプレも好きで、好きなアニメ\n「秋葉少女ストリプリズム」の「桃園スズ」になりきる。\n\n<player>とはオタクとしての親友であり、\n人間に戻すため、手助けしてくれる。	A Finnish transfer student with an affinity for anime and\ngames, especially JRPGs. She's been a member of the Akiba\nFreedom Fighters ever since she started working as a literal\n"bar maid" at MOGRA. Due to her love of all things anime\nand game, she naturally also loves anime music, and\nfrequently uploads videos of herself dancing to anime songs\nto a video streaming site called "Niccori Douga." She's also\nan avid cosplayer, and her favorite character to dress up as\nis Suzu Touen from "Akiba Squad Striprism." As a close\nfriend of <player>'s (and a fellow otaku), she's dedicated\nherself to helping him return to his natural human form.
+4295	霞会 志遠 (カスガイ シオン)	Shion Kasugai
+4296	製薬会社社長	President and CEO of a pharmaceutical company
+4297	囲碁	Playing Go
+4298	経営戦略、バレエ	Business strategy, ballet
+4299	学問 (医学、理学、帝王学)	Studying medical science, physics and kingcraft
+4300	だまされやすい人	People who are easily deceived
+4301	中村 繪里子	Eriko Nakamura
+4302	秋葉原にある製薬会社「大師本製薬」の社長。\n二桁の博士号を持ち、若くして社長に就任した天才。\n\n理論より実験することこそ、早道という信条。\nトップになった今でも先陣をきって開発の場に身を\n置いていたり、実験成果を自らの目で確認するために\nフィールドワークを行っている。\n\n秋葉原に出現した、ひとならざるもの「魔骸者」に\n興味をひかれ、<player>たちに接触を試みる。\n	The president of a ubiquitous Akihabara drug conglomerate\nknown as Daishihon Pharmaceuticals. Holds over 10 Ph.Ds\nand is considered a genius by all definitions -- a rank she\nwas awarded at a very young age. Her guiding principle is to\nexperiment first and theorize hypotheses later. As a result,\nshe often tends to get her hands dirty by directly involving\nherself in product development and actively participating in\nall fieldwork, eager to see results for herself. Her curiosity\ngot the better of her in regards to the "undead" beings sup-\nposedly wandering the Akihabara thoroughfares, leading her\nto become buddy-buddy with <player> in search of answers.
+4303	コスプレの裁縫をすることと、にぃにを愛でること	Tailoring costumes, being admired by her brother
+4304	ゲーム、裁縫、改造	Games, sewing, modding various objects
+4305	炭酸飲料	Carbonated drinks
+4306	学校	School
+4307	洲崎 綾	Aya Suzaki
+4308	なぜか「モグラ」に居ついてしまっている<player>の妹。\n兄のことを「にぃに」と呼び、いつも\n愛でてあげたいと思っている。\n\nいわゆる「中二病」的な所が強く、\nみんなから不思議な女の子だと思われている。\n好きなことは、ゲームしたり、ネットしたり、\nコスプレの服を作ったり(着るのはそうでもない)、\n秋葉原にいることができて、幸せだと思っている。\n兄が魔骸者になっていることについては、\nいつものにぃになので、特に気にしていない。	<player>'s sister, who for some reason has decided to start\nliving in MOGRA's back room. She calls her brother by a\nvariety of cutesy names and is always trying her best to win\nsome brotherly affection from him. Highly self-conscious\nand almost obsessively analytical, people tend to find her\na little odd. She loves playing video games, tooling around\nonline and making costumes for cosplay (though never,\never wearing them herself). She feels blessed just to be\nin Akihabara. Even though her brother is a Synthister,\nshe doesn't mind. Brotagonist is Brotagonist, after all,\nno matter what his state of mortality (or normality) may be.
+4309	立花 戒斗 (タチバナ カイト)	Kaito Tachibana
+4310	自宅警備員	Home security
+4311	フィギュア作り、声優イベント参加	Model crafting, attending voice-acting events
+4312	フィギュア作り	Making figurines and other models
+4313	フィギュア、二次元の女の子	Figurines, 2D girls
+4314	リアルの女性	Real women
+4315	山下 大輝	Daiki Yamashita
+4316	<player>とは昔からの知り合い。\n年は<player>より上だが、兄貴分という立場ではなく、\n同じオタクとして盛り上がる対等な存在。\n\n秋葉原で問題を起こされると、\n自分のオタクライフにも影響が出るので、\n噂の異形「魔骸者」をさっさと追い出したいと思っている。\n\n<player>が「ひとならざる存在」になったことを、\n不謹慎ながらも羨ましく思っていたりする。	An old acquaintance of <player>'s. Older, but sees himself\nas a social equal since they're both ultra-hardcore otaku.\nAnd since he's so obsessive about his hobbies, he knows\nthat if anything were to happen to Akihabara, it would affect\nhis nerdy mojo, so he wants to get rid of those no-good\nSynthisters as soon as humanly possible.\n\nDespite <player> being transformed into an inhuman monster\nof sorts, Kaito is indiscreetly envious of him for living out\na trope-filled anime fantasy life.
+4317	立花 悠斗 (タチバナ ユウト)	Yuto Tachibana
+4318	大学２年生	Sophomore in college
+4319	ダーツ	Darts
+4320	わかりやすく物事を教えること	Conveying complex ideas simply and comprehensibly
+4321	かわいいおんなのこ	Cute girls
+4322	たまに出る兄の悪いクセ	His brother's bad habits
+4323	柳田 淳一	Junichi Yanagita
+4324	立花 戒斗の双子の弟。\n暴走する兄を諌(いさ)めたり、建設的な意見を述べる常識人。\n兄のように、サブカルに興味はないが、\nかわいいおんなのこ(いわゆる幼女)には弱い。\n\nアキバ自警団とメンバーの存在を大切に思っており、\n<player>が、追われる存在にならないよう、\n警察など国家権力の介入が始まる前に、\n自分たちだけで解決できないか、\nそして秋葉原が平和になるよう、苦心する。	Kaito Tachibana's younger twin brother. Mild-mannered, he's\nalways quick to offer constructive criticism and advice to his\neccentric brother (which Kaito absolutely needs, though he'd\nnever admit it). Has no interest in otaku subculture, but\nhas a weakness for cute girls (especially younger ones).\nHe regards the Akiba Freedom Fighters as important people\nin his life and intends to do what he can to ensure that the\nmystery in Akihabara is solved before either enemy agents or\nthe police are able to harm <player> in any way. If he can\nbring peace to Akiba in the process, all the better!
+4325	杉山 喜八 (スギヤマ キハチ)	Kihachi Sugiyama ("Pops")
+4326	マスター	Bar manager
+4327	レトロゲームの収集	Collecting retro games
+4328	往年のシューティング、レース、アクションゲーム	Old-school shmups, racing games, platformers and action RPGs
+4329	ゲーム	Video games
+4330	忙しさ	Real-life commitments
+4331	高階 俊嗣	Toshitsugu Takashina
+4332	ゲームバー「モグラ」のマスターであり、\nアキバ自警団の設立メンバーでもある。\nレトロゲームに惜しみない愛を注ぎ、\nその形が「モグラ」である。\n\n店はいつもアキバ自警団の溜まり場になっているが\n「にぎやかでいーじゃないか」と、歓迎している節がある。\n\n秋葉原で無用な騒乱を起こして欲しくないと思っており、\n今回の魔骸者事件は、アキバ自警団として<player>を\n助けるためにも、なんとしても解決したいと思っている。	Owner and proprietor of the game bar MOGRA, and the\noriginal founder of the Akiba Freedom Fighters. Has a never-\nending love for retro games, which is ultimately what led to\nMOGRA's existence. His shop also doubles as home base for\nthe Freedom Fighters, which he's totally okay with since, in\nhis words, "It's nice to see the place full of energy for a\nchange." Due to his deep love for Akihabara -- spurred by\nhis deep love for the subcultures Akihabara represents --\nhe takes a vested interest in <player>'s well-being and\ndoes everything he can to help him out.
+4333	天羽 禅夜 (アモウ ゼンヤ)	Zenya Amo
+4334	組織の構成員	Constituent member of the organization
+4335	「限定」	[Classified]
+4336	いずれ誰かに見出されるモノへの嗅覚	Being the first to know and the last to share
+4337	世に知られつつあるアイドル	Up-and-coming world-class pop idols
+4338	自分が好きなことに対して、自分より知識がある人間	Those who know more about the things he loves than he does
+4339	神原 大地	Daichi Kanbara
+4340	組織の構成員。\nもともとは普通のサラリーマンだったが、オタクだったため、\nより趣味に使える収入を増やすために、今の組織に入った。\n\n組織では、さまざまな罠を用いて、\n秋葉原で「魔骸者」を増やす役割を担っている。\n<player>もその被害者の一人である。	A constituent member of what's become known as "the\norganization" -- the requisite evil group behind the Synthister\nepidemic in Akihabara. He was formerly a regular businessman\nand a die-hard otaku, joining up with "the bad guys" in pursuit\nof a bigger paycheck (so he could spend more on his hobbies).\nHis job, by all appearances, is to gather humans under false\npretenses to be transformed into Synthisters. <player> is\none of the unfortunate victims of this obvious yet all-too-\nalluring snare.
+4341	坂口 興馬 (サカグチ コウマ)	Koma Sakaguchi
+4342	製薬会社専務	Managing director at a pharmaceutical company
+4343	ゴルフ	Golf
+4344	マネジメント	Management
+4345	利益	Benefits
+4346	無意味な行動	Pointless actions
+4347	藤吉 浩二	Kouji Fujiyoshi
+4348	秋葉原の老舗の製薬会社「大師本製薬」の専務。\n\n研究や実績の積み重ねではなく、\n上司に取り入ることで出世してきたタイプ。\n経営者としては有能で、志遠も一目置いているが、\n人間的には信用されていない。\n\n志遠が社長に就任してからは、常につき従い行動している。	A starch-collared businessman who holds a high-ranking\nposition within the ubiquitous Akihabara drug conglomerate\nknown as Daishihon Pharmaceuticals. Basically climbed the\ncorporate ladder through promotion after promotion, despite\na general lack of experience and know-how. He is nonethe-\nless a capable manager, even by Shion's own admission,\nbut he's not particularly trustworthy. His own corporate\nambitions see him sucking up to Shion whenever he can,\nbut it's obvious he has ulterior motives for his loyalty.
+4349	輝月 宗牙 (カグツキ ソウガ)	Soga Kagutsuki

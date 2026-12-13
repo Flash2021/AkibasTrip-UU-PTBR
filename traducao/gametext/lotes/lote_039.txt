@@ -1,0 +1,150 @@
+5850	戻る	Return
+5851	サウンド	Sound
+5852	画面表示	Display
+5853	スマホ壁紙	Smartphone Wallpaper
+5854	おまけ	Bonus
+5855	初期化	Default
+5856	BGM音量	BGM Volume
+5857	SE音量	SE Volume
+5858	音声音量	Voice Volume
+5859	カメラ縦操作	Vertical Camera Control
+5860	カメラ横操作	Horizontal Camera Control
+5861	ノーマル	Normal
+5862	リバース	Reverse
+5863	ダメージ表示	Damage Display
+5864	経験値表示	Experience Display
+5865	カウンターガイドUI	Counter Guide UI
+5866	ローディング画面CM	Load Screen Ads
+5867	設定初期化	Default Settings
+5868	インナーを100枚あつめた。	Collected 100 pieces of underwear.
+5869	カウンターアタックを100回ヒットさせた。	Connected 100 hits via counterattack.
+5870	カウンターストリップを30回行った。	Executed Counter Strip 30 times.
+5871	とどめストリップを20回行った。	Executed 20 finishers.
+5872	12連ストリップを行った。	Chain-stripped 12 articles of clothing.
+5873	登場人物プロフィール詳細	Character Details
+5874	歳	Age
+5875	身長	Height (cm)
+5876	体重	Weight (kg)
+5877	趣味	Hobbies
+5878	職業	Occupation
+5879	B	B
+5880	W	W
+5881	攻撃が50チェインを突破した。	Chained 50 attacks.
+5882	攻撃が200チェインを突破した。	Chained 200 attacks.
+5883	6人のパートナーとユニゾンストリップを行った。	Executed Unison Strip with all 6 partners.
+5884	特技	Special Ability
+5885	好きなもの	Likes
+5886	嫌いなもの	Dislikes
+5887	CV.	Japanese Voice Actor
+5888	通常3連攻撃　上段	Normal 3-Hit Combo (High)
+5889	通常3連攻撃　中段	Normal 3-Hit Combo (Mid)
+5890	通常3連攻撃　下段	Normal 3-Hit Combo (Low)
+5891	通常5連攻撃　上段	Normal 5-Hit Combo (High)
+5892	通常5連攻撃　中段	Normal 5-Hit Combo (Mid)
+5893	通常5連攻撃　下段	Normal 5-Hit Combo (Low)
+5894	前攻撃　上段	Front Attack (High)
+5895	前攻撃　中段	Front Attack (Mid)
+5896	前攻撃　下段	Front Attack (Low)
+5897	ディフェンス不能攻撃	Unblockable Attack
+5898	ジャンプ攻撃	Jump Attack
+5899	起き上がり攻撃	Reversal
+5900	カウンター　上段	Counter (High)
+5901	カウンター　中段	Counter (Mid)
+5902	カウンター　下段	Counter (Low)
+5903	ストリップ　上段	Strip (High)
+5904	ストリップ　中段	Strip (Mid)
+5905	ストリップ　下段	Strip (Low)
+5906	<INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP>	<INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP>
+5907	<INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD>	<INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD>
+5908	<INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW>	<INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW>
+5909	<INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP>	<INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP><INPUTACTION#ATTACK_UP>
+5910	<INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD>	<INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD><INPUTACTION#ATTACK_MD>
+5911	<INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW>	<INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW><INPUTACTION#ATTACK_LW>
+5912	→<INPUTACTION#ATTACK_UP>	→ <INPUTACTION#ATTACK_UP>
+5913	→<INPUTACTION#ATTACK_MD>	→ <INPUTACTION#ATTACK_MD>
+5914	→<INPUTACTION#ATTACK_LW>	→ <INPUTACTION#ATTACK_LW>
+5915	←<INPUTACTION#ATTACK_UP>or<INPUTACTION#ATTACK_MD>or<INPUTACTION#ATTACK_LW>	← <INPUTACTION#ATTACK_UP> or <INPUTACTION#ATTACK_MD> or <INPUTACTION#ATTACK_LW>
+5916	ジャンプ中<INPUTACTION#ATTACK_UP>or<INPUTACTION#ATTACK_MD>or<INPUTACTION#ATTACK_LW>	(While Jumping) <INPUTACTION#ATTACK_UP> or <INPUTACTION#ATTACK_MD> or <INPUTACTION#ATTACK_LW>
+5917	ダウン中<INPUTACTION#ATTACK_UP>or<INPUTACTION#ATTACK_MD>or<INPUTACTION#ATTACK_LW>	(While Down) <INPUTACTION#ATTACK_UP> or <INPUTACTION#ATTACK_MD> or <INPUTACTION#ATTACK_LW>
+5918	回避中<INPUTACTION#ATTACK_UP>	(While Dodging) <INPUTACTION#ATTACK_UP>
+5919	回避中<INPUTACTION#ATTACK_MD>	(While Dodging) <INPUTACTION#ATTACK_MD>
+5920	回避中<INPUTACTION#ATTACK_LW>	(While Dodging) <INPUTACTION#ATTACK_LW>
+5921	<INPUTACTION#ATTACK_UP>長押し	Hold <INPUTACTION#ATTACK_UP>
+5922	<INPUTACTION#ATTACK_MD>長押し	Hold <INPUTACTION#ATTACK_MD>
+5923	<INPUTACTION#ATTACK_LW>長押し	Hold <INPUTACTION#ATTACK_LW>
+5924	容姿	Model
+5925	名前	Name
+5926	容姿の変更	Change Appearance
+5927	準備完了	Setup Complete
+5928	これでよろしいですか	Is this all right?
+5929	システムエラー 	System Error
+5930	システム再起動アシスタント	System Reset Assistant
+5931	リトライする。	Retry.
+5932	タイトルに戻る。	Return to title screen.
+5933	GAMEOVER	GAME OVER
+5934	は動作を停止しました。	 has ceased all movement.
+5935	システムエラー\nシステム再起動アシスタント	System Error\nSystem Reset Assistant
+5936	商品を買いますか？	Proceed with purchase?
+5937	着替えますか？	Change outfit?
+5938	商品を売りますか？	Proceed with sale?
+5939	いらっしゃいませ。	Welcome.
+5940	ありがとうございました。	Thank you very much.
+5941	またお越しください。	Please come again.
+5942	ロード	Load
+5943	シャッター	Snap Photo
+5944	シャッター	Reread
+5945	目線	I See U
+5946	ARコードが読み取れませんでした。\n画面内にARマーカーを入れた\n状態で再認識ボタンをタップして\n再度読み込んでください。	AR code could not be read. Place the AR marker\nwithin the viewable area of the screen (touchscreen)\nand tap the "Reread" button to try again.
+5947	ARモードを終了します。\nよろしいですか？	This will end AR mode. Continue?
+5948	このARモードは\nタテ画面でプレイを行います。\n本体を持ち替える際には\n落とさないように\nご注意下さい。	AR mode is intended to be played with the\nPlayStation(R)Vita system held vertically.\nPlease be careful not to drop it.
+5949	ご注意	Warning
+5950	男装／女装が可能になった。	Gained the ability to wear women's clothing.
+5951	全ての部位で着替えた。	Changed clothes on all parts of the body.
+5952	全ての店で買い物をした。	Purchased items at every store.
+5953	闘技場のSランクをクリアした。	Cleared the battle arena with an S rank.
+5954	サブミッションを10種類クリアした。（DLC含まず）	Cleared 10 unique side missions (Excluding DLC).
+5955	サブミッションを30種類クリアした。（DLC含まず）	Cleared 30 unique side missions (Excluding DLC).
+5956	武器を25種類あつめた。	Collected 25 different weapon types.
+5957	武器を50種類あつめた。	Collected 50 different weapon types.
+5958	頭装備を25種類あつめた。	Collected 25 different types of headgear.
+5959	上服を25種類あつめた。	Collected 25 different types of upper body clothing.
+5960	上服を75種類あつめた。	Collected 75 different types of upper body clothing.
+5961	下服を25種類あつめた。	Collected 25 different types of lower body clothing.
+5962	下服を75種類あつめた。	Collected 75 different types of lower body clothing.
+5963	靴を25種類あつめた。	Collected 25 different types of footwear.
+5964	インナーを25種類あつめた。	Collected 25 different types of underwear.
+5965	アクセサリーを25種類あつめた。	Collected 25 different types of accessory.
+5966	チラシを100枚あつめた。	Collected 100 ad flyers.
+5967	レベルが30になった。	Achieved level 30.
+5968	金を1000000円貯めた。	Acquired one million yen.
+5969	武器または服の合成を行った。	Refined a weapon or article of clothing for the first time.
+5970	武器または服のステータスを999まで上げた。	Refined any weapon or article of clothing up to 999.
+5971	「<trophy>」の実績を取得しました。	Obtained the "<trophy>" achievement.\n
+5972	ゲームデータのロードに失敗しました。\n\n※カティルートＤＬＣが読み込めなかったため、ゲームの開始に失敗しました。\n　カティルートＤＬＣを再ダウンロードしてください。	An error has occurred while loading the game data.\n*The game failed to start because the Kati Route DLC could not be loaded.\nPlease re-download the Kati Route DLC.
+5973	AKIBA MAP	AKIBA MAP
+5974	MISSION CHECK	Mission Check
+5975	ミッション確認	Mission Check
+5976	1位	1st
+5977	イエロリズム	Ambrism
+5978	１０００００ポイント	100,000 Points
+5979	碧海リリ	Lili Oumi
+5980	桃園スズ	Suzu Touen
+5981	黄澄トウカ	Touka Kisumi
+5982	また遊んでね⑭	Come play again! ⑭
+5983	AR	AR
+5984	NEW GAME	NEW GAME
+5985	LOAD GAME	LOAD GAME
+5986	OPTIONS	OPTIONS
+5987	イージー	Easy
+5988	カジュアル	Casual
+5989	ヘルプ一覧	Help List
+5990	NO.	NO.
+5991	キャラクターメイキング	Creating a Character
+5992	セーブとロード	Saving and Loading
+5993	移動操作系	Movement Controls
+5994	移動画面の説明	Movement Screen
+5995	バトル操作系	Battle Controls
+5996	スマホの使い方	Using the Smartphone
+5997	TODOの使い方	The TO DO List
+5998	アイテム使用	Using Items
+5999	チラシゲット	Ad Flyers

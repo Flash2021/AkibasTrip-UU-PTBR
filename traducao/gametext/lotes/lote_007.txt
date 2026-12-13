@@ -1,0 +1,150 @@
+1050	メイドを訪ねて	Ask the Maid
+1051	内に秘めるもの	The Secret Within
+1052	可能性	Got What It Takes
+1053	先駆者	Pathfinder
+1054	未知の領域	Unknown Territory
+1055	全てを統べる者	One Maid To Rule Them All
+1056	アキバの未来のために	For the Future of Akiba
+1057	始まり	It Begins
+1058	無力	Powerless
+1059	野望	Ambition
+1060	わけがわからないよ	I Don't Quite Get It
+1061	神を求めて	Believe in God
+1062	神の下へ	Under God
+1063	神のために	In the Name of God
+1064	伊達ではない	It's the Real Deal
+1065	少し惜しい	A Bit Regretful
+1066	野望の成就	Ambition Accomplished
+1067	チャラ男現る	Men Don't Care
+1068	少しいかつくても	Even If I'm Stern
+1069	これが目覚めでした	This Was My Awakening
+1070	心の平穏	Heart At Rest
+1071	春が来た！？	Has Spring Sprung?!
+1072	大人の階段を上る	Walking Up the Stairs of Adulthood
+1073	こんな事だろうと思ってたよ……	I Should've Seen This Coming...
+1074	絶対に許さない！	This Cruelty Cannot Be Forgiven!
+1075	てへぺろ	Back Atcha Bitches
+1076	身辺警護	Private Guard
+1077	付き添い１か所目	Escort to 1st Location
+1078	付き添い２か所目	Escort to 2nd Location
+1079	付き添い３か所目	Escort to 3rd Location
+1080	付き添い４か所目	Escort to 4th Location
+1081	最後の付き添い	Final Escort
+1082	黒い影、迫る	A Dark Shadow Approaches
+1083	依頼の真実	Truth of the Request
+1084	護衛完了	Escort Complete
+1085	切実な願い	An Earnest Wish
+1086	ベストドレッサー	Best Dresser
+1087	一世一代の大勝負	Once in a Lifetime
+1088	リア充爆誕	Real Life Can Be Amazing
+1089	わざとじゃない	Didn't Mean To
+1090	メルキオール	Melchior
+1091	いわくつきの代物	Shady Items
+1092	手がかり	Clues
+1093	謎のキーワード	Secret Password
+1094	手放したくなる	I Don't Want This Thing!
+1095	知らぬが仏	Ignorance Is Bliss
+1096	オレがアキバ自警団だ！	Akiba Freedom Fighters, Hoooooo!
+1097	正義執行	Enforcing Justice
+1098	これがオレのジャスティス	This is My Justice
+1099	感無量	Heart Heavy With Feeling
+1100	秋葉原の良さを伝えたい	A Show of Akiba's Awesomeness
+1101	写そうぜ！　観光客！	Poke 'em 'n Snap
+1102	聖人君子	Man of Noble Character
+1103	逆襲のエウリアン	Outsmartliens
+1104	エウリアンは殲滅する	Exterminate the Artliens
+1105	帰れる場所	A Place To Call Home
+1106	気が付いたらお金を支払っていた	A Fool and His Money Are Soon Parted
+1107	つかの間の休息	A Momentary Respite
+1108	世紀末到来	Beginning of the End
+1109	アイドル、再び	Those Wily Idols
+1110	戦いは数だよ	Playing the Numbers
+1111	武力介入	Armed Intervention
+1112	祭りの後	After the Festival
+1113	引き受けようか、どうしようか	Do I Accept Or Do I Decline?
+1114	終焉	Final Stop
+1115	鈍感力	Thick Heads
+1116	体験からも学べない	Will You Never Learn?
+1117	大事なものを失った	Something Irreplaceable Has Been Lost
+1118	もう男には見えない……	I Gave Up My Man Card For This
+1119	素手	Bare Hand
+1120	白虹	White Rainbow
+1121	オメガサンクタム	Omega Sanctum
+1122	ル イッガーノグローブ	Lou Igano Gloves
+1123	シルバーサルヴァー	Silver Server
+1124	ウァレンティヌスバッグ	Valentinus Bag
+1125	ライフサイズチヨダン	Life-Sized Chiyodan
+1126	クリムゾンデス	Crimson Death
+1127	パープレイ	Par Play
+1128	十六夜	Izayoi
+1129	十六夜 朧	Izayoi Oboro
+1130	拳	Fingerless Gloves
+1131	限定版ひまわりちゃん	Limited Edition Himawari-Chan
+1132	ポインター	Pointer
+1133	アンチマテリアルライフル	Anti-Material Rifle
+1134	ビジネスバッグ	Business Bag
+1135	男子高生のカバン	Schoolboy's Bag
+1136	女子高生のカバン	Schoolgirl's Bag
+1137	プラスチックバット	Plastic Bat
+1138	金属バット	Aluminum Bat
+1139	ビート板	Kickboard
+1140	木製募金箱	Wooden Donation Box
+1141	鉄製募金箱	Metal Donation Box
+1142	木刀	Wooden Sword
+1143	高級木刀	High-Quality Wooden Sword
+1144	ボクシンググローブ	Boxing Gloves
+1145	ほうき	Broom
+1146	バス停	Bus Stop Sign
+1147	三連サイリウム	Double Triple Psyllium
+1148	ダブルドリル	Double Drill
+1149	エレキギター	Electric Guitar
+1150	ガチャガチャ	Capsule Machine
+1151	ゲーム基板	Arcade Board
+1152	アコースティックギター	Acoustic Guitar
+1153	ハンドベル	Hand Bell
+1154	12インチネイルズ	12 Inch Nails
+1155	コンバットグローブ	Combat Gloves
+1156	はりせん	Paper Fan
+1157	一斗缶	Eighteen-Liter Drum
+1158	メイド看板	Maid's Ad Sign
+1159	ケバブ棒	Kebab Stick
+1160	キーボード	Keyboard
+1161	ジャンクキーボード	Junky Keyboard
+1162	羽扇	Elegant Fan
+1163	マイク	Microphone
+1164	労働１３号	Labor #13
+1165	モニター	Monitor
+1166	青ネギ	Leek
+1167	バイオネギ	Bio-Leek
+1168	ネコパンチ	Kitten Mittens
+1169	クロネコパンチ	Dark Kitten Mittens
+1170	ノートＰＣ	Laptop
+1171	ピコピコハンマー	Toy Hammer
+1172	ポンポン	Pom Poms
+1173	ポスター	Poster
+1174	特大ポスター	Giant Poster
+1175	ランドセル	Grade Schooler's Backpack
+1176	リコーダー	Recorder
+1177	ノレンバ	Roombo
+1178	新型電波塔	Model Radio Tower
+1179	サッカーボール	Soccer Ball
+1180	パロ	Paro
+1181	警棒	Night Stick
+1182	ウォーターガン	Water Pistols
+1183	モデルガン	Model Gun
+1184	たまぐし	Sacred Branch
+1185	ツイン総武	Twin Train Cars
+1186	トレイ	Tray
+1187	うちわ	Fan
+1188	ビニール傘	Plastic Umbrella
+1189	魔法のステッキ	Magic Wand
+1190	誘導棒	Baton
+1191	テニスラケット	Tennis Racquet
+1192	そに子のギター	Sonico's Guitar
+1193	ポニダン	Ponidan
+1194	プリニー	Prinny
+1195	みっしぃグローブ	Mishy Gloves
+1196	ユングリングの両手剣	Yingling Broadsword
+1197	ネプテューヌ抱き枕	Neptunia Hug Pillow
+1198	月刊衝撃マホウ	Monthly Shougeki Mahou
+1199	月刊コミックボーズ	Monthly Comic Borz

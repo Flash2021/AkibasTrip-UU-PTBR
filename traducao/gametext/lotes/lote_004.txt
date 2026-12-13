@@ -1,0 +1,150 @@
+600	秋葉少女ストリプリズム	Akiba Squad Striprism
+601	雫と血の契約	Blood Contract with Shizuku
+602	雫　ショーウィンドウのフィギュアに萌える	Shizuku Captivated by a Figurine
+603	雫　TRUE END	Shizuku TRUE END
+604	Rin　宣言！	Rin's Declaration
+605	Rin　決意！	Rin's Conviction
+606	霖　TRUE END	Rin TRUE END
+607	トーコ　<player>を励ます	Tohko Encouraging <player>
+608	トーコ　初めてのスマホ	Tohko's First Smartphone
+609	トーコ　TRUE END	Tohko TRUE END
+610	カティ　裏通りでおかいもの	Kati Shopping on the Side Streets
+611	志遠　自信満々に説明	Shion Speaking with Confidence
+612	志遠　告白	Shion's Confession
+613	志遠　TRUE END	Shion TRUE END
+614	<sister>の笑顔	<sister>'s Smiling Face
+615	三人揃ってストプリポーズ	Freedom Fighter Striprism Trio
+616	霖とトーコ　まさかの血の契約	Rin and Tohko's Blood Contract
+617	雫をかばう<player>	<player> Protects Shizuku
+618	霖と血の契約	Rin's Blood Contract
+619	眠る霖	Sleeping Rin
+620	雫　ストリップカットイン	Shizuku's Strip Scene Cut-In
+621	霖　ストリップカットイン	Rin's Strip Scene Cut-In
+622	志遠　ストリップカットイン	Shion's Strip Scene Cut-In
+623	トーコ　ストリップカットイン	Tohko's Strip Scene Cut-In
+624	カティ　ストリップカットイン	Kati's Strip Scene Cut-In
+625	<sister>　ストリップカットイン	Sister's Strip Scene Cut-In
+626	非表示	No Wallpaper
+627	【基本操作】	[Basic Controls]
+628	【拾う】	[Picking Up Items]
+629	【バトル操作】	[Battle Controls]
+630	【パートナーについて】	[Partners]
+631	【パートナー変更】	[Changing Partners]
+632	【スマホの使い方】	[Your Smartphone]
+633	【TODOの使い方】	[TO DO]
+634	【ぽつり。】	[Pitter]
+635	【メール】	[Email]
+636	【アイテムの使い方】	[Items]
+637	【図鑑】	[Encyclopedia]
+638	【着替え】	[Change]
+639	【レコード】	[Records]
+640	【ステータス】	[Status]
+641	【サブミッション請負】	[Side Mission Contracts]
+642	【セーブとロード】	[Save/Load]
+643	【オプション】	[Options]
+644	【アキバマップ】	[Map of Akiba]
+645	【メインミッション】	[Main Mission]
+646	【サブミッション】	[Side Missions]
+647	【武器の強化】	[Upgrading Weapons]
+648	【服の強化】	[Upgrading Clothes]
+649	【レベルアップ】	[Leveling Up]
+650	【ゲームオーバー】	[Game Over]
+651	【脱がしても破れる服】	[Tear v. Yoink]
+652	【ディフェンス】	[Defense]
+653	【ディフェンス不能攻撃】	[Unblockable Attacks]
+654	【耐久値の回復】	[Clothing Adjustment]
+655	【服を脱がすには】	[Stripping]
+656	【強制ストリップ】	[Force Strip]
+657	おまけ機能の設定を行います。	This will display the bonus features.
+658	アキバ中の人の服が……	Everybody's clothes in Akihabara are...
+659	アキバ中の人の身長が……	Everybody's heights are...
+660	コーディネートオタク	Coordinated Otaku
+661	神	God
+662	ライブラバー	Concertian
+663	勝利を呼ぶ者	One Who Brings Victory
+664	Rin親衛隊	Rin Fanclub Member
+665	ジャスティスブレイカー	Justice Breaker
+666	未来への開拓者	Pioneer of the Future
+667	新たな道を歩む者	Trailblazer
+668	アキバの守護者	Defender of Akiba
+669	世界旅行者	World Traveler
+670	シスコン	Brother By Trade
+671	世界線の覇者	Champion of the World
+672	完走者	Passer of the Goal
+673	ゲーマー	Gamer
+674	伝説のゲーマー	Legendary Gamer
+675	ストリッパー	Stripper
+676	プロストリッパー	Pro Stripper
+677	アンチエコサイクル	Anti-Eco-Cycler
+678	下着マニア	Underwear Maniac
+679	雷神	Raijin
+680	風神	Fujin
+681	テクニシャン	Technician
+682	ストリップアーティスト	Strip Artist
+683	秋葉神拳伝承者	Successor to the Akiba Shinken
+684	オラオラッシャー	Ora Ora Orusher
+685	ギャルゲの主人公	Dating Sim Protagonist
+686	ウェイクアッパー	Waker Upper
+687	オサレ番長	Trendsetter
+688	地域貢献者	Economic Contributor
+689	覇王	Supreme Ruler
+690	駆け出し自警団員	Rookie Freedom Fighter
+691	ベテラン自警団員	Veteran Freedom Fighter
+692	武器マニア	Weapon Nut
+693	武器の権威	Authoritative Biological Weapon (ABW)
+694	かぶりもの上級者	Headgear Hexpert
+695	おしゃれ初心者	Hipster-in-Waiting
+696	おしゃれマスター	Dandy Master
+697	ファッション初心者	Coordinator-in-Training
+698	ファッショニスタ	Fashionista
+699	靴フェチ	Shoe Fetishist
+700	インナーコレクター	Inner Examiner
+701	アクセサリーコレクター	Accessory Collector
+702	チラシ収集家	Flyerer
+703	レベルアッパー	Leveler Upperer
+704	金の亡者	Gold Ghost
+705	アルケミスト	Alchemist
+706	フィニッシャー	Finisher
+707	アキバ博士	Professor Akiba
+708	魔具の使い手	Magician
+709	風紀委員	Disciplinary Officer
+710	人類を補完する者	Humanist
+711	アイドルバスター	Idol Buster
+712	制作代行者	Figurator
+713	ピースキーパー	Peacekeeper
+714	プリズム戦士	Prism Warrior
+715	ご主人さま	Master
+716	こわいひと	Scary Dragon
+717	いい鴨	Connoissucker
+718	キモオタ	Creepy Otaku
+719	熟女マニア	Cougar Chaser
+720	吟遊写人	Akiba Snap Shooter
+721	高額当選者様	High-Roller
+722	ネオ・アイドルバスター	Neo Idol Buster
+723	ナンパを狩るモノ	One Who Hunts Playboys
+724	メイドマニア	Maid Maniac
+725	ケーキマニア	Cake Maniac
+726	お守りマニア	Charm Maniac
+727	スマート本マニア	Doujin Maniac
+728	尾行マニア	Stalker Maniac
+729	妹マニア	Sister Maniac
+730	対エウリアン用ヒト型決戦兵器	Anti-Artlien Human-Shaped Weapon
+731	久模	Kubo
+732	次鋒	Jiho
+733	SHU	SHU
+734	KAZU	KAZU
+735	ミサキ	Misaki
+736	フサエ	Fusae
+737	チヨコ	Chiyoko
+738	アオイ	Aoi
+739	リコ	Riko
+740	白川	Shirakawa
+741	黒田	Kuroda
+742	トーマス	Thomas
+743	マーサ	Martha
+744	赤山	Akayama
+745	青木	Aoki
+746	黄嶋	Kojima
+747	キリエ	Kirie
+748	ヒカル	Hikaru
+749	ポッポ	Curlybratarian

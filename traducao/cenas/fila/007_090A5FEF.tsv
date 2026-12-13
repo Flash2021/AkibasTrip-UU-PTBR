@@ -1,0 +1,63 @@
+# 090A5FEF.bin JP 5E4AA51B.bin
+0	Shizuku	3619	どうやら……逃げ切れたみたいね。	I think...we lost them.
+1	Shizuku	3621	大丈夫？　まだ、歩けそう？	Are you all right? Can you still walk?
+2	Protagonista(pensamento)	65535	………	...
+3	Shizuku	3623	その傷は……！　さっき私をかばったときの……	You're injured. ...This is from when you shielded me, isn't\nit?
+4	Shizuku	3625	まだ、意識はあるみたいだけど……このままじゃ……いずれ……	You still seem to be in full control, but...it won't be long...
+5	Shizuku	3627	……止むを得ないわ。	...until that's not the case.
+6	Shizuku	3629	たぶん、こうするしかもう方法がない……	Very well, if I have no choice...
+7	Shizuku	3631	……つっ！	Rrg...!
+8	Shizuku	3633	今から、私の血をキミに流し込むわ。	I'm going to share some of my blood with you.
+9	Shizuku	3635	この方法なら、キミは助かるかもしれない。\n……だけど……これから先、もっと苦しむことになるかもしれない……	This will most likely save you. But...it may bring you even\ngreater suffering in the days to come.
+10	Shizuku	None	それでもいいと思うなら、私の血を……飲んで。	If you think you're willing to take that chance, then\nplease...drink my blood.
+11	Shizuku	None	（血を飲む？　何だよ、それ。）	(Drink her blood? S-Seriously...?)
+12	Shizuku	None	（く、唇から血が出てますよ！？）	(Eww! She's bleeding from her lip!)
+13	Shizuku	None	（口移し！？　ラッキー！！）	(Mouth-to-mouth? Aww, HELL yeah!)
+14	Shizuku	3637	もう声も出ないのね……\nこれ以上説明している猶予はないわ。	...You can't speak, can you? I won't waste any more time\nexplaining, then.
+15	Shizuku	3638	もう声も出ないのに、私の傷を気にしてくれているの？\nそんなこと気にしてる場合じゃないのに。	...You can't speak, it seems. Are you concerned that I'm\nbleeding? You're injured far worse than I am.
+16	Shizuku	3639	すごく邪悪な思念を感じるけど……まさか……ね……	I could swear I just sensed a wicked notion from you, but...\nno, I'm sure it was nothing.
+17	Shizuku	3640	この血は、キミを過酷な運命に導くかもしれない……	This blood will lead you down a difficult road, I fear...
+18	Shizuku	3641	だけど……それを変えるのは、キミの生き方次第。	...but in the end, your fate is your own to shape.
+19	Shizuku	3642	……	...
+20	Shizuku	3643	刻風 雫の名に於いて命ずる。\n血の共鳴をもって、この者を眷属とせん……！	I, Shizuku Tokikaze, do hereby decree that this man, whose\nblood will soon resonate with my own, be welcomed\namong us...!
+21	Shizuku	3644	……ん……っ……っ……	...Mnng...ggh...nnnh...
+22	Shizuku	3646	……適応できた……みたいね。	It seems to have taken.
+23	Shizuku	None	傷もふさがってる。……よかった。	And thankfully, your wounds are now healed.
+24	Shizuku	None	キミは一体……？	Who...are you...?
+25	Shizuku	None	誰なんだ、キミは？	Who, exactly, are you?
+26	Shizuku	None	名前を聞いていいかな。	May I ask your name?
+27	Shizuku	3652	私は、刻風 雫（ときかぜ しずく）。	My name is Shizuku Tokikaze.
+28	Shizuku	None	キミの名前は？	What is yours?
+29	Shizuku	None	俺は<player>。	I'm <player>.
+30	Shizuku	None	名前は<player>です。	My name is <player>.
+31	Shizuku	None	<player>と呼んでくれ！	Call me <player>!
+32	Shizuku	3622	……よろしくね。	It's nice to meet you.
+33	Shizuku	3645	<player>君も聞いたことがあるでしょう。\nこの街で、人間を襲うバケモノの噂。	I'm sure you've heard the rumors, <player>, haven't you?\nThat monsters have been attacking people on the streets of\nthis town?
+34	Shizuku	None	私はそのバケモノ……魔骸者を狩る責を担っています。	I am a hunter. It is my duty to slay these monsters. These...\nSynthisters.
+35	Shizuku	None	魔骸者？	Synthisters?
+36	Shizuku	None	俺も魔骸者に改造されたみたいだけど。	But...I'm a Synthister myself now.
+37	Shizuku	None	じゃあ、俺も狩られるのか？	Does that mean you'll...hunt me too?
+38	Shizuku	3651	普通、魔骸者にされたものは、\n凶暴化し、欲望のままに振る舞う習性を見せるけど……	Typically, those who are transformed into Synthisters lose\nall sense of reason. They blindly, violently pursue all that\nthey desire.
+39	Shizuku	3656	完全に欲望に飲まれてなかったのが幸いしたわ。	Fortunately, you managed to avoid being swallowed up by\nyour own material lust.
+40	Shizuku	3654	<player>君には、まだ理性が残っていたみたいね。	As far as I can determine, you still seem to be fully capable\nof rational thought.
+41	Shizuku	3658	……いえ、そもそも今の<player>君は、\n血の契約で、魔骸者ではなく……	...Though I suppose that's because of the blood contract.\nYou're something more than a Synthister now...
+42	Shizuku	3660	……	...
+43	Shizuku	3662	……ごめんなさい。なんでもないわ。	...No, never mind.
+44	Shizuku	3664	さっき、<player>君の傷はふさがったけど、\nまだ身体は本調子じゃないわ。	Your wounds may have healed, <player>, but you're still\nweak.
+45	Shizuku	3624	それと……<player>君の身体は、\n日光に対して極端に弱くなっているの。	And...you're still extremely vulnerable to sunlight.
+46	Shizuku	3626	くれぐれも、首より下の皮膚を、日光に晒してはダメ。	During the daytime, you'll need to take care not to expose\nany of your skin below the neck.
+47	Shizuku	None	体が消滅してしまうわ……	Otherwise, your body may dissolve...
+48	Shizuku	None	人造吸血鬼とかって言ってたな？	So I really am a manmade vampire, huh?
+49	Shizuku	None	ヒキコモリが加速しそうだ。	I'm already antisocial. This doesn't bode well.
+50	Shizuku	None	もう光合成できないってことか……	You mean I can't photosynthesize anymore?!
+51	Shizuku	3667	そうね。日光に弱いという点では、共通しているわ。	In a sense, yes. You share their aversion to the sun, at least.
+52	Shizuku	3668	十字架とニンニクは効かないけど。	Though crosses and garlic won't ward you off.
+53	Shizuku	3669	そうね。薄暗い部屋に引きこもるのが、\n一番安全と言えるかもしれないわ。	I suppose not. Though ultimately, locking yourself away in\na dimly-lit  room could well be for the best.
+54	Shizuku	3670	……？	...?
+55	Shizuku	3671	<player>君の体は、良くなるまでしばらく時間がかかると思う……	...It may take some time for your body to heal.
+56	Shizuku	3630	今日はここで休みましょう……。	I'd suggest we rest here for the night.
+57	Shizuku	None	ここならすぐには見つからないと思うから……	I don't think they'll find us here anytime soon.
+58	Shizuku	None	そうさせてもらう……	Sounds like a plan to me.
+59	Shizuku	None	ここで二人で寝るのか……	So, a sleepover? With just the two of us?
+60	Shizuku	None	まくらと布団が欲しいな……	Really wish I had a pillow and a futon...
+61	Shizuku	3634	……ゆっくり休むといいわ、明日には動けるようになってると思うから……	Try your best to relax. You should be able to move again\ncome morning.

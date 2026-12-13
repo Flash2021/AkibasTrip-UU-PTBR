@@ -1,0 +1,150 @@
+4650	にぃに、無事でいてね。	Be safe out there, brotagonist
+4651	にぃにが抱えている事、志遠から聞いた。\n\nカティさんを守る為、がんばっているにぃには、\n妹からみても、とってもえらいと思うのです。\n\n絶対に無事でいてくれないと、ダメなんだからね。	I heard everything from Shion about what you were going through.\n\nSeeing you working hard to protect Kati, it makes me real proud as your sister.\n\nBut make sure you're safe and sound.
+4652	依頼：「妖精の忘れたオルゴール」についての確認	Status update: [A Fairy's Forgotten Music Box]
+4653	お前が受けている依頼の「妖精の忘れたオルゴール」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "A Fairy's Forgotten Music\nBox" request, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+4654	依頼：「妖精の絵本」についての確認	Status update: [A Fairy Picture Book]
+4655	お前が受けている依頼の「妖精の絵本」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "A Fairy Picture Book"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+4656	依頼：「祈ればきっと夢はかなう」についての確認	Status update: [A Dream is a Wish]
+4657	お前が受けている依頼の「祈ればきっと夢はかなう」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "A Dream is a Wish"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+4658	依頼：「裏社会からの誘い」についての確認	Status update: [Invite from the Black Market]
+4659	お前が受けている依頼の「裏社会からの誘い」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Invite from the Black\nMarket" request, the client sent a\nreminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with.
+4660	依頼：「裏取引」についての確認	Status update: [Shady Trade]
+4661	お前が受けている依頼の「裏取引」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Shady Trade" request,\nthe client sent a reminder. If you don't\nfinish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with.
+4662	依頼：「一緒に、たい焼き喰わないか？」についての確認	Status update: [Wanna Eat Some Taiyaki Together?]
+4663	お前が受けている依頼の「一緒に、たい焼き喰わないか？」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Wanna Eat Some Taiyaki\nTogether?" request, the client sent a\nreminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with.
+4664	依頼：「子どもは見ちゃダメ！」についての確認	Status update: [Not for the Kids!]
+4665	お前が受けている依頼の「子どもは見ちゃダメ！」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Not for the Kids!"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+4666	依頼：「ボクの抱き枕が隠された！」についての確認	Status update: [A Body Pillow-napping!]
+4667	お前が受けている依頼の「ボクの抱き枕が隠された！」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "A Body Pillow-napping!"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+4668	依頼：「幻のセル画を探し出せ！」についての確認	Status update: [The Greatest Animation Cell Ever!]
+4669	お前が受けている依頼の「幻のセル画を探し出せ！」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "The Greatest Animation\nCell Ever!" request, the client sent\na reminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+4670	依頼：「レトロPCをさがせ！」についての確認	Status update: [Going Bananas!]
+4671	お前が受けている依頼の「レトロPCをさがせ！」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Going Bananas!"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with.
+4672	依頼：「僕はツヨツヨのPCが欲しいんだ。」についての確認	Status update: [I Want a Buff PC]
+4673	お前が受けている依頼の「僕はツヨツヨのPCが欲しいんだ。」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "I Want a Buff PC"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with.
+4674	依頼：「イントル vs ADM 強いのはどっち！」についての確認	Status update: [Who's Stronger? Intol vs. ADM?!]
+4675	お前が受けている依頼の「イントル vs ADM 強いのはどっち！」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Who's Stronger? Intol\nvs. ADM?!" request, the client sent a\nreminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with.
+4676	依頼：「Re：ペイントから始まる秋葉原生活」についての確認	Status update: [Re:Paint - Starting Life in Akihabara]
+4677	お前が受けている依頼の「Re：ペイントから始まる秋葉原生活」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Re:Paint - Starting Life\nin Akihabara" request, the client sent a\nreminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+4678	依頼：「きゃるるん！ アイドルになりたい！」についての確認	Status update: [Twinkle Twinkle! I Wanna Become an Idol!]
+4679	お前が受けている依頼の「きゃるるん！ アイドルになりたい！」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Twinkle Twinkle! I Wanna\nBecome an Idol!" request, the client sent\na reminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with.
+4680	依頼：「コスプレイヤーの神髄とは」についての確認	Status update: [Essence of a Cosplayer]
+4681	お前が受けている依頼の「コスプレイヤーの神髄とは」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Essence of a Cosplayer"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with.
+4682	依頼：「日本最古のコスプレイヤー」についての確認	Status update: [Japan's Oldest Cosplayers]
+4683	お前が受けている依頼の「日本最古のコスプレイヤー」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Japan's Oldest Cosplayers"\nrequest, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with.
+4684	依頼：「オタサーの姫からの依頼」についての確認	Status update: [Request from the Otaku Circle Princess]
+4685	お前が受けている依頼の「オタサーの姫からの依頼」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。	Regarding your "Request from the Otaku\nCircle Princess" request, the client sent\na reminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with.
+4686	禅夜と自撮り	Selfie with Zenya
+4687	妖精の忘れたオルゴール	A Fairy's Forgotten Music Box
+4688	～おばあちゃん思いのJKからの呼び出し～	-Memories in a Song-
+4689	依頼主のおばあちゃん思いのJKに会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n女子高生がオルゴールが壊れてしまい悲しんでいる。\n秋葉原で修理に必要なパーツを探してほしいという依頼。\nそのオルゴールはフィンランドに所縁のあるものらしく、\n依頼主はアキバ自警団のカティを見かけ依頼をする事に決めたとの事。\nカティを同伴して依頼主の元へ向かって欲しい。	Your client is a female high school student. She's currently\nwaiting at the ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHer beloved grandmother's music box has broken, and she\nwants to look for the necessary parts to fix it in Akihabara.\nSeeing as the music box is from Finland, the client requests\nthe expertise of Kati from the Akiba Freedom Fighters. Go\nmeet up with Kati and head to the client.
+4690	妖精の絵本	A Fairy Picture Book
+4691	～古書を探してほしい～	-Help Find an Antique Book-
+4692	依頼主の外国人コレクターに会う。\n依頼主は~cffd700ff「中央通り南東」~cffffffffで待っている。\n\n依頼主はフィンランドに所縁のある古書を集める収集家。\n神田の古書店で、昔、フィンランドで作成された絵本が、\n秋葉原で取り扱われているとの情報を得たため探しに来たとの事。\nフィンランドに所縁がある為、カティの協力も得たい。\nカティを同伴して依頼主の元へ向かって欲しい。	Your client is a foreign collector and he's currently waiting\nfor you at ~cffd700ff[Main Street Southeast]~cffffffff.\n\nAn antique bookstore in Kanda notified your client that a\npicture book drawn in Finland was circulating Akihabara. As\nFinish books are the focus of his collection, he's eager to get\nhis hands on it. I'd like Kati to be on this as well since the\nbook is from Finland. Go with her and head to the client.
+4693	祈ればきっと夢はかなう	A Dream is a Wish
+4694	～私を励まして～	-Personal Pep Squad-
+4695	依頼主は声優を夢見て上京して来た女性。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n親友に声優になる夢を語ったところ反対され、ひどく落ち込んでしまった。\n親友とどうにか仲直りしたいし、夢も叶えたい。\nでも、その気力と勇気が湧いてこないのだという。\nもう一度、夢に向かいがんばれるように依頼者の背中を押してほしい。\n\nなお、依頼主は金髪のメイドを好んでおり、カティと一緒に過ごす事を望んでいる。\nカティを同伴して対象者の元へ向かって欲しい。	Your client is a woman who's just recently arrived in the\ncity. She's currently waiting at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nWhen the client told her best friend about her dream of\nbecoming a voice actor, her friend pooh-pooh'd the idea\nand now she's depressed. She'd like to reconcile with her\nfriend as well as make her dream come true, but lacks both\ncourage and motivation. Give her the push she needs!\n\n(As she likes blonde maids, she made a special request to\nhang out with Kati. Swing by and grab her before heading to\nthe target.)
+4696	裏社会からの誘い	Invite from the Black Market
+4697	～借金取りからの呼び出し～	-Call from the Debt Collector-
+4698	依頼主の借金取りと会う。\n依頼主は~cffd700ff「裏通り」~cffffffffで待っている\n\n借金取りは秋葉原にぼったくりのメイド喫茶を作ろうと考えている。\nそこで働いてくれる女の子をスカウトして来て欲しいという依頼。\nなお、イリーガルな依頼故、他言無用を願いたい。	Your client is a debt collector and is waiting along the\n ~cffd700ff[Side Streets]~cffffffff.\n\nThe debt collector wants to open up a clip joint maid café in\nAkihabara. The request is asking you to scout some girls\ninterested in working there. This has to stay on the down-low,\nthough, as it's...not exactly legal.
+4699	裏取引	Shady Trade
+4700	～裏グッズ製造者からの呼び出し～	-Call from an Underground Merch Maker-
+4701	依頼主の裏グッズ製造者に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n裏グッズ製造者は、昨今のアイドルブームに乗り一稼ぎしようと考え、\nオフィシャルの許可を得ない裏グッズの販売をもくろんでいる。\n依頼主は自分に代わってショップを巡り、\n商品の販売交渉をして欲しいとの事。	Your client is an underground merch maker. He's currently waiting\nat the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nThe current idol boom is raking in a lot of cash these days, so\nthe client's scheming to sell some unofficial merch. He wants\nyou to head to various shops in his place and try to set up a\ndeal on lining up his products.
+4702	一緒に、たい焼き喰わないか？	Wanna Eat Some Taiyaki Together?
+4703	～禅夜からの呼び出し～	-The Lone Wolf Calls For Friends-
+4704	依頼主の禅夜と一人で会う。\n依頼主は~cffd700ff「ラジオ会館周辺」~cffffffffで待っている。\n\n我が強い、高飛車なオタクだった為、他人との距離感が解らない。\nそもそも、友達と呼べる関係の知人を持った経験が無いため、\n作戦以外での付き合い方がよく分かっていない。\n彼なりに色々と考えた結果、依頼と言う形をとったとの事。	Your client is Zenya and you need meet with him alone.\nHe's currently waiting at the ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nHis strong and overbearing otaku personality has made it so\nhe can't understand why people keep their distance from him.\nHe claims he's got Level 1 EXP in friends, so he has no clue\nhow to hang with people outside of missions. He's thought up\na few ideas, and reached out with this request.
+4705	子どもは見ちゃダメ！	Not for the Kids!
+4706	～江口厨二からの呼び出し～	-Call from Chuuni Eguchi-
+4707	依頼主の江口厨二と会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n江口厨二は、秋葉原に眠ると言われている究極の\nエロ同人誌の噂を聞きつけ、それを手に入れたいと考えている。\n依頼主は自分に代わってエロ同人誌の情報を収集し、\nエロ同人誌を探し出してほしいとの事。	Your client is Chuuni Eguchi and he's currently waiting at\nthe ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHe heard an intriguing rumor that the ultimate 18+ fan comic is\nslumbering in Akihabara and is considering adding it to his\ncollection. Go in his place to search it out.
+4708	ボクの抱き枕が隠された！	A Body Pillow-napping!
+4709	～碓氷峠 英一からの呼び出し～	-Call from Eiichi Usuitoge-
+4710	夢を見た	I Saw A Dream
+4711	美少女と出会って恋に堕ちたい	I want to meet a beautiful girl and fall in love.
+4712	どうした？	The hell?
+4713	妄想が溢れて止まらなくなったか？	Fantasizing a bit much?
+4714	妄想と言うよりも夢を見た\n物凄い、美少女と出会う夢だったw	Not fantasy but a dream. It was a dream where I met real hottie lol
+4715	それはうらやましい夢だな	That's quite the envious dream.
+4716	夢で良かったな\n現実であったら即死だったw	Thank god it was a dream. If it were real, that's an insta-kill.
+4717	まあ、現実だったら話どころか\n目も合わせられないからな	Well, if it were real, I don't think I could look at her directly in the eyes.
+4718	オタクの悲しい性だなw	That's a sad fault for otakus lol
+4719	俺もそんな事になったら\n悶え死んでしまうだろう	Same here. If that were to happen, I would crash n' burn.
+4720	俺は、悶え死にたいw	I wanna crash n' burn lmao
+4721	うらやましいwww	Damn lmao
+4722	そんな夢すら\n見る事の出来ない俺ってwww	What's that say about me when I can't even dream about that kinda stuff rofl
+4723	でも、そんな事は夢や\n妄想だけにしておけよ	But, y'know, leave all that shit in your dreams and fantasy.
+4724	現実でそんなことしたら事案だからなｗ	It would be a real issue if were to happen in real lifee.
+4725	最近ヤバくね？	Isn't It Crazy Right Now?
+4726	最近のアキバ、ちょっとヤバくね？	Akib'as real wild right now, huh?
+4727	あの街がヤバいの定期ｗ	That town's always been wild. C'mon.
+4728	今更何を？って感じだろ	Now you realize it?
+4729	いや、そういうヤバさじゃない\nなんか、殺伐としている感じ	No, I'm not talking like that. Like, you can feel the blood lust.
+4730	初回限定グッズか、\nレアものでも掘り出されたんじゃね？	Probably limited first-edition merch or someone dug something mad rare,
+4731	いやいやいや、そうじゃないって\nなんか怖い感じなんだよ	Nah, that's not it either. I'm talking real scary shit.
+4732	まあいつも、ある意味で怖い感じではある	Well, it is the norm, so I guess you can call it scary.
+4733	またまた。都市伝説を真に受けて\nビビッてるだけじゃないの？	Now, now. Maybe you just took the urban legend stuff too seriously and are shaken up a bit?
+4734	そうなのかもしれないが、ともかく、\nなんか雰囲気がピリピリしてるだよ	Maybe, but everything's real tense right now.
+4735	都市伝説で言われている計画が\nいよいよ実行されるのか？	Could it be that urban legend project is finally getting off the ground?
+4736	アキバ崩壊の危機？　事件発生の予感？	Danger of Akiba collapsing? Is this a prediction of an event happening?
+4737	そうであっても、俺は、\nグッズが買えるなら問題ない	Even if that were true, as long as I can get my merch, I'm good.
+4738	俺は、ライブに行けるなら問題ない	As long as I can attend concerts, I'm good.
+4739	そういえば、自警団の奴が街中で暴れてたな	Now that you mention it, I did see the Freedom Fighters throwing hands.
+4740	自警団、何やってんだよ	The hell are they doing?
+4741	自警団が暴れてどうする。自警しろ。	Why are they causing trouble? They should just turn themselves in.
+4742	ともかく、アキバに行ったら気を付けろ\nいつもと雰囲気が違うんだから	Either way, watch your backs when you go to Akiba. It definitely doesn't feel the same.
+4743	【緊急】アキバが修羅の国に【事態】	[Breaking] Akiba Turning Into a Catastrophic Area
+4744	おいおいどうなってるんだ！\nアキバ駅前でどんどん人が倒れてる！	WTF?! What's going on?! Tons of people are knocked out in front of the Akiba station.
+4745	ニュース速報来た！	We just got more info!
+4746	何？　何か起こってるの？\n何かの事件？	What? What's going on? What's taking place right now?
+4747	わからない。\nさっきからサイレン鳴りまくりだ。	I dunno. All I'm hearing are sirens nonstop.
+4748	あっちこっちで、\nケンカが起こっているみたい	Seems like fights are breaking out left and right.
+4749	ケンカじゃなくて、おかしくなった人が\n他の人を襲っている感じ？	There not even fights but just crazy people attacking others.
+4750	やｂい、俺も駅のちかくにいｒ	Shit, I'm also near the stasjetoiawj
+4751	かｙ、うｍ\nおいぷみお！\nメディック！　メディーック！	Hey! Youthaewr;e? Medic! Medicc!
+4752	畜生、無茶しやがってでござる……	Damn, they're really putting themselves in danger…
+4753	いや、マジでぷみお、ヤバくねーか？	No, but seriously, isn't Pumio in mad danger?
+4754	まだライブカメラ生きてるよ。\nホントに人がたくさん倒れてる	The live camera feed is still live. For real, tons of people are collapsing.
+4755	うわ、ひどい……。\n映画の撮影じゃないの？	Shit, that looks awful… You sure this isn't some movie filming?
+4756	ねえ、何が起こってるのコレ？\n本当に事件起きてるじゃない！	Hey, what's really going on? Maybe some incident is taking place!
+4757	いや、事件そのものは前から\n起こってたんだよ、きっと	No, it's been happeninng well before what's going on right now.
+4758	それがここにきて、目に見える形で\n表面化しただけなのかもしれない	Everything might've been happening behind the scenes and this is the first time we all get to see it physically.
+4759	だからって、いきなりだろコレ！\nアキバはどうなっちゃうんだよ！？	But this is all too fast, you know?! What's gonnan happen to Akiba/!
+4760	倒れている人たち、\n助けにいけないかな？	Can we go help those that have fallen over?
+4761	やめときなよ。\nミイラ取りがミイラになるわよ	I wouldn't go. You're just gonna end up just like them.
+4762	くそ、何か情けないな	Fuck, this really pisses me off.
+4763	いつもヒーローになった妄想してるけど、\nいざとなったら、何の役にも立ちやしない	I always fantasized about beinng a hero, bbut when the time comes, I'm no use at all.
+4764	いやだよ……私たちのアキバ、\nこんな形で終わっちゃうの？	No way… There's no way our Akiba would end like this.
+4765	……信じるしかないでしょ	…We just gotta believe.
+4766	何を？	Believe in what?
+4767	ホンモノのヒーローが、\nアキバを何とかしてくれること	That a real hero willl do something about Akiba.
+4768	見た感じ、警察とか、\n手に負えないみたいだし	From the looks of it, the cops can't even handle them.
+4769	本当にヒーロー頼みだな、こりゃあ	Man, where's a signal when you need one?
+4770	依頼主の碓氷峠 英一に会う。\n依頼主は~cffd700ff「ジャンク通り」~cffffffffで待っている。\n\n碓氷峠 英一は、抱き枕の愛好家である。\nしかし、彼女からその趣味は理解されておらず、ある日、使用中を彼女に見つかってしまった。\n激怒した彼女は抱き枕を処分するといって、抱き枕を持って秋葉原に向かったのだという。\n\n碓氷峠 英一は、今、絶望の淵に立っている。\n是非とも彼女の手から、愛用の抱き枕を取り戻してほしいとの事。	Your client is Eiichi Usuitoge and he's impatiently waiting on ~cffd700ff[Junk Street]~cffffffff.\n\nEiichi is a connoisseur of body pillows, but unfortunately his\ngirlfriend just can't seem to understand his hobby. One day, \nshe caught him in the act and, in a rage, swiped his favorite\npillow, claiming she'd destroy it. Apparently, she's brought\nit to Akihabara.\n\nEiichi Usuitoge is teetering on the precipice of despair.\nGet his treasured pillow from his girlfriend!
+4771	幻のセル画を探し出せ！	The Greatest Animation Cell Ever!
+4772	～ヨミー＆ヤミーからの呼び出し～	-Call from Yomee and Yamee-
+4773	依頼主のヨミー＆ヤミーに会う。\n依頼主は~cffd700ff「秋葉原公園」~cffffffffで待っている。\n\nヨミー＆ヤミーが秋葉原に出回ったと噂される、\nレアなセル画を探している。\nそのレアなセル画探しを協力して欲しいという依頼。\n\n彼らは表向きコスプレイヤーとして活躍しているが、\n珍しいお宝を乱暴な手段で収集する、\n迷惑コレクターとしての側面もある。\n\n十分注意して依頼にあたって欲しい。	Your clients are Yomee and Yamee. They're currently waiting at\n~cffd700ff[Akihabara Park]~cffffffff.\n\nYomee and Yamee are hunting down an illusive animation cell\nhiding in the depths of Akihabara and request your assistance\nin the search.\n\nOfficially they're cosplayers, but everyone knows they're really\na pair of problematic collectors who will use dirty tactics to\nobtain rare treasure. Better keep eyes on them at all times\nduring this request.
+4774	レトロPCをさがせ！	Going Bananas!
+4775	～鳳凰ＩＮ客間からの呼び出し～	-Call from Kyakuma IN Houou-
+4776	鳳凰ＩＮ客間に会う。\n依頼主は~cffd700ff「ラジオ会館周辺」~cffffffffで待っている。\n\n鳳凰ＩＮ客間 が秋葉原のどこかにあるという\nレトロパソコン「IPM5100」を探しているので協力して欲しいという依頼。\n\nIPM5100が実際にあるのかどうかは解らないが、\n話を聞き、その上で対処をして欲しい。	Your client is Kyakuma IN Houou and he's currently waiting at\nthe ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nThe request is asking you to help him search for a retro PC,\nthe IPM5100, which is located somewhere in Akihabara.\n\nThere's no evidence that the IPM5100 actually exists,  but\nhear him out and see if you can do anything.
+4777	僕はツヨツヨのPCが欲しいんだ。	I Want a Buff PC
+4778	～アマゲーマー真一からの呼び出し～	-Call from Amateur Gamer Shinichi-
+4779	依頼主のアマゲーマー真一に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\nアマゲーマー真一は、PCのスペックに満足していない。\nPCスペックを満足行く物にする為に、\nPCパーツの購入に協力して欲しいという依頼。\n\n店員に話を聞き、アマゲーマー真一に\nおススメのパーツを伝えて欲しい。	Your client is Amateur Gamer Shinichi and he's currently waiting\nat the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nShinichi's PC is not up to his "exacting" specs, so he's looking\nfor help determining which parts to purchase.\n\nListen to the clerks and let him know which parts to recommend.
+4780	イントル vs ADM 強いのはどっち！	Who's Stronger? Intol vs. ADM?!
+4781	～ジャンク通りの通行人からの依頼～	-Tech Wars-
+4782	~cffd700ff「ジャンク通り」~cffffffffで男性二人がケンカをしている。\nそのケンカの仲裁を行って欲しいという依頼。\n\nその二人の男性は自作PCのマニアらしいのだが、\n自分の好きなCPUがそれぞれ異なる事からケンカに発展した。\n両方の言い分を聞いたうえで、対処を行って欲しい。	Two men are locked in heated debate on ~cffd700ff[Junk Street]~cffffffff.\n\nWord is, those two have...differing opinions on PC specs and\nare determind to defend their favorite. Listen to their fanatical\nranting and take care of the situation.
+4783	きゃるるん！ アイドルになりたい！	Twinkle Twinkle! I Wanna Become an Idol!
+4784	～プリティー王国の姫 プリプリぷり子からの呼び出し～	- The Princess of Prettie Kingdom Chooses You-
+4785	プリティー王国の姫 プリプリぷり子に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n依頼主はプリティー王国からやってきて、\nアイドルになりたいと言っている。\nどうにかしてアイドルにして欲しいという依頼。\n\nプリティー王国が実在するかは不明だが、\n国際問題に発展する可能性がある為注意して欲しい。\n\n\nどうやら依頼主はアイドルになりたい？らしい。\n性格のクセが強すぎて、何を言っていたかよく分かっていないが、\nとりあえず~cffd700ff「電気街口広場」~cffffffffに居るアイドルに話を聞いてみよう。	Your client is the princess of the Prettie Kingdom, Puriko Puri\nPuri. She can be found at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nShe claims to be from the Prettie Kingdom -- who knows if\nthat's true or not -- and wants to become an idol. It's up to\nyou to make that happen...somehow.\n\nOn the off chance Prettie Kingdom actually exists, this could\nbecome an international incident if you don't handle this with\nwhatever tact you can muster.\n\nShe's a bit of a handful, and I'm not sure what she's trying to\nsay, but take her to speak with the idols hanging around the\n~cffd700ff[Electric Town Plaza]~cffffffff.
+4786	コスプレイヤーの神髄とは	Essence of a Cosplayer
+4787	～コスプレイヤー ポール・オタンヌからの呼び出し～	-Call from the Cosplayer, Paul Otanne-
+4788	依頼主のポール・オタンヌに会う。\n依頼主は~cffd700ff「秋葉原公園」~cffffffffで待っている。\n\n彼は超天然派のコスプレイヤー。\n様々なキャラになりきる事を信条とし世界的評価を得ている。\nそんな彼が新たな新天地を切り開こうと秋葉原へやって来た。\nその新天地を開くべく、彼のコスプレ活動に協力してほしいという依頼。\n\n彼は特段気難しい性格なので、十分に注意を払って欲しい。	Your client is Paul Otanne and he's currently waiting at ~cffd700ff[Akihabara Park]~cffffffff.\n\nNow this guy is a world-famous cosplayer. He lives to step \ninto the characters he cosplays. He's hoping to expand to a \nnew zone and as such has arrived in Akihabara. The request \nis for assistance scoping out this new territory.\n\nHe's fairly difficult to deal with so stay on your toes.
+4789	日本最古のコスプレイヤー	Japan's Oldest Cosplayers
+4790	～フサエ＆チヨコからの呼び出し～	-The Bloom of Youth-
+4791	依頼主のフサエ＆チヨコに会う。\n依頼主は~cffd700ff「ジャンク通り」~cffffffffで待っている。\n\nフサエ＆チヨコは、日々失われてゆく若さと美貌に悩んでいる。\nこの若さと美貌が完全に失われてしまう前に、\nもう一花咲かせたいという依頼。\n\n何か良からぬ事を計画している可能性がある。\n注意してあたって欲しい。	Your clients are Fusae and Chiyoko. They're currently waiting\non ~cffd700ff[Junk Street]~cffffffff.\n\nFusae and Chiyoko are troubled by their fading youth and\nbeauty. All they want is the chance to bloom once more\nbefore time takes it all away from them. There's a possibility\nthat they might be plotting something. Eyes up.
+4792	オタサーの姫からの依頼	Request from the Otaku Circle Princess
+4793	～オタサーの姫からの呼び出し～	-Main Heroine Troubles-
+4794	依頼主のオタサーの姫に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\nオタサーの姫はサークル仲間の男性からモテモテで困っている。\n依頼主のモテ過ぎる状況を解決してほしいという依頼。\n\n依頼主は時間をずらして男性たちと待ち合わせの約束をしている。\nそこに付き合う事でトラブルを未然に防いで欲しい。	Your client is an otaku circle princess and she's currently waiting\nat the ~cffd700ff[Electric Town Exit]~cffffffff.\n\nSeems the male members of her club are fawning over her a\nbit too much and she'd like to get them off her back.\n\nThe client has promised to meet the men one hour apart. She\nwants you to watch over her and make sure there's no trouble.
+4795	100人組手	100-Man Kumite
+4796	～アントワネットからの招待～	-Invitation from Antoinette-
+4797	招待者のアントワネットと会う。\n招待者は~cffd700ff「空中闘技場」~cffffffffで待っている。\n\n招待者は秋葉原の危機に際し、力を貸したいと考えた。\nそこで招待者は協力者を募り、特訓の場を用意した。\nもし、戦いに際し、力不足を感じたのであれば特訓に参加して欲しい。	Antoinette is currently waiting for you at the ~cffd700ff[Battle Arena]~cffffffff.\n\nIt seems Antoinette would like to help with the threat against\nAkihabara, so she's recruited volunteers and prepared a\nspecial test. Need a boost in strength? Go take part in her\ntrial.
+4798	オルゴールのパーツ探し	Searching for Music Box Parts
+4799	依頼主のおばあちゃん思いのJKに会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n女子高生がオルゴールが壊れてしまい悲しんでいる。\n秋葉原で修理に必要なパーツを探してほしいという依頼。\nそのオルゴールはフィンランドに所縁のあるものらしく、\n依頼主はカティを見かけ依頼をする事に決めたとの事。\nカティを同伴して依頼主の元へ向かって欲しい。	Your client is a female high school student who thinks highly of\nher grandmother. She's currently waiting at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHer beloved grandmother's music box has broken, and she\nwants to look for the necessary parts to fix it in Akihabara.\nSeeing as the music box is from Finland, the client requests\nthe expertise of Kati from the Akiba Freedom Fighters. Go\nmeet up with Kati and head to the client.

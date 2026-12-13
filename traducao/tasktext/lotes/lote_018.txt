@@ -1,0 +1,250 @@
+4500	聞いたぞ。君はアキハバラを荒らす\nモンスターと戦ってるんだって？\nリアルＲＰＧの勇者だな！	I heard that you're fighting the monsters that have been ravaging\nAkihabara. You're like some kinda hero in an RPG!
+4501	アキバは発売日に\n週刊誌を拾い集めるのに\nもってこいの場所なのさ。クヒヒヒッ。	It's awesome how you're always guaranteed that all the weekly\nmagazines'll come out on their release date. No delays or nothin'.\nHeh heh heh heh.
+4502	仲間に聞いたぜアンタ。\n街のためにバケモノと戦ってんだろ？\n負けんじゃねえぞ。クヒヒッ。	I heard from my friends, kid. You fightin' the monsters for the sake of\nthe city? Keep up the good fight, heh heh heh. 
+4503	アキバで女の子のアイドルは\nたくさん活躍してるけど、男性アイドルは\nあんまりいないのよねー。なんでだろ？	There's a ton of female idols in Akiba, but not so many male ones...\nI wonder why that is?
+4504	自警団のマスターってちょっと妖しい\n感じよね。彼を主役した薄い本を\n作っちゃおうかしらうふふふふ……	The Freedom Fighters' leader has this mysterious aura going on.\nMaybe I should draw a fan comic with him as the lead... Hee hee hee.
+4505	さっき無理やり絵を売りつけられそうに\nなったわ。必要ないって言ってんのに\nしつこいんだから！	I was almost forced into buying one stupid-looking piece of art. I keep\ntelling them, "I don't need it! I don't need it!" but they keep insisting!\nIt's so annoying. 
+4506	駅前には生鮮食品を売ってる店は\n少ないのよね。隣駅のアメ横まで行けば\nお店もたくさんあるんだけど……	There's not many fresh food shops in front of stations, but it's not like\nit's a long walk from there to get some. 
+4507	長居できる喫茶店の数が少ないのが\n困りものよ～。お客のほとんどが\n商談だゲームだで…落ち着かないのよねぇ。	It really bothers me that there aren't many cafés where I feel like I can\njust sit back. It's all business talk or talk about games... I can't relax.
+4508	今度は知り合いみんなで秋葉原に\n行こうって話してるのよ。オバちゃんパワーで\n値切りまくってやろうかしら。	I'd like to bring my friends to Akihabara next time. May we use our\nyears of wisdom to haggle for the best prices possible! Hee. 
+4509	フーム。この街に住んでる人も\n“エドッコ”って呼んじゃっても\nいいんデスか？	I learn to call people born to Tokyo "Edokko" because Tokyo was Edo.\nIs true? 
+4510	駅前を歩いているといつも\n絵をススメられます。絵のことは\nわからないので断ってますケド・・・・・・	Whenever I walk in front of station, someone recommends picture.\nI no know much art so I decline...
+4511	<last>だな……\n恨みしかないぜ。追い出してやる！	<last>... No hard feelings, man, but you gotta go!
+4512	あれ、<last>？\nまだこの街にいたんだ。	Huh, <last>? You're still in this city?
+4513	<last>かよ。\n向こう行けよ。飯がまずくなる。	It's you, <last>.\nStep off. You're making my food taste like crap.
+4514	噂の<last>を見れるとは。\n気分が良いナ。フホホホホホ。	Who knew I get chance to see <last>... I so happy. 
+4515	フホホホホ……\nハァ～。<last>に会うなんて……	Hee hee hee! Aaah, I finally got to meet <last>!
+4516	うーん、遅いなー。	Hmm. He's late.
+4517	ナンパなら、お・こ・と・わ・り！	If you're trying to pick me up, then bye bye. 
+4518	今日の所は帰って、「とれ・これ」を\nやろうかしら。	Maybe I should just go home for today and play some KanKanKolle.
+4519	最近、「とれ・これ」ってゲームが流行ってる\nらしいけど、どんなゲームなのかしら。	KanKanKolle seems really popular right now. I wonder what kind of\ngame it is?
+4520	「目盛り」とかいうパソコンに使うものを\n探してるんだけど、どこで売ってるのかしら？	I'm trying to find this computer part called a '1 Terror Bite Harden\nDisc Drive'. Do you know where they sell those?
+4521	私の大好きな声優さんに似た人を見かけたの。\n本人なのかしら？	I saw a person who looked awfully similar to a voice actor I love.\nI wonder...
+4522	ここらへんで、美味しいケバブがあるって\n聞いたんだけど、どこかしら？	I heard there were some delicious kebabs around here.\nI wonder where I can find some. 
+4523	買い物かあ。あたしも、\n新しいシューズでも見に行こうかなあ。	Shopping, huh? Maybe I should go check out some new shoes.
+4524	窮鼠猫をかむってな。\n追いつめられた相手は何をしてくるか\nわからねぇ。用心しろよ……	Cornered animals are gonna bite ya'. Best to stay on your toes.
+4525	最近コソコソと私たちの営業活動を\n邪魔する人たちがいるって噂に\nなっていのよ。\n	There were rumors of someone trying to destroy our company.
+4526	ワナを張ってみたら、まさか、\n噂に高い<last>さんだったなんてね。	Who would've guessed it would be the famous <last> himself.
+4527	だからといって、私達は容赦しないわよ。	Don't think we'll go easy on you. 
+4528	アキ通の１ページを獲得したのは\nヤクワイアに決定！	YACQUIRE has claimed the feature in Akitsu!
+4529	いやー、\n徹夜をおして出場した甲斐があったよ。	Man, even though we spent all night on this only to lose,\nit was well worth it to enter.
+4530	こりゃ明日は全身筋肉痛コースだな。	This is gonna hurt tomorrow morning!
+4531	優勝できてヨカッターーー！！！	Thank goodness we woooooon!!!
+4532	や、やめろよっ！	S-stop!
+4533	うひゃぁぁ～～～。	WHOOOOAAAA.
+4534	ちょっとヤメテ！	Please stop!
+4535	全裸は勘弁して下さ～～い。	Please, don't completely strip me. Partial's fine, but I don't like my butt!
+4536	中央通り南西は、これで大丈夫だろう	Main Street Southwest should be okay now.
+4537	中央通り北西は、これで大丈夫だろう	Main Street Northwest should be okay now.
+4538	中央通り北東は、これで大丈夫だろう	Main Street Northeast should be okay now.
+4539	中央通り南東は、これで大丈夫だろう	Main Street Southeast should be okay now.
+4540	「ラジオ会館周辺」、「電気街口広場」	Radio Kaikan Area, Electric Town Plaza...
+4541	「ジャンク通り」、「ＵＤ＋」	...Junk Street, UD+...
+4542	「秋葉原公園」、「昭和通り改札口」	...Akihabara Park and the Showa Street exit from Akihabara Station.
+4543	この６箇所を重点的に\n見回りって欲しい。	I want you to patrol these six locations.
+4544	３組ほど懲らしめたら戻ってきてくれ。	If you manage to knock some sense into at least three groups,\ncome back here.
+4545	君たち、通行の迷惑だから帰ってくれ！	You're messing the traffic, so get out of here!
+4546	君たちイイ子だから帰ろうね	I know you guys are good kids, so run along now.
+4547	ジャマ！オレ、オマエタチ、オイダス！	Nuisance! Me throw you out!
+4548	（なんて言おう……）	(How should I say this?)
+4549	１組目の迷惑な集団を追っ払った	Knocked some sense into one group of delinquents!
+4550	２組目の迷惑な集団を追っ払った	Knocked some sense into two groups of delinquents!
+4551	３組目の迷惑な集団を追っ払った	Knocked some sense into three groups of delinquents!
+4552	依頼主に報告しに行こう	Time to go report to the client. 
+4553	最初は、「中央通り南東」にある\n『ハニートースト』。	The first one is of the honey toast on Main Street Southeast.
+4554	次は、「秋葉原公園」の『ホットドッグ』。	Next is of the hot dog in Akihabara Park.
+4555	次は、「空中闘技場」の『団子』。	Next is of the dumplings at the Outdoor Battle Arena. 
+4556	最後は、「中央通り南西」の\n『ゴーゴーカレーのゴリラ』。	Finally, I need a shot of the GO!GO!CURRY Akihabara No.1 Store\ngorilla on Main Street Southwest.
+4557	１枚目のハニートーストは、見ただけで\nにおいまで伝わってくるようだね。	I can smell the honey just by looking at the first shot of the\nhoney toast.
+4558	２枚目のホットドッグは……。	And the second shot with the hot dog is...
+4559	『ハニートースト』は、\n「中央通り南東」の「パセラ前」にあるよ。	The honey toast ad can be found in front of Pasela on Main Street\nSoutheast.
+4560	『ホットドッグ』は、「秋葉原公園」にある。	The hot dog can be found in Akihabara Park.
+4561	『団子』は、「空中闘技場」に\nあるらしいね。	The dumplings can be found at the Outdoor Battle Arena.
+4562	『ゴーゴーカレーのゴリラ』は、\n「中央通り南西」にあるよ。	The GO!GO!CURRY Akihabara No.1 Store gorilla can be found on\nMain Street Southwest.
+4563	最初の看板は、「中央通り南西」の\n「ソフマップ」のストプリ看板だ。	The first Striprism ad can be found at the sofmap on Main Street\nSouthwest.
+4564	次の看板は、「中央通り北東」の\n「とらのあな」にある看板だ。\n秋葉原店Aにあるほうな。	The next ad can be found at the TORANOANA on Main Street\nNortheast. It's on the Akihabara Store A side.
+4565	この２箇所を写真に収めて、\nオレに見せてくれ。	Grab these two shots and show them to me, if you would.
+4566	最初は、「ジャンク通り」にある\n『コインパーキング精算機』。	The first one is the Parking Fare Adjustment Machine on Junk Street.
+4567	次は、「ラジオ会館周辺」の\n『宝くじ販売所』。\nこれは正面から撮影してくれよ。	The next item is the Raffle Stand at the Radio Kaikan area.\nTake it from the front.
+4568	次は、「秋葉原公園」の『郵便ポスト』。	Next is the mailbox at Akihabara Park.
+4569	最後は、「ヨドバシカメラ周辺」の\n『壁のパンダ絵』だ。	Last one is the Wall Mural of a Panda in the Yodobashi Camera Area.
+4570	１枚目の精算機は、こう……\n玄人好みの色気があるな。\nフフフ。	Ah, so here's the Parking Fare Adjustment machine.
+4571	２枚目の宝くじ販売所は……。	The second shot's of the raffle stand.
+4572	『コインパーキング精算機』は、\n「ジャンク通り」にあるぞ。	The Parking Fare Adjustment Machine is on Junk Street.
+4573	『宝くじ販売所』は、「ラジオ会館周辺」の\n中央通りの方へ向かえばあるはずだ。\n正面から撮ってくれよ。	Go towards Main Street at the Radio Kaikan Area and you should\nfind the raffle stand. Make sure you take it from the front.
+4574	『郵便ポスト』は、「秋葉原公園」の\n「ゴーゴーカレー」のすぐ近くにあるぞ。	The mailbox is right next to GO!GO!CURRY Akihabara No.1 Store\nin Akihabara Park.
+4575	『壁のパンダ絵』は、「ヨドバシカメラ周辺」の\nヨドバシカメラ側へ行って、壁をよく見れば\nあるはずだ。	The Wall Mural of a Panda in the Yodobashi Camera Area can be\nfound along the wall. 
+4576	通行人の迷惑を考えろ！邪魔なんだよ！	Think about the people walking by! You guys are in the way!
+4577	はいはい、邪魔だからお家に帰ってね	Yes , you are being a bother so please go on home.
+4578	オマエラ、ジャマ！オイダス、オマエラ！	You, in the way! Shoo, you!
+4579	うるせえ！このブタ野郎！\n邪魔なのはてめぇだよ！\nとっとと失せろや！	Shut up, you sick pig! You're the one who's in the way!\nGet the hell out of our faces!
+4580	通行の邪魔になるから解散してね	You guys are disturbing the traffic, so keep it going.
+4581	邪魔、邪魔、人の迷惑を考えないとね	C'mon, get the hell outta here. You gotta think about the others.
+4582	オイダス、オマエラ！オレ、ツヨイ！	Move, you! Me, strong!
+4583	は？なに言ってくれてんの！？\n邪魔なのはてめぇだよ！\n２秒で消えろや！	Huh? What the hell you saying?! You're the one who's bothering us!\nYou better be gone next time I turn around!
+4584	お願い致します。\nどうか澪朗様を救い出して、\nワタクシたちを会わせて下さいまし。	I beg of you. Please rescue Lolio and let us see each other.
+4585	ウチのボンに色目を仕掛けてきたのは\nお前の所のメス猫じゃ。	The one who put the moves on first was that little whore. 
+4586	そこ行くあなたの～	YOU! WALKING RIGHT THERE!
+4587	前途を祝して～	LET'S CELEBRATE YOUR FUTUUUURE!
+4588	ウリャ！	HAAAAAAAAH! CELEBRATION!
+4589	オイ！	Hey!
+4590	みんな迷惑してるからやめてください	You're causing problems for everyone, so please, stop. 
+4591	ありがとうございます	Thank you very much
+4592	（なんて言おうか……）	(What should I say?)
+4593	迷惑？	Trouble?
+4594	何を言ってるんだよ。	What do you mean?
+4595	僕の応援によって\nみんな元気に活動できてるんだよ。	It's thanks to my cheering that everyone feels okay right now. 
+4596	こんなくそったれな\n社会に対して僕のような人間が	In this shit world full of shit humans, I'm just a lone individual,\na lone wolf, doing my best to transfer my passion to others...
+4597	世の中を元気にしようって\n熱い気持ちでオタ芸を打ってるんだ。	...to my fellow otaku brethren, who fight the good fight on a daily basis.
+4598	むしろ感謝されることあれど	You should be thanking me instead.
+4599	迷惑がられるいわれはない。	I'm just trying to help.
+4600	そんな自己中心的な考えがダメだ	That's pretty self-centered of you.
+4601	確かに……	I agree.
+4602	僕に説教をしようっていうのかい？	Are you trying to lecture me?
+4603	いいだろう。	Fine.
+4604	そんなに言うなら\n僕以上の熱い踊りで納得させるんだな！	If you insist upon lecturing me, then prove that you are worthy!\nShow me your passion! Show me your dance!
+4605	わかったかい？	You get it?
+4606	わかったなら\nさっさとどこかへ行くといい。	If you get it, then move along.
+4607	僕はまだオタ芸を打つのに\n忙しいからさ。	I'm busy doing my cheers in support of my fellow otaku. 
+4608	ああ、ありがたく思うといい。	Yeah, you can thank me later.
+4609	やめろよ～！	Stop!
+4610	僕への挑戦と受け取った！	A CHALLENGE OF PASSION, IS IT? CHALLENGE ACCEPTEEEED!
+4611	もう少し大人しくするよ……	I'll make sure to behave...
+4612	デュフフ……\n今日も大漁大漁……	Pffft hu hu hu hu... So many big fish today.
+4613	……おぉ！\nこれなんてチラッと見えてるでござる。	...Oooh! This one doth reveal what lies up her skirt!
+4614	何が見えてるの？	What do you see?
+4615	お前か、盗撮しているやつは	Are you peeping up skirts?
+4616	それオレにも見せて！	SHOW. IT. TO. ME. 
+4617	お、お主には関係ないでござる！	This hath nothing to do with thee!
+4618	拙者は忙しいであるため\nこれにて失礼する！	Now, I am quite busy, if thou wouldst excuse me!
+4619	なっ！？	What?!
+4620	何を言っているのか\n拙者には理解しかねるのだが……	I canst understand nary a single word thou doth speak...
+4621	証拠がある、そこに	Evidence is everything in court.
+4622	盗撮は良くないぞ	Peeping is wrong, you know. 
+4623	証拠も何も、\n他の人の手に渡っていない以上	With 'r without evidence, as long as it hath not gotten into\nanybody's hands...
+4624	拙者は無実でござる！	Forsooth, I am innocent!
+4625	お主がこれを奪おうというのなら\n断固として拒否する！	If thou shouldst try to take these from me, I shalt firmly decline!
+4626	せ、拙者が撮っている写真に\nたまたま人が映っているだけだ！	Mine photos merely depict people through happenstance. 'Twas the\nbackground imagery I didst seek!
+4627	それを盗撮だなんて言いがかり	To accuse me of peeping in such circumstance...
+4628	やめていただきたい！	i wouldst ask that thou stoppeth right thither!
+4629	それを邪魔すると言うのなら\n拙者の全身全霊をかけて	If thou still insisteth on getting in mine way, then I hast nary a choice\nbut to go with mine entire corse and soul and...
+4630	抗うでござる！	Defend mineself!
+4631	え？　い、いやでござる！	Huh? N-no, I doth not wish 't!
+4632	これは拙者が苦労して手に入れた\n至宝の一枚。	This is mine one treasure, bestowed upon me after many long struggles...
+4633	そう易々と他人には見せないでござる。	I canst nary bequeath it to another so readily!
+4634	どぅふ、押すなでござる！	Oof, prithee do not push!
+4635	拙者の邪魔をするなでござる！	Do not placeth thyself in mine aroint!
+4636	ここは危険な場所でござるー！	This place doth carry with 't much danger!
+4637	ねぇねぇ。	Hey, hey.
+4638	リフレどうですか～♪	How about a little refreshment to make your day? ♪
+4639	他の子よりも\nちょっぴり過激⑭なサービス……	I've got to warn you, though, my kind of service is a\nlittle...intense. ⑭ At least compared to others. 
+4640	しちゃいますよぉ☆	And I'd like to extend this offer just. For. You. ☆
+4641	マジ、お願いします！	Please do!
+4642	サ、サービス？　……ごくり	S-service? ...*gulp*...
+4643	それって、健全なサービスじゃないよね？	So how 'refreshing' will this service be?
+4644	え、……ええ。	O-okay...
+4645	任せてよ♪	Leave everything to me. ☆
+4646	ちなみに、ちゃんとお金持ってる？\nタダじゃ何もできないよ？	Speaking of which, do you have money on hand? Can't give you\nextra-special service of any kind if you don't have any.
+4647	あ、持ってねえや	Oh, I really don't have any.
+4648	じゃ、いいや。基本無料にしてよ	C'mon, a freebie's not so bad once in a while. 
+4649	はい、バイバイ～⑭	Hee hee... BUH-byyye. ⑭
+4650	貧乏人には興味ないの☆	I have no interest in bums. ☆
+4651	お金貯めてから来てねぇ♪	Come back when you've saved up, okay? ♪
+4652	は？	Huh?
+4653	まじで何言ってんの？	What the hell are you talking about?
+4654	基本無料が流行ってるかしらないけど	I don't know what backwater, coupon-happy, cockroach infested holes\nin the wall you've been hanging out at, but...
+4655	この私のサービスが\nタダでできるわけないでしょ？	...my services are never free. Ever.
+4656	はぁ……。\nこれだから……。	That's why...*sigh*... 
+4657	まあ、いいわ。	Whatever.
+4658	サービスしてほしければ\nお金貯めてから来なさい。	Look, if you want my services, then go save up some cash.
+4659	じゃあね～☆	Later. ☆
+4660	興味津々……といったところかな？	So I can say you're...very interested?
+4661	きちんとお金払ってくれるなら\nあんなこと⑭やこんなこと⑭だって……	If you can pay, then we can do this... ⑭ Aaah! ...and do that... ⑭ Mmm...
+4662	あとは実際に……ね？♪	And then we can... You catch my drift? ☆
+4663	それは犯罪の香り！	I can smell something illegal!
+4664	あ、用事思い出した	Oh, I just remembered something...
+4665	な、何を言ってるのよ？	Run that by me again?
+4666	犯罪も何もないわ。	This isn't illegal.
+4667	何をするかなんて\n具体的には言ってないでしょ？	I never specified what I was GOING to do, did I?
+4668	それとも何かしら？	What's going on in that puny little brain of yours? Hmm...
+4669	そっちが勝手に変な想像したんじゃない？	What kind of...strange...things are you imagining?
+4670	まったく言いがかりも甚だしいわ！	Really, this is quite the accusation!
+4671	言い訳はいいから、そんなことやめようね	No excuses. We gotta stop this now.
+4672	何を焦ってるの？	What are you so worried about?
+4673	何よ！	What?!
+4674	事情も知らないのに私に指図しないでよ！	Don't go ordering me around when you have no idea what you're\ntalking about!
+4675	もう頭来た！	Now I'm pissed off!
+4676	ボッコボコにしてやる！	I'll shut that little mouth of yours by force if I must!
+4677	あ、焦ってなんかいないし！	I-I'm not worried! Really!
+4678	そんなことやめろとか\n言いたいんでしょうけど……	I'm pretty sure you'd love it if I called it quits with the small talk,\nbut...
+4679	私を注意したいなら\n力ずくで止めることね！	If you want to stop me, then be prepared, because I play dirty. 
+4680	そ、そう。	I-I see.
+4681	また、気が向いたら話しかけてネ☆	Well, if you ever feel like it, you can come talk to me. ☆
+4682	え～？	Huh?
+4683	健全なサービスですよぉ♪	My extra-special service is for health purposes. ♪
+4684	あはは☆　何言ってるんですかぁ。	What are you implying, you naughty boy? Ah ha ha. ☆
+4685	んもう、押さないでよ！	Hey, stop pushing!
+4686	痛いじゃない！\n慰謝料もらうわよ！	That hurt! I'm going to have to charge you for that!
+4687	うえ～ん。真面目にバイトしよう……	ARRRRGH. I'll just get a normal job...
+4688	あん？　なんだてめぇ。	Huh? Who the hell are you?
+4689	ゲームの邪魔すんじゃねえよ。	Don't distract me from my game.
+4690	レアモンの交換お願いします！	I would like to trade my Raremon!
+4691	みんなと仲良く遊びましょう	Did you know you can have fun without bullying?
+4692	いえ。すれ違おうとしただけです	It's cool, just passing through. 
+4693	あぁん？　交換だぁ？	Huh? Trade?
+4694	よぉし、いいぜ。	Oh, all right.
+4695	じゃあ、オレ様はこの\nカスモンを出してやるから	Then, I'll trade you my Crapmon, so...
+4696	てめえがレアモン出しな！	Hand over your Raremon!
+4697	何言ってんの？　馬鹿なの？	What in the...? Are you an idiot?
+4698	実はレアモン持ってないっす	I actually don't have any Raremon. 
+4699	そんな不条理が通ると思うの？	That's not a good trade at all! It's ridiculous!
+4700	んな！？	Huh?!
+4701	てめぇ！\nいい度胸してんじゃねえか！	Why you...! You got a lot of nerve...!
+4702	馬鹿って言った奴が\n馬鹿だってことを教えてやるぜ！	Let me show you what happens to people who call me names!
+4703	覚悟しやがれ！	Get ready!
+4704	なんだって？	Wha...?
+4705	てめぇ。\n持っていないのに交換しようだなんて\n言いやがったのか。	Why, you! You had none, yet you wanted to trade?
+4706	論外だ。消えろ。	If you got nothing, then we don't have anything to talk about. Go away.
+4707	レアモン手に入れてから\n来るんだな。	Get me a Raremon if you wanna hang out. 
+4708	不条理だぁ？	Ridiculous?
+4709	んなもん関係あるか！	You think I care?!
+4710	オレ様はオレ様の\nやりたいことをやるだけだ。	I do whatever I want. I don't need your permission. 
+4711	無理を通して\n道理なんて蹴っ飛ばすんだよ！	I don't care if it makes sense or not! I want a Raremon!
+4712	それでも文句あるってんなら……	And if you got a problem with that...
+4713	かかってきな！　蹴っ飛ばしてやる！	...then bring it! I'll beat that Raremon outta you!
+4714	仲良く遊んでるじゃねえか。	Bullying? Everyone gets along with me.
+4715	オレ様がこんなにフレンドリーに\n話しかけて	I just kindly steer people in the right direction, talk to them a little...
+4716	宝の持ち腐れになりそうな\nレアモンを貰ってやってるだけだ。	...and suddenly they hand over their Raremon. 
+4717	みんな喜んで交換してくれてるぜ？	Everybody's happy to trade with me.
+4718	それをやめろと言っている	Yeah, that's maybe kinda sorta bullying. Stop that.
+4719	友達いないんですね、可愛そう	So you don't have any friends. That's so sad...
+4720	オレ様に指図すんじゃねえ！	Don't go ordering me around!
+4721	どうしても聞いてほしいってんなら……	If you want me to listen...
+4722	オレ様に勝ったら聞いてやるよ！	...then all you gotta do is beat me. I'm all ears if you win.
+4723	やめろ！	Stop!
+4724	そんな目でオレ様を見るな！	Don't look at me with those eyes!
+4725	どいつもこいつも\n憐れんだ目でオレ様を見やがって！	Everybody just looks at me with... with pity!
+4726	オレ様は可愛そうなんかじゃねえ！	Nobody has to feel sorry for me!
+4727	好きで一人でいるだけだ！	I'm perfectly happy to be alone!
+4728	あー、むしゃくしゃする！	Arrgh! You're irritating the crap outta me!
+4729	てめぇも他の奴らと同じように\n病院のベッドに送ってやらぁ！	You're gonna be sleeping in a hospital bed tonight...just like all the\nothers who thought it was okay to look at me that way!
+4730	……ふん。	...Hmph.
+4731	じゃあ、おとなしく隅っこにいやがれ。	Whatever. Go play your own game over there.
+4732	てめぇ！押すんじゃねーよ！	Hey! Don't be pushing!
+4733	てめぇ！　罰として\nレアモンすべて没収してやる！	You bastard! I'm gonna take ALL your Raremon for what you just did!
+4734	家でおとなしくゲームしよう……。	I'll just...go home and play games by myself. 
+4735	……来たか。	...You came.
+4736	どうやら逃げずに来たようだな。	Looks like you didn't run away.
+4737	当然！　ここが貴様の墓場としよう。	And now this place shall be your grave!
+4738	……まあね。	...I guess.
+4739	さすがは永遠の宿敵と認めた者よ！	I expect no less from you, whom I consider my one, true enemy in this\nmortal life. 
+4740	我がうちに封印されし力、\n龍波動が疼いている！	The sealed power within me, Dragon Force, is...pulsating!
+4741	貴様をここで倒し\n世界を手中に収めようぞ！	I'll defeat you and take control of this world with my own two hands!
+4742	うおおおおっ！	OOOOOOOOH!
+4743	誓いし彼の地より秘められしマナよ！	O, mana, which I use to illuminate my path towards the promised land... 
+4744	我が声に応じ、我が力となれ！	Hear my voice and become my strength!
+4745	勝ったらもうオレに関わるなよ、マジで！	Now move! Get out of my sight!
+4746	無限の闇に堕ちて眠れ！	Perish in the flames of darkness! And never bother me again!
+4747	ふはははは！	MWAHAHAHAHA!
+4748	我に勝てたら、な！	How could you ever hope to defeat me?
+4749	闇になど屈せぬわ！	I will never submit to darkness!

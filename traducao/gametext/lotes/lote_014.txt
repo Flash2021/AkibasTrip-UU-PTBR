@@ -1,0 +1,150 @@
+2100	雫の水着用インナー	Shizuku's Bikini Liner
+2101	霖の水着用インナー	Rin's Bikini Liner
+2102	志遠の水着用インナー	Shion's Bikini Liner
+2103	トーコの水着用インナー	Tohko's Bikini Liner
+2104	カティの水着用インナー	Kati's Bikini Liner
+2105	妹の水着用インナー	Sister's Bikini Liner
+2106	白いスクール水着用インナー	White School Swimsuit Liner
+2107	タイガーストライプの水着用インナー	Tiger-Striped Bikini Liner
+2108	フーラの変身前インナーとニーソ	Hula's Pre-Transformation Underwear with Knee-Socks
+2109	フーラのインナーとニーソ	Hula's Underwear with Knee-Socks
+2110	雫のインナー【漆】	Shizuku's Underwear [Dark]
+2111	霖のインナー【皇】	Rin's Underwear [Imperial]
+2112	トーコのインナー【活】	Tohko's Underwear [Fiery]
+2113	カティのインナー【燈】	Kati's Underwear [Bright]
+2114	志遠のインナー【真】	Shion's Underwear [Expository]
+2115	妹のインナー【愛】	Sister's Underwear [Loving]
+2116	プリズムショッパー	Prism Shopper
+2117	プリズムトリンドル	Prism Trindle
+2118	雫の日焼けインナー	Shizuku's Sunburnederwear
+2119	霖の日焼けインナー	Rin's Sunburnederwear
+2120	トーコの日焼けインナー	Tohko's Sunburnederwear
+2121	カティの日焼けインナー	Kati's Sunburnederwear
+2122	志遠の日焼けインナー	Shion's Sunburnederwear
+2123	妹の日焼けインナー	Sister's Sunburnederwear
+2124	雫の日焼けインナー【漆】	Shizuku's Sunburnederwear [Dark]
+2125	霖の日焼けインナー【皇】	Rin's Sunburnederwear [Imperial]
+2126	トーコの日焼けインナー【活】	Tohko's Sunburnederwear [Fiery]
+2127	カティの日焼けインナー【燈】	Kati's Sunburnederwear [Bright]
+2128	志遠の日焼けインナー【真】	Shion's Sunburnederwear [Expository]
+2129	妹の日焼けインナー【愛】	Sister's Sunburnederwear [Loving]
+2130	バタフライ マイス	Butterfly Lingerie
+2131	グレイプニル	Gleipnir
+2132	瑠衣のインナー	Rui's Underwear
+2133	瀬那のインナー	Sena's Underwear
+2134	舞那のインナー	Mana's Underwear
+2135	可もなく不可もなく普通のインナー。\n普通の着こなし。	Just plain old ordinary underwear. No frills, no fuss,\nno muss.
+2136	雫の着ているインナー。\n白をベースに青いリボンがアクセントとなり、\n清楚な印象にまとめられている。	Underwear worn by Shizuku. White with a splash of blue\nribbons leaves the viewer (should it be seen) with a pure\nand innocent impression of the wearer.
+2137	霖の着ているインナー。\n黒をベースに赤をアクセントに持ってきており、\n少し大人びた雰囲気にまとめられている。	Underwear worn by Rin. Black in color with a splash of red\nribbons for a little bit of added "zest."
+2138	志遠の着ているインナー。\n高級感溢れる素材で仕立てられており、\n気品高い雰囲気を出している。	Underwear worn by Shion. Made from high-quality fabric\nand just...fairly luxurious in general.
+2139	トーコの着ているインナー。\n動きやすさや着やすさといった機能を重視しつつも、\n可愛らしさを損なわないようにまとめられている。	Underwear worn by Tohko. Comfortable and elastic to fit\nher lifestyle, but not lacking in the cuteness department.
+2140	カティの着ているインナー。\n淡い緑色でまとめられて、\n穏やかな印象にまとめられている。	Underwear worn by Kati. Dark green and mysterious.
+2141	妹の着ているインナー。\nピンクの水玉模様が可愛らしさを\n引き立てている。	Underwear worn by your sister. Suitably cute with pink\npolka-dots (or...wait, are those hearts?!).
+2142	宗牙の着ているインナー。\n着用すると引き締まった感じを与える。	Underwear worn by Soga. This is what it's all about. When\nyou wear this, you're ready for anything the world might\nthrow at you. Bring it on!
+2143	禅夜の着ているインナー。\n人気ブランドによって限定生産された\nプレミアものの下着らしい。	Underwear worn by Zenya. Apparently, it's a limited edition\nrelease from a popular brand, but does limited edition\nunderwear even really exist...?
+2144	マスターの着ているインナー。\nドクロが印象のトランクス。	Underwear worn by Pops, emblazoned with a skull and\ncrossbones (I guess to guard the ol' "Copperpot," eh?).
+2145	戒斗の着ているインナー。\nオレンジと黒のストライプで\nシンプルにまとめられている。	Underwear worn by Kaito. A simple design of orange and\nblack stripes. How very Halloweeny!
+2146	悠斗の着ているインナー。\n幾何学的な模様でまとめられている。	Underwear worn by Yuto, decorated with geometric\npatterns. A squared plus B squared equals the D!
+2147	坂口専務の着ているインナー。\n会社上役なだけあって高級なインナーのようではあるが\nどこかくたびれているようにみえる。	Underwear worn by Managing Director Sakaguchi. Even his\nunderwear is expensive! And yet, it still feels like something\nis missing...
+2148	白いドットがデザインされた赤いインナー。\nタイツと合わせて引き締まった印象を与える。	Red underwear with white spots. When combined with\nstockings, it has a slimming effect on the wearer.
+2149	白いドットがデザインされた赤いインナー。	Red underwear with white spots.
+2150	ピンクのかわいらしい\nシンプルにまとめられたインナー。	Simple pink underwear. Nothing too fancy.
+2151	赤いチェック柄のインナー。	Simple red checkered underwear. Nothing too fancy.
+2152	白とピンクのキュートなインナー。\nリボンがワンポイント。	White and pink underwear with an adorable little ribbon.\nSuper-cute!
+2153	スポーツをするのに適したインナー。\n体の動きを邪魔しない。	Perfect undies for sporting events. Flexible and comfortable.\nYou won't even know they're there!
+2154	飾り気のないシンプルなインナー。	Simple and clean, it's the sanctuary beneath your outer\nwear.
+2155	ゴシックでロリータな感じのインナー。	A Gothic lolita-styled pair of underwear.
+2156	レースやガータベルトなど\nセクシーでオトナな感じのするインナー。	Sexy, lacy underwear with garters. REOW!!
+2157	補正下着	Underwear that I don't think you're actually supposed to be\nable to get, so if you did, HI THIS IS THE LOCALIZATION\nTEAM WHAT'S UP?
+2158	パープルレースのインナー	Erm...lacy purple underwear. Exactly as the name implies.
+2159	ピンクレースのインナー	Lacy. Pink. Underwear. How can you go wrong when those\nthree words are strung together in such a manner?
+2160	濃紺の下着と黒いレギンス。\n落ち着いた大人の女性が好む。	Navy blue underwear with black leggings. Screams maturity\nand sexiness. Perfect for someone a little older.
+2161	ファンシーなインナー。\n大人っぽさより可愛さを重視。	Fancy! More cute than it is sexy, though. But I suppose\ncute is the NEW sexy...
+2162	白い生地で作られたインナー。\nタイツと合わせて清楚な印象を与える。	Plain white cloth underwear. Combines with stockings to\nconvey an innocent impression of the wearer.
+2163	セクシーなインナー。\n可愛さよりも大人っぽさを重視。	Sexy! More sexy than cute. But then, sexy is the new cute,\nright?
+2164	青い生地のベビードール。\n着心地の良さよりも見た目の\n可愛さなどが重視されている。	A blue bit o' babydoll. As the name implies, it's all about\nlooking cute, even at the expense of comfort.
+2165	ピンクシルクのインナー。\n網柄のタイツでセクシーさもアップ。	A pink set of silken underwear with fishnet stockings.\nDoesn't get much sexier than that!
+2166	おしゃれよりも\n動きやすいことを重視したインナー。	Underwear designed for function over form. Comfortable\nand easy to walk around in.
+2167	黒い生地のベビードールとガーターベルト。\nセクシーな大人の女性を演出。	A black set of babydolls with garters. Sexy++!
+2168	赤いストライプのインナーに\n赤い網タイツを合わせたもの。	Red striped undies paired with red fishnet stockings.\nScandalous!
+2169	白いシンプルな下着と白いニーソックス。\n白いゴスロリに合わせて着られることが多い。	Simple white underwear with white knee-socks.\nGoes well with Gothic lolita-style clothes.
+2170	白いシンプルな下着と黒いニーソックス。\n学生に人気がある。	Simple white underwear with black knee-socks.\nPopular among students.
+2171	胸元が奇抜なデザインのインナー。	Underwear with a unique design on the chest.\nDefinitely meant to be seen.
+2172	青いドットがデザインされたインナー。\nタイツを合わせて引き締まった印象を与える。	Underwear decorated with blue spots. Pairs well with\nstockings to give an overall tight, athletic impression\nof the wearer.
+2173	苺がデザインされた下着。\n幼い印象の可愛らしいインナー。	Underwear decorated with strawberry patterns. Cute and\nchildish.
+2174	ばんそうこうである。\n隠すところはとりあえず隠せる。	Not really underwear -- just bandages. Hides what needs\nto be hidden in order to stay decent, but leaves very little\nto the imagination.
+2175	アキバで人気のバーチャル歌姫に\nコスプレするときよく着られるインナー。\n黄色を基準としてまとめられている。	Underwear worn by those who've elected to cosplay one of\nAkiba's most popular virtual divas. Uses yellow as its base\ncolor.
+2176	アキバで人気のバーチャル歌姫に\nコスプレするときよく着られるインナー。\n赤色を基準としてまとめられている。	Underwear worn by those who've elected to cosplay one of\nAkiba's most popular virtual divas. Uses red as its base\ncolor.
+2177	普通のブリーフ。\nこれ以上ないほどブリーフ。	A pair of regular briefs. They are proper. They are legit.\nThey are dope.
+2178	青いチェック柄のトランクス。\nかなり無難な柄。	A pair of blue-checkered boxers. Nothing too risqué here.\nMove along, now!
+2179	青い縦縞の入ったトランクス。\nよくある柄である。	A pair of blue-striped boxers. Pretty commonplace,\nas underwear goes.
+2180	黒縦縞の入ったピンクのトランクス。\n普段見えないところではあるが派手である。	A pair of pink boxers with black stripes. You don't see too\nmany guys wearing these, but they sure do stand out!
+2181	紺色のボクサーショーツ。\n運動をするのに向いている。	A pair of navy blue boxer shorts. The perfect choice for\nthe man on the move.
+2182	食い込み具合が絶妙の荒縄。\nこれを着けている状態では\nとても人前で服は脱げない。	A straw rope that digs in rather deeply. If you wear this, you\nwon't be able to take off your clothes in front of other\npeople. You...probably shouldn't wear this.
+2183	「アキバ少女☆ストリプリズム」に登場する\n雑魚戦闘員のスーツ。	A replica of a low-ranking soldier's pair of underwear from\nthe popular series "Akiba Squad Striprism."
+2184	「アキバ少女☆ストリプリズム」に登場する\n上級戦闘員のスーツ。	A replica of a high-ranking soldier's pair of underwear from\nthe popular series "Akiba Squad Striprism."
+2185	「アキバ少女☆ストリプリズム」で\n桃園スズが変身するピンクリズムの\nインナー。	Underwear worn by Pinkrism, a.k.a. Suzu Touen,\nin the popular series "Akiba Squad Striprism."
+2186	「アキバ少女☆ストリプリズム」で\n碧海リリが変身するブルーリズムの\nインナー。	Underwear worn by Sapphrism, a.k.a. Lili Oumi,\nin the popular series "Akiba Squad Striprism."
+2187	「アキバ少女☆ストリプリズム」で\n黄澄トウカが変身するイエローリズムの\nインナー。	Underwear worn by Ambrism, a.k.a. Touka Kisumi,\nin the popular series "Akiba Squad Striprism."
+2188	黄色いチェック柄のトランクス。\n控え目な色合い。	A pair of yellow-checkered boxers. Modest and tasteful.
+2189	水着を着用するとき、\n下に着けている青色のインナー。\n最低限を隠せるようになっている。	A blue liner worn under a swimsuit. Just enough to cover\nup the important bits.
+2190	水着を着用するとき、\n下に着けている赤色のインナー。\n最低限を隠せるようになっている。	A red liner worn under a swimsuit. Just enough to cover\nup the important bits.
+2191	水着を着用するとき、\n下に着けている紫色のインナー。\n最低限を隠せるようになっている。	A violet-colored liner worn under a swimsuit.\nJust enough to cover up the important bits.
+2192	水着を着用するとき、\n下に着けている淡い桃色のインナー。\n最低限を隠せるようになっている。	A pale peach-colored liner worn under a swimsuit.\nJust enough to cover up the important bits.
+2193	水着を着用するとき、\n下に着けている淡い緑色のインナー。\n最低限を隠せるようになっている。	A pale green liner worn under a swimsuit.\nJust enough to cover up the important bits.
+2194	水着を着用するとき、\n下に着けている黄色のインナー。\n最低限を隠せるようになっている。	A yellow liner worn under a swimsuit. Just enough to cover\nup the important bits.
+2195	水着を着用するとき、\n下に着けている濃い桃色のインナー。\n最低限を隠せるようになっている。	A deep peach-colored liner worn under a swimsuit.\nJust enough to cover up the important bits.
+2196	「衝撃ポニーステーション」をイメージした限定水着\nの下に着用する専用インナー。\n帯電防止性能を持っているわけではない。	A custom liner for a special swimsuit created on behalf of\nShougeki PonyStation magazine. Obviously, it doesn't have\nany antistatic features.
+2197	非常にレアな下着とニーソックス。\n落ち着いた雰囲気。	A pretty rare set of underwear and knee-socks.\nSeems fairly tame, yet somehow charming.
+2198	「アキバ少女☆ストリプリズム」で\n赤咲フーラが変身するレッドリズムの\nインナー。	Underwear worn by the late entry character Rubrism, a.k.a.\nHula Akasaki, in the popular series "Akiba Squad Striprism."
+2199	雫の着ているインナー。\n色違いのバリエーション。	Underwear worn by Shizuku. Not-white with a splash of\nnot-blue ribbons. (BIZARRO VERSION. OOOOOOOOH...)
+2200	霖の着ているインナー。\n色違いのバリエーション。	Underwear worn by Rin. Not-black in color with a splash of\nnot-red ribbons for a little bit of added "zest." (Because\nit's the BIZARRO VERSION, you see. OOOOOOOOH...)
+2201	トーコの着ているインナー。\n色違いのバリエーション。	Underwear worn by Tohko. Comfortable and elastic to fit\nher lifestyle, but not lacking in the cuteness department.\n (BIZARRO VERSION. OOOOOOOOH...)
+2202	カティの着ているインナー。\n色違いのバリエーション。	Underwear worn by Kati. Not-green (BIZARRO VERSION)\nand mysterious (OOOOOOOOH...).
+2203	志遠の着ているインナー。\n色違いのバリエーション。	Underwear worn by Shion. Made from high-quality fabric\nand just...fairly luxurious in general.  (BIZARRO VERSION.\nOOOOOOOOH...)
+2204	妹の着ているインナー。\n色違いのバリエーション。	Underwear worn by your sister. Suitably cute with not-pink\n(BIZARRO VERSION) polka-d...earts (OOOOOOOOH...).
+2205	雫の着ているインナー。\n日焼けしている。	Underwear worn by Shizuku. Complete with sunburn.
+2206	霖の着ているインナー。\n日焼けしている。	Underwear worn by Rin. Complete with sunburn.
+2207	トーコの着ているインナー。\n日焼けしている。	Underwear worn by Tohko. Complete with sunburn.
+2208	カティの着ているインナー。\n日焼けしている。	Underwear worn by Kati. Complete with sunburn.
+2209	志遠の着ているインナー。\n日焼けしている。	Underwear worn by Shion. Complete with sunburn.
+2210	妹の着ているインナー。\n日焼けしている。	Underwear worn by your sister. Complete with sunburn.
+2211	雫の着ているインナー。\n日焼けしている色違いバリエーション。	Underwear worn by Shizuku. Complete with sunburn.\n (BIZARRO VERSION. WHOA, NELLY!!)
+2212	霖の着ているインナー。\n日焼けしている色違いバリエーション。	Underwear worn by Rin. Complete with sunburn.\n (BIZARRO VERSION. WHOA, NELLY!!)
+2213	トーコの着ているインナー。\n日焼けしている色違いバリエーション。	Underwear worn by Tohko. Complete with sunburn.\n (BIZARRO VERSION. WHOA, NELLY!!)
+2214	カティの着ているインナー。\n日焼けしている色違いバリエーション。	Underwear worn by Kati. Complete with sunburn.\n (BIZARRO VERSION. WHOA, NELLY!!)
+2215	志遠の着ているインナー。\n日焼けしている色違いバリエーション。	Underwear worn by Shion. Complete with sunburn.\n (BIZARRO VERSION. WHOA, NELLY!!)
+2216	妹の着ているインナー。\n日焼けしている色違いバリエーション。	Underwear worn by your sister. Complete with sunburn.\n (BIZARRO VERSION. WHOA, NELLY!!)
+2217	腰部に蝶のレースがあしらわれているインナー。\n妖艶な光沢を纏った素材で仕立てられており、\n見る者全てを蠱惑するという。	Underwear adorned with a lacy butterfly on the rear. \nA captivating luster is woven into its very fibers,\nenchanting any who would gaze upon it.
+2218	拘束感の強い、レザー製のインナー。\n身に着けた者は、その締め付けのとりこになるという。\nその名は、フェンリルを縛りつけた紐に由来している。	Oppressive leather underwear that binds the wearer as\na prisoner of desire. The name comes from the chain\nused to restrain the great wolf Fenrir.
+2219	AKIBA'S TRIPのヒロイン\n文月瑠衣が身につけていたインナー。\nピンクに黒のレースがあしらわれた\nガーリーなデザイン。	Underwear worn by Rui Fumizuki, the heroine from\nAkiba's Trip: Hellbound and Debriefed. The girlish design\nfull of pink and black lacings.
+2220	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田瀬那のインナー。\n瞳の色に合わせたお気に入りの逸品。	Underwear worn by Sena Kitada, a member of Akihabara's\nfamous idol group, Dirty Bloody Princess, a.k.a. DBP. \nThis pair is her favorite as it matches her eyes.
+2221	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田舞那のインナー。\n大舞台に立つ時の彼女なりの\n勝負服でもある。	Underwear worn by Mana Kitada, a member of Akihabara's\nfamous idol group, Dirty Bloody Princess, a.k.a. DBP.\nNothing but the best, if she's going to stand on the big stage.
+2222	悠斗のメガネ	Yuto's Glasses
+2223	坂口のメガネ	Sakaguchi's Glasses
+2224	黒縁メガネ	Black-Rimmed Glasses
+2225	天使の羽	Angel Wings
+2226	悪魔の羽	Demon Wings
+2227	黒猫の尻尾	Black Cat Tail
+2228	三毛猫の尻尾	Calico Cat Tail
+2229	チョーカー	Choker
+2230	治療用の眼帯	Medical Eye Patch
+2231	剣豪の眼帯	Swordsman's Eye Patch
+2232	夢の詰まったリュックサック	Backpack Stuffed with Dreams
+2233	マスクとサングラス	Mask and Sunglasses
+2234	威圧的サングラス	Heavy-Duty Sunglasses
+2235	商売人のたすき	Merchant Sash
+2236	ヨミーマント	Yomee's Cape
+2237	メディカルマスク	Medical Mask
+2238	不気味な数珠	Disconcerting Rosary
+2239	メタルフレームのメガネ	Metal-Framed Glasses
+2240	肩乗りレッドチヨダン	Red Chiyodan Shoulder Buddy
+2241	バタフライズ フラッピング（橙）	Butterfly Wings (Orange)
+2242	バタフライズ フラッピング（黒）	Butterfly Wings (Black)
+2243	ウキウキ街歩き	Cheerful Walk
+2244	ゾンゲリアン	Zombie Stalker
+2245	フリック＆ステップ	Flick & Step
+2246	反重力入門	Anti-Gravity Primer
+2247	下を向いて歩こう	Walk With Your Head Down
+2248	ルート893	Route 893
+2249	アルコール讃歌	Eulogy for Alcohol

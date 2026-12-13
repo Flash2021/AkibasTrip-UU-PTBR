@@ -1,0 +1,42 @@
+# 0B8CAC62.bin JP 60CCF18E.bin
+0	Master	1755	さてと……いきなり事件の渦中に巻き込まれてしまった、\n我々アキバ自警団であるが……	Okay, so here we Freedom Fighters stand, in the midst of\na maelstrom...
+1	Master	None	<player>、バケモノと戦ったとかいってたけど、\nいままで格闘技とかやったことあんの？	<player>, you said you fought some o' these things already,\nbut aside from that, you ever done any real hand-to-hand\ncombat?
+2	Master	None	トーコに鍛えられてる。	I was forged in the fires of Tohko's wrath.
+3	Master	None	格ゲーならそこそこ。	I can hold my own in fighting games.
+4	Master	None	口ゲンカなら負けない。	Well, I can argue with the best of 'em...
+5	Tohko	523	別に意識して鍛えてたわけじゃないわよ。\nよくケンカしてて、結果的に鍛えられたってことでしょ。	I never meant to "forge" anything. You just mean we fight\nso often, you happened to get something out of it, riiight?
+6	Yuto	340	ケンカというか、一方的な試合展開だったような……	I'm not sure I'd even call those fights. They seemed to be\nmore like tests of endurance to me.
+7	Tohko	524	ん？　何か言った？	Ehh? What was that?!
+8	Yuto	341	べ、別になにもッ！	N-Nothing! Nothing at all!
+9	Master	1757	ゲームってお前……、指先と反射神経は良いって意味か？	So what you're tellin' me is your fingertips and your\nreflexes are as quick as a hare, but not the rest o' you,\nthat it?
+10	Yuto	342	いや……<player>口ゲンカもあんまり強くないと思うよ。	No, I'd say even in the realm of verbal combat, you fall a bit\nshort.
+11	Kaito	124	うん、いつも妹に言い負かされてるもんな。	Yeah. Your sister beats you there every time.
+12	Master	1758	なんか不安だなァ、おい。	See, I'm gettin' a little worried now...
+13	Master	1759	そうだ。ワシの知り合いが、\nアキバでコロシアム……いわゆる闘技場を仕切ってんだけどよ。	Hey, I know! A friend of mine runs a coliseum in Akiba.\nOr...a battle arena, I guess. Whatever you wanna call it.
+14	Master	1760	いっちょ、ソコで鍛えるのもいいかもしれんな。\nよかったら、紹介してやるよ。	Might be a good place to get yourself caught up on the\nbasics o' combat. You want, I'll introduce ya'.
+15	Kaito	125	ちょ……闘技場を仕切ってるって、どんな知り合いだよ。	For real? What kind of person is this? Who the hell runs a\nbattle arena in Akiba?!
+16	Master	1761	いやあ、格闘技マニアが高じて、管理人になっちまったらしいんだよ。\nこれが。	Just a martial arts nut I know who found 'erself managing\nthe place, that's all.
+17	Master	1762	しかし……闘技場は誰でも入れるわけじゃねえ。\nちょっとした、試験みたいなのがあるって話だ。	But she doesn't let just anyone step into the ring! You\ngotta pass some kinda test first or somethin'.
+18	Master	1763	今から連絡いれとくから、<player>、行ってこいよ。	I'll give 'er a call and let 'er know what's up, so you better\nget goin', <player>!
+19	Master	1764	なんなら、雫ちゃんも一緒にどうだ？\n強くなっておくことは、無駄にはならんと思うぜ。	Oh, and take Shizuku with you too. A little extra training\ncan't hurt any, right?
+20	Shizuku	3740	……	...
+21	Kaito	126	トーコも行ったらどうだ？\nテストなしですんなり入れそうだけどな。	I think Tohko should go with. She can probably force your\nway in there no problem, test be damned!
+22	Tohko	525	ちょっと～、あたしはれっきとしたか弱いレディよ！　人聞きの悪い！	Watch your tongue! I am a dainty and respectable lady,\nyou got that?! Seriously, rude much?
+23	Yuto	None	悪くない提案だね。\n雫かトーコ……どっちかを、連れて行ってみるかい？	It's not a bad idea, though. So whom will you escort to the\narena, <player>? Shizuku or Tohko?
+24	Yuto	None	雫と行く。	I'll go with Shizuku.
+25	Yuto	None	トーコと行く。	I'll go with Tohko.
+26	Yuto	None	カティと行く。	I'll go with Kati.
+27	Shizuku	3741	……わかったわ。	...All right.
+28	Shizuku	3742	これから彼ら……\n魔骸者たちを駆逐するには、強くなることが必要だから。	If I'm going to eliminate them...the Synthisters...then I'll\nhave to be as strong as I can.
+29	Kati	1235	闘技場は、中央通りを渡って、ジャンク通りの向こうデスね！	The battle arena is on the other side of Main Street, and\nright past Junk Street. You got that?
+30	Shizuku	3743	……行きましょう。	Let's go.
+31	Tohko	526	えーっ！　何であたしが！？	What? Why me?!
+32	Tohko	527	ま、まあ、しょうがないわね。\n<player>ひとりじゃ、ボロ雑巾にされそうだから、一緒にいってあげるわよ。	...I-I guess it makes sense, actually. You go by yourself\nand they'll wipe the floor with you. So for your sake, yeah,\nI'll go along.
+33	Kati	1235	闘技場は、中央通りを渡って、ジャンク通りの向こうデスね！	The battle arena is on the other side of Main Street, and\nright past Junk Street. You got that?
+34	Tohko	528	ほら、さっさと行くわよ！	Come on! Let's get this over with!
+35	Kati	1234	え？　ワタシとですカ？	Huh? You want to go with me?
+36	Kati	1237	ついていくだけならいいですケド、ワタシは戦えませんよ～。\n<player>センパイの応援だけやりますネ！	I guess I can drag along, but I can't fight, you know! All I can\ndo is cheer for you, <player>.
+37	Kati	1236	闘技場は、中央通りを渡って、ジャンク通りの向こうデスね！	The battle arena is on the other side of Main Street, and\nright past Junk Street.
+38	Kati	1238	じゃ、れっちらごーデス！	So let's get the pedal to the go!
+39	Master	1768	きばってこいよー！	Knock 'em dead!
+40	Protagonista(pensamento)	65535	（闘技場はジャンク通りから行けるな）	(So I can get to the battle arena through Junk Street...)

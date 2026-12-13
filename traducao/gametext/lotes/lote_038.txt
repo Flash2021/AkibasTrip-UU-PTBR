@@ -1,0 +1,150 @@
+5700	私だけのにぃに	Living Embodiment of Her Happiness
+5701	閉幕のお知らせ	The Final Curtain Falls
+5702	完走記念	Stayed the Course
+5703	ヲタクゲーマー	Game Otaku
+5704	ストリップ・ビギナー	Strip Amateur
+5705	ストリップ・スペシャリスト	Strip Specialist
+5706	アンチエコサイクル	Anti-Eco-Cycle
+5707	インナースイーパー	Collector of All Things Hidden
+5708	これでもくらえ！	Eat This!
+5709	攻守逆転	Master of the Sudden Reversal
+5710	光のむこうに……！	Stare Into the Light...
+5711	触れるものみな脱ぎ捨てた	Let It All Hang Out
+5712	ボッコボコにしてやんよ	Beater-Upper
+5713	君が脱げるまで殴るのをやめない	Just Can't Stop Hitting
+5714	あなたモテモテですね	Lucky With the Ladies
+5715	目覚め	A New Awakening
+5716	とっかえひっかえ	Total Image Change
+5717	うきうきショッピング	SHOPPING!!!!
+5718	脱衣の覇王	High King of Undressing
+5719	駆け出し自警団員	Novice Freedom Fighter
+5720	武器マニア	Weapon Enthusiast
+5721	武器の権威	Weapons, Man!
+5722	おしゃれ初心者	Fashionista in Training
+5723	おしゃれマスター	El Diablo Fashionisto
+5724	ファッション初心者	Pants Man
+5725	ファッショニスタ	Master of the Lower Body
+5726	靴フェチ	Foot Fetishist
+5727	趣味「インナー集め」	Under There
+5728	アクセサリーコレクター	Accessorian
+5729	アキバのことならオレにまかせろ！	Ad Enough?
+5730	レベルアッパー	On the Level
+5731	金の亡者	Money Monger
+5732	妹とはじめての合成	Sticking Things On Other Things
+5733	妹と究極の一品をつくった	Little Sister Made Me OP
+5734	全ての実績を取得した。	Obtained every achievements.
+5735	Rinのゲリラライブに遭遇した。	Attended Rin's public concert.
+5736	雫や自警団のみんなの協力で、禅夜との戦いに勝利した。	Emerged victorious against Zenya...with a little help.
+5737	追われるRinと大師本製薬について推理した。	Inferred information about Rin and Daishihon Pharmaceuticals.
+5738	闘技場で禅夜との戦いに勝ち、普通のヲタクに戻した。	Defeated Zenya at the battle arena and turned him back into a regular otaku.
+5739	雫ルートのトゥルーエンドを見た。	Achieved the true end in Shizuku's route.
+5740	霖ルートのトゥルーエンドを見た。	Achieved the true end in Rin's route.
+5741	トーコルートのトゥルーエンドを見た。	Achieved the true end in Tohko's route.
+5742	志遠ルートのトゥルーエンドを見た。	Achieved the true end in Shion's route.
+5743	妹のエンディングを見た。	Achieved the little sister ending.
+5744	カティルートを除く、全てのエンディングを見た。	Obtained every ending except Kati's route.
+5745	ゲームをクリアした。	Cleared the game.
+5746	難易度ゲーマーでゲームをクリアした。	Cleared the game on Gamer difficulty.
+5747	難易度ヲタクでゲームをクリアした。	Cleared the game on Otaku difficulty.
+5748	服を50枚脱がした。	Removed 50 articles of clothing.
+5749	服を300枚脱がした。	Removed 300 articles of clothing.
+5750	服を300枚破いた。	Tore 300 articles of clothing.
+5751	所持金	Fundage
+5752	所持数	Inventory
+5753	NEXT	NEXT
+5754	着衣が乱れています	Your clothes are a mess.
+5755	レベルアップしました	You've leveled up!
+5756	全体マップへ	Expand map to full.
+5757	EXIT	EXIT
+5758	メール	Email
+5759	ぽつり。	Pitter
+5760	TODO	TODO
+5761	ステータス	Status
+5762	レコード	Records
+5763	アイテム	Items
+5764	セーブ/ロード	Save/Load
+5765	オプション	Options
+5766	カメラ	Camera
+5767	図鑑	Encyclopedia
+5768	サブミッション請負	Side Missions
+5769	ヘルプ	Help
+5770	メール一覧	Message List
+5771	送信者	Sender
+5772	件名	Subject
+5773	メールが一通もありません。	You have no mail.
+5774	ミッション一覧	Mission List
+5775	ミッション履歴	Mission History
+5776	サブミッション	Side Missions
+5777	メインミッション	Main Missions
+5778	目的地	Destination
+5779	進行中のミッションがありません。	You have no missions in progress.
+5780	ミッション履歴がありません。	You have no mission history.
+5781	表示する項目がありません。	You have no items to display.
+5782	スレッド一覧	Pitter Feed
+5783	スレッド名	Plip Thread
+5784	Poturi Count	Plip Count
+5785	スレッドは終了しました	This thread is closed.
+5786	先頭に戻る	Return to Home.
+5787	基本情報	Attributes
+5788	装備情報	Equipment
+5789	攻撃力	Attack
+5790	武器	Weapon
+5791	服	Clothing
+5792	現在の装備	Current Equipment
+5793	耐久力	Dur.
+5794	経験値	Experience
+5795	現在のレベル	Current Lvl.
+5796	次のレベルまで	Next Lvl.
+5797	基本攻撃力	Base Attack
+5798	基本防御力	Base Defense
+5799	計	Total 
+5800	円	 Yen
+5801	Lv	Lvl.
+5802	MAX	MAX
+5803	熟練度	Strip Rate
+5804	服属性	Types of Clothing
+5805	装備変更	Change Equipment
+5806	脱ぐ	Take Off
+5807	外す	Remove
+5808	名称	Name
+5809	金額	Cost
+5810	購入数	Qty.
+5811	売却数	Qty.
+5812	購入	Buy
+5813	売却	Sell
+5814	着替え	Change Equipment
+5815	Analog	Analog
+5816	全て	All
+5817	武器	Weapons
+5818	服	Clothes
+5819	強化後耐久力	Adjusted Dur.
+5820	装備	Equipment
+5821	Otaku	Otaku
+5822	Maid	Maid
+5823	Service	Service
+5824	Digital	Digital
+5825	Restaurants	Restaurants
+5826	Sister's room	Sister's Room
+5827	あきばおう～　弐号店	akibaoo No.2 Store
+5828	アニメイト	animate
+5829	ビッグエコー	BIG ECHO
+5830	ヨドバシカメラ	YODOBASHI CAMERA
+5831	めいどみーりん	maidreamin
+5832	ゴーゴーカレー	GO!GO!CURRY
+5833	%sの部屋	%s's Room
+5834	強化後攻撃力	Adjusted Strength
+5835	上昇値	Inc.
+5836	強化する武器	Selected Weapon
+5837	追加数	 +Qty.
+5838	完成した武器	Enhanced Weapon
+5839	選択	Select
+5840	依頼主	Client
+5841	新規依頼	Requests
+5842	ミッション名	Mission Title
+5843	難易度	Difficulty
+5844	報酬	Rwd.
+5845	このミッションを受託しますか？	Would you like to accept this mission?
+5846	受託可能なミッションがありません。	There are no missions to accept right now.
+5847	これ以上ミッションを受託できません。	You're already doing, like, a million things. Finish what you started!
+5848	使う	Use
+5849	捨てる	Discard

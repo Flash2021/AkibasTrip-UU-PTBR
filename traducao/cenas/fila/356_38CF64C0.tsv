@@ -1,0 +1,63 @@
+# 38CF64C0.bin JP 8E0FA9EC.bin
+0	Shizuku	4488	私たちの故郷……「夜咬の里」……	I come from...a village of Nighteaters.
+1	Shizuku	4489	私たちは……、普通の人間とは\n比べものにならないほどの永い時を過ごすことができるの……	We're a long-lived people. Much longer-lived than\nordinary humans, by far.
+2	Shizuku	4490	けど、繁殖力……子供を授かることは稀で、\n一族の数はどんどん減っていく一方……\n寂れて……近隣の村々もその存在を忘れるほどに……	However, our reproductive abilities are...spotty. We're\nrarely blessed with children, and our numbers are dwindling.\nNeighboring villages have forgotten we even exist.
+3	Shizuku	4491	でも、ほとんどの住人は、それが運命と……\n受け入れて暮らしていたの……	Most of us have simply accepted that as our fate and gone\non with our lives.
+4	Rin	5011	……	...
+5	Shizuku	4492	宗牙はそんな中で、里のみんなをまとめて、\n少しでも一族が存続するようにと、頑張ってくれていたのだけど……	But not Soga. He tried to rally the people of the village\ninto actively pursuing some means of keeping the\nNighteater legacy alive.
+6	Shizuku	4493	誰も耳を貸さなくなっていった……	Unfortunately for him, no one was interested.
+7	Shizuku	4494	正直、みんなあきらめていたのかも知れないわ……、\n最後に生まれた夜咬……霖が生まれたのが１５０年前……、	I think they'd all given up by that point. The last Nighteater\nto be born was Rin, and that was over 150 years ago.
+8	Rin	5012	……まぁ、わからなくは無いですわ……	Well, the jury's still out on the exact timeframe\nthere...
+9	Shizuku	4495	……宗牙が里から消えたのは、２年ほど前……	Then, about two years ago, Soga disappeared.
+10	Shizuku	4496	本当に突然消えてしまった……\n滅びゆく者を見捨てるように……	Rather suddenly, at that. It's as if he decided his ruined kin\nwere no longer worth his time, so he turned his back on us\nand left.
+11	Kaito	265	ちょっと待て、１５０年前って……、お前らいくつなんだよ？	Hold up. Are you seriously telling me Rin is over\n150 years old? What does that make you, then?!
+12	Rin	None	Ｒｉｎの公式年齢は１５歳ですわ！	My official age is 15, thankyouverymuch!
+13	Rin	None	じゃあ、雫の年齢も……？	Hmmm... So how old are you, Shizuku?
+14	Rin	None	ヤガミの人って若く見えるんだな。	Your kind certainly looks young and nubile...
+15	Rin	None	俺は騙されないぞ！	Your fake youth never fooled me!
+16	Shizuku	4497	……私は……霖の２０年くらい前だったと思う……	I was born...about 20 years before Rin, I believe.
+17	Shizuku	4498	正直、年を数えるのも忘れるくらいに、永い時を過ごすから……	Though when you live as long as we do, you stop\nkeeping track after a while.
+18	Kaito	266	たまげたなあ。\nふたりとも年下キャラだと思ってたのに、年上キャラだったとは。	Yeah, my mind's kinda blown right now. I thought you were\nboth young girl characters, but I guess you're actually older\nwoman characters!
+19	Irmã	3523	……人は見かけによらぬもの。	Don't define people by their appearances.
+20	Tohko	773	話は戻すけど、どうしてその宗牙さんが、アキバにいたわけ？	Erm, back on topic, do you know what this Soga person's\ndoing in Akiba?
+21	Tohko	774	しかも、魔骸者の事件に関わっていたなんて。	Or why he's gotten involved with the Synthisters?
+22	Shizuku	4499	もともとヤガミは、魔骸者を狩る一族……	We've been Synthister hunters since the very beginning.
+23	Rin	5014	そもそも、ここ１００年くらい魔骸者なんてでやしませんでしたわ！	But we've had no Synthisters to hunt for at least the past\nhundred years.
+24	Shizuku	4500	そう、だから……魔骸者を知る者は少ない……	Because of that, most of us essentially...stopped thinking\nabout them. And forgot what they were capable of.
+25	Rin	5015	だからあたしは、いなくなったにいさまが関わっているのでは？と考え……	So when the cursed things came crawling out here, I started\nwondering, could our missing brother have something to do\nwith it?
+26	Rin	5016	ねえさまを巻き込まないように、書き置きを残して里を出たんですわ！	That's when I wrote that nasty letter to keep Shizuku away,\nthen skipped town to find out!
+27	Shizuku	4501	私の心に軽いトラウマを残して……ね……	...Causing me minor trauma in the process.
+28	Rin	5017	うっ……	Urk...
+29	Shizuku	4502	そして、その予想は残念ながら当たっていた……	Regrettably, it seems Rin's intuition was right on the mark.
+30	Shizuku	4503	彼は……間違いなく裏で糸を引いている。	Soga is the one pulling the strings here. Without question.
+31	Master	1937	そいつをなんとかすれば、魔骸者騒動は収まるのか？	So if we do somethin' about him, that'll take care of the\nSynthisters too?
+32	Shizuku	4504	……可能性は高いと思います……	That seems likely, yes.
+33	Rin	5018	……事件に絡んでいるのは、にいさまだけじゃありませんの。	Big Brother's not the only one who's gotten himself caught\nup in this mess, though.
+34	Rin	5019	大師本製薬も、必ず何かしらの形で関与していますわ！	Daishihon Pharmaceuticals definitely has their nose in this\ntoo! Not sure how deep they go, but still.
+35	Yuto	439	うーん……でも、疑問が残るな……	Hmmm. There are other questions, as well.
+36	Yuto	440	事件が起こるのはアキバだけ……、\nなぜ、他の場所では発生しないんだ？	Such as, why is this only occurring in Akiba, and why have\nno other locations been targeted?
+37	Kati	1597	確かに……そうですネ。	That...is a very good question!
+38	Irmã	3524	……実は他の地域でも起こってたり……説。	Maybe it is happening in other places. It could be!
+39	Kaito	267	でも、ぽつりにはアキバ以外にバケモノが出たって話は聞かねえぞ。	Well, if it is, nobody's talking about it on Pitter. I've only\nbeen seeing plips about monsters in Akiba.
+40	Master	1938	なんか、悪の秘密結社が、日本しか狙わないようなノリだな。	Well, how about that? A real secret society tryin' to pull\nsome evil plan on Japan.
+41	Yuto	441	なぜ宗牙がアキバに来たのか？\n何故アキバでしか事件が起こらないのか？	Not Japan. Just Akiba. The question remains, why has Soga\ncome here? And why is this town the only place he's\ntargeted?
+42	Yuto	442	この辺りが、事件の核心に近づくヒントなんじゃないかな？	If we can answer these questions, we might be able to get\nto the heart of the matter.
+43	Master	1939	まあ、黒幕の正体がわかったからって、\n事件が片付いたわけじゃねえってこった！	Well, either way, we've still got a long road ahead of us. \nMaybe now we know who the bad guy is, but that don't\nexactly solve the problem, know what I mean?
+44	Master	None	まだアキバには魔骸者がウロウロしてんだ。	Remember, the streets of Akiba are still crawlin' with those\ndamned Synthisters.
+45	Master	None	焦らず、できることをやろう。	We need to plan our next move carefully.
+46	Master	None	話合いで解決できない？	You sure we can't talk this through with Soga?
+47	Master	None	一気に敵のアジトに乗り込みたいけどな！	We need to raid the enemy's base, stat!
+48	Tohko	775	そうだね。あたしもそれがいいと思う。	Yeah, I agree. We can't rush things.
+49	Tohko	776	自警団としてやるべきことを……ってね！	We're Freedom Fighters. We've got a job to do, and we've\ngotta do it right! ...Right?
+50	Shizuku	4505	……話が出来るのなら……話をしてみたい……	If possible, I would...prefer to resolve this matter\ndiplomatically, yes.
+51	Shizuku	4506	……あの人は……にいさま……一族の長だから……	He is...our brother, after all. The chief of our people.
+52	Kaito	268	だから、アジトの場所が分からねぇんだろ！？	Uh, hello?! We don't know where it is, remember?
+53	Yuto	443	もう少し様子を見るしかないってことだね……	Which means all we can do for now is continue observing\nthe Synthisters' movements.
+54	Master	1941	何はともあれ、パトロールを続けなきゃだな。	So...guess we'd better get back to patrollin', since there\nain't too many other options.
+55	Kati	1367	頑張ってきてくださいネ！	Good luck to everybody! Safe returns!
+56	Rin	4940	じゃあ、ねえさま、あたしと一緒に……	Okay, Sis. You're with me.
+57	Tohko	1156	あのー、Ｒｉｎは有名人だから、\nアキバをウロウロしてると囲まれるわよ。	I, uh, don't think that's a good idea. I mean, you're a\ncelebrity! If you're walking around out there, you'll attract\na crowd in no time.
+58	Rin	4942	うっ！　……それは困りますわ……	Eep! ...That could be a problem.
+59	Shizuku	4282	やっぱり……、<player>君と私で行きましょう。	I think it would be best if...you were to accompany me,\n<player>.
+60	Kaito	269	俺たちは中央通りに行くぜ！\nよし、そんなら！　そっちは昭和通りだ！	We call Main Street! Which means you two get Showa\nStreet.
+61	Shizuku	4283	わかりました。	Understood.

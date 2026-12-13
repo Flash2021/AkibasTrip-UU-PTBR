@@ -1,0 +1,150 @@
+5550	キャラクター設定	Character Settings
+5551	昭和通り	Showa Street
+5552	おねがい	Caution
+5553	ゲームをするときは\nがめんにちかづきすぎないように\nちゅういするチヨ！	When playing this game, make sure you're not standing\ntoo close to the screen!
+5554	まもって！みんなのプリズム★タワー！	Defense! This is Everyone's Prism Tour!
+5555	〇ボタンをおしてね！	Press the X Button!
+5556	ランキング	Leaderboards
+5557	じゅんびはいいかな？	Are you ready?
+5558	スタート！	Start!
+5559	ステージクリア！	Stage Clear!
+5560	オールクリアっ！	All Clear!
+5561	※表記はデフォルトのものになります。	* Display is based on default settings.
+5562	ビューボタン	View Button
+5563	メニューボタン	Menu Button
+5564	H	H
+5565	いやし	Heal
+5566	秋葉原の街をパートナーと一緒に行動することができます。\nバトルが発生するとパートナーも一緒に戦ってくれます。\n服をすべて脱がされたら戦闘が終わるまで離脱します。	Take to the streets of Akihabara with a partner by your side.\nWhenever battle breaks out, your partner will fight alongside\nyou. Until they're completely stripped, anyway. Then they'll retreat\nuntil the battle is over.
+5567	パートナーゲージ	Partner Gauge
+5568	ユニゾンストリップのゲージです。\n溜まるとユニゾンストリップが使えます。 	When this gauge is completely filled, you and your partner can\nperform a Unison Strip.
+5569	指示タイプ	Commands
+5570	パートナーには簡単な指示を\n出すことができます。	Your partner is capable of following simple commands.
+5571	攻撃モード	Attack Mode
+5572	待機モード	Standby Mode
+5573	武器同士を合成することで\nより強力な武器に強化することができます。	Fusing weapons with other weapons can make them more\npowerful.
+5574	ベース	Base
+5575	素材	Material
+5576	片手	Single-Hand
+5577	両手	Two-Handed
+5578	長両手	Long Two-Handed
+5579	ベースの武器が強化！	Base weapon has been upgraded!
+5580	同じ系統の武器同士だとボーナス付加。\n合成には妹へのお小遣いが必要です。	Fusing weapons of the same type gives an added bonus.\nBut your little sister isn't going to do it for free, so make sure\nyou can pay up!
+5581	【服の強化】	[Clothing Upgrade]
+5582	服同士を合成することで\nより強力な服に強化することができます。	Fusing clothing with other clothing items can make them\nmore powerful.
+5583	頭装備	Head
+5584	上装備	Upper Body
+5585	下装備	Lower Body
+5586	ベースの服が強化！	Base clothing will be upgraded!
+5587	同じ系統の服同士だとボーナス付加。\n合成には妹へのお小遣いが必要です。	Fusing clothes of the same type gives an added bonus.\nBut your little sister isn't going to do it for free, so make sure\nyou can pay up!
+5588	○○を押し続けることで敵からの攻撃を自動で避けてくれるのがディフェンスです。\n上段・中段・下段に関係なくこれ一つで避けることが可能です。	By holding down ○○, you'll automatically dodge all your enemies'\nattacks -- high, mid, and low alike, all with the touch of a button!
+5589	押しっぱなし	Hold
+5590	上段回避	High Dodge
+5591	中段回避	Mid Dodge
+5592	下段回避	Low Dodge
+5593	万能な回避であるディフェンスに対して、ディフェンス不能攻撃があります。\n○○後ろ＋攻撃で出せます。	There is a way to counter a foe's perfect defense, and that's\nthe unblockable attack. It can be performed by pushing ○○\naway from the enemy and attacking.
+5594	敵がディフェンス中	While enemy is blocking
+5595	攻撃	Attack
+5596	後ろ＋攻撃	Back + Attack
+5597	避けられる	Avoidable
+5598	避けられない	Unavoidable
+5599	乱れて脱がされそうな洋服は○○長押しで整えることができます。\nただ、このときは隙だらけなので、ある程度の距離を取るといいでしょう。	When your clothes are at 0 durability and about to slip off at\nthe slightest provocation, press and hold ○○ to adjust\nthem, recovering them all to full durability. Unfortunately, doing\nit leaves you wide open, so make sure you're out of harm's way\nbefore trying it!
+5600	ピンチになったら	When in Danger
+5601	長押し	Hold
+5602	全回復します。	Recover All
+5603	敵の服を脱がすには攻撃で耐久値を下げ、脱がしやすくする必要があります。\n耐久値が０になっても攻撃を続けると、その部位の服を破ることもできます。	In order to strip clothes from your enemies, lower their\ndurability with attacks first. When a garment's durability is at\nor near 0, press and hold the corresponding attack button to\nyank at it, and pray it comes off cleanly...
+5604	服を着ている部位を攻撃	Attack the Clothed Areas
+5605	耐久値が０になった部位は部位ごとの色\nで光ります！	When the durability reaches 0, the vulnerable area will flash its\nrespective color!
+5606	頭：グリーン	Head: Green
+5607	上服：ピンク	Upper Body: Pink
+5608	下服：レッド	Lower Body: Red
+5609	このときがストリップチャンス！ 	Now's the time to strip!
+5610	耐久値がまだ残っている状態でも強引に脱がすことができます。	It's possible to forcefully remove an article of clothing even if\nit has some durability left. 
+5611	ストリップゲージが表示されるので、\n攻撃ボタン連打でゲージを減らします。\nゲージを減らしきればストリップ成立。\n失敗しても耐久値を減らせます。\n連打するボタンは、脱がそうとした部位\nと同じボタンである必要があります。	A strip gauge will be displayed and will lower with rapid,\nconsecutively pressing of the attack button. If the gauge is\ndepleted, the strip is a success. Even if it fails, the durability\nwill at least be reduced. Make sure to press the attack button\nthat corresponds to the area being stripped.
+5612	ストリップゲージ	Strip Gauge
+5613	パートナーのゲージが溜まると強力なユニゾンストリップを発動できます。	When the partner gauge is full, it will activate a powerful Unison Strip.
+5614	ゲージが溜まったら○○で発動！	When the gauge is full, ○○ to activate!
+5615	ユニゾンストリップの攻撃で敵の耐久値がなくなれば、\nそのまま服を脱がすことができます。	If the enemy's durability is reduced to 0 from the Unison Strip's\nattacks, bye-bye clothing!
+5616	ストリップが成功したとき、他にも耐久値が一定値以下まで減っている\n服があれば連ストリップチャンスです。	When a clothing item is successfully stripped, there's a chance\nsome other fool nearby has some low-durability clothing ripe for\npicking as well. Get right in there and do a strip combo!
+5617	表示されるボタンと同じボタンを押すと連続でストリップを決めることができます。	A button prompt will appear on-screen, and with a fast enough\nbutton press, the combo will continue. Keep doing this until the\nprompts stop and you will have made short work of your enemies!
+5618	ディフェンスで避けた状態でタイミング良くいずれかの攻撃ボタンを押すと、\n相手にカウンターを決めることができます。	If you successfully avoid an attack while defending, press any\nregular attack button at just the right moment to deal a\ncounterattack.
+5619	避けたタイミングで	After a timed dodge
+5620	敵の攻撃部位に合せる必要はなく、\n押した攻撃ボタンに合せた部位にカウンター攻撃を打ち出します。	There are counterattacks for each attack type (high, mid, and low),\nso keep track of which button you press!
+5621	カウンターが決まったとき、服の耐久値が一定以下まで減っていると\nカウンターアタックではなく、自動でカウンターストリップが決まります。	After a successful counter, if the clothing durability is reduced\nto a certain amount, a Counter Strip will automatically begin.
+5622	カウンターストリップ！	Counter Strip!
+5623	まもって！	Protect me!
+5624	バトル態勢	Battle Stance
+5625	移動	Move
+5626	ショートカット	Shortcut
+5627	アキバマップ起動	Activate Akiba Map
+5628	スマホ起動	Activate Smartphone
+5629	マップガイドの切り替え	Switch to Map Guide
+5630	押しのける	Shove Aside
+5631	拾う/会話/決定	Pick Up/Talk/Confirm
+5632	視点操作	Control Perspective
+5633	バトル態勢解除	Leave Battle Stance
+5634	パートナー攻撃支持	Partner Attack Support
+5635	パートナー待機指示	Partner Standby Order
+5636	アイテムショートカット	Item Shortcut
+5637	回復	Recover
+5638	ディフェンス	Defense
+5639	上段攻撃	High Attack
+5640	上段ストリップ	High Strip
+5641	中段攻撃	Mid Attack
+5642	中段ストリップ	Mid Strip
+5643	下段攻撃	Low Attack
+5644	下段ストリップ	Low Strip
+5645	〇〇ボタン	〇〇 Button
+5646	〇〇ボタン＋長押し	〇〇 Button (Hold)
+5647	方向キー上	Directional Key - Up
+5648	方向キー下	Directional Key - Down
+5649	方向キー右	Directional Key - Right
+5650	方向キー左	Directional Key - Left
+5651	左スティック	Left Stick
+5652	右スティック	Right Stick
+5653	方向ボタン	Directional Buttons
+5654	上ボタン	Up Button
+5655	下ボタン	Down Button
+5656	右ボタン	Right Button
+5657	左ボタン	Left Button
+5658	Lスティック	L Stick
+5659	Rスティック	R Stick
+5660	Lボタン	L Button
+5661	Rボタン	R Button
+5662	 +ボタン	+ Button
+5663	 -ボタン	− Button
+5664	Aボタン	A Button
+5665	Bボタン	B Button
+5666	Xボタン	X Button
+5667	Yボタン	Y Button
+5668	タッチパッド	touch pad
+5669	タッチパッドボタン	touch pad button
+5670	いまごろ坂口とカティがアークで作業をしているはず。\nここで宗牙にアークへ戻られてしまうとカティが危ない。\n\nなんとしても、ここで宗牙を足止めしよう。	Right now, Sakaguchi and Kati are working with the Ark. If Soga\nreturns to the Ark now, then Kati would be in danger.\n\nI need to stop Soga here, no matter what.
+5671	その結果、俺達の計画は失敗し、カティはマーヒネンに飲み込まれてしまった。\nこのまま、マーヒネンの暴走を許したら、カティの愛した秋葉原は壊滅してしまう。	Our plans failed and Kati was consumed by the Maahinen.\nAt this rate, if the Maahinen's rampage is not stopped,\nthen Kati's beloved Akihabara will be destroyed.
+5672	カティルート トゥルーエンディング エンドカード１	Kati Route - True Ending Card Illustration 1
+5673	カティルート トゥルーエンディング エンドカード２	Kati Route - True Ending Card Illustration 2
+5674	ゲージを溜め、上ボタンで~c05d30affユニゾンストリップ~cffffffffを決めましょう！	Build your meter and press the up button to perform a ~c05d30affUnison Strip~cffffffff!
+5675	AKIBA'S TRIP2	AKIBA'S TRIP: Undead & Undressed
+5676	AKIBA'S TRIP2 ディレクターズカット	AKIBA'S TRIP: Undead & Undressed Director's Cut
+5677	システムデータをセーブします。	Now saving the system data.
+5678	システムデータをセーブしました。	System data saved.
+5679	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・宗牙\n　・スペシャルコラボキャラクター１\n　・スペシャルコラボキャラクター２\n　・スペシャルコラボキャラクター３\n　・スペシャルコラボキャラクター４\n　・スペシャルコラボキャラクター５\n　・スペシャルコラボキャラクター６	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n・ Soga\n・Special collaboration character 1\n・Special collaboration character 2\n・Special collaboration character 3\n・Special collaboration character 4\n・Special collaboration character 5\n・Special collaboration character 6
+5680	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・禅夜\n	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n- Zenya
+5681	リモートプレイ	Remote Play
+5682	方向キー右	Directional Key - Down
+5683	方向キー左	Directional Key - Right
+5684	方向キー下	Directional Key - Left
+5685	STARTボタン	START Button
+5686	△ボタン	△ Button
+5687	□ボタン	□ Button
+5688	〇ボタン	〇 Button
+5689	✕ボタン	✕ Button
+5690	SELECTボタン	SELECT Button
+5691	アキバ神降臨！	Advent of the Akiba God
+5692	盛り上がりすぎたファン	Over-Anxious Fanboy
+5693	勝てたのはキミのおかげ……	It's Thanks To You That We Won
+5694	戒斗と共闘？	You're With...Kaito?!
+5695	禅夜との決戦	The Decisive Battle
+5696	……私の太陽……	The Sun In Her Sky
+5697	貴方だけのアイドルに！	Your Idol Alone
+5698	ぬくもりで繋がって	The Warmth You Share
+5699	「次」の舞台へ……！	The Next Great Stage

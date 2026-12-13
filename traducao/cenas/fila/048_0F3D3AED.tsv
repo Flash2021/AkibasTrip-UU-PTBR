@@ -1,0 +1,27 @@
+# 0F3D3AED.bin JP 647D8019.bin
+0	Kati	1285	ただいま戻りましたー。	We have returned!
+1	Master	1807	おう、帰ったか。ごくろうさん。	Hey! Welcome back. Thanks for all your help.
+2	Master	1808	連続で悪いんだが、臨時パトロールに行ってもらえるか？	Hate to ask this of ya' before you even get a chance to sit\ndown, but you mind goin' back out on patrol for a bit?
+3	Tohko	602	結構な数の魔骸者を退治してるけど、悪化する一方なのよねぇ～。	We've taken down a good number of Synthisters, but it\njust doesn't seem to be helping.
+4	Shizuku	3814	被害者のニュースは……減ってない。\nむしろ、増加傾向……	We still see reports of...new victims. And there seem to be\nmore of them, not less.
+5	Kaito	138	やっぱ、俺たちだけじゃ、やれることは限界あんのかなー。	Guess there really is only so much our little group can do...
+6	Yuto	350	だからといって、警察に助けを求めるわけにもいかないよ。	And we can't exactly go to the police with this, either.
+7	Kaito	139	だよなあ。\n真っ先に参考人として、<player>が連れていかれちまうもんな。	No kidding. We'd have no choice but to turn <player> in if\nwe did that, given his connection to everything.
+8	Master	1809	真のヒーローってやつは、国家権力には頼らねぇのがセオリーだ。	Not gonna happen. A true hero doesn't go runnin' to the\nstate for help. Least, not in my book he don't.
+9	Master	1810	地道にコツコツ、やれることをやっていこうぜ。	We gotta stick to our guns and do what we can all by our\nlonesomes.
+10	Tohko	None	んで、臨時パトロールの編成は、どうしよっか？	All right. So let's pick partners, then. Who's with whom?
+11	Tohko	None	雫と行く。	I'll go with Shizuku.
+12	Tohko	None	トーコと行く。	I'll go with you, Tohko.
+13	Tohko	None	ひとりで行く。	I'll go by myself.
+14	Shizuku	3815	わかった。行きましょう。	Understood. Let's go.
+15	Yuto	351	じゃあ、僕たちは駅前を見回るよ。\nキミたちはジャンク通りのほうを頼む。	We'll take the area around the station. You two take Junk\nStreet.
+16	Kati	1286	気をつけて行ってきてくださいネ！	Make sure you come back in one piece!
+17	Protagonista(pensamento)	65535	（よし、ジャンク通りに行こう！）	(All right, let's head out to Junk Street!)
+18	Tohko	604	おっけー！　さくさく行くわよ！	Okay! Let's do this thing!
+19	Yuto	352	じゃあ、僕たちは駅前を見回るよ。\nキミたちはソフマップ本店のほうを頼む。	We'll take the area around the station. You two head for\nthe sofmap building.
+20	Kati	1286	気をつけて行ってきてくださいネ！	Make sure you come back in one piece!
+21	Protagonista(pensamento)	65535	（よし、中央通り北東に行こう！）	(All right, let's head for Main Street Northeast!)
+22	Master	1811	おっ、そうか。\nまあ、手分けするのもいいかもな。	By yourself? Well, guess we'll be able to cover more ground\nthat way, at least...
+23	Yuto	353	じゃあ、僕たちはジャンク通りを見回るよ。\n<player>はラジオ会館のほうを頼む。	We'll take Junk Street. You head for the Radio Kaikan\nbuilding.
+24	Kati	1286	気をつけて行ってきてくださいネ！	Make sure you come back in one piece!
+25	Protagonista(pensamento)	65535	（よし、駅前南に行こう！）	(All right, looks like I'm headed to Akiba Station South!)

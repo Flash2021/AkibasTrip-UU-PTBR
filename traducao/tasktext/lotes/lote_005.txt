@@ -1,0 +1,250 @@
+1250	さあ、「ヨドバシカメラ周辺」へ\n参りましょう。	Now, let us head to the Yodobashi Camera Area.
+1251	この「ヨドバシカメラ周辺」では、\n自立していて婚活も積極的に\nこなすような女性に声をかけたいですね！！	Within the Yodobashi Camera Area, please speak to women who seem\nto be fiercely independent; the type who have no qualms about seeking\ntheir own partner in marriage instead of having it decided for them!
+1252	なるほど…\n　ほうほう……	I see... Ooh...
+1253	仕事にかけるその気高さ、\nまさに一級のメイドの資質。	That pride when it comes to work... It is truly perfect for a high-class\nmaid. 
+1254	その資質を生かさなければ、\nメイド道への冒涜です。	If we did not have such a perfect quality among our staff, it would be\na blight upon the spirit of maid cafés. 
+1255	メイドをやるために生まれて\nきたような方ですわ。	It is as if she were born to be a maid.
+1256	<last>様、さすがの千里眼。\n感嘆ですわ。	Very impressive, Master <last>. You're so admirable. 
+1257	お店はこちらですので、\n準備をお願いします。	The establishment is this way, so please ensure all your affairs are in\norder and follow me.
+1258	それでは、最後に「ラジオ会館周辺」へ\n行きましょう。	Finally, we shall head to the Radio Kaikan area.
+1259	次の「ラジオ会館周辺」では、\n奔放で大胆で魅惑的な女性に\n声をかけたいですね！	In the Radio Kaikan area, please speak to women who seem wild, bold,\nand charming!
+1260	さあ、「ラジオ会館周辺」へ参りましょう。	Now, let us head to the Radio Kaikan area.
+1261	ここの「ラジオ会館周辺」では、\n奔放で大胆で魅惑的な女性に\n声をかけたいですね！	Within the Radio Kaikan area, please speak to women who seem wild,\nbold, and charming!
+1262	一見、まるでメイドとは正反対の性格。\nしかし、逆を知っているからこそ\nわかることも沢山あります。	At first glance, her personality is exactly the opposite of what one\nwould look for in a maid. But it is because you see her true potential\nshining underneath that you know she would be a splendid candidate.
+1263	その心の中にキラリと光るメイドへの\n適性が見えました！	I can see the shimmering flair of a maid within her heart!
+1264	<last>様、パーフェクトですわ。\nもう、言い表す言葉もありません。	Perfect, Master <last>. I can think of no better word to describe you.
+1265	これで、全てのメイド候補者が\n揃いましたわ！	With this, all the maid candidates are found!
+1266	とてもご苦労をおかけしました。	Thank you for taking the time to help me.
+1267	お約束の報奨でございます。	Here is the promised reward.
+1268	お受け取りください。	Please accept this.
+1269	報酬として２万円を受け取った	[ I received ¥20,000 as a reward. ]
+1270	大変お世話になりました。	Thank you again for your assistance.
+1271	オープンのあかつきには、\nぜひお店に遊びに来てくださいね！	When we make our grand opening, please stop by!
+1272	それでは失礼します。	Well then, if you will excuse me.
+1273	二つ名：「ご主人さま」を獲得した	I've earned the 'Master' title!
+1274	私に声をかけていただいたということは、\n依頼をお引受けして下さるのですか？	Speaking to me must mean that you have chosen to accept my request?
+1275	貴方様なら必ずと思って\nおりましたが…。	I always knew you would do this.
+1276	う～ん、なかなか理想の人には\n会えませんね。	Hmm. It seems we cannot find our ideal candidate.
+1277	今日はこれ以上探すのが難しそうです。	I fear it will do no good to continue searching any further today.
+1278	申し訳ありませんが、依頼の方は\n取り消させていただきます。	I am terribly sorry, but I must cancel my request.
+1279	それでは失礼致します。	If you will excuse me.
+1280	これも恋の試練なのでしょうか？	Is this another test of love?
+1281	うっ！	Ugh!
+1282	あの……\nいきなり声をかけられても困ります。	Uh... It's irritating if you just suddenly walk up to someone and start\ntalking to them when you don't even know them. 
+1283	ど、どうも。	H-hello.
+1284	な、何か用ですか？	Um... Is there something you need?
+1285	説明する	Explain.
+1286	諦めて別の女性を探す	Give up and find another candidate.
+1287	（どうする？）	(What should I do?)
+1288	え？メイドですか……？	Huh? A maid?
+1289	……興味はあります。\n衣装もとっても可愛いし。	...I think I'd be interested. Their uniforms are always very cute.
+1290	でも……、\nちょっと恥ずかしいかなって。	But... I'm a little embarrassed by them, too. 
+1291	彼女に決める	I choose you!
+1292	はい、わかりました。	All right, then.
+1293	メイドさんか。\nうふふ。	A maid, huh? Hee hee.
+1294	は・・・はぁ？\nさようなら。	O-okay. Goodbye.
+1295	あの…、いきなり声をかけられても困ります。	Uh... It's irritating if you just suddenly walk up to someone and start\ntalking to them when you don't even know them. 
+1296	え？なんですか？\nちょっと急いでるんですけど。	Huh? What is it? I'm kinda in a hurry. 
+1297	勧誘ならお断りします。	If you're trying to ask me out, I'm not interested. 
+1298	メイド？	Maid?
+1299	あんまり興味ないな。\n衣装は可愛いと思うけどね。	Nah, not my thing. I think the outfits are cute though.
+1300	なんですか？	What is it?
+1301	ナンパならお断りします。	If you're trying to hit on me, sorry, but it's a no-go. 
+1302	メイドねぇ。	Maid, huh?
+1303	ちょっと無理かな。	Sounds like a pain, if you ask me. 
+1304	あー、ごめんなさい。	Oh, I'm sorry.
+1305	友達を待っているだけなんで。	I'm just waiting for a friend.
+1306	ちょっとしつこいなぁ。	You're really bothering me, y'know that?
+1307	メイドには興味がないです。	I don't have any interest in maids.
+1308	…なんですか。	...What is it?
+1309	男の人、苦手なので、結構です。	I'm...not good with men, so I'll pass.
+1310	メイドさんか。	Maid?
+1311	メイドじゃなくて、男装執事ならいいのに。	I prefer crossplaying butlers to maids.
+1312	なんだよ。	What is it?
+1313	勧誘ならお断り。	If you're inviting me out to something, then go away.
+1314	メイドだって？	Maid?
+1315	あたしに似合うと思ってるのか！？	You think it'll look good on me?!
+1316	あ、あたしですか？	M-me?
+1317	メイドですかぁ？	Maid?
+1318	私はメイド服よりナース服きてみたいなぁ。	I think I'd prefer a nurse's uniform. 
+1319	は……はぁ？\nさようなら。	O-okay. Goodbye.
+1320	なにか？	What is it?
+1321	ナンパならお断り。	If you're hitting on me, then get lost.
+1322	急いでるので。	I'm in a hurry.
+1323	あっちいけよ。	I said get outta here.
+1324	邪魔なんですけど。	You're in the way.
+1325	はい、なんでしょうか。	Yes? How can I help you?
+1326	え、一緒に来ればわかる？	Huh? If I come with you, I'll understand?
+1327	メイドですか。	Maid, huh?
+1328	そんな恥ずかしいです。	Th-that sounds really embarrassing.
+1329	でも、ほんの少しだけならいいかな…	But if it's just for work, um, m-maybe...
+1330	お父様には内緒でバイト。	I'd have to keep my part-time job a secret from my dad. 
+1331	そうですか。	Is that so?
+1332	ごめんなさい。\n知らない人と話しちゃいけないって言われているので。	I'm sorry, but STRANGERS. ARE. BAD. 
+1333	……なんですか。	...What is it?
+1334	あ、はい。	Uh...yes?
+1335	なにかご用ですか？	Do you need something?
+1336	一緒に来ればわかる？	I'll understand if I come with you?
+1337	ずいぶん怪しい話ね。	Sounds suspicious.
+1338	いいわ、時間あるから。	Well, whatever. I've got time.
+1339	でも怪しかったらすぐに帰るわよ。	But if I find anything suspicious, I'm out of here. 
+1340	は～い。	Hmmm?
+1341	なーに、ナンパ？	What, are you hitting on me?
+1342	え？いきなり一緒に来いだなんて大胆ね。	Huh? Asking me straight out is pretty bold of you.
+1343	いいわよ！面白そうなの大好き。	All right! Sounds fun, and I do love fun!
+1344	はーい。	Allrighty, then!
+1345	うーん、面白そう！	Hmm, that sounds fun!
+1346	よく来てくれたブー。	Nice of ya ta come.
+1347	伝説のコスプレ衣装職人を探して\n欲しいんだブー。	I wantz yaz ta find me dat legendary cosplay tailor.
+1348	コスプレ衣装を頼みたくて、\nボクも探してみたんだけど\nいくら探して見つからないんだブー。	I wanna orderz a cosplay an' I dids ma research, but no matta how\nmuch I lookzes, I can't findz da friggin' guy. 
+1349	このコスプレ衣装が揃わないと、\nボクのストプリ等身大フィギュアは\n完成しないんだブー。	If I don't getz dat cosplay, ma life-sized Striprism figure won'tz be\ncompletezes.
+1350	お願いだから、探してきて\n欲しいんだブー。	Yaz gotta help me findz dat man.
+1351	お金は払うから、よろしくなんだブー。	I gotz money so please, yaz just gotta findz him.
+1352	まだ見つからないのかブー。	Still can't findz him?
+1353	首を長くして待ってたブー。	I been waitin' with ma headz held high...
+1354	さ、はやくはやく渡すブー。	Hurry upzes. 
+1355	ウッホウッホホだブー。	Oh ho ho ho ho.
+1356	よくぞ手に入れてくれたブー。\n報酬をはらうんだブー、受け取るブー。	Yaz really were able ta getz da cosplay. Here's da reward. Takez it.
+1357	ありがとブー、また頼むブー。	Thankz. I'll be usin' dis service againz soon.
+1358	二つ名：「フィギュア玉」を獲得した	I've earned the 'Figurator' title!  
+1359	衣装を着せる為にウチに\n戻るんだブー。	I gotz ta get backz and have her getz dressed.
+1360	押すなブー	Don't push.
+1361	痛いんだブー	Dat hurtzes.
+1362	おう、どうした？	What's wrong?
+1363	あ？\nコスプレ衣装の製作者を探してる？	Huh? You're lookin' for a cosplay tailor?
+1364	そうだなあ……	Let's see...
+1365	ちょっと前に聞いたんだが、\n「ジャンク通り」に有名なコスプレ衣装の\n製作者がいるって話だ。	I heard this a while back, but there was a story of a famous cosplay\ntailor on Junk Street.
+1366	はやく見つけられるといいな。	Good luck.
+1367	探し人は見つかったか？	Were you able to find the person you're lookin' for?
+1368	おう！　どうやら首尾は上々のようだな。	Oh! Looks like you're closin' in, huh?
+1369	おつかれさん。	Nice work.
+1370	おぉっと、なんだい？	Whoa, what's up?
+1371	ん～、気ままな自由人に何か用か。	Hm, what business do you have with a free spirit such as myself?
+1372	コスプレ衣装の製作者を\n探してるのかい？	You looking for a tailor for cosplay?
+1373	そいつならＵＤＸの方へ行ったよ。	If that's the case, he went towards UDX.
+1374	何やら思い込んだ顔をしてたな。	He had a real serious look on his face. 
+1375	自由人には縁のない表情だったぜ。	You know, the kind us homeless guys never have! Heh heh.
+1376	情報はあげただろ。\n気ままな自由の邪魔をしないでくれ。	There, I gave you the info. Now, if you would please leave me in peace.
+1377	気ままな自由の邪魔をしないでくれ。	Please leave me in peace.
+1378	見つかってヨカッタな。\nまっ、自由人の俺には関係ないけどな。	It's great you were able to find him. Well, it doesn't mean anything for\na free spirit like me.
+1379	なんだよ、気ままな自由の邪魔をするな	What? Just leave me in peace.
+1380	だ、だれがお前らの衣装なんか！\nお断りだい！	Y-you think I would work on your cosplays?! Not a chance!
+1381	やめろっ！はなせっ！	Stop! Let him go!
+1382	あわわわわ。	Oh, man, oh no.
+1383	助けてくれてありがとう！	Hey, dude, thanks for rescuing me. Let's go for a burger... Ha ha ha!
+1384	実は、コスプレ衣装の製作に\n行き詰ってたんだ。	...Okay, enough jokes. To tell you the truth, I was actually having second \nthoughts about the whole cosplay thing. 
+1385	でも、君の戦いを見ていてなんだか\n元気がでてきたよ！	But after witnessing your fight, I'm now more motivated than ever!
+1386	創作意欲がわいてきたみたいだ。	It seems my tailoring spirit has caught on FIRE. 
+1387	お礼になにか作ろうか？	To express my gratitude, can I make you anything?
+1388	え？ストプリの衣装？	Huh? A Striprism cosplay?
+1389	お安いご用さ！	Not a problem!
+1390	ちょっと、待っててね。	Hold on just a second.
+1391	うーん、ストプリの衣装だろ。\nあれをあーして…これをこーして…	Hmm... Striprism cosplay... Do this here... Do this there...
+1392	よし、できた！	And voila!
+1393	うん、見事な出来栄えだな。	Yup, this is a fine cosplay.
+1394	じゃあ、助けてくれたお礼に\nこれをキミにあげるよ！	Please, take it. Think of it as my thanks. 
+1395	ストプリのコスプレ衣装を受けとった	I accepted the Striprism cosplay.
+1396	ふつふつと創作意欲が湧いてキター！！	Oh, my creative spirit is just starting to BUBBLE!!
+1397	よーし、ウチに帰ってバリバリ作るぞー！	All right, once I get back, I'm gonna start pumping them out!
+1398	うぉぉぉ、このあふれる創作意欲！	OH, DESIRE! This is what I'm talking about!
+1399	痛い目にあいたくなかったら\n俺たちの衣装を作れ！	If you don't wanna get hurt, then make our cosplays!
+1400	なんだお前は。\n俺たちとやろうってのか、\nいい度胸じゃねえか！	Who the hell are you? If you think you wanna go against us,\nyou got another thing coming!
+1401	ぶちのめしてやる！	Time to lay him out!
+1402	ここがお前の墓場だ！	This place will be your grave!
+1403	死んでから後悔しても知らねえぜ。	Don't come back to haunt us when you die.
+1404	やっちまえ！	Beat the shit outta him!
+1405	自警団の方ですか？	Are you the Freedom Fighters?
+1406	最近、私の通学路に\nチャラ男たちがたむろしていて	Lately, whenever I'm walking down the usual path, there's always\nthis group of guys hanging out.
+1407	通るたびにナンパしてきて\nとても迷惑なんです。	Every single time I walk by, I get hit on. It's really annoying.
+1408	ただ、女にしか興味がない\nみたいで、男の人が話しかけても\n全く相手にしないんです。	It looks like they're only interested in girls. When guys try to talk to\nthem, they don't seem to care at all.
+1409	なんか、ヤツラの興味を引く\n方法で声をかけないとダメなのかも。	You may need to find a way to get them to talk to you.
+1410	とにかく、お願いします。	Try everything you can, okay?
+1411	「女性衣装」を着られるようになった	You can now dress like a girl. Awesome!
+1412	「男性衣装」を着られるようになった	You can now dress like a boy. Hot. 
+1413	連中は「電気街口広場」の\n「宝くじ」売り場の近くにいるはずです。	They should be hanging around a raffle stand in Electric Town Plaza.
+1414	足腰立たなくなるなるまで、\nフルボッコにして追い出して\n下さい！！	They should be hanging around a raffle stand in Electric Town Plaza.
+1415	本当にありがとうございました。	Thank you very much.
+1416	もうこれでアイツらに\n悩ませられなくなって\n助かりました。	Finally, I can walk around without worrying about them. 
+1417	これ、お礼です。	Take this as a token of my gratitude. 
+1418	はん、ヤロウに用はねーよ。\nあっちいけ、シッシ！	Ha, got no time for dudes. Get the hell outta here. Shoo, shoo!
+1419	おっ、キミきゃわいいね～！！	Hey, you lookin' mighty fine right there!
+1420	いいじゃん、いいじゃん、遊ぼうよ。\nどこ行く？カラオケ？ゲーセン？	C'mon baby, let's have some fun. Where do you wanna go?\nKaraoke? The arcade?
+1421	はぁ？うるせーんだよ	Just shut up already.
+1422	グチグチうるせーな、万世橋に吊るすぞ	Perverts. Don't make me hang you off a bridge by your balls.
+1423	さっさと消えろ、このクソムシ共	Stop harrassing girls, you pieces of shit.
+1424	（目の前のチャラ男どもに言ってやった）	(I'm gonna stand up to them!)
+1425	げげっ！お前は男の娘！\n今流行りの男の娘ってやつか？	What the-- You a guy or something? Is crossdressing the 'in' thing\nin Akiba now?
+1426	なんて口の悪い女だよ！？	This chick's got some mouth!
+1427	うざっ	Wow.
+1428	うざいんだよ\n痛い目みたいらしいな	This guy. Looks like he wants to get decked hard.
+1429	ちょっ！	Hey!
+1430	これ以上は、勘弁してください～！	Please forgive us!
+1431	ヤロウはナンパの邪魔なんだよ。	Dudes just get in the way of picking up chicks.
+1432	ねぇねぇ、今から一緒に遊ばない？	C'mon girl, why don't we go somewhere and have some fun?
+1433	男になんぞ用はないんだ！\nあっちいけ！	We got no time for dudes! Get outta here!
+1434	なんてガサツな女だよ！	This chick really doesn't care about anything!
+1435	ホントに邪魔だから、消えろ！	C'mon! Get lost!
+1436	どっかでお茶して親睦を深める？	Why don't we get to know each other a little better over a drink?
+1437	この変態野郎！\n俺達のナンパの邪魔するヤツは\nぶっ飛ばす！！	You sick bastard! Anyone who gets in our way of picking up chicks\nneeds to get their ass beat to the ground!
+1438	女だからって、手を上げられないと\n思ったら大間違いだ！！	If you think we won't hit girls, you're in for a real fuckin' surprise!
+1439	ずっと、遠くからあなたのことを\n見てきました。	I've been watching you from afar.
+1440	あなたのことが好きです。\n付き合ってください！	I love you. Please go out with me!
+1441	はい	Holy crap, a girl! Yeah!
+1442	いいえ	I'm sorry.
+1443	（告白を受けますか？）	(Should I accept her confession?)
+1444	ひーひー\nおなか痛い。	*wheeze* *wheeze* My stomach hurts.
+1445	許す	I forgive you.
+1446	許さない	Like hell I'd forgive you!
+1447	（４人の女の子を……）	(Should I forgive them?)
+1448	え～許してくれるんだ。	Oh, you'll forgive us.
+1449	またねー。	Later.
+1450	二つ名：「キモオタ」を獲得した	I've earned the 'Creepy Otaku' title!
+1451	私たちとやりたい気持ちは\nわかるけどね～。	We know that you wanna do it with us.
+1452	きゃー。	Aah... Thank you for earlier.
+1453	何よっ！	What the hell?!
+1454	突然ですが、\nわたし、あなたのことが好きです！	I know it's all of a sudden, but I have something really important that\nI'd like to say to you!
+1455	ぜひ、告白させてほしいのです。	Please, let me confess my feelings to you.
+1456	もし、受けてくださるなら、\n秋葉原公園の駐車場に来てください！	If you'd like to hear what I have to say, please come to the parking\nlot next to Akihabara Park!
+1457	ちょっとまってー！	Hold on!
+1458	わ、私もあなたのことが好きです。	I... I also have feelings for you.
+1459	由比香よりもずっと前から\nあなたのことを見てきました。	I've been watching you way longer than Yuika.
+1460	私と付き合ってください。\nお願いします！	Please go out with me. Please!
+1461	あははははははははは！	BWA-HAHAHAHAHAHAHA!
+1462	あの真面目な\n顔ったら、ないわ～。	There's no way we'd be serious.
+1463	やっさしー。	You're so kind.
+1464	キレるなんて大人げないなー。	Getting pissed off like that. Real mature.
+1465	ちょっとまったー！	Hold on a sec!
+1466	私こそが、私が一番あなたのことが\n好きです！	I was the first person to like you! I'm first!
+1467	あなたが付き合ってくれるなら\n私のすべてをささげます。	I swear, if you go out with me, every part of me is yours.
+1468	よろしくお願いします！	Please!
+1469	きゃはははははははは！	BWA-AHAHAHAHAHAHAHA!
+1470	おっかし～。	What a weirdo. 
+1471	あースッキリした。	*phew* That felt good.
+1472	さよなら～。	Bye bye.
+1473	おほ、第２ラウンド開始～。	It's not like this'll ever happen to you again!
+1474	ちょっとまちやがれー！	Now wait just a minute!
+1475	あたいが最強最高にあんたに\n惚れてるんだぜ！	My feelings for you surpass the love of even fairy tales!
+1476	ほかの女にゃ、わたしゃあしないよ！	No other girl could even hope to compete against me!
+1477	ほんと…好きだぜ…（きまった）	I...really love you...\n(Nailed it!)
+1478	ぶっ、ぶひゃひゃひゃひゃ！	...BWAAAA-HAHAHAHAHAHA!
+1479	告白されたって信じてやんの。	He really believes it.
+1480	以上、告白どっきりでした～。	Ta-da! Hope you enjoyed our little confessions, pervert. 
+1481	これだけ楽しませてもらったんだ。\nはいこれ報奨。	You were real fun to mess with. Here's your reward.
+1482	あーばよ。	Lates.
+1483	女だと思ってなめるんじゃないよ！	Don't think we won't do anything just because we're girls!
+1484	きてくれて、アリガトウネ。	Thank you for coming.
+1485	ワタシ、買い物をしたい、だけども、一人じゃとても心細いですネ。	I want to go shopping, but I'm afraid I'm not very confident going out\non my own. 
+1486	歩くと、絡まれそうで怖い怖いので、\n用心棒になって、ワタシ買い物に連れて行ってくだサイ。	I'm always afraid that I may be attacked, so would you be willing to\naccompany me as I go shopping?
+1487	最初はヨドバシカメラへ行きたいネ。	I first want to go to YODOBASHI AKIBA. 
+1488	はやくヨドバシに連れてクダサイ。	Please take me to YODOBASHI AKIBA.
+1489	イヤー、沢山買えた、買えたネ。	My, I certainly bought a lot. And I do mean a LOT. 
+1490	さあ、次の店に行くネ！	Please, let's go to the next shop!
+1491	次は、駅前南のトキワムセンに\n行きたいデス！	Next is TOKIWAMUSEN, south of the station!
+1492	はやくトキワムセンに連れてケ。	Take me to TOKIWAMUSEN.
+1493	欲しかったゲームがあれもコレも買えたネ。	I was able to buy all the games I've always wanted. And I do mean\nALL of them. 
+1494	さあ、ハリキッテ次の店に行くネ！	Please, let's go to the next shop!
+1495	次は、中央通り南東のラムタムに\n行きましょうデス！	Next shop is LAMMTARRA Akihabara Store on Main Street Southeast!
+1496	ラムタムはまだデスカ？	Are we there yet?
+1497	沢山興味深いものが買えたネ。\nウハハ。	I bought so many strange and interesting things there! And I do mean\nSOOOOO many. 
+1498	次の店に行くネ！	Please, let's go to the next shop!
+1499	今度は、中央通り北東のソフマップに\n行きましょうデス！	Now, we go to the sofmap store on Main Street Northeast!

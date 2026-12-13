@@ -1,0 +1,250 @@
+4750	ここに来たということは	If you have come here, then...
+4751	覚悟ができたと見受けられる！	...this can only mean you are prepared to meet your fate!
+4752	我が右腕に封印されし龍の力を\n解放するときが来たようだ！	This hand of mine glows with an awesome power... Its burning grip tells\nme to defeat you!
+4753	偉大なる魔力におののくといい！	Take this! My love, my anger, and all of my sorrow!
+4754	はいはい、さっさとやろうか。	Yeah, okay, whatever. Let's just get this over with.
+4755	むげんのやみに　おちてねむれー	Oh, no. Look at your awesome power. I'm soooo scaaaared.
+4756	もちろんだとも！\nいざ尋常に勝負！	Heh. I knew we were on the same wavelength. Let's have a fair match!
+4757	さあ、いざ尋常に勝負！	Now, are you ready? 'Cause here I come!
+4758	くっ！　不意打ちとは卑怯な！	Ugh! Hitting me before the match even begins... You fight dirty!
+4759	くっ！　龍の力が足りなかったか！	Blast it all! Was the mana of dragons not enough? 
+4760	……僕に何か用ですか？	...May I help you?
+4761	怪しい人を見ませんでしたか？	Have you seen anyone suspicious?
+4762	友人に誘われたんですが……	Well, I was invited by a friend...
+4763	はて……怪しい人ですか？	Hm? Suspicious person?
+4764	見てませんねぇ。	Haven't seen anyone like that.
+4765	秋葉原は治安の良い街ですし、\nそんな人いないんじゃないですか。	Akihabara's a safe place, so I would assume the people here are\ncompletely harmless. 
+4766	では、僕は忙しいのでこれで。	Now, if you'll excuse me. I'm quite busy.
+4767	そうでしたか！	I see. Then that must mean...
+4768	あなたも選ばれしオタク……\n超オタクへと進化するために\n志願したいのですね！	You are the chosen otaku...and I can feel the desire emanating from\nyour every pore to evolve into a magical otaku!
+4769	よく分かりませんが、そうです	I don't quite understand, but sure.
+4770	選ばれしオタク？	Chosen otaku?
+4771	ではでは……	Now then...
+4772	僕と契約して超オタクになりましょう。	I want you to form a contract with me, and become a magical otaku!
+4773	ここであえて、断る！	I dramatically refuse!
+4774	ハンコはお前の顔にグーパンな！	Only if I can wish to eternally punch you in the face. 
+4775	……おやおや。	...Oh, my.
+4776	ここまで来て拒否権があると思ったら\n大間違いですよ！	You've made an incredible mistake by refusing after coming this far. 
+4777	少し痛いかもしれませんが\n気を失うまで殴るのをやめない！	Until you cry, I won't stop hitting you!
+4778	その後、良いところへ\n連れて行ってあげますよ。	After that, I'll take you to a wonderful place.
+4779	くそっ！	Damn it!
+4780	僕のやっていることを\n嗅ぎつけてきたってわけか。	So you sniffed out what I was planning to do.
+4781	この計画の邪魔になりそうな奴は\n排除あるのみ！	Those who get in the way of my plan will be eliminated!
+4782	そうです。	Yes.
+4783	僕たちの組織は\n誇り高い思想を持っております。	Our organization has the highest ideals.
+4784	世の中にのさばる低レベルな\nオタクたちを一掃し、	We plan to take all low-level, ordinary otaku, and...
+4785	高レベルなオタクたちで\n秋葉原を埋め尽くすわけです。	...turn them in high-level, magical otaku. Once we have accomplished\nthat, we will release them back into Akihabara. 
+4786	「量産型オタク計画」によって\nそれが実現する。	We're calling this the, "Otaku Mass Production Project".
+4787	理論と術は手に入れました。	I have everything I need. Knowledge. Power. Technology. 
+4788	後は実践あるのみ。	All that remains is action.
+4789	さあ、あなたも\n理想のため僕たちといきましょう。	You, too, can now become one with our ideals.
+4790	わかった。その幻想をぶっつぶす！	I'll destroy that screwed up illusion of yours!
+4791	返信する。くたばれロマン野郎！	And I say to that: Go to hell, you delusional bastard!
+4792	そうですか。\n分かっていただけないようですね。	I see. It seems you do not wish to understand.
+4793	では、多少強引にでも連れて行き\n実験体として役だっていただきます。	Then we will have to force you and become our little guinea pig.
+4794	……ちっ。	...Tch.
+4795	このような無能がいるから\n秋葉原のオタクの質が落ちるんです。	The purity of the otaku race drops with every single one of you types. 
+4796	あなたには今後の秋葉原のために\n肥やしとなっていただきましょう。	But you're not completely useless. Your carcass will nourish the soil\nof our fair streets of Akihabara!
+4797	……ちっ。無能なオタクめ！	...Tch. You incompetent otaku!
+4798	僕は……オタクの未来のために……	My... My ideals...\nI did this all for future of otaku...
+4799	……ハァハァ。	...*pant* *pant*
+4800	あの人は受け顔ね…\nあっちは攻め顔……	That round, puppy face says he's a bottom... And... Oooh!\nThose sharp features means he's totally a top... 
+4801	もう、たまらないわぁ。\n……ハァハァ。	Oh, I can't take it! *pant* *pant*
+4802	息が荒いですが、具合悪いんですか？	You all right? Run a marathon or something?
+4803	リアルにＢＬを持ちこむな！	Stop fetishizing dudes! BL isn't the same as real life!
+4804	え？	Huh?
+4805	いえ、別に具合悪くなんてないわ。	Oh no, I'm okay. 
+4806	お気遣いありがとうございます。	Thank you for worrying about me.
+4807	（この人は優しくリードしそうだから攻め……）	(A guy who takes initiative like him is definitely a top.)
+4808	（いえ、こういう人こそ受けがいいかも！）	(No, but with his face... He totally looks like he can't resist a man's...!)
+4809	（あそこを通っている人に攻めさせて……）	(That guy over there looks like he pitches more than baseballs. I'll just\nship him with this innocent, naive cutie instead... Aaaah, my fantasies\nare going wild!) 
+4810	ぐへへぇ……。	Eh hee hee hee...
+4811	よだれが出てますよ。	You're drooling.
+4812	なんか寒気が……	I'm getting the shivers...
+4813	あ、失礼しましたー！	Oh, I'm sorry!
+4814	ちょっと考え事をしてて……	Just a moment...
+4815	すみません、私忙しいのでこれで。	I'm sorry, but I'm quite busy. Excuse me. 
+4816	ごちそうさまでした♪	One look from you and things really start to heat up. ♪
+4817	あ、風邪ですか？	Heat...? Do you have a fever?
+4818	体温めて休むといいですよ。	Go home and take a good, long, rest, sister. 
+4819	（彼は彼の汗を拭きながら……）	(He'll wipe his sweat down, and then...)
+4820	ぐへへぇ……	Eh hee hee hee...
+4821	あ、すみません。	Oh! Whoops. 
+4822	私、他にやることあるので、これで。	I have somewhere else I need to be, so if you'll excuse me!
+4823	なんですか！　いきなり！	And what right do you have to tell me that?!
+4824	リアルだろうと２次だろうと\n妄想するのは私の勝手でしょ！	Whether it's real life or manga, I can think whatever I want!
+4825	人の趣味にケチをつける権利、\nあなたにはない！	You have no right to decide what I do with my hobby!\n(And what I'm 'doing' is having you get 'done' by whoever I want!)
+4826	それならもう少し自重しろ	Look, you... You just need to dial it down a bit.
+4827	それでもリアルはないだろ	I'm not saying it doesn't exist, but it's not the same in real life.
+4828	私の楽しい時間を奪おうってわけね。	Huh, so you wanna put a stop to my private time with other men\nduring their private time, do you?
+4829	そうはさせない！	Screw that!
+4830	止めたければ力づくできなさい！	If you really want to stop me, then you'll have to by force!
+4831	攻めも受けも\n知識として深く知りえたこの力	This burning, passionate, sensual knowledge which I have dutifully\ncollected through years of study and observation...
+4832	そう簡単には止められないわよ！	...won't be so easy to lock away!
+4833	……ふふ。	Eh hee hee hee.
+4834	何を言い出すかと思えば……。	And here I thought you were going to say something wise. 
+4835	いい？　よく聞きなさい！	Pay close attention!
+4836	この世の中には、\n２次だろうと３次だろうと	In this world, whether it's 2D or 3D...
+4837	人間は２種類に分けられるの。	There are only two different kinds of men:
+4838	つまり、受けと攻めよ！	Tops and bottoms!
+4839	ダメだコイツ、何とかしよう。	I like girls. But now, it's about justice. 
+4840	その分類は嫌だな……	Interesting lecture, but I'm not sure I agree. 
+4841	私を止めようというのね。	So, you want to stop me, is it?
+4842	数々の作品から学び得た\n攻め受けの極意……	I've rammed into my brain, after reading series after series, the secrets\nbehind true, unadulterated passion involving two men...
+4843	あなたの体にも刻んであげる！	I'll reveal those secrets to your pure, lustful body!
+4844	ふふん。	Eh hee hee hee...
+4845	分からないのなら教えてあげるわ！	If you don't understand, then I'll go deeper...
+4846	その体にね！	Allow me to introduce your body to a whole new world!
+4847	私の邪魔をしないで！\nあなたを総受け設定にするわよ！	You can't stop me! I'll transform you into the ultimate bottom!
+4848	受けと攻めの世界は奥が深いのね……	The world of tops and bottoms is very deep...
+4849	まもなく電車が参ります。	The train will now be leaving.
+4850	黄色い線より下がって\nお待ちください。	For your safety, please stand behind the yellow line.
+4851	ここで遊ぶとみんな迷惑だ！	Your game is bothering everyone around here.
+4852	大変です、線路に人が落ちました！	Oh no, someone fell onto the tracks!
+4853	待ってまーす	I'm waaaaiting.
+4854	秋葉原～、秋葉原～。	Akihabara. Akihabara.
+4855	進行方向右側のドアが開きます。	The doors on your right will now open.
+4856	お降りのお客様は\nお足もとにご注意ください。	Please watch your step as you step off the train.
+4857	切符無くしました	I lost my ticket.
+4858	力ずくで排除してやる	I'll have to remove you by force. 
+4859	では、乗車料をもう一度\nいただく必要がありますね～	Then I must ask you to pay the transportation fee again.
+4860	ざけんな、踏み倒す！	Go ahead and try. I'll just crush you!
+4861	体で払えますか？	Can I pay with my body?
+4862	お客様困ります。\n落ち着いてください！	I'm sorry, sir, but you're causing trouble for everyone. Please, calm down.
+4863	……申し訳ございません。\nそのような形ではお受けできません。	...I am sorry, but I believe I cannot accept payment in that form. 
+4864	暴力！	Violence!
+4865	暴力反対ー！	I am against violence!
+4866	電車、急停止いたします！	We will need to make an emergency stop!
+4867	人が落ちた場所はどこですか！？	Where did they fall?
+4868	今ここでお前が落ちるんだ	You're going to fall. Right. Here.
+4869	うっそでーす	Juuuust kidding.
+4870	お客様！　大変危険です！\nホームでは押さないでください！	Sir! That is very dangerous! Please, do not push others on the platform!
+4871	嘘かよ！	Are you kidding me?!
+4872	お客様～。	Sir.
+4873	そのようなことをされては\n困ります。	Doing that causes a lot of problems for everyone around you.
+4874	みなさまの迷惑になりますので\nそのような虚偽の報告は\nお控えください。	For the continued safety of others, please refrain from making false\nreports.
+4875	電車が動きます。\nお立ちのお客様はご注意ください。	The train will now be moving. Please stand clear from the train.
+4876	この次参ります電車は\n秋葉原駅を通過いたします。	The next train will be passing through Akihabara station.
+4877	ご乗車にはなれませんので\nご注意ください。	Please be advised that you will not be able to board the train.
+4878	大変危険です、\n押さないでください！	That is very dangerous! Please don't push!
+4879	この電車回送電車になりま～す。	This train is now going out of service.
+4880	あ！　お兄ちゃん！	Oh! Hey, Big Brother!
+4881	ど、どうしたの？	W-what's wrong?
+4882	あ、もしかして私に会いたくて\n会いに来てくれたの？	Oh, did you miss me so much that you came to see me?
+4883	そのとおり	That's right. 
+4884	いえ、違います	You've got that wrong!
+4885	お前はオレの妹じゃない	I might be wrong about this, but you're not my sister.
+4886	もー、お兄ちゃんは\n寂しがり屋なんだから～⑭	Oh, dear brother... You always were afraid to be alone. ⑭
+4887	大丈夫だよ。	It's all right.
+4888	いつも言っているじゃない。	You're always saying that.
+4889	私はいつだって\nお兄ちゃんの傍にいるから、って。	I'll always be by your side, dear brother.
+4890	でも、もう少しだけまっててね♪	But! Wait just a minute.
+4891	私たちの幸せを妨げそうな\nお邪魔虫を駆除しなきゃいけないの。	Seems I must eradicate certain little pests that want to get in the\nway of our happiness.
+4892	だから、それまでは\n少しだけ寂しいかもしれないけど	You might be a little lonely once again, but don't worry...
+4893	待っててね⑭	I'll always be by your side. ⑭
+4894	ちょうどお邪魔虫もいるみたいだし……	Ah, speaking of which, I see there's a gnat flittering right next to you.
+4895	ここで駆除しちゃおう♪	Don't worry. I'll get rid of it for you. ♪
+4896	お兄ちゃんどいて！　そいつ○せない！	Step aside, dear brother. Don't want you to see me *bleep* the little pest.
+4897	あ、偶然通りかかった、みたいな？	No worries, I know you were only just passing by. 
+4898	私がお兄ちゃんに会いたいな、\nって思ったから	...Passing by, just as I was praying and wishing and hoping to see\nmy brother...
+4899	神様が偶然引き合わせてくれたのかも！	...and what do you know? God responded to my prayers.\nI have you now. 
+4900	でもでも～。	And... And...
+4901	せっかくなんだけど、\n今は少しだけ手が離せないの。	Okay, I know we just met, like, five seconds ago, but I'm kinda busy.
+4902	だ・か・ら	So...
+4903	お兄ちゃん、またあとでね♪	I'll see you later, Big Brother. ♪
+4904	お兄ちゃんの傍にいるそいつ。	About that THING right next to you...
+4905	私、そいつに用があるの。	We have some unfinished business to take care of.
+4906	え……？	Huh?
+4907	な、何をいっているのか\nよく分からないわ！	I-I'm afraid I didn't hear you correctly. 
+4908	聞き間違いだったかも！	Are you sure those are the words you want coming out of your\nmouth right now? 
+4909	もう一度言うが、おまえは妹じゃない	I'll say it one more time. You're not my sister.
+4910	もう勘弁してください	Please, let it go already.
+4911	…………じゃない。	You're not...
+4912	あなたなんかお兄ちゃんじゃない！	You're not my brother!
+4913	そんなひどいこと言うなんて\nきっと偽物に違いないわ！	My real brother would never say such a horrible thing!
+4914	そうしたらきっと優しいお兄ちゃんが\n現れるに違いないわ♪	Oh, but if I get you out of the way, I have no doubt my true,\nkind, wonderful brother will appear right before me in your place. ♪
+4915	……勘弁？	...Let it go?
+4916	何を言っているか\n分からないわ。	I'm afraid I don't quite understand. 
+4917	あ、分かった。	...Oh, I get it.
+4918	あなた、お兄ちゃんに化けた偽物ね？	You're an imposter. You're impersonating my brother.
+4919	私とお兄ちゃんの仲を\n引き裂こうと企んでいるのね？	You plan on getting in the way of our loving, familial\nrelationship, don't you?
+4920	うふふ～♪	Hee hee. ♪
+4921	偽物には制裁を与えてあげる！	All this means is that there's one more pest to eliminate. 
+4922	お兄ちゃんみたいだけど……\n優しくないからあなた偽物ね！	You may look like my brother, but you're not kind the way he is.\nThe only explanation is that you're an imposter!
+4923	考えてみたら私一人っ子だった……。	Now that I think about it, I was an only child...
+4924	あまりここにいては危険だわ。	It'll be dangerous if we stay here any longer.
+4925	自警団のみんなに気づかれる。早く出ましょう	We'll be noticed by the Freedom Fighters. Let us hurry.
+4926	時間が無いわ。早く行きましょう。	We don't have much time. Let us hurry.
+4927	おかげ様でうまくいきました。\nありがとうございます！	It seems everything went perfectly well. Thank you very much.
+4928	おかげ様でうまくいきました。\n本当に夢のようです！	Thanks to you, it seems everything went perfectly well.\nIt's like a dream.
+4929	自警団のみんなに気づかれる。早く出ましょう。	We'll be noticed by the Freedom Fighters. Let us hurry.
+4930	本当はファンのみんなに謝ろうと\n思ってたんですけど……	I think I might have to apologize to my fans after this.
+4931	でも助かりました！	Still, you were super great at calming them down for now.\nThanks for helping me.
+4932	この４箇所を重点的に\n見回りって欲しい。	I want you to thoroughly patrol these four locations.
+4933	この６箇所を重点的に\n見回って欲しい。	I want you to thoroughly patrol these six locations.
+4934	この４箇所を重点的に\n見回って欲しい。	I want you to thoroughly patrol these four locations.
+4935	（うっ、さすがにこれはマズいかな……）	(Ugh... This isn't looking good.)
+4936	最近コソコソと私たちの営業活動を\n邪魔する人たちがいるって噂に\nなっているのよ。	There were rumors of someone trying to destroy our company.
+4937	貴方様なら、引き受けて下さると\n信じておりました。	I believed that you would accept my request.
+4938	やはり、理想の人材を探すのは\nなかなか難しいです。	As I thought. Finding the right people can pose quite a challenge...
+4939	人数は足りませんが、オープンに\n向けて頑張ろうと思います。	We may not have enough people, but we'll certainly do our best for our\ngrand opening.
+4940	あんたが連れている、そこのヤツに\nちょっくら用事があるんだけどよ。	I have a bone to pick with that idiot right next to you.
+4941	この街の雰囲気って独特よね……。	This town's atmosphere is so...unique.
+4942	いろいろな人がいるのね……。	There are so many different kinds of people here.
+4943	あ、登子さん……。	Oh, Tohko...
+4944	あ、霞会さん……。	Oh, Ms. Kasugai...
+4945	あ、妹さん……。	Oh, <sister>...
+4946	あ、マスター……。	Oh, Pops...
+4947	あ、戒斗君……。	Oh, Kaito...
+4948	あ、雄斗君……。	Oh, Yuto...
+4949	「空中闘技場」に行きましょう。	Let's go to the Outdoor Battle Arena.
+4950	「電気街口広場」に行きましょう。	Let's go to the Electric Town Plaza.
+4951	太陽光には気をつけて。	Remember, always keep the sunlight in mind.\nDon't let yourself be too exposed.
+4952	私に戦いを挑むことを後悔しなさい。	You'll regret facing me.
+4953	さあ、いくわよ！	Now, let's go!
+4954	それしきの攻撃……！	That attack wont--!
+4955	……倒しましょう。	...I'll crush you!
+4956	一緒に戦いましょう。	Let's work together. 
+4957	相手の攻撃をしっかりみて！	Watch your opponent's moves carefully!
+4958	やばそうなら下がること。	Don't hesitate to back down if you sense danger.
+4959	一気に倒し切りましょう。	Let's finish this together!
+4960	ごきげんよう、登子さん。	How do you do, Ms. Tohko?
+4961	ごきげんよう、マスター。	How do you do, Pops?
+4962	ごきげんよう、立花兄。	How do you do, Kaito?
+4963	ごきげんよう、立花弟。	How do you do, Yuto?
+4964	パトロールしますわよ。	Shall we go on patrol?
+4965	「ヨドバシカメラ周辺」に行きますわよ。	Let's go to the Yodobashi Camera Area.
+4966	「モグラ」に戻りますわよ。	Time to return to MOGRA.
+4967	「中央通り北西」に行きますわよ。	Let's go to Main Street Northwest.
+4968	「中央通り南東」に行きますわよ。	Let's go to Main Street Southeast,
+4969	「裏通り」に行きますわよ。	Let's go to the side streets.
+4970	「ジャンク通り」に行きますわよ。	Let's go to Junk Street.
+4971	「ラジオ会館周辺」に行きますわよ。	Let's go to the Radio Kaikan Area.
+4972	アイドルは最強ってのを証明しますわ！	I'll personally show you what makes idols the best of the best!
+4973	気を抜いたらダメですわよ、下僕！	It's never a good idea to drop your guard, minion!
+4974	あたしのオンステージですわ！	This is my stage!
+4975	闇夜を照らすあたしという光を知るといい！	You will soon learn that I am the light that serenades the darkness!
+4976	あたしに倒されることを光栄に思いなさい！	Consider it as an honor to be defeated by me!
+4977	あたしをサボートしなさい！　下僕！	Support me, minion!
+4978	攻撃ばかりではなく防御のバランスも！	Don't just mindlessly attack! Your health's important, too. 
+4979	危ないと思ったら下がりなさい。	If you think it's too dangerous, then feel free step back!
+4980	すぐに片づけてやりますわ！	Let's clean this place up!
+4981	やっほー、マスター！	Hey, Pops!
+4982	やっほー、戒斗！	Hey, Kaito!
+4983	やっほー、雄斗！	Hey, Yuto!
+4984	「空中闘技場」に行くわよ。	Let's head out to the Outdoor Battle Arena.
+4985	「モグラ」に戻るわよ。	Let's get back to MOGRA.
+4986	パトロールするわよ。	Let's head on out to patrol.
+4987	「中央通り北西」に行くわよ。	Let's head out to Main Street Northwest.
+4988	「中央通り北東」に行くわよ。	Let's head out to Main Street Northeast.
+4989	「秋葉原公園」に行くわよ。	Let's head out to Akihabara Park.
+4990	「中央通り南西」に行くわよ。	Let's head out to Main Street Southwest.
+4991	「中央通り南東」に行くわよ。	Let's head out to Main Street Southeast.
+4992	「ラジオ会館周辺」に行くわよ。	Let's head out to the Radio Kaikan Area.
+4993	ぶっ飛ばされたくなかったら逃げなさい。	If you're worried about getting knocked out, just run away. 
+4994	手加減なんかできないからね！	I won't hold back!
+4995	最後まで気を緩めないようにね！	Don't let your guard down until it's all over!
+4996	さ、フィニッシュにどの技を……	Now, what move would be a good finisher...?
+4997	コンビネーション、みせてやろうよ！	C'mon, together now! 
+4998	腕がなるわね！	I'm just aching for a good fight!
+4999	攻撃をよけるのも戦いだからね。	Evasion and defense are half the battle. 

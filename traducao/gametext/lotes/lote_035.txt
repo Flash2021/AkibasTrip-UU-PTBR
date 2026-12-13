@@ -1,0 +1,150 @@
+5250	PCツヨツヨ計画	Project Gamer
+5251	依頼主のアマゲーマー真一に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\nアマゲーマー真一は、PCのスペックに満足していない。\nPCスペックを満足行く物にする為に、\nPCパーツの購入に協力して欲しいという依頼。\n\n店員に話を聞き、アマゲーマー真一に\nおススメのパーツを伝えて欲しい。	Your client is Amateur Gamer Shinichi and he's currently \nwaiting at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nShinichi's PC is not up to his "exacting" specs, so he's \nlooking for help determining which parts to purchase.\n\nListen to the clerks and let him know what upgrades they \nrecommend.
+5252	そもそもツヨツヨとは？	How Buff is Buff?
+5253	依頼主はツヨツヨなパソコンが欲しいらしい。\nやっぱり、ツヨツヨなパソコンといえば~cffd700ff「ジャンク通り」~cffffffffだろう。\n\n早速、ジャンク通りのショップで店員さんの話を聞いてみよう。	Seems the client wants a fully spec'd out PC, OP in the\nextreme. The only place to go when it comes to that kind of\nstuff is ~cffd700ff[Junk Street]~cffffffff. Make your way there and see if the clerks can kit him out.
+5254	さらなる高みを目指して	Only The Best
+5255	もう少し、他のショップ店員さんの話を\n聞いてみて決めた方がいいかもしれない。\n\n他に話をしてくれる店員さんがいないか探してみよう。	It wouldn't hurt to get more opinions before buying. Look\naround to see if there are any more clerks to talk to.
+5256	選択の時！	Selection Time!
+5257	店員からの話は十分に聞けた。\n思ったよりもディープな世界ではあったが、\nあとは依頼主に伝えて判断をしてもらうだけだ。\n\n急いで依頼主の待つ~cffd700ff「電気街口広場」~cffffffffに戻ろう。	You got what you needed from the clerks, so now all that's\nleft is for the client to make his decision. He's got his work\ncut out for him. Return to Shinichi, who should still be over at\n~cffd700ff[Electric Town Plaza]~cffffffff.
+5258	結論…	Who To Console
+5259	結果、依頼主の心変わりにより徒労に終わった。\n確かに、ゲームだけならコンシューマーが一番な気がする。\n依頼は達成できた。しかし、虚しさを感じる。	Men's hearts are fickle, and all your work went down the\ndrain. Perhaps consoles really are the best when it comes to\ngames. The request was completed, but somehow no one is\nentirely happy.
+5260	機械はわからん	No Good with Machines
+5261	依頼主の願いをかなえる事は出来なかった。\nでも仕方ない。私は機械が苦手なのだ。マジで苦手なのだ。	The client's wish couldn't be fulfilled. But what the heck did he\nexpect us to do about it? We're not good with machines. Like,\nseriously.
+5262	江戸の華	Act First; Think Later
+5263	~cffd700ff「ジャンク通り」~cffffffffで男性二人がケンカをしている。\nそのケンカの仲裁を行って欲しいという依頼。\n\nその二人の男性は自作PCのマニアらしいのだが、\n自分の好きなCPUがそれぞれ異なる事からケンカに発展した。\n両方の言い分を聞いたうえで、対処を行って欲しい。	Two men are locked in a heated debate on ~cffd700ff[Junk Street]~cffffffff.\n\nWord is, those two have...differing opinions on PC specs and\nare determined to defend their favorite. Listen to their fanatical\nranting and take care of the situation.
+5264	激！　アキバ自警団！	Akiba Freedom Fighters, At Your Service!
+5265	仲良くケンカしな	Fight Nicely
+5266	昔から続くCPU論争の末のケンカは無事に収まった。\n不穏な空気が流れているが、事件は無事に解決という事にしよう。\nまあ、また近々再燃するだろうけれども。	The CPU war has ended. The quiet is an uneasy one, so I don't\ndoubt the battle will start up again eventually. But for now,\nyou can consider your job done.
+5267	放っておこう	Hands-Off Approach
+5268	ケンカなんて、何処にでもある。\n依頼主には申し訳ないが、相手にしていられない。	Fights happen all the time. We're sorry to the client, but what's\nthe point of intervening when the battle will rage on indefinitely?
+5269	プリティープリンセス	Puri Puri Princess
+5270	プリティー王国の姫 プリプリぷり子に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n依頼主はプリティー王国からやってきて、アイドルになりたいと言っている。どうにかしてアイドルにして欲しいという依頼。\n\nプリティー王国が実在するかは不明だが、\n国際問題に発展する可能性がある為注意して欲しい。	Your client is the princess of the Prettie Kingdom, Puriko Puri\nPuri. She can be found at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nHer claim of being from the Prettie Kingdom notwithstanding, she\nwants to become an idol. For some reason, she wants you to make\nher into one.\n\nOn the off chance Prettie Kingdom actually exists, this could become\nan international incident if you don't handle this with whatever tact \nyou can muster.
+5271	どうやら依頼主はアイドルになりたい？らしい。\n性格のクセが強すぎて、何を言っていたかよく分かっていないが、\nとりあえず~cffd700ff「電気街口広場」~cffffffffに居るアイドルに話を聞いてみよう。	Apparently, the client wants to become an idol. It's up to \nyou to make that happen...somehow. She's a bit of a handful, \nand I'm not sure what she's trying to say, but go speak with \nher at the ~cffd700ff[Electric Town Plaza]~cffffffff.
+5272	混迷極まる	Idol Know What To Say
+5273	結局、アイドルが何なのか解らなかった。\n依頼主は、納得してくれたようだが釈然としない。\nアイドルとは何なのか？　もう一度、考える必要がある様だ。	In the end, we weren't able to define "idol." The client\naccepted this, though it's kind of obvious she's not satisfied.\nTime to rethink what constitutes an idol.
+5274	危機回避能力	Danger Evasion Skill
+5275	依頼主には悪いが、依頼は失敗だ。\n何だか危険な匂いがする。そんな依頼だったのだ。	Apologies to the client, but what even was she thinking? That\nwhole request was a bust. It never would've worked anyway.
+5276	体躯を用いた芸術	Method Acting
+5277	美と法と	Beauty and Law
+5278	依頼主の逮捕。\n美の探求とは時に残酷で、美への愛が深いほど罪深くなる。\n彼の更生を願いつつ、俺は依頼達成の喜びをかみしめる。	The client was arrested. Beauty can be cruel, and as one's love\nof beauty gets deeper so does the sin. Best wishes for his\nrehab. I'll just be over here basking in the happiness of a\nsuccessfully completed request.
+5279	なんか、キモイ…	Kinda Gross...
+5280	依頼主には申し訳ないが、依頼は達成できなかった。\nだって、依頼内容が怪しすぎるのだもの…。	Sorry to the client, but the request was unsuccessful. I mean,\nthe details were a bit too suspicious...
+5281	最古でサイコで最高	Faded Blossoms Refuse to Wither
+5282	依頼主のフサエ＆チヨコに会う。\n依頼主は~cffd700ff「ジャンク通り」~cffffffffで待っている。\n\nフサエ＆チヨコは、日々失われてゆく若さと美貌に悩んでいる。\nこの若さと美貌が完全に失われてしまう前に、\nもう一花咲かせたいという依頼。\n何か良からぬ事を計画している可能性がある。\n注意してあたって欲しい。	Your clients are Fusae and Chiyoko. They're currently waiting\non ~cffd700ff[Junk Street]~cffffffff.\n\nFusae and Chiyoko are troubled by their fading youth and \nbeauty. All they want is the chance to bloom once more\nbefore time takes it all away from them. There's a possibility \nthat they might be plotting something. Eyes up.
+5283	ルサンチマン	Ressentiment
+5284	依頼主は二人組のアイドルだというのに、\nなんだろう…あまり楽しい気分になれない依頼だ。\n\n依頼内容は営業の付き添いらしい。\nアイドルの付き添いって、いったい何をするのだろう？\n\n解らない事も多いがベルサーレに行くらしい。\nベルサーレのある~cffd700ff「中央通り北西」~cffffffffに向かおう。	An idol duo! But...for some reason, this request doesn't seem\nvery appealing...\n\nAll they want is for you to watch over their gigs. What does\nthat mean, exactly? Too many details are missing, but nothing\nfor it but to go.\n\nYour clients are heading to Bellehalle, which is on ~cffd700ff[Main \nStreet Northwest]~cffffffff.
+5285	守りたかったものは	What They Wanted to Protect
+5286	イベント乗っ取りを妨害され、依頼主は激怒している。\nしかし守りたかったものは、依頼主じゃない。\nアキバカルチャーを守りたかったのだ。	You interrupted their event takeover, and now the clients are\npissed. But protecting the integrity of Akiba culture was more\nimportant than their wish. Sorry, not sorry.
+5287	いやな予感	Bad Feeling
+5288	依頼は失敗してしまった。しかし、依頼内容的に嫌な予感しかしない。\n今日は、早く寝てしまおう。	You failed the request. But the whole thing was just bad vibes\nfrom the get-go. Just go home and quickly sleep it off.
+5289	モテモテモテモテ	Popularity Explosion
+5290	依頼主のオタサーの姫に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\nオタサーの姫はサークル仲間の男性からモテモテで困っている。\n依頼主のモテ過ぎる状況を解決してほしいという依頼。\n\n依頼主は時間をずらして男性たちと待ち合わせの約束をしている。\nそこに付き合う事でトラブルを未然に防いで欲しい。	Your client is an otaku circle princess and she's currently \nwaiting at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nSeems the male members of her club are fawning over her a\nbit too much and she'd like to get them off her back.\n\nThe client has promised to meet the men one hour apart. She\nwants you to watch over her and make sure there's no trouble.
+5291	一応、依頼達成、だよね	All's Well That Ends Well?
+5292	モテモテは全て思い込みだった。\n悲しい結末だが、一応、依頼自体は達成したという事で良いのだろう。	Every single one was a misunderstanding; who could've expected\nthat twist? A pathetic conclusion, but hey, at least the request was\na success.
+5293	ごめんなさい	Sorry
+5294	依頼を達成する事が出来なかった。\n依頼主はきっと、怒っているに違いない。	You weren't able to complete the request. There's no doubt the \nclient is upset.
+5295	もっと強くなれ！	Strength is Over 9000!
+5296	招待者のアントワネットと会う。\n招待者は~cffd700ff「空中闘技場」~cffffffffで待っている。\n\n招待者は秋葉原の危機に際し、力を貸したいと考えた。\nそこで招待者は協力者を募り、特訓の場を用意した。\nもし、戦いに際し、力不足を感じたのであれば特訓に参加して欲しい。	Antoinette is currently waiting for you at the ~cffd700ff[Battle Arena]~cffffffff.\n\nIt seems Antoinette would like to help with the threat against\nAkihabara, so she's recruited volunteers and prepared a \nspecial test. Need a boost in strength? Go take part in her \ntrial.
+5297	さげすむ目がステキ	Scornful Eyes Are Beautiful
+5298	十分に力を付ける事が出来た。\n招待してくれたアントワネットに感謝しなければならない。	You can feel your strength points have leveled up. You can't\nthank Antoinette enough for her invitation.
+5299	さげすむ目が気持ちいい	Pain Feels So Good
+5300	アントワネットの期待には応えられなかった。\n彼女のさげすむような視線が痛い。最高のご褒美だ。	Seems you couldn't meet Antoinette's expectations and her\nscornful glare makes it look like she's two seconds from\nstepping on you. Though, in a way, that is its own reward.
+5301	正統派メイドカフェ「エディンバラ」の\nメイド長 サラのインナー。\n7分咲きのバラがあしらわれた\nアダルトなデザイン。	Underwear that belonged to Sara, the chief maid from\nEdinburgh, the orthodox maid café. The flowering roses\nin the design bring out a sophisticated look.
+5302	オレンジの蝶をあしらった女性用下着。\n現代によみがえるパピヨン伝説か？	Women's underwear embroidered with orange butterflies.\nIs this the second coming of the legendary Papillon?
+5303	志遠は今起こっている出来事に薄々気が付いている様子だ。\n彼女から聞いた、坂口の大師本製薬での動きも気になる所だ。\n状況は動いているようだが、自分一人で何かを決める事は出来ない。\nカティと話をする為にも~cffd700ff「モグラ」~cffffffffへ戻ろう。	It seems like Shion has a general understanding about what's going on.\nShe made me curious about Daishion Pharmaceuticals' involvement\nin all this. A lot is in motion right now, but I can't decide on what to\ndo on my own. I should return to ~cffd700ff[MOGRA]~cffffffff and talk to Kati.
+5304	志遠が、俺やカティの事を心配してくれる気持ちはわかる。\nでも同時に、志遠がカティの中で起こっている事の情報を得ようとして\n近づいてきた可能性も完全に消す事は出来ない。\nそう疑いたくなるぐらい、彼女の考えや指摘は的確なのだ。	I understand why Shion is worried about Kati and me. But, I also\ncan't ignore the idea that she might've approached me just to\nget intel on what's going on inside Kati. I'd be foolish to ignore\nthe kind of person she is.
+5305	モグラに戻ると、カティが出迎えてくれた。\nしかし、その顔色は決して良い物とは言えなかった。\nオレは、外の空気が吸いたいというカティに付き添い\n~cffd700ff「裏通り」~cffffffffへ向かう事にした	Kati greeted me after I returned to MOGRA, but she doesn't look\nwell. She wants some fresh air, so I decided to tag along with her\nto the ~cffd700ff[Side Streets]~cffffffff.
+5306	カティの内に眠るというマーヒネンの影響だろうか？\n明らかにカティの様子がおかしくなってきている。\n事態は俺が思っているよりもはるかに深刻な物なのかもしれない。\nともかく今は、カティを休ませる為にも~cffd700ff「モグラ」~cffffffffへ戻ろう。	Kati is acting strange. Could the Maahinen be exerting its influence\nover her? Things might be much more serious than I realized.\nRegardless, we need to head back to ~cffd700ff[MOGRA]~cffffffff so she can\nget some rest.
+5307	事態は刻々と悪い方向に傾いて言っている様に感じる。\n「もう手遅れなのかもしれない」という考えが頭をよぎっては、\n慟哭の不安を掻き立て、俺の心を犯そうとしてくる。\n\n何か、解決する方法は無いのか？　どうすればいいのか？\n藁にもすがりたい気持ちであるが、今、目の前にはすがるべき藁すらない。	The situation is growing more dire by the hour, and I can't stop\nthinking that it might already be too late for Kati. The nauseating\nfear and uncertainty are starting to have an effect on me.\n\nIsn't there anything I can do? I'd do anything for Kati, but I just\ndon't know where to begin.
+5308	モグラに戻ると手紙が届いていた。差出人は不明である。\nしかし、今回の事件に関与するいずれかの人物からの誘いである事は想像に難くない。\nオレは、手紙にある通り~cffd700ff「電気街口広場」~cffffffffへ向かう事にした。	There was a letter waiting for me when I returned to MOGRA,\nsender unknown. Still, it's hard not to imagine this might be\nconnected to Kati's situation, so I decided to follow the letter's\ninstructions and head to the ~cffd700ff[Electric Town Plaza]~cffffffff.
+5309	彼の言う通り、カティを救うには彼の誘いに乗るしかないのだろう。\nしかしそれは、自警団を離れる事、つまり裏切りを意味している。\n\nだが、裏切りのそしりを受けるとしてもカティの命に代える事は出来ない。\n固い決意を胸に、オレは~cffd700ff「モグラ」~cffffffffに戻る事にした。	Just as he said, the only way to save Kati might be to accept his\noffer. But that would mean leaving the Freedom Fighters and joining\nZenya, which is tantamount to betrayal.\n\nBut making enemies of the Freedom Fighters is nothing compared\nto Kati's life. With my mind made up, I decided to head back to\n~cffd700ff[MOGRA]~cffffffff.
+5310	自警団を離れ、坂口と禅夜の誘いに乗ることを決意した。\n志遠に相談するという選択もあるが、今は時間の猶予が無い。\nカティを救う具体的な手段を持つ坂口・禅夜と組むことが近道なハズだ。\n\nオレの様子がおかしい事を察したのだろう…。\n妹が、部屋に来てほしい、と声をかけてきた。\n~cffd700ff「妹の部屋」~cffffffffに向かい、妹と話をしよう。	I've decided to accept the offer from Sakaguchi and Zenya...\nand leave the Freedom Fighters. I could always turn to Shion,\nbut we just don't have time to waste and Sakaguchi and Zenya\nat least seems to have a plan in mind.\n\nMy little sister asked me to come to her room. I've probably been\nacting extra awkward lately and she can sense something's up.\nI should head to my ~cffd700ff[Sister's Room]~cffffffff to talk to her.
+5311	これからも、自警団の皆には内緒で武器や服の合成をしてくれるという。\nきっとそれは、妹なりに考え尽くした、俺への協力なのだろう。\n\n妹のそんな思いに答えるためにも、絶対にカティを救わなくてはならない。\nたとえこの身が、どのようなそしりを受けようとも。\n\n禅夜が待つ~cffd700ff「組織アジト」~cffffffffに向かおう。	My little sister promised to keep enhancing my clothing and\nweapons in secret. She must've been thinking this over for\na while now.\n\nShe's still in my corner, and for that reason too, I have no choice\nbut to save Kati, no matter the cost.\n\nWe'll rendezvous with Zenya at the ~cffd700ff[Organization's Hideout]~cffffffff.
+5312	禅夜の待つ組織アジトに向かう途中で待っていたのは雫だった。\n思えば、雫との出会いからこの事件は始まった。\n彼女の願いを叶えたい気持ちは今もあるが、俺はカティを選んだ。\n例えそれが、雫と道を違える選択であったとしても…。\n\n雫との話を終えた俺は、~cffd700ff「組織アジト」~cffffffffへ向かう事にした。	Shizuku intercepted us on our way to meet Zenya at the\nOrganization's Hideout. Now that I think about it, all this started\nthe day I met her. I do still want her wish to come true, but I've\nchosen Kati. Shizuku and I are now on different paths.\n\nAfter speaking with her, I decided to continue to the\n~cffd700ff[Organization's Hideout]~cffffffff.
+5313	重い決断の末、ここまで来たというのに禅夜の態度は、\n拍子抜けするほど自然な物だった。\n\nこんなところであれこれ考えていても埒が明かない。\n禅夜の誘いに応じて~cffd700ff「組織アジト」~cffffffffへ入ろう。	Good ol' Zenya. After agonizing over my decision, it was something\nof a relief to come face to face with his usual attitude.\n\nThere's no point in hesitating a moment longer. I'll accept Zenya's offer\nand enter the ~cffd700ff[Organization's Hideout]~cffffffff.
+5314	禅夜は、俺達を出迎えるために待っていたのだろうか？\nあの、傲慢な男が？\n\n正直、禅夜の考えは解らない。\nだが、この先、協力をして行かなければならない相手である事は間違いない。\n今は彼の行動を善意と考え、受け止めておく事にしよう。	Was Zenya waiting for us in order to greet us? THAT Zenya?\n\nIt's hard to know what that guy's thinking, but we're in it together\nfrom here on out. In order to do that, I'll have to trust that he's\nacting in good faith.
+5315	宗牙に対する、時間稼ぎと陽動をかけるため、\nオレと禅夜は~cffd700ff「中央通り北西」~cffffffffに向かう事にした。\n\nやる事が決まってしまえばもう悩む事は無い。\n自分の役割を、全力で果たすだけだ。	In order to bait Soga, Zenya and I decided to head to\n~cffd700ff[Main Street Northwest]~cffffffff.\n\nI've committed to this path, so there's no turning back. I have a\nrole to play now, and I'll perform it to the best of my abilities.
+5316	彼らとの遭遇により騒ぎが大きくなったことで、陽動は大いに成功したと思われる。\n\n時間も十分に稼げたはずだ。~cffd700ff「組織アジト」~cffffffffへ戻ろう。	The chaos caused by out encounter ended up making our\noperation a huge success.\n\nWe must've bought Sakaguchi enough time. I should head back\nto the ~cffd700ff[Organization's Hideout]~cffffffff.
+5317	出来れば、自警団の仲間とは遭いたくなかった。\nいずれこうなる事は解っていた。覚悟もできていたつもりだった。\nそのはずなのに…、心が痛い。\n\nそして、心配して声をかけてくれた志遠。\nもう少し早く、さっきの話ができていたなら、選択は変わっていたのかもしれない…。\n\n後悔をしても遅い。今は自分の選んだ道を進むしかないのだ。	I really didn't want to see the Freedom Fighters again, but I knew\nwe would cross paths eventually. I was prepared for it, but it was\nstill painful.\n\nEven worse, Shion came to speak with me out of concern. If only\nshe'd acted a bit faster, I might've chosen a different path.\n\nBut it's too late for regrets. I have to see this through.
+5318	カティの内に眠るマーヒネンの解析が終わるまで、もうしばらく時間がかかるらしい。\nそのわずかな時間も無駄にすることはできない。\nオレと禅夜は、さらなる戦闘力の向上を求め~cffd700ff「空中闘技場」~cffffffffへ向かうことにした。	The analysis of the Maahinen sleeping inside Kati continues. Every\nminute is precious right now, so Zenya and I decided to use the\ntime we have to train at the ~cffd700ff「Outdoor Battle Arena」~cffffffff.
+5319	ゲームをクリアしました！	You've cleared the game!
+5320	装備や武器などを引き継ぐことができます。\nセーブしますか？	You can now transfer your equipment and weapons\nto another playthrough. Would you like to save?
+5321	戦いから逃げるわけにはいかない！	Can't run from battle with weapon drawn or fast-travel while under attack!
+5322	クリア回数	CLEAR COUNT: 
+5323	プレイ時間	PLAY TIME: 
+5324	難易度	DIFFICULTY: 
+5325	イージー	EASY
+5326	カジュアル	CASUAL
+5327	ゲーマー	GAMER
+5328	ヲタク	OTAKU
+5329	ハードディスクにゲームデータが存在しません。\nゲームデータをインストールしますか？	There is no game data on available storage media.\nWould you like to install the game data?
+5330	インストールに失敗しました。	An error has occurred during installation.
+5331	ハードディスクの空き容量が不足しています。\n空き容量があと%dKB以上必要です。	There is not enough space on the storage media.\nAn additional %d KB is required.
+5332	ハードディスクの空き容量が不足しています。\n空き容量があと%dMB以上必要です。	There is not enough space on the storage media.\nAn additional %d MB is required.
+5333	システムデータのロードに失敗しました。	An error has occurred while loading the system data.
+5334	システムデータのセーブに失敗しました。	An error has occurred while saving the system data.
+5335	システムデータを削除します。	The system data will be deleted.
+5336	難易度「ヲタク」が解除されました。	The [OTAKU] difficulty has been unlocked.
+5337	使用キャラクターモデルが解除されました。\n次回プレイから、主人公設定画面で、\nプレイヤーモデルの変更と以下のモデルの使用が可能になります。\n\n　・宗牙\n　・スペシャルコラボキャラクター１\n　・スペシャルコラボキャラクター２\n　・スペシャルコラボキャラクター３\n　・スペシャルコラボキャラクター４\n　・スペシャルコラボキャラクター５\n　・スペシャルコラボキャラクター６\n	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs via the avatar setup screen.\n\n・ Soga\n・Special collaboration character 1\n・Special collaboration character 2\n・Special collaboration character 3\n・Special collaboration character 4\n・Special collaboration character 5\n・Special collaboration character 6
+5338	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・雫\n　・禅夜\n　・秋葉原の住人(数種類)\n	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n・ Shizuku\n・ Zenya \n・ Residents of Akihabara (various)
+5339	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・霖\n　・暴走トーコ\n　・禅夜\n　・秋葉原の住人(数種類)	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n・ Rin\n・ Ornery Tohko\n・ Zenya\n・ Residents of Akihabara (various)
+5340	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・トーコ\n　・カティ\n　・マスター\n　・戒斗\n　・悠斗\n　・秋葉原の住人(数種類)	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n- Tohko\n- Kati\n- Pops\n- Kaito\n- Yuto\n- Residents of Akihabara (various)
+5341	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・志遠\n　・洗脳カティ\n　・坂口\n　・秋葉原の住人(数種類)	Playable character models have been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to any of the following:\n\n- Shion\n- Brainwashed Kati\n- Sakaguchi\n- Residents of Akihabara (various)
+5342	使用キャラクターモデルが解除されました。\n次回プレイから、以下のモデルが使用可能になります。\n\n　・<sister>	A playable character model has been unlocked.\nYou can now change your character model for sub-\nsequent playthroughs to the following:\n\n- <sister>
+5343	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・雫	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Shizuku
+5344	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・霖	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Rin
+5345	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・トーコ	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Tohko
+5346	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・カティ	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Kati
+5347	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・志遠	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Shion
+5348	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・戒斗	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Kaito
+5349	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・悠斗	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Yuto
+5350	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・マスター	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Pops
+5351	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・禅夜	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Zenya
+5352	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・坂口	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Sakaguchi
+5353	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・宗牙	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- Soga
+5354	メインキャラクター設定が解除されました。\n次回プレイから、主人公設定画面で変更可能になります。\n\n　・<sister>	A main character setting has been unlocked\nand may be selected via the character setup\nscreen on subsequent playthroughs:\n\n- <sister>
+5355	肌色変更モードが解除されました。\n\n主人公設定画面の容姿にカーソルを合わせて\n⑥で肌の項目が表示されます。\n表示されたリストから肌の色を変える事ができます。	The ability to change skin color has been unlocked.\n\nOn the avatar setup screen, select your character\nand press ⑥ to display the available tones. Choose\none to apply it.
+5356	ボイス変更モードが解除されました。\n\n主人公設定画面の容姿にカーソルを合わせて\n⑥で声の項目が表示されます。\n表示されたリストから声の種類を変える事ができます。	The ability to change your voice has been unlocked.\n\nOn the avatar setup screen, select your character\nand press ⑥ to display the list of available voices.\nChoose any voice from the list to apply it.
+5357	服透明モードが解除されました。\nオプションのおまけから選択できます。	Invisible Clothing Mode has been unlocked and\nmay be selected via Extras in the Options menu.
+5358	キャラサイズ変更モードが解除されました。\nオプションのおまけから選択できます。	Character Size Mode has been unlocked and\nmay be selected via Extras in the Options menu.
+5359	インナーチェンジが解除されました。\n着替え画面でインナーを変更することができます。	Main character's underwear may now be changed.\nUndergarments may now be selected via the\nChanging screen.
+5360	クリア特典を手に入れました。\n宗牙のロングブーツ、ザ・標準	You have obtained special items for completing the game:\nSoga's Long Boots, The Standard
+5361	雫ルートクリア特典を手に入れました。\n雫のミュール、禅夜のオックスフォードシューズ\n雫の護符	You have obtained special items for completing Shizuku's route:\nShizuku's Mules, Zenya's Oxfords, Shizuku's Rune
+5362	霖ルートクリア特典を手に入れました。\n霖のパンプス、禅夜のオックスフォードシューズ\n霖のチャーム	You have obtained special items for completing Rin's route:\nRin's Pumps, Zenya's Oxfords, Rin's Memento
+5363	トーコルートクリア特典を手に入れました。\nトーコのスニーカー、カティのパンプス\nマスターの草履、戒斗のスニーカー\n悠斗のスニーカー、悠斗のメガネ\nトーコの厄除け\n	You have obtained special items for completing Tohko's route:\nTohko's Sneakers, Kati's Pumps, Pops' Sandals,\nKaito's Sneakers, Yuto's Sneakers, Yuto's Glasses,\nTohko's Safeguard
+5364	志遠ルートクリア特典を手に入れました。\n志遠の白衣、志遠のパンプス\n坂口のビジネスシューズ、メディカルマスク\n坂口のメガネ、不気味な数珠\n志遠のアミュレット	You have obtained special items for completing Shion's route:\nShion's White Lab Coat, Shion's Pumps,\nSakaguchi's Business Shoes, Medical Mask,\nSakaguchi's Glasses, Disconcerting Rosary,\nShion's Amulet
+5365	妹ルートクリア特典を手に入れました。\n妹のパーカー(フード下げ)\n妹のハイカットスニーカー	You have obtained special items for completing your sister's route:\nSister's Parka (Hood Down), Sister's High-Tops
+5366	駅前の「５Ｄａｙ’ｓ」に「キングスクラウン」が入荷されました。	[King's Crown] is now available for purchase through the "5Day's" shop at the train station.
+5367	駅前の「５Ｄａｙ’ｓ」に「キングススーツ」が入荷されました。	[King's Suit] is now available for purchase through the "5Day's" shop at the train station.
+5368	駅前の「５Ｄａｙ’ｓ」に「キングスパンツ」が入荷されました。	[King's Pants] are now available for purchase through the "5Day's" shop at the train station.
+5369	ゲームクリアしたセーブデータをロードする事で、\n一部のデータを引き継いで、はじめからプレイする事ができます。	Clear Data may be loaded for a "New Game+" experience,\nwith some data from your previous playthrough carried over.
+5370	パワーアップした状態で、前回とは違った結末を\n目指したり、まだ見ぬ装備を探し出したりしましょう。	Restarting in powered-up form should make it easier\nto attain alternate endings or find new equipment.
+5371	ゲームクリアデータがセーブされていません。\nデータを引き継いで、プレイできませんが、\nよろしいでしょうか？	Clear Data has not been saved.\nThis will prevent you from restarting\nwith enhanced data. Is that okay?
+5372	AKIBA'S TRIP 2 システムデータ	AKIBA'S TRIP: Undead & Undressed System Data
+5373	AKIBA'S TRIP 2 のシステムデータです。	System data for AKIBA'S TRIP: Undead & Undressed.
+5374	システムデータを作成中です。	Creating system data...
+5375	ゲームデータのロードに失敗しました。	An error has occurred while loading the game data.
+5376	セーブデータに含まれる追加コンテンツが確認できませんでした。\n追加コンテンツで入手したアイテムを、不正アイテムに変換します。\n\n(※変換された不正アイテムは、元に戻せませんので、\n追加コンテンツを再導入してプレイすることをお勧めいたします。)	Some DLC items within save data could not be identified.\nThese items will be dummied out.\n\n(*This exchange cannot be undone, so redownloading\nthe affected DLC would be strongly recommended.)
+5377	このセーブデータは所有者情報が一致しないため、\n読み込む事ができません。	Save data and player data do not match.\nCannot load save data.
+5378	他ユーザーのシステムデータのため、使用できません。\n初期化したシステムデータで開始します。	System data belongs to another user and cannot be\nused on this account. Loading default system data.
+5379	倉庫がいっぱいです。入手した装備を自動売却しました。	Your storage is full. Obtained equipment has been sold.
+5380	クローゼットがいっぱいでモデル変更できません。	Cannot change due to over-full closet.
+5381	もう少しでクローゼットがあふれそうです。あと%d着で自動売却されます。	Only %d more items before closet is full. Overstock will be sold off.
+5382	あと%d個で武器の倉庫がいっぱいなります。	Only %d more items before weapon storage is full.
+5383	着替えられる装備に変更しました。	Changed into something more comfortable.
+5384	(そういえば、一人でここに来るんだっけ……。)	(Wasn't I supposed to come here alone...?)
+5385	(そういえば、雫とここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Shizuku...?)
+5386	(そういえば、霖とここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Rin...?)
+5387	(そういえば、トーコとここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Tohko...?)
+5388	(そういえば、カティとここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Kati...?)
+5389	(そういえば、霞会さんとここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Ms. Kasugai...?)
+5390	(そういえば、<sister>とここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with <sister>...?)
+5391	(そういえば、宗牙とここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Soga...?)
+5392	(そういえば、禅夜とここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Zenya...?)
+5393	(そういえば、マスターとここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Pops...?)
+5394	(そういえば、戒斗とここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Kaito...?)
+5395	(そういえば、悠斗とここに来る約束をしてたっけ……。)	(Wasn't I supposed to come here with Yuto...?)
+5396	登子と霖を、どうにか退けることができたオレと禅夜は、無事にユニゾンストリップを身に付けることに成功した。\n特訓の成果は十分だ。~cffd700ff「組織アジト」~cffffffffへ戻ろう。	Zenya and I were able to retreat from a fight with Tohko and Rin\nby mastering a Unison Strip. Our training was a success.\n\nTime to head back to the ~cffd700ff[Organization's Hideout]~cffffffff.
+5397	霖の雫に対する思いの重さを、痛いほどに感じた。\n彼女は言葉通り、俺が雫を悲しませる事になったら許しはしないだろう。\n\nしかし、俺は選んでしまった。カティを守り助ける事を。\n今更ながら、置いて来た物の重圧を感じる。	Rin's words about Shizuku were like a knife. She's right...there's no\nforgiveness for betraying her sister.\n\nBut I can't go back on my decision. I chose to protect Kati.\nStill, I can feel the weight of everything I left behind.
+5398	坂口と禅夜の粋な計らいで、オレとカティは秋葉原でデートする事になった。\nデートと言われても、どうしていいか解らない。\n\nともかく、カティを待たせるわけにはいかない。\nカティを連れてラジカンアジトを出よう。	Sakaguchi and Zenya read the room impressively, allowing Kati\nand I to go on a date in Akihabara. But...just what should we do?\n\nEither way, I can't keep her waiting. I'll start by leaving the\nOrganization's Hideout with her.
+5399	カティとのデートで、オレはカティの思いを知ることができた。\nその思いを知る事で、自分自身の思いに気が付くこともできた。\nもう、彼女を守る事に迷いはない。\n\n坂口と禅夜の待つ、~cffd700ff「組織アジト」~cffffffffへ戻ろう。	I learned more about Kati's feelings while on our date. And by\nlearning more about her, I understand more about my own\nfeelings. I'll protect her, no matter what.\n\nTime to head back to the ~cffd700ff[Organization's Hideout]~cffffffff.\nSakaguchi and Zenya are waiting.

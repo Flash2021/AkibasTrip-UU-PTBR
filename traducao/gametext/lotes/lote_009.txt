@@ -1,0 +1,150 @@
+1350	赤いサンバイザー	Red Sun Visor
+1351	青いヘッドフォン	Blue Headphones
+1352	限定フルフェイスメット	Limited Edition Helmet
+1353	白い野球帽	White Baseball Cap
+1354	三毛猫耳	Calico Cat Ears
+1355	青のリボン	Blue Ribbon
+1356	無垢なるヘッドドレス	Innocent Headdress
+1357	気高きヘッドドレス	Prideful Headdress
+1358	在りし日の毛髪	Old-Fashioned Hairpiece
+1359	AKWのアイドルリボン	AKW Idol's Ribbon
+1360	極楽タオル	Paradise Towel
+1361	チヨダンアイマスク	Chiyodan Eye Mask
+1362	フーラのベレー帽	Hula's Beret
+1363	フーラのヘッドドレス	Hula's Headdress
+1364	カティのヘッドドレス【燈】	Kati's Headdress [Bright]
+1365	にわかの帽子	Niwaka's Hat
+1366	蝶のヘッドドレス	Butterfly Headdress
+1367	嘆きのアイマスク	Eye Mask of Sorrow
+1368	サラのホワイトブリム	Sara's White Headdress
+1369	反省のお札	Seal of Remorse
+1370	憧れのマスク	Inspiring Mask
+1371	強くなれる理由	The Source of Power
+1372	カティが使用しているヘッドドレス。\n蝶のワンポイントが付いている。	A headdress worn by Kati. Has a charming butterfly\ndesign as its standout feature.
+1373	マスターが使用している\n黒いニット帽。	A black knitted beanie worn by Pops.
+1374	メイドが作業中、髪の毛が\n邪魔にならないよう抑えるためのもの。\n……だったが今では装飾品の意味合いが強い。	Originally used to make sure a maid's hair didn't get in the\nway while working. Nowadays, it's more just a fashion\naccessory.
+1375	頭に巻いて使用する布。\nオタクがバンダナを巻いているイメージが強いが\n見かけることはそれほど多くない。	A cloth wrapped around the head to induce decisive action.\nThe image of a bandanna-clad otaku carries with it a\ncertain strength and respect, but is a rare sight these days.
+1376	割とリアルな熊のマスク。\nこの格好で愛想を振りまいては\n子供は泣くだろう。	A realistic looking bear mask. Guaranteed to make\nchildren cry or your money back!
+1377	黒を基調としたゴシックでロリータなヘッドドレス。\nフリルや花の飾りが美しい。	Styled in black, this headdress is intended to be worn by\nGothic lolita types. The frills and flowers are what set it\napart from typical western "Gothic" fare.
+1378	白を基調としたゴシックでロリータなヘッドドレス。\nフリルや花の飾りが美しい。	Styled in white, this headdress is intended to be worn by\nGothic lolita types. The frills and flowers are what set it\napart from typical western "Gothic" fare.
+1379	警官がかぶっている帽子。\n街を守るお巡りさんの証。	A hat worn by a male police officer. The universal symbol\nfor "cheese it, it's the fuzz!"
+1380	婦警さんがかぶっている帽子。\n男性警官のものとは少しデザインが違う。	A hat worn by a female police officer. Differs a bit from its\nmale-use counterpart.
+1381	毒ガスや粉塵などから体を\n守るためにつけるマスク。	A mask designed to protect its wearer from poisonous\ngases and/or powder.
+1382	日差しを防ぐための黒い帽子。\n大きいツバが特徴。	A black hat that protects its wearer's eyes from the light of\nthe sun. Kinda makes you look like a card shark.
+1383	音楽を他に漏らさないように聞くことができる。\n…が音量を大きくしすぎてがっつり音漏れしてることも多々ある。	You can listen to music while drowning out all exterior\nnoise, but if you crank the volume too high, you might\nwind up drowning out all exterior noise forever!
+1384	バイクに乗るときに使用する黒いヘルメット。\n安全のためにもきちんとかぶるようにしよう。	A black motorcycle helmet. Be sure to strap it on tightly\nfor your own safety!
+1385	能楽などで使用する面。\n薄暗いところで見ると結構怖い。	A mask used in Noh theatre. Seeing it in a dimly-lit room\ncan be really unnerving.
+1386	日差しを防ぐための帽子。\n運動のお供にどうぞ。	A hat designed to keep the sun out of your eyes. Wear it\nbackwards to look super-street, or sideways to look like\nan idiot.
+1387	夏の風物詩。\n海水浴などでよくみかけられる。\n海賊を気取るには若干かわいすぎる。	A summer item. People usually wear it while sitting on the\nbeach. Acting like a pirate is optional, but adorable.
+1388	警察が使用するヘルメット。\n無線を使用するため\nイヤホンとマイクが内蔵されている。	A helmet used by the police. Has an earphone and mic\nbuilt in.
+1389	カチューシャに猫の耳の形をした\n装飾がついたアクセサリ。	A headband with cat ears attached to it (fake ones, of\ncourse!).
+1390	赤い生地のリボン。\nキュートな印象。	A simple, red ribbon. Super-cute!
+1391	賢い人にしか見えない素材で\n作られた王冠。\n貴方なら見えるでしょう？	A crown built from materials that only the wise can see.\nYou can see it, can't you...?
+1392	「アキバ少女☆ストリプリズム」に登場する\n雑魚戦闘員のマスク。	A mask modeled after one of the lesser enemies from the\npopular "Akiba Squad Striprism" series.
+1393	「アキバ少女☆ストリプリズム」に登場する\n上級戦闘員のヘッドギア。	Headgear modeled after one of the higher-end enemies\nfrom the popular "Akiba Squad Striprism" series.
+1394	「アキバ少女☆ストリプリズム」で\n桃園スズが変身するピンクリズムの\nヘッドドレス。	A headdress worn by Suzu Touen after she transforms\ninto the mighty Pinkrism in the popular "Akiba Squad\nStriprism" series.
+1395	「アキバ少女☆ストリプリズム」で\n碧海リリが変身するブルーリズムの\nヘッドドレス。	A headdress worn by Lili Oumi after she transforms\ninto the mighty Sapphrism in the popular "Akiba Squad\nStriprism" series.
+1396	「アキバ少女☆ストリプリズム」で\n黄澄トウカが変身するイエローリズムの\nヘッドドレス。	A headdress worn by Touka Kisumi after she transforms\ninto the mighty Ambrism in the popular "Akiba Squad\nStriprism" series.
+1397	ゲーム「ユングリング サーガ」に登場する\n悠久の時間を超えた古代のティアラ。	From the hit game, "Yingling Saga." An ancient tiara that's\nexisted since time immemorial.
+1398	割とリアルな熊のマスク。\nただし色はピンク。\nこの格好で愛想を振りまいても\n子供は泣くだろう。	A realistic-looking bear mask...aside from being pink.\nSure to make children cry, but maybe they'll be smiling\ndeep down. I mean, come on...pink!
+1399	NMWが使用していたリボン。\nネットオークションで売ろうなどとは\nしないように。	A ribbon worn by at least one member of the popular idol\ngroup NMW. Not for resale via online auction.
+1400	「ｍ’ｓ」のキャラクター\n「視宮ぽたみ」が着けているリボン。	From "m's" near the Acquire office, this is the ribbon worn\nby Potami Shimiya.
+1401	「ｍ’ｓ」のキャラクター\n「視宮ぽたる」が着けているリボン。	From "m's" near the Acquire office, this is the ribbon worn\nby Potaru Shimiya.
+1402	「ニトロプラス」のライブマスコットガール\n「すーぱーそに子」風のヘッドホン。	A pair of headphones worn by Super Sonico, the mascot\nfor NITROPLUS.
+1403	「ゲーマーズ」のマスコットキャラクター\n「でじこ」が着けているキャップ。	A cap worn by Dejiko, a.k.a. DiGi Charat, the mascot for\nGAMERS.
+1404	ゲーム「軌跡」シリーズに登場するテーマパークのマスコットキャラクター\n「みっしぃ」をモチーフにしたサンバイザー。	A sun visor modeled after Mishy, the mascot for the theme\npark in Nihon Falcom Corporation's Trails series (though\nhe's also shown his face in Ys).
+1405	頭に巻いて使用する布。\n汗と情熱をしこたま吸収している。\n洗おう。	A cloth strip designed to be wrapped around the head. It's\nabsorbed an awful lot of sweat and passion, though...mostly\njust sweat. You should wash it. Like, seriously.
+1406	日差しを防ぐための赤い帽子。\n大きいツバが特徴。\nこれをかぶっても店長になれるわけではない。	A red hat that protects its wearer's eyes from the light of\nthe sun. Doesn't automatically make you a manager just\nby wearing it, though!
+1407	音楽を他に漏らさないように聞くことができる。\n…自分だけの世界に没入して思わぬ事故に遭わないよう気をつけよう。	Let the music engulf you. But don't let it engulf you too\nmuch or you might walk out into traffic. And then you'll\nbe engulfed by something else entirely.
+1408	バイクに乗るときに使用する黄色いヘルメット。	A yellow motorcycle helmet. Yellow! Freakin' YELLOW!!
+1409	日差しを防ぐための帽子。\n行楽のお供にどうぞ。	A hat that not only shields your eyes from the sunlight, it\nreflects the sunlight too! Perfect for a picnic.
+1410	カチューシャに三毛猫の耳の形をした\n装飾がついたアクセサリ。	A headband with fake calico cat ears attached. Nyaa!
+1411	青い生地のリボン。\nクールな印象。	A simple, blue ribbon. Looks pretty snazzy!
+1412	純粋で無垢な人に似合うヘッドドレス。\n青いフリル、バラの花が頭を彩る。	A headdress fit for a pure and innocent person.\nComplete with blue frills and a rose, just to give it that\nwhole "my flower is in bloom" vibe.
+1413	孤高で気高い人に似合うヘッドドレス。\n赤いフリル、バラの花が頭を彩る。	A headdress fit for a proud and dignified person.\nComplete with red frills and a rose, just to give it that\nwhole "watch out, I've got thorns" vibe.
+1414	昔はあった、だが今はもうない。\nそんな人を他人の視線から\n守るための防具。	Had hair, but have hair no more? Don't be sore! Just walk\nout that door to the store and buy this piece, I implore! No\nneed to be a bore, and its cost won't make you poor.
+1415	AKWが使用していたリボン。\nネットオークションで売ろうなどとは\nしないように。	A ribbon worn by at least one member of the popular idol\ngroup AKW. Not for resale via online auction.
+1416	風呂に入るとき頭にのせるタオル。\n極楽極楽な気持ちになる。	A towel to keep on your head during a bath. Heavenly!
+1417	妹も愛用しているチヨダンのアイマスク。\n遮光性は抜群で、快適な睡眠が約束される。\nチヨダンに感謝。	An eye mask featuring your sister's favorite Striprism\ncharacter, Chiyodan. Blocks out all light, promising you\na good night's sleep at long last. Thanks, Chiyodan!
+1418	非常にレアなベレー帽。\n白いスペード型アクセがキュート。	Very rare beret. The white spade accessory is particularly\nnotable for its cuteness.
+1419	「アキバ少女☆ストリプリズム」で\n赤咲フーラが変身するレッドリズムの\nヘッドドレス。	A headdress worn by late addition character Hula Akasaki\nafter she transforms into the mighty Rubrism in the popular\n"Akiba Squad Striprism" series.
+1420	カティが使用しているヘッドドレス。\n色違いのバリエーション。	A headdress worn by Kati. Has a charming butterfly\ndesign as its standout feature. (BIZARRO VERSION.\nDUN DUN DUNNNNNNN...)
+1421	にわかがかぶるパンダ柄の帽子\nちょっと大きめなところが可愛い	A panda hat worn by Niwaka. It's slightly oversized fit makes\nit extremely cute.
+1422	輝く蝶の飾りがあしらわれているヘッドドレス。\n森に住む花の妖精の加護を受けており、\n見た者を魅了すると言われている。	A headdress with a bright butterfly design. Enchanted\nby the flower fairies of the forest, it will bewitch all who\nlay eyes on it.
+1423	憎しみ、怒り、悲しみ、妬み、怨みなど\n精神を蝕む負の感情を角として具現化させるアイマスク。\nその角が血に濡れる時、その負の感情が晴らされるという。	A horned eye mask that is the physical manifestation of\nnegative emotions such as hatred, rage, sorrow, envy,\nand resentment. These powerful emotions are released\nwhen the horn becomes stained with blood,
+1424	正統派メイドカフェ「エディンバラ」の\nメイド長 サラのヘッドドレス。\nシンプルなデザインながら気品を\n纏っており、ミステリアスな魅力がある。	A headdress that belonged to Sara, the chief maid from\nEdinburgh, the orthodox maid café. Simple yet charming,\nit evokes a sense of dignity.
+1425	調子に乗った者に反省を促すお札。\nとても反省している感じが伝わってくる。	Wear this to feel an overpowering sense of remorse for\nyour past actions. Let's the world know that you are\nfilled with regret.
+1426	お父さん世代に人気のあったトラのマスク。\n孤児院にランドセルを送る時には被りたい逸品。	A tiger mask popular with your dad's generation.\nWear it as you deliver anonymous donations of backpacks\nto orphanages across Japan.
+1427	頭に付ける木彫りのお面。\nこれを付けていると、刀で岩を斬れる気がしてくる。	A wooden mask worn at a jaunty angle. Once equipped,\nyou'll feel strong enough to slice through stone.
+1428	味気ないシャツ	Plain T-Shirt
+1429	雫のワンピース(上)	Shizuku's Dress (Top)
+1430	霖のアイドルブラウス	Rin's Idol Blouse
+1431	志遠のオーダーメイドスーツ	Shion's Custom-Made Suit
+1432	トーコのサイクルウェア	Tohko's Cycling Top
+1433	カティのメイドブラウス	Kati's Maid Blouse
+1434	妹のパーカー	Sister's Parka
+1435	妹のパーカー(フード下げ)	Sister's Parka (Hood Down)
+1436	宗牙のコート	Soga's Coat
+1437	禅夜のスーツ	Zenya's Suit
+1438	マスターのTシャツ	Pops' T-Shirt
+1439	戒斗のチェックシャツ	Kaito's Checkered Shirt
+1440	悠斗のチェックシャツ	Yuto's Checkered Shirt
+1441	坂口のスーツ	Sakaguchi's Suit
+1442	白のキュートＴシャツ	Cute White T-Shirt
+1443	白のブラウス	White Blouse
+1444	白の反抗的Tシャツ	Rebel's White T-Shirt
+1445	洗ってないTシャツ	Unwashed T-Shirt
+1446	ピンクのキュートＴシャツ	Cute Pink T-Shirt
+1447	RinのファンTシャツ	Rin Fan's T-Shirt
+1448	青のロンT	Long-Sleeved Blue Tee
+1449	赤のロンT	Long-Sleeved Red Tee
+1450	モノトーンノースリーブ	Sleeveless Solid-Colored Shirt
+1451	レトロハートノースリーブ	Sleeveless Retro Heart Shirt
+1452	マダムポロシャツ	Polo Shirt "For Her"
+1453	ピンクポロシャツ	Pink Polo Shirt
+1454	黒のポロシャツ	Black Polo Shirt
+1455	黒のチューブトップ	Black Tube Top
+1456	ゼブラのチューブトップ	Zebra-Striped Tube Top
+1457	紫のメイドブラウス	Purple Maid Blouse
+1458	緑のメイドブラウス	Green Maid Blouse
+1459	水色のメイドブラウス	Light Blue Maid Blouse
+1460	白のメイドブラウス	White Maid Blouse
+1461	黒のゴスロリブラウス	Black Gothic Lolita Blouse
+1462	白のゴスロリブラウス	White Gothic Lolita Blouse
+1463	白の女子高生シャツ	White Schoolgirl Shirt
+1464	青いスカーフの半袖セーラー	Blue-Scarfed Sailor Outfit
+1465	白の長袖セーラー	White Long-Sleeved Sailor Outfit
+1466	小学生のシャツ	Grade School Shirt
+1467	献血嬢の制服(上)	Blood Drive Nurse's Uniform (Upper)
+1468	灰色のレディススーツ	Ladies' Gray Suit Jacket
+1469	黒のレディススーツ	Ladies' Black Suit Jacket
+1470	白のレディススーツ	Ladies' White Suit Jacket
+1471	婦警のシャツ	Policewoman's Shirt
+1472	白のキャンギャルコスチューム(上)	White Ad Girl Costume (Upper)
+1473	水色のキャンギャルコスチューム(上)	Light Blue Ad Girl Costume (Upper)
+1474	居酒屋娘の服(上)	Waitress Uniform (Upper)
+1475	赤巫女の白衣	Red Shrine Maiden Outfit (Upper)
+1476	スクール水着(上)	School Swimsuit (Upper)
+1477	赤襟の体操服	Red-Collared Gym Top
+1478	水色チアガールコスチューム(上)	Light Blue Cheerleader Outfit (Upper)
+1479	隊員服	Military Wear (Upper)
+1480	赤いチャイナドレス(上)	Red Cheongsam (Upper)
+1481	志遠の白衣	Shion's White Lab Coat
+1482	爽やかな浴衣(上)	Invigorating Yukata (Upper)
+1483	ピンクのメイドブラウス	Pink Maid Blouse
+1484	青のメイドブラウス	Blue Maid Blouse
+1485	雫の水着(上)	Shizuku's Swimsuit (Upper)
+1486	霖の水着(上)	Rin's Swimsuit (Upper)
+1487	志遠の水着(上)	Shion's Swimsuit (Upper)
+1488	トーコの水着(上)	Tohko's Swimsuit (Upper)
+1489	カティの水着(上)	Kati's Swimsuit (Upper)
+1490	妹の水着(上)	Sister's Swimsuit (Upper)
+1491	エメラルドブラウス	Emerald Blouse
+1492	ＡＫＷのアイドルコスチューム(上)	AKW Idol Costume (Upper)
+1493	ＮＭＷのアイドルコスチューム(上)	NMW Idol Costume (Upper)
+1494	ぽたるのコスチューム(上)	Potaru Costume (Upper)
+1495	ぽたみのコスチューム(上)	Potami Costume (Upper)
+1496	そに子のコスチューム(上)	Sonico Costume (Upper)
+1497	白騎士のコスチューム(上)	White Knight Costume (Upper)
+1498	スズのコスチューム(上)	Suzu Costume (Upper)
+1499	リリのコスチューム(上)	Lili Costume (Upper)

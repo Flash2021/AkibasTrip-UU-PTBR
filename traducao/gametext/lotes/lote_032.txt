@@ -1,0 +1,150 @@
+4800	パーツといえばジャンク通り！	When You Hear Parts, It's Gotta Be Junk Street!
+4801	壊れたオルゴールは、だいぶ古い物のようだ。\n~cffd700ff「ジャンク通り」~cffffffffに行けば何か手がかりが得られるかも知れない。	Since the music box is fairly old, ~cffd700ff[Junk Street]~cffffffff might\nbe the best spot to search for some leads.
+4802	パーツといえばジャンク通り！！	When You Hear Parts, It's Gotta Be Junk Street!
+4803	話しかけてみた店員が言うには、\nもっとパーツに詳しい人物が~cffd700ff「ジャンク通り」~cffffffffにいるのだという。\nパーツに詳しそうな店員を探して話しかけてみよう。	According to the clerk you just spoke to, there's apparently someone\non ~cffd700ff[Junk Street]~cffffffff who's more familiar with those types of \nparts. Go find them and get more information.
+4804	ニコイチで行こう！	Theseus's Music Box
+4805	オルゴールを直すのに必要なパーツは、\n同型の壊れたオルゴールから取り出す事が出来そうだ。\n\nはやく~cffd700ff「電気街口広場」~cffffffffに戻り、\nおばあちゃん思いのJKに届けてあげよう。	This other broken music box has all the parts you need, so\njust go ahead and yoink them.\n\nHurry up and bring them to the high school student over at\nthe ~cffd700ff[Electric Town Plaza]~cffffffff.
+4806	ニコイチでニコニコ	Combine to Make a Smile
+4807	依頼主は、オルゴールの修理に\n必要なパーツが見つかり嬉しそうにほほ笑んでいた。	The client was smiling brightly after finding the necessary\nparts to fix the music box.
+4808	探したけれど見つからないの…	Searched to No Avail
+4809	オルゴールのパーツを見つけて\n届けてあげる事は出来なかった。なんか、心が痛い…。	You failed to find and deliver the music box parts.\nThis hurts my soul a bit...
+4810	探し物は古書ですか？	Worth a Thousand Words
+4811	依頼主の外国人コレクターに会う。\n依頼主は~cffd700ff「中央通り南東」~cffffffffで待っている。\n\n依頼主はフィンランドに所縁のある古書を集める収集家。\n神田の古書店で、昔、フィンランドで作成された絵本が、\n秋葉原で取り扱われているとの情報を得て探しに来たとの事。\nフィンランドに所縁がある為、カティの協力も得たい。\nカティを同伴して依頼主の元へ向かって欲しい。	Your client is a foreign collector and he's currently waiting\nfor you at ~cffd700ff[Main Street Southeast]~cffffffff.\n\nThe client is a person who collects old literature related to Finland.\nAn antique bookstore in Kanda notified your client that a\npicture book drawn in Finland was circulating Akihabara. As\nFinnish books are the focus of his collection, he's eager to get\nhis hands on it. I'd like Kati to be on this as well since the\nbook is from Finland. Go with her and head to the client.
+4812	絵本の情報集め。	Knowledge is Power
+4813	どうやら、依頼主が探してほしい本は古い絵本の様だ。\n秋葉原で古い物の情報といえば~cffd700ff「ジャンク通り」~cffffffffだろう。\nジャンク通りに向かい、\n怪しい古物を仕入れる古物バイヤーに話を聞いてみよう。	Seems like the book the client is looking for is an old picture book.\nWhen it comes to information on old things in Akihabara,\nthen you have to visit ~cffd700ff[Junk Street]~cffffffff. Head there and\ntalk to the antique buyer who deals with obscure items.
+4814	バイヤー、ヤバイやー	Mad Shady Buyer
+4815	クイズ好きの古物バイヤーからどうにか手がかりを聞き出す事が出来た。\nどうやら、絵本に詳しい人物が~cffd700ff「裏通り」~cffffffffにいるらしい。\n早速、行って話を聞いてみよう。	The antique buyer had the answers you wanted, but quizzes?\nSeriously? Anyway, it sounds like there's someone on the \n~cffd700ff[Side Streets]~cffffffff who deals with picture books. \nHead over and see if they can help you out.
+4816	絵本の納品です！	Picture Book Delivery!
+4817	どうにか、絵本に詳しい店員から絵本を買い取る事が出来た。\n後はこれを~cffd700ff「中央通り南東」~cffffffffで待つ依頼主に届けるだけだ。	Picture book obtained! All that's left now is to deliver it to\nthe client who's waiting on ~cffd700ff[Main Street Southeast]~cffffffff.
+4818	ホント、見つかってよかった。	Ancient Treasure Recovered
+4819	古い絵本を受け取った依頼主は嬉しそうだ。\n本なだけに、本当にうれしそうだ。	The client seemed real happy after receiving the book. If he's\nsmart, he'll book a meeting to pitch ideas at a producer ASAP.
+4820	ホント、ごめんなさい。	Truly Sorry
+4821	本を見つける事は出来なかった。\nいやマジで、ホント、ごめんなさい。	You weren't able to find the book. Real sorry to hear that.
+4822	夢は止められない！	Dreams Can't Be Stopped!
+4823	経験者は語る	Speaking to Experience
+4824	依頼主はコスプレイヤーを実際に見てみたいのだという。\nコスプレイヤーが居るとしたらベルサーレの辺りだろうか？\n依頼主を連れて~cffd700ff「中央通り北西」~cffffffffに向かおう。	The client is curious about cosplayers, so next stop, \nBellehalle. Bring her along to ~cffd700ff[Main Street Northwest]~cffffffff.
+4825	コスプレイヤーに会って話を聞いた後、\n~cffd700ff「裏通り」~cffffffffのメイドさんに依頼主を会わせる事になった。\n\nきっとメイドさん達からも学べることは多いだろう。\n早速、裏通りに向かおう。	After gaining further understanding of the client's case, it might\nbe a good idea to have her meet the maids on the ~cffd700ff[Side Streets]~cffffffff.\nMaybe they'll have some pointers, too. Hurry and head over.
+4826	思いを受け止めて！	Accept My Feelings
+4827	依頼主の友人「みのり」が~cffd700ff「電気街口広場」~cffffffffに来ているのだという。\n真摯に夢に立ち向かう彼女を応援するために一緒に、電気街口広場に向かおう。	Just got word that the client's friend, Minori, has arrived and\nis waiting at the ~cffd700ff[Electric Town Plaza]~cffffffff. \nIn order to support the client as she stands up for her dreams, \nhead to the plaza.
+4828	思いはきっと叶う！	I'm Sure Your Dreams Will Come True
+4829	友人と解りあう事が出来た依頼主は、心から喜んでくれた。\nそれを見て嬉し涙するカティが、愛おしく思えた。	Seems like the client and her friend were able to reconcile.\nKati even got a bit emotional about their friendship.
+4830	夢は夢のままで	Dreams Will Always Be Dreams
+4831	依頼主の希望にこたえる事は出来なかった。\n夢は夢のまま…何だか寂しい。	You failed to help the client achieve her aspirations.\nDreams will always be dreams... That's a shame..
+4832	悪の道	Path to Evil
+4833	自警団アジト「モグラ」へ	To the Freedom Fighter Base MOGRA
+4834	闘技場へ	Off to the Battle Arena
+4835	ジャンク通りの怪しいやつ	A Stranger on Junk Street
+4836	雫と裏通りを見回り	Patrol the Side Streets with Shizuku
+4837	Rinのゲリラライブ	Rin's Street Performance
+4838	裏通りでカティと買い物	Shopping with Kati on the Side Streets
+4839	雫とジャンク通りを見回り	Patrol Junk Street with Shizuku
+4840	トーコと中央通り北東を見回り	Patrol Main Street Northeast with Tohko
+4841	一人でラジオ会館前を見回り	Patrol the Radio Kaikan Area Alone
+4842	雫を探しに	Search for Shizuku
+4843	闘技場で特訓	Train at the Battle Arena
+4844	皆と駅前で合流	Meet Up with Everyone by the Station
+4845	雫と一緒に見回り	Patrol with Shizuku
+4846	電気街口広場へ急げ！	Hurry to Electric Town Plaza!
+4847	報告のためモグラへ戻ろう	Return to MOGRA for Your Report
+4848	雫と秋森神社へ	Go to Akimori Shrine with Shizuku
+4849	秋葉原公園へ	Head to Akihabara Park
+4850	秘蔵品をお届け	Deliver the Goods
+4851	コスプレフェスタ開催	Cosplay Fest Begins!
+4852	戒斗と中央通り南西を見回り	Patrol Main Street Southwest with Kaito
+4853	秋森神社への呼び出し	Proceed As Instructed to Akimori Shrine
+4854	雫とヨドバシ周辺を見回り	Patrol Yodobashi Area with Shizuku
+4855	天羽禅夜の待つ闘技場へ	To the Battle Arena, Where Zenya Amo Awaits!
+4856	モグラへ戻ろう	Return to MOGRA
+4857	雫と秋葉原公園を見回り	Patrol Akihabara Park with Shizuku
+4858	雫とスーツ専門店へ急ごう！	Hurry to the Suit Store with Shizuku!
+4859	雫とフィギュアを求めて	Go Figurine Shopping with Shizuku
+4860	霞会志遠への疑惑	See What Ms. Kasugai is Up To
+4861	おとり作戦、決行！	Operation Decoy, Commence!
+4862	最終決戦へ	Off to the Final Battle
+4863	dummy	dummy
+4864	霖と中央通り北西を見回り	Patrol Main Street Northwest with Rin
+4865	霖とスーツ専門店へ急ごう！	Hurry to the Suit Store with Rin!
+4866	アクセサリショップへの付き添い	Head to the Accessory Shop
+4867	トーコの暴走を止めろ！	Stop Tohko's Rampage!
+4868	ゲリラライブ作戦、決行！	Carry Out the Plan!
+4869	トーコと中央通り南西を見回り	Patrol Main Street Southwest with Tohko
+4870	トーコとスーツ専門店へ急ごう！	Hurry to the Suit Store with Tohko!
+4871	トーコとスマホを買う	Help Tohko Pick Out a Smartphone
+4872	霖からの試練	Pass Rin's Challenge
+4873	坂口専務と待ち合わせ	Meet with Managing Director Sakaguchi
+4874	霖、カティとジャンク通りの見回りへ	Patrol Junk Street with Rin and Kati
+4875	霞会さんと秋葉原公園へ	Go to Akihabara Park with Ms. Kasugai
+4876	霞会さんとゴーゴーカレーへ	Stop at GO!GO!CURRY with Ms. Kasugai
+4877	組織アジトへ戻ろう	Return to the Organization's Hideout
+4878	消えた魔骸者の謎を調べに、裏通りへ	Investigate the Missing Synthisters
+4879	秋森神社で作戦会議	Strategy Meeting at Akimori Shrine
+4880	いざ、輝月宗牙の元へ！	Off to Confront Soga Kagutsuki!
+4881	自警団メンバー進行を阻止せよ！	Stop the Freedom Fighters' Advances!
+4882	ラジ館前にて進行を阻止せよ！	Secure Radio Kaikan!
+4883	ラジオ会館へ	Go to Radio Kaikan
+4884	妹のお願い	A Favor For Your Sister
+4885	闘技場へ	Go to the Battle Arena
+4886	「モグラ」へ行く	Proceed to MOGRA
+4887	「空中闘技場」へ行く	Proceed to the Battle Arena
+4888	「ジャンク通り」へ行く	Proceed to Junk Street
+4889	「裏通り」へ行く	Proceed to the Side Streets
+4890	「中央通り北西」へ行く	Proceed to Main Street Northwest
+4891	「裏通り」に行く	Proceed to the Side Streets
+4892	「中央通り北東」へ行く	Proceed to Main Street Northeast
+4893	「ラジオ会館周辺」へ行く	Proceed to the Radio Kaikan Area
+4894	「電気街口広場」へ行く	Proceed to Electric Town Plaza
+4895	「秋森神社」へ行く	Proceed to Akimori Shrine
+4896	「秋葉原公園」へ行く	Proceed to Akihabara Park
+4897	「中央通り南西」へ行く	Proceed to Main Street Southwest
+4898	「ヨドバシカメラ周辺」へ行く	Proceed to the Yodobashi Camera Area
+4899	「中央通り南東」へ行く	Proceed to Main Street Southeast
+4900	「組織アジト」へ行く	Proceed to the Organization's Hideout
+4901	「ラジオ会館」へ行く	Proceed to Radio Kaikan
+4902	「妹の部屋」へ行く	Go to Your Sister's Room
+4903	「ＵＤ＋」へ行く	Proceed to UD+
+4904	「モグラ」へ戻ろう	Return to MOGRA
+4905	依頼を消化しよう	Take Care of Requests
+4906	「妹の部屋」へ行こう	Go to Your Sister's Room
+4907	「組織アジト」へ戻ろう	Return to the Organization's Hideout
+4908	思い出の場所を巡ろう	Visit the Locations of Precious Memories
+4909	「ラジオ会館周辺」へ行く	Return to the Radio Kaikan Area
+4910	「アーク」へ行く	Proceed to the Ark
+4911	秋葉原の運命を決める最終決戦！！	The Final Battle for the Fate of Akihabara!
+4912	夜咬の民と刻風宗牙	Soga Tokikaze and the Nighteaters
+4913	宗牙、カティに接触	Soga Makes Contact with Kati
+4914	謎の依頼	A Mysterious Request
+4915	カティ誘拐	Kati, Kidnapped
+4916	カティ奪還	Rescue Kati
+4917	閑話休題	Back On Topic
+4918	迷い猫ニャー太郎からの依頼	Sakaguchi Explains It All
+4919	志遠の呼び出し	Rendezvous with Shion
+4920	志遠の警告	Shion's Warning
+4921	カティの具合	Kati's Diagnosis
+4922	妖精種の力	Fairy Power
+4923	果たし状……？	Letter of Challenge?
+4924	禅夜の誘い	Zenya's Invitation
+4925	仲間達との別れ	Parting with Friends
+4926	雫の思い	Shizuku's Feelings
+4927	自警団を去って	Leaving the Freedom Fighters
+4928	ひそかなる第四勢力の発足	The Secret 4th Alliance Forms
+4929	逢いたくなかった	An Unwanted Meeting
+4930	次の作戦	The Next Phase
+4931	決意	Resolve
+4932	作戦開始	The Operation Commences
+4933	宗牙と禅夜	Soga and Zenya
+4934	釣れた宗牙	Soga Takes the Bait
+4935	さよなら坂口	Farewell, Sakaguchi
+4936	さよなら禅夜	Farewell, Zenya
+4937	ダークカティを追って	Go After Dark Kati
+4938	ダークカティとの対決	Battle against Dark Kati
+4939	ダーク雫との対決	Battle against Dark Shizuku
+4940	見つけた答え	The Answer
+4941	志遠と宗牙	Shion and Soga
+4942	秋葉原駅の別れ	Farewell at Akihabara Station
+4943	さよならの日	So Long and Goodbye
+4944	「ラジ館アジト」へ行く	Proceed to the Radio Kaikan Base
+4945	「ラジ館アジト」を出る	Leave the Radio Kaikan Base
+4946	依頼主の借金取りと会う。\n依頼主は~cffd700ff「裏通り」~cffffffffで待っている\n\n借金取りは秋葉原に\n「ぼったくりのメイド喫茶」を作ろうと考えている。\nそこで働いてくれる女の子をスカウトして来て欲しいという依頼。\nなお、イリーガルな依頼故、他言無用を願いたい。	Your client is a debt collector and is waiting along the\n ~cffd700ff[Side Streets]~cffffffff.\n\nThe debt collector wants to open up a clip joint maid café in\nAkihabara. The request is asking you to scout some girls\ninterested in working there. This has to stay on the down-low,\nthough, as it's...not exactly legal.
+4947	やっぱり悪の道	Paved With Good Intentions
+4948	依頼主から、ぼったくりメイド喫茶で働いてくれそうな\n女の子を探してほしいという依頼を受けた。\nどんな女の子が良いかは、オレに任されている。\n早速、~cffd700ff「ジャンク通り」~cffffffffで女の子に声をかけてみよう。	You accepted a request to look for girls who are willing to\nwork at a clip joint maid café. Which girls you bring in is up\nto you. Just head over to ~cffd700ff[Junk Street]~cffffffff and start asking\naround.
+4949	やっぱりダメだよ、悪の道	Hold On... Maybe the Path of Evil Isn't for You

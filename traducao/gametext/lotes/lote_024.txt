@@ -1,0 +1,150 @@
+3600	ありがとうございます！	Thank you very much!
+3601	申し訳ございませんが、\nお金が足りないようです。	I'm so sorry, but it seems you don't have enough money.
+3602	ディアステージへようこそ！	Welcome to Dear Stage!
+3603	ぜひ、また来てね❤	Please come again.
+3604	お客様、お金が足りません……。	Looks like you don't have enough money...
+3605	いらっしゃいませにょ！	Welcome, nyo!
+3606	またのご来店、待ってるにょ。	I'll be waiting for your next visit, nyo!
+3607	ありがとうにょ！	Thanks, nyo!
+3608	やめるのかにょ？	You don't want it, nyo?
+3609	お金が足りないにょ！\nおととい来るにょ！	You don't have enough money, nyo!\nCome back the day before yesterday, nyo!
+3610	私はここで働いているVOCALOIDの兎眠りおんだよ。	My name is Tone Rion. I'm a VOCALOID.
+3611	まだまだ新人で歌える曲が少ないの。\nVOCALOID兎眠りおんを使って\n私が歌える曲をたくさん作ってくれると嬉しいな。\nそうすればりおんもステージに立てるからね。	I'm still new, so I don't have many songs to sing. But\nI hope you can use the VOCALOID Tone Rion software\nto create lots of great material for me! I desire only\nto entertain.
+3612	ディアステージは\n美味しいお食事とお酒を飲みながら、\nアイドルを目指しているりおんの先輩たちの\nライブが毎日見られるお店だよ。	Dear Stage is a place where you can eat great food and\ndrink fine alcohol while watching live performances\nfrom me and my friends, who are all aiming\nto be idols one day.
+3613	ぜひ、また来てね⑭	I hope we'll see you back here again real soon! ⑭
+3614	いらっしゃいませ！\nM'Sへようこそ！	Hello, and welcome to m's!
+3615	でも、ここは１８歳未満は入店禁止なの。	...Actually, I'm sorry to say this building is off-limits to minors.
+3616	大人になってからまた来てね⑭	But please do come back again when you're 18! ⑭
+3617	ありがとうございました！\nまたお越しくださいませ！	Thank you very much! Please come again!
+3618	ごゆっくりお楽しみください！	Please take your time and enjoy yourself!
+3619	ご利用ありがとうございました！	Thank you for your patronage!
+3620	秋葉原で失踪事件と言えば、とても心当たりがある。\n怪しい勧誘を行っている奴を探し出そう。\n~cffd700ff「ジャンク通り」~cffffffffでの目撃情報があるようだ。	Disappearances in Akihabara? Gee, I wonder what THOSE\nmight be about... Still, there's apparently some shady dude\naccosting passers-by somewhere on ~cffd700ff[Junk Street]~cffffffff, and\nthat sounds like something worthy of investigation.
+3621	組織とのつながり	Connected to the Organization
+3622	どうやら魔骸者の事件と無関係ではないようだ。\nこれ以上被害が出ないよう、成敗しよう。	Unsurprisingly, it seems there's a Synthister involved here.\n(At least, I think he's a Synthister. I...hope he's a Synthister,\nand not just some weirdo!)\n\nTake him out before there are any more casualties.
+3623	怪しい勧誘を成敗	In the Name of the Sun, I Will Punish You!
+3624	依頼主の目的は達成された。	The client's request has been completed successfully\nand the streets are a little safer than they were before.
+3625	妄想の対象にされないといいな	Don't Leer At Me Please
+3626	依頼主の友人がＢＬ趣味をこじらせ\n町に繰り出しては興奮しているらしい。\n友人思いな依頼主のためにも注意してあげよう。\n依頼主によると~cffd700ff「ラジオ会館周辺」~cffffffffにいることが多いらしい。	The client's friend has a "boys' love" fetish that's gotten\nworse and worse and is now in danger of utterly consuming\nher. Sounds like it's time for an intervention! According to\nthe client, her friend is usually in the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+3627	受けと攻めの力	Tis Better to Pitch Than to Catch
+3628	彼女のＢＬへの執念はすさまじい。\n力ずくで止めるしかないようだ。	The yaoi is strong in this one. You'll have to stop her by force.
+3629	果てしないＢＬへの欲求	Endless Craving for Boys
+3630	依頼主の目的は達成された。	The client's request has been completed successfully\nand the client's friend is now a little more clear-headed...\nfor about an hour, at least.
+3631	電車の暴走	En-choochoo-siast
+3632	街中を電車を持って走りまわっている奴がいるようだ。\n迷惑がかかるのでやめるよう説得しに行こう。\n~cffd700ff「ラジオ会館周辺」~cffffffffでよく目撃されるらしい。\n行ってみよう。	There's a person running around town with a train, and he's\nnot exactly being quiet or respectful with it. It's time to make\nhim stop! He should be in the ~cffd700ff[Radio Kaikan Area]~cffffffff.
+3633	止まらない電車	Ain't No Gettin' Off of This Train We On!
+3634	電車の暴走は止まる気配がない。\n不本意ではあるが力ずくで止めよう。	He's not about to stop. Looks like you've got to face this\ncrazy train head-on!
+3635	さらば回送電車	Out-of-Service
+3636	依頼主の目的は達成された。	The client's request has been completed successfully.\nWoo, woo!
+3637	妹からの依頼……？	A Request from Your Sister...?
+3638	妹からの依頼……ではないようだ。\n何やら物騒なことが書かれていたので心配だ。\n兄ではないが止めにいこう。\n丁寧にもメールを送ったときの場所まで書いてあった。\n~cffd700ff「中央通り南西」~cffffffffに行ってみよう。	A request from your sister...? No, never mind. This...\nclearly isn't from <sister>, and a lot of what this person\nwrote to you is kind of disturbing! You should go meet\nher (be careful!) and see what's up. She's apparently\nwaiting for you on ~cffd700ff[Main Street Southwest]~cffffffff.
+3639	俺の妹がここまで怖いはずがない	My Little Sister Can't Be This Scary
+3640	よかった、やっぱり妹ではなかった。\nこんな妄想を毎度されてはたまったものではない。\n少し懲らしめて、現実を見てもらおう。	Oh, good, it wasn't <sister>. You knew that, of course, but\nit's always good to have confirmation!\n\nStill, this person? She be cray-cray! Seems like you should\nknock some sense into her, stat...before she, like, cuts you!
+3641	お兄さんほしかったのかな	I Just Wanted a Brother
+3642	依頼主の目的は達成された。	The client's "request" has been completed successfully.\nThank heavens.
+3643	攻撃力がアップしました	Attack strength has increased.
+3644	防御力がアップしました	Defense has increased.
+3645	経験値取得がアップしました	Rate of experience gain has increased.
+3646	アイテムドロップ率がアップしました	Item drop rate has increased.
+3647	しばらくの間太陽光に耐えられるようになりました	You are now temporarily resistant to sunlight.
+3648	%sの経験値が上がりました	%s experience has increased.
+3649	通常	Visible
+3650	服透明モードが解除されました。次のマップで反映されます。	Invisible Clothing Mode is now enabled.\nThis change will be reflected on the next map.
+3651	服(上)透明モードが設定されました。次のマップで反映されます。	Invisible Upper Clothing Mode is now set.\nThis change will be reflected on the next map.
+3652	服(下)透明モードが設定されました。次のマップで反映されます。	Invisible Lower Clothing Mode is now set.\nThis change will be reflected on the next map.
+3653	服透明モードが設定されました。次のマップで反映されます。	Invisible Clothing Mode is now set.\nThis change will be reflected on the next map.
+3654	チビモードが解除されました	Small Mode is now disabled.
+3655	チビモードが設定されました	Small Mode is now set.
+3656	タイトルに戻る① 	Return to Title ① 
+3657	依頼：「高年レイヤー」についての確認	Status update: [High Level Cosplayer]
+3658	透明	Invisible
+3659	通常	Standard
+3660	小人モード	Miniaturized
+3661	通常マップ１１(改札２)	Normal Map 11 (Ticket Gate 2)
+3662	メインテーマ	Main Theme
+3663	メニュー	Menu
+3664	通常マップ１(駅前南)	Normal Map 1 (Station South)
+3665	通常マップ２(駅前北)	Normal Map 2 (Station North)
+3666	空中闘技場	Open-Air Battle Arena
+3667	通常マップ３(UD+)	Normal Map 3 (UD+)
+3668	通常マップ４(南東)	Normal Map 4 (Southeast)
+3669	通常マップ５(南西)	Normal Map 5 (Southwest)
+3670	通常マップ６(北東)	Normal Map 6 (Northeast)
+3671	通常マップ７(北西)	Normal Map 7 (Northwest)
+3672	通常マップ８(ジャンク)	Normal Map 8 (Junk)
+3673	通常マップ９(裏通)	Normal Map 9 (Side Streets)
+3674	通常マップ１０(改札1)	Normal Map 10 (Ticket Gate 1)
+3675	真性ヒロイン（妹）	True Heroine (Sister)
+3676	アキバ自警団	Akiba Freedom Fighters
+3677	禅夜	Zenya
+3678	通常マップ１２(ヨドバシ南)	Normal Map 12 (Yodobashi South)
+3679	通常マップ１３(ヨドバシ北)	Normal Map 13 (Yodobashi North)
+3680	Battle #01	Battle #01
+3681	Battle #08	Battle #08
+3682	Battle #27	Battle #27
+3683	Battle #35	Battle #35
+3684	ゲームオーバー	Game Over
+3685	ゲーム「あどれなRin」タイトル	AdrenaRin Title
+3686	ライブ等ざわめいたアンビ	Disruption at the Love Show
+3687	イベント　最後の方	Event: Last One Standing
+3688	研究所・・	Laboratory
+3689	イベント悲しい	Event: Sadness
+3690	夜の神社	Shrine at Nighttime
+3691	昼の神社	Shrine in Daylight
+3692	イベント怪しい３	Event: Suspicious 3
+3693	緊迫	Tension
+3694	戦闘特別	Special Battle
+3695	イベント具合悪い	Event: Feeling Off
+3696	イベント予備１怪しい	Event: Reserve 1 Suspicion
+3697	魔骸者	Synthisters
+3698	志遠	Shion
+3699	カティ	Kati
+3700	警告	Warning
+3701	告白	Confession
+3702	通常マップ１１(改札2)	Normal Map 11 (Ticket Gate 2)
+3703	Battle #04	Battle #04
+3704	装置屋上	Rooftop Device
+3705	兄さんのテーマ	Brother's Theme
+3706	イベント_ラスト１	Event: Final 1
+3707	不審	Doubt
+3708	イベント歓声９らぶらぶ	Event: Cheer 9 Lovey Dovey
+3709	とんちんかん推理	Irrational Reasoning
+3710	怪しい6	Suspicious 6
+3711	イベント_ラスト２	Event: Final 2
+3712	スタッフロール	Ending Credits
+3713	イベント深刻	Event: Serious Moment
+3714	イベント・ラジオ会館前雰囲気	Event: Atmosphere at Radio Kaikan
+3715	ゲーム「あどれなRin」	AdrenaRin
+3716	むなかなしいイベント	Event: Empty Void of Sadness
+3717	Battle #23	Battle #23
+3718	Battle #09	Battle #09
+3719	Battle #05	Battle #05
+3720	ショップアナログ	Shop: Analog
+3721	ショップコンビニ	Shop: Convenience
+3722	ショップオタク	Shop: Otaku
+3723	ショップサービス	Shop: Service
+3724	ショップデジタル	Shop: Digital
+3725	ショップメイド	Shop: Maid
+3726	自警団	Freedom Fighters
+3727	呼び込みアジアボイス	Asian Voice Shout-Outs
+3728	ゲーム「秋葉少女ストリプリズム」タイトル	Akiba Squad Striprism Game: Title
+3729	ゲーム「秋葉少女ストリプリズム」	Akiba Squad Striprism Game: Main
+3730	路上ライブ	Street Performance
+3731	音ゲー	Rhythm Game
+3732	爆破シーン用ＢＧＭ	Explosive Scene BGM
+3733	店舗：ソフマップ	Store: sofmap
+3734	店舗：とらのあな	Store: Toranoana
+3735	店舗：ゴーゴーカレー	Store: GO!GO!CURRY
+3736	店舗：エムズ	Store: m's
+3737	店舗：めいどりーみん	Store: maidreamin
+3738	店舗：ヨドバシアキバ	Store: YODOBASHI AKIBA
+3739	店舗：ぴなふぉあ(インスト)	Store: PINAFORE (Instrumental)
+3740	店舗：じゃんぱら	Store: JANPARA
+3741	巨人モード	Giganticized
+3742	フィギュアモード	Figurized
+3743	おまけ値２	Bonus Price 2
+3744	お前が受けている依頼の「高年レイヤー」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "High Level Cosplayer"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3745	依頼：「過剰なオタ芸」についての確認	Status update: [Overzealous Fanboy]
+3746	お前が受けている依頼の「過剰なオタ芸」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Overzealous Fanboy"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3747	依頼：「見えざるレンズ」についての確認	Status update: [The Unseeable Lens]
+3748	お前が受けている依頼の「見えざるレンズ」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "The Unseeable Lens"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3749	依頼：「キャッチ戦争の火種」についての確認	Status update: [Battle For Attention]

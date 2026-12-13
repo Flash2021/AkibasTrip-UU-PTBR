@@ -1,0 +1,150 @@
+1500	トウカのコスチューム(上)	Touka Costume (Upper)
+1501	黒の反抗的Tシャツ	Rebel's Black T-Shirt
+1502	黄のロンT	Yellow Long-Sleeved Shirt
+1503	ブルーノースリーブ	Blue Sleeveless Shirt
+1504	グリーンハートノースリーブ	Green Heart-Patterned Sleeveless Shirt
+1505	白のポロシャツ	White Polo Shirt
+1506	緑のチューブトップ	Green Tube Top
+1507	ピンクゼブラのチューブトップ	Pink Zebra-Striped Tube Top
+1508	水色の女子高生シャツ	Light Blue Schoolgirl Shirt
+1509	赤いスカーフの半袖セーラー	Red-Scarfed Sailor Outfit
+1510	黒の女子学生セーラー	Black Schoolgirl Outfit
+1511	淑やかな浴衣(上)	Graceful Yukata (Upper)
+1512	熊の着ぐるみ(上)	Bear Suit (Upper)
+1513	ボーダーTシャツ	Striped T-Shirt
+1514	赤光姫Tシャツ	Shakkou Hime T-Shirt
+1515	薄汚れたパーカー	Stained Parka
+1516	赤のハッピ	Red Happi Coat
+1517	警官のベスト	Officer's Vest
+1518	憂国のミリタリーベスト	National Military Vest
+1519	警備員の制服	Guard Uniform
+1520	ライダースーツ(上)	Riding Suit (Upper)
+1521	赤のキャラTシャツ	Red Character T-Shirt
+1522	インドTシャツ	Indian T-Shirt
+1523	黒い鳥Tシャツ	Black Bird T-Shirt
+1524	青いチェックのシャツ	Blue Checkered Shirt
+1525	アフリカンシャツ	Tribal Shirt
+1526	ブルー水玉シャツ	Blue Polka-Dotted Shirt
+1527	黒のドレスシャツ	Black Dress Shirt
+1528	赤のドレスシャツ	Red Dress Shirt
+1529	カジュアルドレスシャツ	Casual Dress Shirt
+1530	お堅いビジネススーツ	Sharp Business Suit
+1531	明るい男子高生ニットベスト	Bright High School Knitted Vest
+1532	赤シャツの男子高生服	School Uniform with Red Shirt
+1533	献血員の制服	Blood Drive Uniform
+1534	黒の反抗的ジャケット	Rebel's Black Jacket
+1535	執事の正装	Butler's Outfit
+1536	安手のウインドブレーカー	Cheap Windbreaker
+1537	Rinのファンクラブ限定Ｔシャツ	Rin Fanclub's Limited Edition T-Shirt
+1538	ベテラン居酒屋娘の服(上)	Veteran Waitress Uniform (Upper)
+1539	黒巫女の白衣	Black Shrine Maiden Top
+1540	青襟の体操服	Blue-Collared Gym Top
+1541	赤色チアガールコスチューム(上)	Red Cheerleader Outfit (Upper)
+1542	青いチャイナドレス(上)	Blue Cheongsam (Upper)
+1543	黄のパーカー	Yellow Parka
+1544	灰色のパーカー	Gray Parka
+1545	赤のキャバクラドレス(上)	Red Hostess Club Dress (Upper)
+1546	青のキャバクラドレス(上)	Blue Hostess Club Dress (Upper)
+1547	無垢なるゴシックドレス(上)	Modest Gothic Dress (Upper)
+1548	気高きゴシックドレス(上)	Prideful Gothic Dress (Upper)
+1549	白いスクール水着(上)	White School Swimsuit (Upper)
+1550	でじこのコスチューム(上)	Dejiko Outfit (Upper)
+1551	クマちゃんのきぐるみ(上)	Mr. Bear Suit (Upper)
+1552	洗ってないパーカー	Unwashed Parka
+1553	黄のハッピ	Yellow Happi Coat
+1554	報国のミリタリーベスト	Patriotic Military Vest
+1555	限定ライダースーツ(上)	Limited Edition Rider Suit (Upper)
+1556	青のキャラTシャツ	Blue Character T-Shirt
+1557	白い鳥Tシャツ	White Bird T-Shirt
+1558	緑のチェックのシャツ	Green Checkered Shirt
+1559	ピンク水玉シャツ	Pink Polka-Dotted Shirt
+1560	キングススーツ	King's Suit
+1561	灰色のビジネススーツ	Gray Business Suit
+1562	爽やかな男子高生ニットベスト	Invigorating High School Knitted Vest
+1563	緑シャツの男子高生服	School Uniform with Green Shirt
+1564	灰色の反抗的ジャケット	Rebel's Gray Jacket
+1565	執事長の正装	Head Butler's Uniform
+1566	手頃なウインドブレーカー	Ordinary Windbreaker
+1567	借金取りのスーツ	Debt Collector's Suit
+1568	みっしぃTシャツ	Mishy T-Shirt
+1569	ポニダンTシャツ	Ponidan T-Shirt
+1570	太陽のジャージ	Taiyo's Jersey
+1571	ネプテューヌTシャツ	Neptunia T-Shirt
+1572	男の子用ストプリＴシャツ	Boys' Striprism T-Shirt
+1573	男の子用ストプリＴシャツ劇場版	Boys' Striprism Movie T-Shirt
+1574	女の子用ストプリＴシャツ	Girls' Striprism T-Shirt
+1575	青のワンピース(上)	Blue Dress (Upper)
+1576	ベージュのオフショルダーニット	Off-Shoulder Beige Knitted Top
+1577	歌姫のコスチューム(上)	Songstress Outfit (Upper)
+1578	スーのワンピース(上)	Sue's Dress (Upper)
+1579	赤のワンピース(上)	Red Dress (Upper)
+1580	オレンジのオフショルダーニット	Off-Shoulder Orange Knitted Top
+1581	ディーバのコスチューム(上)	Diva Outfit (Upper)
+1582	男性用ゴーゴーカレー公式Tシャツ	Men's Official "GO!GO!CURRY" T-Shirt
+1583	女性用ゴーゴーカレー公式Tシャツ	Ladies' Official "GO!GO!CURRY" T-Shirt
+1584	汎用コラボ女性店員Ｔシャツ	Failed Collaboration Female Employee's T-Shirt
+1585	汎用コラボ女性店員ポロシャツ	Failed Collaboration Female Employee's Polo Shirt
+1586	岡山デニムのロングシャツ	Okayama Denim Long-Sleeved Shirt
+1587	乙女のタオル	Maiden's Towel
+1588	健やかな男子高生ニットベスト	Nice High School Knitted Vest
+1589	タイガーストライプの水着(上)	Tiger-Striped Swimsuit (Upper)
+1590	妹のパジャマシャツ	Sister's Pajama Shirt
+1591	フーラのブラウス	Hula's Blouse
+1592	フーラのコスチューム(上)	Hula's Outfit (Upper)
+1593	雫のワンピース【漆】(上)	Shizuku's Dress (Top) [Dark]
+1594	霖のアイドルブラウス【皇】	Rin's Idol Blouse [Imperial]
+1595	志遠のオーダーメイドスーツ【真】	Shion's Custom-Made Suit [Expository]
+1596	トーコのサイクルウェア【活】	Tohko's Cycling Top [Fiery]
+1597	カティのメイドブラウス【燈】	Kati's Maid Blouse [Bright]
+1598	妹のパーカー【愛】	Sister's Parka [Loving]
+1599	妹のパーカー【愛】(フード下げ)	Sister's Parka (Hood Down) [Loving]
+1600	タモツのシャツ	Tamotsu's Shirt
+1601	マヨのジャージ	Mayo's Tracksuit
+1602	にわかのパーカー	Niwaka's Parka
+1603	マーヒネンの戦装束（軽よろい）	Maahinen's Battle Attire (Light Armor)
+1604	邪妖精の拘束具（上）	Dark Fairy's Bonds (Upper)
+1605	瑠衣のコート	Rui's Coat
+1606	瀬那のダブプリブラウス	Sena's DBP Blouse
+1607	舞那のダブプリブラウス	Mana's DBP Blouse
+1608	サラのブラウス	Sara's Blouse
+1609	可もなく不可もなく普通のシャツ。\n普通の着こなし。	A plain, ordinary, unremarkable t-shirt.
+1610	雫の着ている白いワンピース。\nところどころが水色のリボンで彩られている\nおしゃれな一品。	A lovely dress worn by Shizuku, accentuated by light\nblue ribbons.
+1611	霖がライブなどで使用する白いブラウス。\n胸元の赤い大きなリボンがチャームポイント。	A white blouse worn by Rin during her concerts.\nThe big, red ribbon is a nice touch.
+1612	志遠が着ているオーダーメイドのスーツ。\nまさにかっこいい女性を絵にかいたような服装。\nお値段については……考えないでおこう。	A custom suit worn by Shion, tailored specifically to make\nher look as fiery as she feels. Best not to think about how\nmuch that fire costs.
+1613	トーコが着ているスポーツ自転車用のウェア。\n体にぴったりフィットするように\nなっており空気抵抗を抑えることができる。	Cycling wear worn by Tohko. Form-fitting for less air\nresistance.
+1614	カティの着ているメイド服。\n実用性の重視されたビクトリアンメイド型。\n店の支給品ではなくカティ自前の品である。	A maid outfit worn by Kati, modeled after traditional maid\noutfits from the Victorian era. This one is not supplied by\nthe bar, but rather comes from Kati's personal collection.
+1615	妹が着ている白いパーカー。\n手が出ないほど袖が長い。\nフードをかぶることで少しだけ日差しを遮ることができる、のか？	Your sister's trademark parka. So small that your hands\nwon't even fit through the sleeves. With the hood up, you\ncan stave off the sunlight pretty well.
+1616	妹が着ている白いパーカー。\n手が出ないほど袖が長い。\nフードをかぶらず装備するが別に害はない。	Your sister's trademark parka. So small that your hands\nwon't even fit through the sleeves. With the hood down,\nit's...the same parka as before, just without a hood.
+1617	宗牙が着ている黒いコート。\nそのたたずまいに人々は畏怖を憶える。	A black coat worn by Soga. Sends shivers down your\nspine just to behold it.
+1618	禅夜が着ているスーツ。\n非の打ち所のない、仕立てがなされている。\n相手に付け入る隙を与えない彼の性格のようだ。	A suit worn by Zenya. Perfect in every way. It's just like\nhis personality: so polished and refined as to be almost\ndisconcerting.
+1619	マスターが着ている赤いポロシャツ。\n胸に描かれた「M」はマスターだから\nなのかモグラだからなのか、それとも……	A red polo shirt worn by Pops. The "M" embroidered\non the left breast either stands for "MOGRA" or...I dunno...\n"MAYUN," maybe?
+1620	戒斗が着ているチェックのシャツ。\nその下にはひまわりちゃんが大きく描かれた\nTシャツを着ている。	A checkered shirt worn by Kaito. Underneath that\nis a T-shirt depicting a huge print of the anime character\n"Himawari."
+1621	悠斗が着ているボーダーのシャツ。\n着ている本人と同じようにとても落ち着いた印象。	A border shirt worn by Yuto. It conveys the same\nimpression as Yuto himself: calm and collected.
+1622	坂口専務が着ているスーツ。\n会社上役なだけあって高級なスーツのようではあるが\nどこか、くたびれているようにもみえる。	A suit worn by Managing Director Sakaguchi. Looks\nsuitably expensive for his position, but something about\nit seems off...
+1623	雫の着ているワンピース。\n色違いのバリエーション。	A lovely dress worn by Shizuku, accentuated by\nribbons. (BIZARRO VERSION. AAAAAAHHHHH!!)
+1624	霖がライブなどで使用するブラウス。\n色違いのバリエーション。	A blouse worn by Rin during her concerts.\nThe ribbon is a nice touch. (BIZARRO VERSION.\nAAAAAAHHHHH!!)
+1625	トーコが着ているスポーツ自転車用のウェア。\n色違いのバリエーション。	Cycling wear worn by Tohko. Form-fitting for less air\nresistance. (BIZARRO VERSION. AAAAAAHHHHH!!)
+1626	カティの着ているメイド服。\n色違いのバリエーション。	A maid outfit worn by Kati, modeled after traditional maid\noutfits from the Victorian era. (BIZARRO VERSION.\nAAAAAAHHHHH!!)
+1627	志遠が着ているオーダーメイドのスーツ。\n色違いのバリエーション。	A custom suit worn by Shion, tailored specifically to make\nher look as fiery as she feels. (BIZARRO VERSION.\nAAAAAAHHHHH!!)
+1628	妹が着ているパーカー。\n色違いのバリエーション。	Your sister's trademark parka. So small that your hands\nwon't even fit through the sleeves. (BIZARRO VERSION.\nAAAAAAHHHHH!!)
+1629	妹が着ているパーカー。\n色違いのバリエーション。	Your sister's trademark parka. So small that your hands\nwon't even fit through the sleeves. (BIZARRO VERSION.\nAAAAAAHHHHH!!) (Oh, and it's got the hood down, too.)
+1630	白地のTシャツ。\n胸元にキュートなロゴが入っている。	A plain white T-shirt. Emblazoned with a cute logo on\nthe chest.
+1631	黒い色の襟とリボンがついた白地のブラウス。\n白と黒のコントラストが映える。	A white blouse with a black collar and black ribbons.\nA veritable study in contrasts.
+1632	反抗的なロゴの入ったTシャツ。\n着ている人が反抗的とはかぎらない。	A T-shirt with a rebellious something-or-other printed on\nit. But does that really make the wearer a rebel?
+1633	いつ洗ったのかわからない、汚れたTシャツ。\n染み込んだ汗と臭いが目と鼻にくる。	A dirty T-shirt. Nobody knows when it was last washed.\nThe sweat it's absorbed is so pungent, it can kill passing\nbirds.
+1634	キュートなロゴの入ったピンク地のTシャツ。\n結構目立つ色をしている。	A pink T-shirt with a cute logo print.\nVery eye-catching.
+1635	Rinがプリントされた真っ赤なファンTシャツ。\nアキバとライブ会場以外で着るのは\n勇気がいる。	A red T-shirt with a picture of Rin on it. Great for Akiba or\nRin concerts, but if you intend to wear this anywhere else,\nI don't know you!
+1636	水色の袖のロンT。\n胸のハートマークがチャームポイント。	A light blue long-sleeved T-shirt. Has a sweet little heart\nprinted on the chest. Awwwww!
+1637	服の前面に文字の書かれた赤地のロンT。\n文字を読まれると少し恥ずかしい。	A red long-sleeved tee with some words printed on the\nfront. What do they say? It doesn't matter -- they're just\nthere for decoration. I'm sure it's nothing bad...
+1638	モノトーン柄のノースリーブ。\n腰のリボンが特徴的。	A solid-colored sleeveless shirt. That hip ribbon is really\nstylin'!
+1639	赤と黒のハートが描かれたノースリーブ。\n時代を感じさせるデザイン。\n上手に着こなすのは難しい。	A sleeveless shirt with red and black hearts on it. Seems\nvery "retro chic." Which makes you look a little out-of-\ndate when wearing it, but hey, nothin' wrong with that!
+1640	マダムが好んで着るポロシャツ。\n大人の色気を感じる？	A polo shirt most commonly worn by women who prefer to\nbe called "Madame." Perhaps wearing it will make you\nfeel more "adult."
+1641	ピンクポロシャツ\n未使用	Pink Polo Shirt.\nUnused
+1642	黒地のポロシャツ。\n左胸の剣のロゴや９９のマークに入った星など\nいろいろ細かくデザインされている。	A black polo shirt with a sword and the number 99\nemblazoned on the left breast, along with stars and all\nsorts of other crazy designs.
+1643	黒色のチューブトップ。\n肩周りを大きく露出させた、とてもセクシーな服。\n体もスリムに見える。	A black tube top. A very sexy outfit that greatly\nexposes the shoulder area and has a slimming effect\non the wearer.
+1644	ゼブラ柄のチューブトップ。\n草食動物と同じ柄をしているが、\nこれを着ている人は草食には……	A tube top with a zebra pattern. Zebras are typically\nquiet animals, but people wearing zebra-patterned\nclothing aren't. Funny how that works.
+1645	紫を基調とした一般的なメイド服。\nメイドさんたちの戦闘服でもある。\n胸元のリボンと肩のフリルがかわいらしい。	A purple maid outfit. Almost like battle gear for the maid\nforces. The ribbon on the front and the frills on the\nshoulders make for cute little touches.
+1646	薄い緑を基調とした一般的なメイド服。\nこの服を着たメイドさんをみると\n心にやさしい気持が萌えてくる。気がする。	A green maid outfit. When you see a maid wearing\nthis, the kind and nurturing feelings within your heart\nwill begin to bloom. Or so they say.
+1647	水色を基調とした一般的なメイド服。\nこの服を着たメイドさんをみると\n心の汚れが落ちていく。気がする。	A light blue maid outfit. When you see a maid wearing\nthis, the corruption within your heart will begin to fade.\nOr so they say.
+1648	メイドさんが\n着用するブラウスで黒と白を基調にしている。\n欧州の風を感じることができる。	A black and white blouse for a maid. Has a very European\nlook to it.
+1649	黒を基調としたゴシックでロリータなブラウス。\n黒いリボンが視線を誘う。	A black Gothic lolita-style blouse. The black ribbons help\nit really stand out.

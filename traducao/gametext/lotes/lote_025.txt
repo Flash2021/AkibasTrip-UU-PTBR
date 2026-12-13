@@ -1,0 +1,150 @@
+3750	お前が受けている依頼の「キャッチ戦争の火種」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Battle For Attention" request,\nthe client sent a reminder. If you don't finish it\nsoon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3751	依頼：「横暴ゲーマー」についての確認	Status update: [Tyrannical Gamer]
+3752	お前が受けている依頼の「横暴ゲーマー」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Tyrannical Gamer" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3753	依頼：「ダークブラックナイトへの挑戦状」についての確認	Status update: [Challenge to the Dark Black Knight]
+3754	お前が受けている依頼の「ダークブラックナイトへの挑戦状」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Challenge to the Dark Black\nKnight" request, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3755	依頼：「悪徳勧誘」についての確認	Status update: [Shady Solicitor]
+3756	お前が受けている依頼の「悪徳勧誘」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Shady Solicitor" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3757	依頼：「Ｂを愛する者」についての確認	Status update: [She Wants the D...on D]
+3758	お前が受けている依頼の「Ｂを愛する者」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "She Wants the D...on D"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3759	依頼：「アキバ暴走電車」についての確認	Status update: [Akiba's Runaway Train]
+3760	お前が受けている依頼の「アキバ暴走電車」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Akiba's Runaway Train"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+3761	依頼：「過激妄想少女」についての確認	Status update: [That Girl Ain't Right]
+3762	お前が受けている依頼の「過激妄想少女」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "That Girl Ain't Right" request\n(that was my name, BTW, not hers), the client\nsent a reminder. If you don't finish it soon,\nshe's gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Especially with this one. No\nsense delaying the inevitable -- you've\ngotta face her sooner or later!
+3763	雫の問いかけ	Shizuku's Dilemma
+3764	ヨドバシカメラマルチメディアAkiba	YODOBASHI CAMERA Multimedia Akiba
+3765	e☆イヤホン 秋葉原店	e-earphone Akihabara Store
+3766	わくわく太郎のよろず箱	WAKUWAKUTARO NO YOROZUBAKO
+3767	秋葉原ディアステージ	Akihabara Dear Stage
+3768	ぴなふぉあ ラビリント店	PINAFORE Labyrinth Store
+3769	ぴなふぉあ １号店	PINAFORE No. 1 Store
+3770	ぴなふぉあ ２号店	PINAFORE No. 2 Store
+3771	ぴなふぉあ ３号店	PINAFORE No. 3 Store
+3772	COMIC ZIN 秋葉原店	COMIC ZIN Akihabara Store
+3773	ツクモ １２号店	TSUKUMO No. 12 Store
+3774	ツクモ DOS/Vパソコン館	TSUKUMO DOS/V Personal Computer-kan
+3775	ツクモeX.	TSUKUMO eX.
+3776	ツクモ パソコン本店	TSUKUMO Personal Computer Main Store
+3777	トレーダー秋葉原 本店	TRADER Akihabara Main Store
+3778	メイドが合体！ ロボロボ学園	Maid Fusion! Robotic Mech Academy
+3779	ペティコート 秋葉原店	PETTI COAT Akihabara Store
+3780	鶏王けいすけ 秋葉原店	TORIOU KEISUKE Akihabara Store
+3781	スターケバブ 秋葉原本店	STAR KEBAB Akihabara Main Store
+3782	ペッパーランチ 秋葉原店	Pepper Lunch Akihabara Store
+3783	ペッパーランチ・ダイナー ヨドバシAKIBA店	Pepper Lunch Diner Yodobashi-Akiba Store
+3784	野郎ラーメン 秋葉原店	YARORAMEN Akihabara Store
+3785	刀削麺荘 唐家	TOUSYOUMENSOU KARA-YA
+3786	アニメイト秋葉原	animate Akihabara Store
+3787	ビートオン 秋葉原店	BEAT-ON! Akihabara Store
+3788	パソコンショップイオシス アキバ路地裏店	Personal Computer Shop Iosys Akihabara Rojiura Store
+3789	パソコンショップイオシス アキバ末広町店	Personal Computer Shop Iosys Akihabara Suehirocho Store
+3790	パソコンショップイオシス アキバ中央通店	Personal Computer Shop Iosys Akihabara Chuo-dori Store
+3791	秋葉原UFOトッター発信基地!!	AKIHABARA UFO CATCH N' DISPATCH BASE!
+3792	めいどりーみん 秋葉原 Heaven’s Gate 店	maidreamin Akihabara Heaven's Gate Store
+3793	めいどりーみん 秋葉原 さぁど	maidreamin Akihabara Third
+3794	めいどりーみん 秋葉原 電気街口駅前店	maidreamin Akihabara Denkigaiguchi Stationside Store
+3795	めいどりーみん 秋葉原 せかんど	maidreamin Akihabara Second
+3796	めいどりーみん 秋葉原 本店	maidreamin Akihabara Main Store
+3797	めいどりーみん 秋葉原 外神田一丁目店	maidreamin Akihabara Sotokanda-Ichome Store
+3798	戦国メイドカフェ＆バーもののぷ	SENNGOKU STYLE CAFE&BAR MONONOPU
+3799	秋葉原Mogra	Akihabara MOGRA
+3800	ラムタラMEDIA WORLD AKIBA	LAMMTARRA MEDIA WORLD AKIBA
+3801	あきばお～参號店	akibaoo No.3 Store
+3802	あきばお～禄號店	akibaoo No.6 Store
+3803	あきばお～七號店	akibaoo No.7 Store
+3804	あきばお～伍號店	akibaoo No.5 Store
+3805	あきばお～零	akibaoo No.0
+3806	アソビットシティ	ASOBITCITY
+3807	イエローサブマリン G-SHOP★ミント	Yellow Submarine G-SHOP★MINT
+3808	イエローサブマリン 秋葉原RPGショップ	Yellow Submarine AKIHABARA RPG SHOP
+3809	イエローサブマリン 秋葉原ゲームショップ	Yellow Submarine AKIHABARA GAME SHOP
+3810	イエローサブマリン 秋葉原スケールショップ	Yellow Submarine AKIHABARA SCALE SHOP
+3811	イエローサブマリン マジッカーズ★ハイパーアリーナ	Yellow Submarine Magicers★HYPER ARENA
+3812	レッドサブマリン 秋葉原買取センター	Red Submarine Akihabara KAITORI Center
+3813	メイド美容室 モエシャン	Maid Hair Salon Moesham
+3814	アシストウィッグ 秋葉原店	ASSIST WIG Akihabara Store
+3815	Ｋ－ＢＯＯＫＳ 秋葉原本館	K-BOOKS Akihabara Main Store
+3816	ドスパラ パーツ館	DOSPARA Parts-kan
+3817	ドスパラ 秋葉原本店	DOSPARA Akihabara Main Store
+3818	ドスパラ モバイル館	DOSPARA Mobile-kan
+3819	アキバ☆ソフマップ２号店	Akiba☆sofmap No.2 Store
+3820	アキバ☆ソフマップ１号店	Akiba☆sofmap No.1 Store
+3821	ソフマップ 秋葉原本館	sofmap Akihabara Hon-kan
+3822	ソフマップ アミューズメント館	sofmap Amusement-kan
+3823	ソフマップ 中古パソコン駅前店	sofmap Used Personal Computer Stationside Store
+3824	ソフマップ モバイル館	sofmap Mobile-kan
+3825	ソフマップ リユース総合館	sofmap Reuse-Sougoukan
+3826	ソフマップ MacCollection	sofmap MacCollection
+3827	とらのあな 秋葉原店	Toranoana Akihabara Store
+3828	コトブキヤ 秋葉原館	KOTOBUKIYA AKIHABARA-KAN
+3829	スーパーポテト秋葉原店	superpotato Akihabara Store
+3830	コンセプトカフェ「暴れクマさん」	Concept Café - Rampaging Mr. Bear
+3831	フルコンプ秋葉原店	fullcomp Akihabara Store
+3832	とんこつラーメン博多風龍 秋葉原店	Tonkotsu Ramen fu-ryu Akihabara Store
+3833	つけ麺風龍 秋葉原店	Tsukemen fu-ryu Akihabara Store
+3834	とんこつラーメン博多風龍 秋葉原２号店	Tonkotsu Ramen fu-ryu Akihabara No.2 Store
+3835	秋葉原 一攫千金	Big Payout Akihabara
+3836	計測器ランド本店	keisokuki-land hon-ten
+3837	ゴーゴーカレー 秋葉原１号店	GO!GO!CURRY Akihabara No.1 Store
+3838	ゴーゴーカレー 秋葉原スタジアム	GO!GO!CURRY Akihabara Stadium
+3839	ゴーゴーカレー 秋葉原中央通店	GO!GO!CURRY Akihabara Chuo-dori Store
+3840	とんこつらぁ麺だるまのめ 秋葉原店	Tonkotsu Ramen Darumanome Akihabara Store
+3841	東京名物 油そば総本店 秋葉原店 	TOKYO MEIBUTSU ABURASOBA SOHONTEN Akihabara Store
+3842	情熱のすためし どんどん 秋葉原店	JONETSU NO SUTAMESHI DONDON Akihabara Store
+3843	サンコーレアモノショップ 秋葉原 総本店	thanko REAMONO-SHOP Sohonten
+3844	ザ・グランヴァニア	The Granvania
+3845	田中無線電機	TANAKA Musen Denki
+3846	ごはん処あだち	GOHAN DOKORO ADACHI
+3847	田中そば店 秋葉原店	TANAKASOBATEN Akihabara Store
+3848	天想伝 楽 GAKU	TENSOUDEN GAKU
+3849	かんだ食堂	KANDA SYOKUDO
+3850	まるもも食堂 （閉店）	MARUMOMO SYOKUDO (Out of Bussiness)
+3851	KICHIRI秋葉原	KICHIRI AKIHABARA
+3852	タカラダ	TAKARADA
+3853	AKIHABARAゲーマーズ本店	AKIHABARA GAMERS Main Store
+3854	ガツめし屋　カフェレストラン　フレスカ	GATSUMESHIYA Café Restaurant Fresca
+3855	満留賀	MARUKA
+3856	元祖一条流がんこラーメン八代目	GANSO ICHIJORYU GANKO RAMEN HACHIDAIME
+3857	麺屋 頃場	MENYA KOROBA
+3858	焼肉丼 たどん	Yakiniku Donburi TADON
+3859	あきば★ふみもみポリス	AKIBA★FUMIMOMI POLICE
+3860	あきば女子寮	Akiba Joshiryou
+3861	あきば踏みっ娘学園	Akiba Fumikko Gakuen
+3862	じゃんぱら秋葉原４号店	JANPARA Akihabara No.4 Store
+3863	Role&Roll Station 秋葉原店	Role&Roll Station Akihabara Store
+3864	コスプレ居酒屋 小悪魔の宴 LittleBSD	COSUPURE IZAKAYA KOAKUMA-NO-UTAGE LittleBSD
+3865	鉄道居酒屋 LittleTGV	TETSUDO IZAKAYA LittleTGV
+3866	インターネット まんが喫茶 コムコム 秋葉原店	INTERNET & COMIC CAFE comcom
+3867	メイドダーツバー LittlePSX	Maid DARTS&BAR LittlePSX
+3868	メイドタイ古式マッサージ わっとぽーAkiba	MAID THAI－STYLE MASSAGE WatPo -Akiba-
+3869	麺処AKIBA 黒船	MENDOKORO AKIBA KUROFUNE
+3870	アキバギルド	AKIBA GUILD
+3871	シャッツキステ	Schatzkiste
+3872	メディアランド 秋葉原店	MEDIALAND Akihabara Store
+3873	カレーの市民 アルバ秋葉原本店	Curry Shimin Alba Akihabara Main Store
+3874	麺処 MAZERU	MENDOKORO MAZERU
+3875	福の軒	FUKUNOKEN
+3876	中華そば 活力屋 秋葉原店 （閉店）	CHUKASOBA KATSURYOKUYA Akihabara Store (Out of Bussiness)
+3877	行け！ナポリタンのパンチョ	IKE! Napolitana no PANCHO
+3878	伝説のすた丼屋 秋葉原店	DENSETSU NO SUTADONYA Akihabara Store
+3879	麺屋 きわみ	MENYA KIWAMI
+3880	関取ラーメン 竜軒	SEKITORI RAMEN RYUKEN
+3881	クラーク記念国際高等学校	CLARK Memorial International High School
+3882	四季野菜酒房 ばんげや 秋葉原店 （閉店）	SHIKIYASAISAKABOU BANGEYA Akihabara Store (Out of Bussiness)
+3883	シーフードダイニング 留萌マルシェ 秋葉原駅前店 （閉店）	Seafood Dining Rumoi Marche Akihabara Stationside Store (Out of Bussiness)
+3884	くつ炉ぎ・うま酒 かこいや 秋葉原駅前店	KUTSUROGI UMASAKE KAKOIYA Akihabara Stationside Store
+3885	宝島 秋葉原本店	TAKARAJIMA Akihabara Main Store
+3886	東京スタミナカレー	Tokyo Stamina Curry
+3887	ヘアーサロンfuwat	Hair Salon & Reflexology fuwat
+3888	人生遊戯酒場 三叉路	JINSEIYUGISAKABA San-Sa-Ro
+3889	ポータブルゲームカフェ 秋葉原集会所	Portable Game Café Akihabara Shukaijo
+3890	クリエーターズカフェ 秋葉原制作所	Creator's Café Akihabara Seisakujo
+3891	あきば雀荘 てんぱね-teMpane-	AKIBAJANSO -teMpane-
+3892	VampireCafe TOMATO	Vampire Café TOMATO
+3893	アーケード基盤専門店 俺の部屋	Arcade ROM Board Shop -My Room-
+3894	あきばお～弐號店/四號店	akibaoo No.2 Store/No.4 Store
+3895	あきばお～八號店	akibaoo No.8 Store
+3896	LAOX本館	LAOX Hon-kan
+3897	ソフマップ コンピュータークリニック	sofmap computer clinic
+3898	⑦ 種類別 ⑧	⑦ Assorted ⑧
+3899	判別モード⑫ 	Scan Mode ⑫ 

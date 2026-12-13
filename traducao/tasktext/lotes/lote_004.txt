@@ -1,0 +1,250 @@
+1000	残り２１人	21 idols still on a SUGAR RUSH. 
+1001	残り２０人	20 idols still on a SUGAR RUSH. 
+1002	残り１９人	19 idols still on a SUGAR RUSH. 
+1003	残り１８人	18 idols still on a SUGAR RUSH. 
+1004	残り１７人	17 idols still on a SUGAR RUSH. 
+1005	残り１６人	16 idols still on a SUGAR RUSH. 
+1006	残り１５人	15 idols still on a SUGAR RUSH. 
+1007	俺達の青春は終わったーー！！！	Love is over...
+1008	なんだよ！	What the hell?! You don't realize what you just did,  do you?
+1009	ドゥフ！我々の挑戦はオワター！	Oof! It's over...
+1010	うわー、本当に来てくれたんだ。\n待ってたんですよ～。	Wow, you actually came. I've been waiting for you.
+1011	私と友達がいつも遊び場に\nしていたところを、怖そうな人たちに\nとられちゃったんです！	The place where my friends and I used to play has been taken over\nby a scary group of dudes.
+1012	私たちじゃ、怖くてどうしようもなくて……	We're too scared to approach them, and...
+1013	それで依頼を出したんです。	Like, we were really hoping that you'd throw us a bone and help us out.
+1014	私たちの遊び場を取り返してください！	We want to get our spot back!
+1015	もちろん力になる	I'll help out in any way.
+1016	恐い人たちは苦手……	Just how scary are we talking?
+1017	そうですか……	I see... Come back again soon.
+1018	やっぱり、諦めるしかないんですね。	Guess we don't have a choice but to give up on it. 
+1019	オレにドーンと任せて！	Leave it to me!
+1020	がんばってみるよ	I'll do my best.
+1021	（うっ、さすがにこれはマズいかな…・…）	(Ugh... This might be too dangerous.)
+1022	ほっ、本当ですか！？	R-really?!
+1023	怖そうな人たちは、「秋葉原公園」の\n公園内にたむろしてします。	They're hanging around Akihabara Park.
+1024	あの人達をなんとかして下さい。	Please do something about them.
+1025	お願いします～。	I beg of you.
+1026	お願いします！\nなんとかして下さい。	Please! Do something about them.
+1027	ありがとうございました！	Thank you very much.
+1028	これでいつもの遊び場にもどれます。	Now we can go back to our spot.
+1029	これ、少ないですけどお礼です。	This may not be much, but please take it.
+1030	報酬として１万５０００円を受け取った	[ I received ¥15,000 as a reward. ]
+1031	あぁ？\nなんだお前は。	Huh? Who the hell are you?
+1032	ここにたむろしないで欲しい	Can you guys not hang out here?
+1033	さっさとどこかへ消えろ	Just get lost.
+1034	いえ、なんでもないです	Oh, just passin' through...
+1035	（僕はこう答えた……）	(This'll show 'em!)
+1036	なんだと！ゴルァ！！	What'd you just say?!
+1037	いい度胸やないか！	You sure those words just came outta that mouth of yours?
+1038	いてこましたる！！	Guess we'll have to mess up that mouth so nothin' can come out of it\nagain!
+1039	ぷっ！\n「なんでもないです」だって。	Pffft. Passin' through...
+1040	はいはい、ボクちゃんは\nあっちに行ってね、邪魔だから。	Okay, now go cluck over there, baby chick. You're in the way.
+1041	痛ぇな、シメるぞコラ。	That hurt. You seem up for visiting the Grim Reaper. 
+1042	気安く触るんじゃねーよ。	Don't touch me.
+1043	んだコラ、なめんなよ。	The hell? Don't be messin' with us.
+1044	うひょー、恥ずかしぃ～～～！	Man, this is humiliating!
+1045	１人追い出した！	Punk asses kicked: 1/8.
+1046	２人追い出した！	Punk asses kicked: 2/8.
+1047	３人追い出した！	Punk asses kicked: 3/8.
+1048	４人追い出した！	Punk asses kicked: 4/8.
+1049	５人追い出した！	Punk asses kicked: 5/8.
+1050	６人追い出した！	Punk asses kicked: 6/8.
+1051	７人追い出した！	Punk asses kicked: 7/8.
+1052	８人追い出した！	Punk asses kicked: 8/8.
+1053	全員追い出した！！	You really kicked some punk ass! 
+1054	おっ、覚えてやがれー！	D-don't think you won! We just went easy on you!
+1055	くっ、クソ！	D-damn it!
+1056	お前、すげー強いな。	Huh, you're really strong.
+1057	わかったよ。\nもう二度とこの公園へは近づかねーよ。	All right. We won't approach the park ever again.
+1058	じゃーな！	Later!
+1059	調子くれてるんじゃねーゾ。	Don't get carried away.
+1060	おお、まさか来てくれるとは\n思わなかったぞ。	Oh, I didn't think someone would come.
+1061	実は秋葉原の名所が見たいんだが、\n見ての通り動くのがめんどくさい。	I really want to see the main attractions of Akihabara but, as you have\nno doubt noticed, moving is suuuch a pain in the ass.
+1062	そこで、お前さんに名所の写真を\n撮ってきて見せて貰いたいという\nわけなんだ。	So that's where you come in: I want you to go take pictures of all those\nattractions and show them to me. 
+1063	名所といっても、オレが頼むのは\nアキバの『珍名所』。	Well, I say main attractions, but I really mean unusual places or things. 
+1064	どうだ、引き受けてくれるか？	So how about it? You gonna do it?
+1065	＜この依頼をどうしよう＞	(What should I do with this request?)
+1066	ぬ、やってもらえないのか？	What? You're not gonna to do it?
+1067	じゃあしょうがない。	Oh well, guess I can't force you to.
+1068	オレはここでのんびりしているから、\nその気になったら声をかけてくれ。	I'm not moving any time soon, so if you ever change your mind, come on\nover this way. 
+1069	引き受けてくれてありがとうよ。	Thanks, man. 
+1070	それじゃ、撮ってきて欲しい\n珍名所を教えるから、\nバッチリ撮ってきてくれよ。	All right, so here's what I want you to take pictures of. Make sure you\ntake some good ones, okay? 
+1071	最初は、ジャンク通りにある\n『コインパーキング精算機』。	The first one is the Parking Fare Adjustment Machine on Junk Street.
+1072	次は、電気街口の『宝くじ販売所』。\nこれは正面から撮影してくれよ。	Next is the Raffle Stand at the Electric Town exit, in the Radio Kaikan\narea. You can take a picture of it from the front.
+1073	次は、秋葉原公園の『郵便ポスト』。	Next is the Mailbox at Akihabara Park.
+1074	最後は、ヨドバシ前の『看板のパンダ』。	Last one is the Wall Mural of a Panda in the Yodobashi Camera Area.
+1075	この４箇所を写真に収めて、オレに見せてくれ。	Take these four pictures and then show them to me.
+1076	お、撮ってきてくれたか。	Oh, you got them already?
+1077	ご苦労ご苦労。	I really appreciate it.
+1078	どれどれ、見てみるか。	Now then, let me see.
+1079	うむうむ。	Hmmm...
+1080	１枚目の精算機は、こう…\n玄人好みの色気があるな。\nフフフ。	That first shot of the parking fare adjustment machine feels like it was\ntaken by a professional. Heh heh. 
+1081	良い写真だな。	A great shot!
+1082	２枚目の宝くじ販売所は…。	The second shot's of the raffle stand.
+1083	うむうむ、素晴らしい。	Hmmm... Fantastic!
+1084	中の売り子の表情がなんとも言えず。	I can't tell what the sales clerk is thinking, though. That's quite an\nexpression.
+1085	ふぅ。\nたまらんな。	*whistle* This is really great.
+1086	３枚目にいくぞ。	Let's go to the third shot.
+1087	うほっ、このポストの艶かしい\n赤い色！！	Oh, what a nicely-colored mailbox!
+1088	これほどの造形美がこの世に\nあるとは信じられん。	I can't believe such beauty exists in this world. Like a supermarket bag\nblowing in the wind, it's simply...breathtaking.
+1089	ハァハァ。\nいかんいかん。\n興奮しすぎた。	*pant* *pant* Gotta...stop...
+1090	そして、最後の４枚目だ。	And finally, the fourth shot.
+1091	パンダの愛らしさを引き出している\n素晴らしい写真だな。	A wonderful photo that draws out the panda's cuteness. 
+1092	しかし実物のパンダというのは、\nよくよく見ると目が恐いよな。\n単色だったら単なるクマだし。	You ever seen a real panda before, by the way? Their eyes are pretty\nscary. Cute as they look, they're still bears at the end of the day. 
+1093	さあ、全ての写真を見させてもらった。	All right, so I've seen every picture now.
+1094	ワンダフルなものだったよ。	And they're all wonderful.
+1095	この自由人であるオレが、歩いて\n見に行きたくなったぐらいだ。	So wonderful that it's making me think it's time this free spirit tries\nto go out and see the world. 
+1096	それでは、約束の報酬を渡そう。	Now then, here's your promised reward.
+1097	また何かあったら頼むよ。	If I need anything else, I'll ask again.
+1098	どうやら、まだ撮っていない\n写真があるようだな。	Looks like you haven't taken all of them yet.
+1099	『コインパーキング精算機』は、\nジャンク通りにあるぞ。	The Parking Fare Adjustment Machine is on Junk Street.
+1100	『宝くじ販売所』は、電気街口を出て\n中央通りの方へ向かえばあるはずだ。\n正面から撮ってくれよ。	The Raffle Stand is located in the direction of Main Street after leaving\nthe station via the Electric Town exit. Take a photo from the front.
+1101	『郵便ポスト』は、秋葉原公園の\nすぐ近くにあるぞ。	The Mailbox is located near Akihabara Park.
+1102	『看板のパンダ』は、ヨドバシ前へ\n行って、周りの壁をよく見れば\nあるはずだ。	The Wall Mural of a Panda is located on a wall in the YODOBASHI\nCamera Area.
+1103	それでは、よろしく頼むぞ。	I'm counting on you.
+1104	オレは考え事するのに忙しいからな。	I'm too busy to think.
+1105	やっとその気になってくれたようだな。	You finally got in the mood to do it?
+1106	お前ならきっと来てくれると思ってたよ。	I knew you would show up.
+1107	おっとと！	Hold on!
+1108	指示された珍名所の写真を撮った	Nice photo! Perfect for the request.
+1109	<last>さん、おつかれ様です。	Great work, Mr. <last>.
+1110	私、この道路を挟んで向かいの量販店の店長を\nやっているものです。	I'm the manager of the store that's located on this street.
+1111	たぶん知っておられると思うのですが、\nまもなく全世界的に有名なOSの「インドアーズＸＰ」が\n発売されます。	You probably already know this, but world's most popular OS,\nInDoors XP, is about to be released.
+1112	嬉しい話なのですが、問題はこのOSを買い求める\nお客様が殺到してしまっていることなのです。	It's great news, but the problem lies in the customers who are getting\nrestless about purchasing the new OS.
+1113	皆さん、我先に入手しようと殺気立っていて、\n発売直後に大混乱になってしまうのではないかと心配しています。	Everyone wants to be first in line. I'm worried that things will get chaotic,\nand fast. 
+1114	そこでお願いをしたいのですが、\nもしも売り場が混乱状態になってしまったら、\n実力行使をしてでも混乱を収めて下さい。	And that's why I need you. If the situation gets hectic, please try to\ncalm them down...even if it means using force. 
+1115	お手数をお掛けしますが、お願いします。	I'm sorry to trouble you this much, but please, do me this one favor. 
+1116	まもなく発売カウントダウンが開始されると思います。	We are about to begin the countdown until release.
+1117	<last>さん、店舗の方へお願いします。\nもしも大混乱状態となったときは、よろしくお願いします。	Mr. <last>, I'm counting on you on the floor. If there's ever a large scale\nsituation, we need you to take care of it. 
+1118	あわわわわ。\nまさかこれほどのことになるとは……。	Oh, no. Oh no, no, no... Who would've guessed things would get this bad?
+1119	<last>さん、ありがとうございました。	Mr. <last>, thank you so much.
+1120	被害を最小限に抑えることができました。	We were able to keep the damage to a minimum.
+1121	さあ、いよいよ発売まであと少しです。	Now, the release is almost upon us.
+1122	カウントダウンを開始しますよー！	We will begin the countdown!
+1123	【インドアーズXP】 販売開始ーー！！！！	INDOORS XP IS NOW ON SALE!!!
+1124	ちょっと、皆さん落ち着いて！	Now, everyone, please keep calm!
+1125	押さないで下さい～	Please, do not push!
+1126	さあ、いよいよ発売まであと少しです	Just a bit more until the release.
+1127	痛いから、やめてください	That hurts! Please stop. 
+1128	全員排除した	Removed everyone!
+1129	１人排除した	Removed 1 person.
+1130	２人排除した	Removed 2 people.
+1131	３人排除した	Removed 3 people.
+1132	４人排除した	Removed 4 people.
+1133	５人排除した	Removed 5 people.
+1134	６人排除した	Removed 6 people.
+1135	７人排除した	Removed 7 people.
+1136	８人排除した	Removed 8 people.
+1137	９人排除した	Removed 9 people.
+1138	１０人排除した	Removed 10 people.
+1139	１１人排除した	Removed 11 people.
+1140	１２人排除した	Removed 12 people.
+1141	１３人排除した	Removed 13 people.
+1142	１４人排除した	Removed 14 people.
+1143	１５人排除した	Removed 15 people.
+1144	１６人排除した	Removed 16 people.
+1145	１７人排除した	Removed 17 people.
+1146	１８人排除した	Removed 18 people.
+1147	１９人排除した	Removed 19 people.
+1148	わー！来てくれたんですね。	Wow! You actually came.
+1149	本当にどうしようか心配で\n泣きそうでした！	I was so worried that I was about to cry!
+1150	駅の反対側に私がネットで\n集めた人たちがいっぱいいるんです。	There are a bunch of people I got together from the internet on the\nother side of the station. 
+1151	私、こんな騒ぎになると思わなくて、\nもうパニクっちゃって、困っちゃって……	But I didn't expect the gathering to get this big, so when I saw,\nI started to panic. I'm getting really worried now...
+1152	解散して帰って貰うように\nお願いしたいのですが、\n一人だと怖くて……	I want to ask them to break it up, but I'm too scared now...
+1153	お願いします、私と一緒に行って、\n解散するのを手伝って欲しいんです。	That's why I want you to help me disperse the crowd.
+1154	お願いします、助けてください！	Please, I beg of you. Help me!
+1155	もう時間がほとんどありません。	I don't have much time.
+1156	私について来てください。	Please follow me.
+1157	あ、あの……\nここで見守っていて下さい。	Uh... Um... Please stay right here.
+1158	わ、わたし自分の口で言ってきます。	I suppose now's a good a time as any to speak.
+1159	あ、あの……	Uh... Uh...
+1160	今日は集まってくれて、ありがとうです。	Thank you all for gathering today.
+1161	でも、こんなに沢山の人が集まるとは\n思ってなかったんです……	To be honest, I... I didn't expect this many people to show up.
+1162	許可もとってないので、このままだと\nポリス沙汰になっちゃうんです。	I didn't get permission for such a large gathering, either.\nAt this rate, the cops will probably get involved and shut us down\nbefore we can start.
+1163	ご、ごめんなさい。	I... I'm sorry.
+1164	今日は解散して……\nく、ください……	C-could you please...go home for today?
+1165	本当にごめんなさい。	I'm terribly sorry.
+1166	あ、あの……\n皆さん、帰ってください。	Uh... Um... Everybody, please go back home.
+1167	彼女をファンの攻撃から守れ！	Protect her from her fans' attacks!
+1168	おかげさまで助かりました～。	Thanks to you, I'm all right.
+1169	これ、少ないけど受け取ってください。	This may not be much, but please accept it.
+1170	ありがとうございました～。	Thank you very much.
+1171	きゃー	Aah!
+1172	もう、信じられない！！！	Oh, I can't believe this!!
+1173	なんなの、この状況！	What is this?!
+1174	いい加減にしろよ！	She can't be serious!
+1175	オレたちをコケにしやがって	So she was just messing with us.
+1176	ネットり楽しむのはウソだったのか！	So it was all just a lie?
+1177	ふざけんなよ！	EFF YOU. 
+1178	冗談じゃネット～	That's some serious bullshit.
+1179	１／３０人追い返した！	Idiots driven away: 1/30. 
+1180	２／３０人追い返した！	Idiots driven away: 2/30. 
+1181	３／３０人追い返した！	Idiots driven away: 3/30. 
+1182	４／３０人追い返した！	Idiots driven away: 4/30. 
+1183	５／３０人追い返した！	Idiots driven away: 5/30. 
+1184	６／３０人追い返した！	Idiots driven away: 6/30. 
+1185	７／３０人追い返した！	Idiots driven away: 7/30. 
+1186	８／３０人追い返した！	Idiots driven away: 8/30. 
+1187	９／３０人追い返した！	Idiots driven away: 9/30. 
+1188	１０／３０人追い返した！	Idiots driven away: 10/30. 
+1189	１１／３０人追い返した！	Idiots driven away: 11/30. 
+1190	１２／３０人追い返した！	Idiots driven away: 12/30. 
+1191	１３／３０人追い返した！	Idiots driven away: 13/30. 
+1192	１４／３０人追い返した！	Idiots driven away: 14/30. 
+1193	１５／３０人追い返した！	Idiots driven away: 15/30. 
+1194	１６／３０人追い返した！	Idiots driven away: 16/30. 
+1195	１７／３０人追い返した！	Idiots driven away: 17/30. 
+1196	１８／３０人追い返した！	Idiots driven away: 18/30. 
+1197	１９／３０人追い返した！	Idiots driven away: 19/30. 
+1198	２０／３０人追い返した！	Idiots driven away: 20/30. 
+1199	２１／３０人追い返した！	Idiots driven away: 21/30. 
+1200	２２／３０人追い返した！	Idiots driven away: 22/30. 
+1201	２３／３０人追い返した！	Idiots driven away: 23/30. 
+1202	２４／３０人追い返した！	Idiots driven away: 24/30. 
+1203	２５／３０人追い返した！	Idiots driven away: 25/30. 
+1204	２６／３０人追い返した！	Idiots driven away: 26/30. 
+1205	２７／３０人追い返した！	Idiots driven away: 27/30. 
+1206	２８／３０人追い返した！	Idiots driven away: 28/30. 
+1207	２９／３０人追い返した！	Idiots driven away: 29/30. 
+1208	ついに全員を追い返した！	You drove everyone away! 
+1209	なんなの、この状況	What the hell is going on?
+1210	<last>様。	Master <last>.
+1211	お忙しいところ、お呼び立てして\n申し訳ありません。	I know you are terribly busy, and I apologize for stopping you...
+1212	ぜひとも貴方様の力を\nお借りできないかと思い、\nご連絡をしました。	But I do hope I can request your assistance. 
+1213	実は、今度メイドカフェをオープンするのですが、\nなかなか良い人材が見つからないのです。	I will be opening a maid café soon, and am having difficulties finding\ngood help. 
+1214	そこで、メイドへの審美眼と愛のある貴方様なら、\nきっと理想と感じるメイドを探していただけるのでは\nないかと思いご連絡致しました。	With your keen sense and love for maids, I thought you would be able\nto find ladies that would be most ideal for the café.
+1215	どうか私達のメイドカフェの\nオープンに力をお貸し下さいませ。	Would you be willing to help? 
+1216	（この依頼をどうしよう……）	(What should I do with this request?)
+1217	本当に受けていただけないのですか？	Are you sure you cannot assist me?
+1218	貴方様なら必ずと思っておりましたが…。	I had always assumed you would...
+1219	引き受ける	Anything for you.
+1220	依頼はこのままにしておきますので、\nお受けしてくださる気になったら、\n私に声をお掛け下さい。	I shall leave the request as-is, so should you ever change your mind,\nplease let me know.
+1221	ありがとうございます！	Thank you so much!
+1222	貴様なら、引き受けて下さると\n信じておりました。	I've always believed you would accept it.
+1223	メイド候補を見つける手段ですが、\n私が指示する場所まで私を\n連れて行って下さい。	In order to find the candidates, I'd like to search a few specific areas. 
+1224	マップでは、私が探しているタイプの\nメイド候補をお教えします。	I can give you more details about my ideal candidate once we reach\nthese areas. 
+1225	それを手がかりに、女性に声を\nかけてください。	Please, Master, keep these details in mind when speaking to the ladies\nyou come across. 
+1226	それでは、最初に「ジャンク通り」へ\n行って探しましょう。	Now then, let us first search Junk Street.
+1227	「ジャンク通り」では、内向的で\nおとなしい女性に声をかけたいですね！	While there, please speak with calm women.
+1228	さあ、「ジャンク通り」に向かいましよう。	Now, off we go towards Junk Street.
+1229	この「ジャンク通り」では、内向的で\nおとなしい女性に声をかけたいですね！	Please speak to calm women within Junk Street.
+1230	それではさっそく拝見いたします。	Now I shall take a look.
+1231	ふむふむ……	Hmm...
+1232	なるほど……\n　ほうほう……	I see... Ooh...
+1233	拝見いたしました。	So, this is the kind of woman you find ideal for a maid café. 
+1234	残念ながら私が求めている\n人材とは違うようです。	Unfortunately, she is not what I am looking for.
+1235	もう一度お願いします。	Please keep searching. For my sake. 
+1236	この方でバッチリでございます！	She is exactly what I am looking for!
+1237	彼女には、メイドの素質があります。	She has the true nature of a maid.
+1238	まだまだ荒削りの原石ですが、\n磨けば一流のメイドになれると\n思います。	She is still rough around the edges, but with enough polish, I believe\nshe can become a first-class maid.
+1239	<last>様、さすがの審美眼。\n感服いたしましたわ。	What keen sense you have, Master <last>. You're quite admirable.
+1240	それでは、よろしくお願いします。	Thank you very much.
+1241	それでは、次は「中央通り北西」へ\n行きましょう。	Now then, let us now go to Main Street Northwest.
+1242	次の「中央通り北西」では、\n清純で未熟だけど魅力的な\n女性に声をかけたいですね！	While there, please speak with women who are pure and inexperienced.\nThis should be a key part of their charm. 
+1243	さあ、「中央通り北西」へ参りましょう。	Now, let us head to Main Street Northwest.
+1244	この「中央通り北西」では、\n清純で未熟だけど魅力的な\n女性に声をかけたいですね！	On Main Street Northwest, please speak with women who seem pure\nand inexperienced. This should be a key part of their charm. 
+1245	瞳の奥に隠されたメイドへの\n情熱が見えます。	I can feel a fiery passion hidden deep within this maid candidate's eyes.
+1246	その情熱を開放すれば\n一流のメイドになれると\n確信致します。	If I can release that passion, I guarantee that she will be a first-class maid.
+1247	<last>様、さすがの眼力。\n感服いたしますわ。	What great eyes you have, Master <last>. You're quite admirable. 
+1248	それでは、次は「ヨドバシカメラ周辺」へ\n行きましょう。	Now then, let us head to the Yodobashi Camera Area.
+1249	次の「ヨドバシカメラ周辺」では、\n自立していて婚活も積極的に\nこなすような女性に声をかけたいですね！！	Within the Yodobashi Camera Area, please speak to women who seem\nto be fiercely independent; the type who have no qualms about seeking\ntheir own partner in marriage instead of having it decided for them!

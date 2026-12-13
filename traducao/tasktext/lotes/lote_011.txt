@@ -1,0 +1,250 @@
+2750	わ、私のこと……\n嫌いになったんでしょ……。	You...hate me right now, right...?
+2751	マンガやアニメばっか見てるヤツ、\nキモイとか……。	You think it's creepy to do nothing but watch anime and read manga. 
+2752	話くらい聞いてやれよ。	Just listen to them. 
+2753	まぁまぁ、落ち着けよ<sister>。	<sister>, calm down.
+2754	う、うん……。	Y-yeah...
+2755	こいつらが……私のこと、\nキモイとかオタクだって……。	They said...I was creepy...and they called me an otaku...
+2756	そ、そんなことは……っ。	Th-that never...
+2757	沙紀は私が、\nマンガやアニメばっかりみてて……\nキモイとか思ってるんでしょ……。	You said all I did was watch anime and read manga. You think I'm some\nsort of freak, don't you?
+2758	あの時だって……\nそんなこと言ってたし……。	You know...when you said that...
+2759	あ、あの時、沙紀の言い方が……\n少し、恐かったから……。	Like... Like, it was the way you said it... It was so scary. 
+2760	だから……私、嫌われてるって……。	S-so I knew that you hated me. 
+2761	じゃ、じゃあ……\nアニメやマンガばっかり見てて\nキモイとかって言うのは……。	I mean, calling me "creepy" just because I had something I liked...
+2762	ご、ごめん……。	I-I'm sorry...
+2763	私、趣味のこと……\n沙紀や優美に……馬鹿にされてると\n勘違いしてて……。	Maybe I was wrong about Sayuki and Yumi making fun of me..
+2764	それでこっちも……\n意地になって……\n距離を……おいちゃって……。	But I've got my pride, you know? I didn't know what to do. So I just...\ndidn't do anything. I kept my distance. 
+2765	い、いや、その、あの……\nてれりてれり……。	Um...Uh... How should I put this...
+2766	ついムキになってしまった。	I was just angry, that's all...
+2767	い、痛いよ……にぃに……。	Guess I went overboard... 
+2768	ご、ごめん、つい熱くなって……。	I fought with everything I had!
+2769	本気を出しすぎてしまったか。	Whoopsie!
+2770	……じゃあ、アレゴムに戻りましょう。	...Now, let's head back to Alegom.
+2771	ううっ……！\nみんな、よってたかって\n私をいじめるんだ……。	Argh! Everybody just gangs up on me, and teases me...
+2772	な、なに君？\n今忙しいんだけど…。	What do you want? I'm busy, you know...
+2773	定価で譲ってほしい。	...retail price.
+2774	定価の2倍で譲ってほしい。	...twice the retail price.
+2775	定価の5倍で譲ってほしい。	...five times the retail price.
+2776	衝撃ポニーステーションを	Sell me a copy of Shougeki PonyStation at...
+2777	衝撃ポニーステーションを譲ってほしい？\nむ、無理な相談だね！	Sell you my copy of Shougeki PonyStation? That is quite impossible,\nI assure you! Why, I'll pretend I never even heard such a thing...
+2778	意地でも奪い取る。	Demand a copy.
+2779	無理にでも奪い取る。	Take it with force.
+2780	殺してでも奪い取る。	Spill his blood for a copy if you must. 
+2781	なんだ、やる気か！？\nこっちは一冊だって譲ってやる気はないぞ！	What, you wanna go?! I refuse to let go of even a SINGLE copy!
+2782	し、仕方ないな…一冊だけだからな…	F-fine... If it's just one copy...
+2783	代金を支払った。	Paid for one copy of Shougeki PonyStation.
+2784	そうだな……１０体ほど倒したところで\nまたここにきてくれ。報酬を渡そう。	Hmm... Come back here after defeating ten of them. There is a cash\nreward should you successfully complete your task. 
+2785	報酬の８万円を受け取った	[ I received ¥80,000 as a reward. ]
+2786	そうだな……１５体ほど倒したところで\nまたここにきてくれ。報酬を渡そう。	Hmm... Come back here after defeating fifteen of them. There is a cash\nreward should you successfully complete your task. 
+2787	来てくれたんですね！\nありがとうございます。	You came! Thank you so much.
+2788	私、実はメイドの服装に\n憧れてるんです。	I've been really into maid uniforms these days...
+2789	でもなかなかメイドの\n服って手に入らなくて……	But it's not exactly easy to get your hands on one. 
+2790	メイド服を全部集めて\n持ってきてもらえませんか？	Could you go get one for me? 
+2791	集めて欲しいのは「青のメイドブラウス」\n「青のメイドスカート」、\n「メイドのヘッドドレス」の３つです。	I need a 'Light Blue Maid Blouse', a 'Light Blue Maid Skirt' and a\n'Maid's Headdress.'
+2792	どうかよろしくお願いします。	Thanks again for taking this request.
+2793	よろしくお願いしますね。	I'm counting on you.
+2794	メイド服を集めてきてくれたんですね！	Wow, you really did get everything I wanted!
+2795	これ、少ないですけどお礼です。\n本当にありがとうございました。	Take this as my way of thanks. I'm really grateful. 
+2796	早速家に帰って着てみます！\nありがとうございました。	Time to go home and try this baby on! Thanks again!
+2797	最初は、中央通り南東にある\n『ケーキ』。	The first photo I need is of the cake located on Main Street Southeast.
+2798	次は、秋葉原公園の『ホットドッグ』。	Next, I need a photo of the hot dog at Akihabara Park.
+2799	次は、闘技場の『団子』。	After that is the dumpling at the Outdoor Battle Arena.
+2800	最後は、中央通り南西の\n『ゴーゴーカレーのゴリラ』。	Finally, the gorilla from GO!GO!CURRY Akihabara No.1 Store on\nMain Street Southwest.
+2801	１枚目のケーキは、見ただけで\nにおいまで伝わってくるようだな。	Just looking at the cake in the first shot brings to mind a pleasant aroma...
+2802	２枚目のホットドッグは…。	The second picture with the hot dog...
+2803	ソーセージの焼き色がなんとも\n食欲をそそるな。	Even from a picture, the cooked sausage is mouth-watering!
+2804	おぉっ、この団子のなんと丸いこと！	Whoa! Check it out! Just how round is this dumpling?!
+2805	ここまで美しい丸にはなかなか\nお目にかかれないぞ。	You don't often see dumplings this perfectly shaped anymore. 
+2806	やはりゴーゴーカレーの\nゴリラはたくましいな。\n素晴らしい写真だな。	Just as I thought, the gorilla from GO!GO!CURRY Akihabara No.1 Store\nis no slouch. What a great picture.
+2807	中央通りのゴリラのほうが\n秋葉原公園のゴリラよりかっこいいと\nオレは思うぞ。	I think the Main Street gorilla is way cooler than the gorilla at\nAkihabara Park. He'd kick that gorilla's ass, for sure. 
+2808	ファンタスティックなものだったよ。	This is fantastic.
+2809	『ケーキ』は、\n中央通り南東のパセラ前にあるぞ。	The cake is located in front of Pasela on Main Street Southeast.
+2810	『ホットドッグ』は、秋葉原公園にあるぞ。	The hot dog is located in Akihabara Park.
+2811	『団子』は、闘技場にあるぞ。	The dumpling is located at the Outdoor Battle Arena.
+2812	『ゴーゴーカレーのゴリラ』は、\n中央通り南西にあるはずだ。	The gorilla from GO!GO!CURRY Akihabara No.1 Store should be on\nMain Street Southwest.
+2813	目標達成！\n依頼人に報告に行こう。	Mission complete! I'll need to report to the client.
+2814	次は、秋葉原公園の『ホットドッグ』。\nこれは正面から撮影してくれよ。	Next is the hot dog at Akihabara Park. Take it from the front.
+2815	次は、中央通り北東の『弁当の看板』。	Next is that lunch box sign on Main Street Northeast.
+2816	１枚目のケーキは、こう…\n玄人好みの色気があるな。\nフフフ。	The shot of the cake has...a professional 'taste' to it. Hee hee.
+2817	うほっ、この弁当の艶かしい\n赤い色！！	Oh, ho! This lunch box has such a charming red color!
+2818	ゴリラの愛らしさを引き出している\n素晴らしい写真だな。	This wonderful picture really brings out the gorilla's warm, tender eyes,\ndon't you think?
+2819	しかし実物のゴリラというのは、\nよくよく見ると目が恐いよな。\n単色だったら単なるクマだし。	But a real gorilla's eyes actually look pretty scary. Even scarier than a\nbear's. 
+2820	『弁当の看板』は、中央通り北東の\nホンキホーテ前にあるぞ。	The lunch box sign is in front of Hon Quixote on Main Street Northeast.
+2821	私、実はゴスロリの服装に\n憧れてるんです。	I've been really into the gothic lolita look recently. 
+2822	ゴスロリの服を集めて\n持ってきてもらえませんか？	I want to try out a popular beginner coord, so I'd like you to bring me:
+2823	集めて欲しいのは「漆黒のヘッドドレス」\n「黒のゴスロリブラウス」、\n「黒のロリータスカート」の３つです。	A 'Black Gothic Lolita Blouse', a 'Black Lolita Skirt', and a 'Pitch Black\nHeaddress.'
+2824	ゴスロリの服を集めてきてくれたんですね！	Wow, you really did get everything I wanted!
+2825	どうぞ！	Here!
+2826	チラシ＜Ｎｏ．001～005＞を受け取った	[ I received flyers <No. 001-005>. ]
+2827	チラシ＜Ｎｏ．006～010＞を受け取った	[ I received flyers <No. 006-010>. ]
+2828	チラシ＜Ｎｏ．011～015＞を受け取った	[ I received flyers <No. 011-015>. ]
+2829	チラシ＜Ｎｏ．016～020＞を受け取った	[ I received flyers <No. 016-020>. ]
+2830	チラシ＜Ｎｏ．021～025＞を受け取った	[ I received flyers <No. 021-025>. ]
+2831	チラシ＜Ｎｏ．026～030＞を受け取った	[ I received flyers <No. 026-030>. ]
+2832	チラシ＜Ｎｏ．031～035＞を受け取った	[ I received flyers <No. 031-035>. ]
+2833	チラシ＜Ｎｏ．036～040＞を受け取った	[ I received flyers <No. 036-040>. ]
+2834	チラシ＜Ｎｏ．041～046＞を受け取った	[ I received flyers <No. 041-045>. ]
+2835	チラシ＜Ｎｏ．046～050＞を受け取った	[ I received flyers <No. 046-050>. ]
+2836	チラシ＜Ｎｏ．051～055＞を受け取った	[ I received flyers <No. 051-055>. ]
+2837	チラシ＜Ｎｏ．056～060＞を受け取った	[ I received flyers <No. 056-060>. ]
+2838	チラシ＜Ｎｏ．061～065＞を受け取った	[ I received flyers <No. 061-065>. ]
+2839	チラシ＜Ｎｏ．066～070＞を受け取った	[ I received flyers <No. 066-070>. ]
+2840	チラシ＜Ｎｏ．071～075＞を受け取った	[ I received flyers <No. 071-075>. ]
+2841	チラシ＜Ｎｏ．076～080＞を受け取った	[ I received flyers <No. 076-080>. ]
+2842	チラシ＜Ｎｏ．081～085＞を受け取った	[ I received flyers <No. 081-085>. ]
+2843	チラシ＜Ｎｏ．086～090＞を受け取った	[ I received flyers <No. 086-090>. ]
+2844	チラシ＜Ｎｏ．091～095＞を受け取った	[ I received flyers <No. 091-095>. ]
+2845	チラシ＜Ｎｏ．096～100＞を受け取った	[ I received flyers <No. 096-100>. ]
+2846	チラシ＜Ｎｏ．101～105＞を受け取った	[ I received flyers <no. 101-105>. ]
+2847	チラシ＜Ｎｏ．106～110＞を受け取った	[ I received flyers <No. 106-110>. ]
+2848	チラシ＜Ｎｏ．111～115＞を受け取った	[ I received flyers <No. 111-115>. ]
+2849	チラシ＜Ｎｏ．116～120＞を受け取った	[ I received flyers <No. 116-120>. ]
+2850	チラシ＜Ｎｏ．121～125＞を受け取った	[ I received flyers <No. 121-125>. ]
+2851	チラシ＜Ｎｏ．126～130＞を受け取った	[ I received flyers <No. 126-130>. ]
+2852	チラシ＜Ｎｏ．131～135＞を受け取った	[ I received flyers <No. 131-135>. ]
+2853	チラシ＜Ｎｏ．136～140＞を受け取った	[ I received flyers <No. 136-140>. ]
+2854	チラシ＜Ｎｏ．141～145＞を受け取った	[ I received flyers <No. 141-145>. ]
+2855	チラシ＜Ｎｏ．146～150＞を受け取った	[ I received flyers <No. 146-150>. ]
+2856	チラシ＜Ｎｏ．151～155＞を受け取った	[ I received flyers <No. 151-155>. ]
+2857	チラシ＜Ｎｏ．156～160＞を受け取った	[ I received flyers <No. 156-160>. ]
+2858	チラシ＜Ｎｏ．151～165＞を受け取った	[ I received flyers <No. 161-165>. ]
+2859	チラシ＜Ｎｏ．166～170＞を受け取った	[ I received flyers <No. 166-170>. ]
+2860	チラシ＜Ｎｏ．171～175＞を受け取った	[ I received flyers <No. 171-175>. ]
+2861	チラシ＜Ｎｏ．176～180＞を受け取った	[ I received flyers <No. 176-180>. ]
+2862	チラシ＜Ｎｏ．181～185＞を受け取った	[ I received flyers <No. 181-185>. ]
+2863	チラシ＜Ｎｏ．186～190＞を受け取った	[ I received flyers <No. 186-190>. ]
+2864	チラシ＜Ｎｏ．191～195＞を受け取った	[ I received flyers <No. 191-195>. ]
+2865	このチラチは既に持っている	I already have this flyer.
+2866	アキバのチラシを配布中でーす。	Anyone care for a genuine Akiba flyer?
+2867	ハッピー	I'm feeling pretty good.
+2868	ラブラブ	I'm feeling all lovey-dovey. 
+2869	ショボーン	Ooooohh...
+2870	今の気分は？	How do you feel?
+2871	てすと！	Testing, testing! Hee. 
+2872	つぶやく実験です	Time for an experiment by way of plipping.
+2873	おかなすいたー	I'm hungry.
+2874	これがリアルじゃなくてよかったな	I'm glad this isn't real.
+2875	ぎゃおー　たーべちゃーうぞー	RAAAWR... I'm here to eat you!
+2876	Saving Energy	Saving energy.
+2877	うぉーにんぐうぉーにんぐ	Warning... Warning...
+2878	これでおｋ	I'm A-OK!
+2879	頂上に決まってんだろjk	I'm always aiming to be in the top percentile!
+2880	秋葉といえばアクワイアだろw	When you think Akiba, you think ACQUIRE lololol.
+2881	マザボを買わせろ	I need to buy a new motherboard. 
+2882	食うよりゲーム！アニメ！	Games and anime before food. ALWAYS. 
+2883	リア充爆発しろッッ！！	It is my sincerest hope that you fail at life.
+2884	メイドさんオムライス！	One omelet rice, my dear maid!
+2885	しまぱんじゃね？	I'm all about the striped pantsu. 
+2886	ケバブだろｊｋ	Gotta be kebabs. Nothin' better. 
+2887	まずはラジオ館っしょ\n漁るわー	First place to search is the Radio Kaikan, duh.
+2888	ケバブで\n腹ごしらえでござるよ	Kebabs are truly the food of the gods themselves. I do so decree!
+2889	とりあえずゲマ行こうか	Let's check out GAMERS Main Store for now.
+2890	メイドさん、メイドさんwktk	Maids, maids, maids! (★^O^★) So excited!
+2891	ブキヤ見てから\n潜水艦おｋ？	You all right with going to Submarine after checking out KOTOBUKIYA?
+2892	巷で噂になってるカフェ\n逝こうぜ？	You wanna check out that café people have been talking about?
+2893	逝こうぜ\nピリオドの向こうへ	Let's go. It's right past Period.
+2894	武器屋行こうズ	Bukiya means weapon shop, you know. So let's head to Koto's weapon\nshop! Heh. 
+2895	オレ秋葉に立つ！	I stand here in Akiba!
+2896	ラジオ会館に向かって敬礼！	Salute the Radio Kaikan!
+2897	神田明神で\n巫女さんウォッチ！！	Check out the shrine maidens at the Kanda Shrine!
+2898	やっぱり二次元は\n最高でござる	2D is and shall always be the true glory of this land.
+2899	ラジ館回って、とらでござる	I shall explore Radio Kaikan, and then, 'tis off to TORANOANA!
+2900	まずは抵抗買いにいくか……	I'm gonna go do some bargain hunting.
+2901	とらのあな行こうぜー	Let's check out TORANOANA. 
+2902	ガンガンいこうぜ！	Let's check out everything we can!
+2903	まずは飯デブー	First thing's first: I need to get some grub.
+2904	まず\nコインロッカー確保だろ	First things first, let's grab a coin locker.
+2905	デュフフｗｗｗ	Heh heh heh...
+2906	ここは観光地じゃねぇ！	This ain't no tourist attraction!
+2907	駅前と中央通りだけで\n語るのは素人	Those who talk only about the station front and Main Street are all\namateurs.
+2908	コポォ	Oh ho ho ho ho...
+2909	もうアキバは\n始まってるんだよ！	Akiba's already started without us!
+2910	フヒッ	Eh heh heh heh...
+2911	え、俺らのメッカでしょ？	Huh. You mean it's OUR Mecca, right?
+2912	拙者の嫁で\nあふれているでござるな	Indeed, 'tis awash in my multitude of waifus!
+2913	もう\n日本の首都ってカンジだよな	It might as well be the capital of Japan.
+2914	そんなことより\n早く会場に向かう	Who cares about that? Let's just head on over to the venue.
+2915	リア充の巣窟じゃんｗｗ	3DPD as far as the eye can see... I can't take it...
+2916	趣味に情熱燃やす場所	Akiba's the place to be if you want to be open about your hobbies. 
+2917	「お兄ちゃん」って\n呼ばれたいっス	I've always wanted to be called "Big Brother" by a cute little sister...
+2918	イメージしろ\n最強の秋葉をｗ	Think about it. Akiba's ideal.
+2919	萌えの宝石箱やぁ～	It's a treasure box of moe. A moe Mecca. 
+2920	東京都に狙われている	We're being targeted by those Tokyo bastards...
+2921	俺らの聖地だよね	This is our holy land.
+2922	あまり語るな……\n弱く見えるぞ	Don't talk so much. You sound stupid. 
+2923	もう首都だろ、胸熱	We're almost to the capital! I'm super excited. 
+2924	俺の嫁が\n住んでるんだよｗｗｗ	My waifu lives there, lmao. 
+2925	それ以上言うな！\n消されるぞ！	Not another word! Be gone, foul demon!
+2926	イメージするな！！\n感じるんだ！！	Don't think. Feel. 
+2927	もちろん巨大ロボじゃねｗ	Oooooobviously it's a giant robot, lol.
+2928	3Dメイド喫茶なんてどうよ？	How about hitting up a 3D maid café with me?
+2929	新都市だろjk	It's a brand spankin' new city, duh. 
+2930	等身大フィギュアだろ、ｊｋ	Uh, it's more like a life-size figure. 
+2931	そろそろ\n秘密結社の基地ができる頃	The base for our secret society will soon be complete. 
+2932	もう十分だろｗ	That's good enough, lol. 
+2933	地　下　帝　国　！！	UNDER...GROUND...KING...DOM!!
+2934	本当の自分は\nどこにいるのか……	Have I yet to find my true self? 
+2935	ふん……　オタなふりして実はリア充なんだろ？\nこの前女の子と歩いているところ\n見たんだからな……	Hmph! You pretend to be an otaku, but I bet you're just a sheep like\neveryone else. I saw you walking with a girl the other day... 
+2936	アキバ自警団か何だか知らないけど\n勝手にこの街の代表みたいな顔すんなよな……	I dunno if you're an Akiba Freedom Fighter or not, but don't give me that\nlook like you own the place.
+2937	あいつ……　この前駅前で誰かと\nケンカしてたな。　弱そうな顔してるけど\n実はムチャクチャ凶悪なんじゃねえか？	That guy... He was fighting someone in front of the station the other day.\nHe looks weak, but I but he's just keeping that diabolical final form of his\nunder wraps. 
+2938	いっいきなり話しかけるなよ……\n人としゃべりたくないから\nこの街にいんのにさ……　ブツブツ……	D-don't just come up to me and try to start a conversation... I'm in this\ncity BECAUSE I don't wanna talk to people... *mumble* *mumble*
+2939	どどうせ悪徳勧誘しようとしたんだろ？\nその手には引っかからないからな！\nブツブツブツ……	Y-y-you think I'll fall for your evil ways? I won't! I'm stronger than that!\n*mumble* *mumble*
+2940	……ううるさいな。\n知らない人に気安く話しかける\nその神経が理解できない……	S-shut up. I just don't get the mentality of talking to strangers so casually...
+2941	ややっぱりアイツだ駅前でケンカしてたの。\nもしかして例のバケモノ事件に\nアイツも関わってんじゃないのか……？	Th-that has to be him. Th-the one fighting in front of the s-station.\nHe's gotta have s-s-something to do with those freaky cases going on\nright now.
+2942	……なななんで俺に話かけんだよ。\nアブソリュートテラーオーラの\n硬度が足りない？　おかしいおかしい……	W-w-why are you talking to me? B-Be gone, or I'll summon Him from the\nskies to u-use Megaflare on you!
+2943	な何度も何度も話しかけてくるなんて。\n本当にしつこいな！\nへ変人かオノレは……	Y-you keep talking and talking and talking to me, and it's really\nstarting to p-piss me off! Are you g-g-getting off on this or something?
+2944	アキバ自警団が街を守るために\nバケモノと戦ってるって……\nうウワサだよなそんなの！	The Akiba Freedom F-Fighters are going up against monsters for the\nsake of the city... Th-that's just a rumor I heard!
+2945	か会話したくないっての\nわかんないかな！\nく空気よめよぉ……	Are you s-s-stupid? C-can you not understand that I don't wanna talk?!\nH-how dense can one guy b-be? 
+2946	あいつこんな俺とも会話してようと\nしてくれたんだよな……\nいいやマテマテ流されないぞ俺は……	He's trying to talk a p-p-person like me... No no, hold on just a minute.\nI'm not gonna fall for that.
+2947	き気安く話しかけないでくれるかしら。\nわわ私そんなに安っぽい女じゃ\nないんですからねッ！	D-don't talk to me like we're f-friends! I-I'm not some ch-cheap trick,\nyou know!
+2948	アアタシを見る目が\nケダモノ過ぎてビビッたわ……\n通報よ通報！　拡散よ！　拡散！	Th-those beastly eyes of yours i-intimidate me... I'll r-report your ass!\n> Attack > Item > Magic > [ Flee ]\n> Otaku has r-run from battleeeeee!
+2949	アキバ自警団とかいって……\nどうせろくでもない連中が\n好き勝手につるんでるだけでしょ。	You say y-you're part of the Akiba Freedom Fighters... B-but they're\njust a bunch of low-tier o-o-otaku with nothing better to do, right?
+2950	し知らない人と会話しないようにって\n学校で教わらなかったのかしら。\n……私は不登校で学校いってないけど。	Didn't th-they teach you at school to not talk to s-s-strangers?\nNot that I g-go to school...
+2951	……どどうせアンタもアタシを\n騙そうと悪巧みしてるんでしょ。\nわかってるんだから……	...I-I bet you're just t-trying to m-manipulate me. Y-You have mind\ncontrol p-p-powers, don't you?! Well, they won't w-work on me!
+2952	三次元の男と会話すると魂が濁る……\nここっちを見ないでくれるかしらっ！\nまったくこれだから三次元は……	My soul becomes tainted every time I t-t-talk to a 3D man... ... ...\nD-don't look at me like that! Geez, this is why I h-hate the real world...
+2953	ううるさいわねっ！\nアタシは一人になりたいの……\n話しかけないで……っ！	Sh-sh-shut up! I just want to be alone... Stop talking to me!
+2954	に二次元以外とは会話したくないのよ。\nめ迷惑だから三次元に\n話しかけられても……	I-I don't want to talk outside of 2D. I only need 2D! 3D are s-so\nannoying!
+2955	だだから私に関わらないでって\n言ってるじゃない！\n三次元には興味ないのよ！	I-I keep telling you to stop trying to get involved with me!
+2956	バケモノ騒動でアキバも\n物騒になったのに……\n暢気なものねフン。	Due to the whole monster panic, Akiba has gotten more dangerous...\nHmph. The people here d-deserve it for letting things get out of hand. 
+2957	バケモノからみんなを守ってるって……\nあのウワサはホントかな……\nじ自作自演かもしれないしね。	Protecting everybody from the m-monsters? Are those rumors actually\ntrue...? Y-you c-could be the m-mastermind, you know. 
+2958	こんなに話しかけてくれたのは\n貴方がはじめてっ……\nいっいや！　そんなの！　ウザいだけだからっ！	You're the first to come talk to me this much... N-no! That can't be!\nYou're j-just annoying!
+2959	あ　うーんまたＨＤＤの値段が上がってるなー。\n安いうちに買いだめしておくのが\n賢いやりかただよな。	Oh, the HDD prices are going up again. I should probably buy one or two\nwhile they're cheaper. That'd be the smart move, anyway. 
+2960	あ　ゲームの限定版とかアキバでだけ売り切れて\n郊外の店には余裕で残ってるってこと\n結構あるよね。	Oh, it's pretty common for an LE of a game to be sold out in Akiba but\nstill in stock everywhere else. 
+2961	あ　ケータイの値段を見比べているだけで\n一日が終わりそうだ……\nこの街のケータイショップ数多すぎだろ。	Oh, time flies if you go around comparing cell phone prices...\nThis city has too many cell phone shops.
+2962	あ　アキバの店ってほとんど２０時には\n閉まるよね。　健全なの不健全なのか\nいまいちわからない街だよなあ。	Oh, so the Akiba stores usually close around 8PM. Kind of cute how\nearly otaku turn in for the night, huh? Not sure if it means Akiba's a\nwholesome place or if the people are just lazy. 
+2963	あ　なあなあアンタアキバ自警団の人？\nこの街で人の生命力を吸い取る\nバケモノが暴れてるってホント？	Oh, hey, you're an Akiba Freedom Fighter, right? Is it true that there are\nmonsters rampaging this city, sucking out the life energy of humans?
+2964	あ　Ｒｉｎっていいよな～。\n可愛いけど上から目線の\n発言がたまらないよね。	Oh, Rin's so nice. She's cute, but that fiery, dominating attitude she has\nis kind of a turn on.
+2965	あ　アキバは凄いよな。\nアニメＴシャツを堂々と着てても\n全然浮くことがないしね。	Oh, man, Akiba's the best. You can wear a T-Shirt of your favorite\nanime and no one'll give you a second glance. 
+2966	あ　怪しいヤツ？　\n今日は特に見てないなあ。\n何かヘンなものを見かけたら教えるよ。	Oh, someone suspicious? I didn't see anyone that fits that description.\nIf I see anyone weird, I'll let you know.
+2967	あ　頑張れよアキバ自警団！\nあんたたちが負けたらアキバが\nつまんない街になりそうだからな。	Oh, keep it up, Akiba Freedom Fighters! Akiba's a city full of energy\nthanks to you! It'd suck if you guys ever lost. 
+2968	あ　アキバ自警団って美人が多いよね。\nどうせならアイドルユニットでも\n結成したらいいんじゃないか？	Oh, the Akiba Freedom Fighters have a lot of beautiful girls.\nI wonder why that haven't formed an idol group yet?
+2969	あ　早くバケモノ騒動が収まって\nもとの平和なアキバに戻って欲しいよ。\nみんなそう思ってんじゃないかな。	Oh, I want the monster panic to go away so peace can reign over Akiba\nonce again. I'm sure everybody feels that way. 
+2970	あ　ぽつりも最近バケモノの話題ばっかだよな。\nもっと明るい話題でスレッドが\n埋まるようになってほしいよ。	Oh, Pitter is full of discussion regarding the recent monsters. To be\nhonest, I wish there were some more light-hearted topics on my feed. 
+2971	うう今月はゲームに金を使いすぎて\n財布の中身がレバー入れ大ピンチだぜ……\nとほほほ……	Ugh, I spent too much money on games this month. My wallet is\nseriously low on HP... *sob* *whine*
+2972	宇宙世紀しか認めないってヤツ\nはっきり言って器量が狭いよね。\nそれ一番いわれてるから。	People who only acknowledge the Universe Century have narrow views.\nThat's the popular opinion, anyway. 
+2973	「キモオタビースト」の\nロケテやってる店を知らないか？\nネットにも情報でてないんよ～。	Do you know any places that are doing location tests for\n'Creepy Otabeast?' There's no info on the net.
+2974	デュフフフ……\nついにねんがんのパワーグーロブを\nてにいれたぞ！	Eeh hee hee... Finally, I obtained the power glove!
+2975	店舗特典目当てで同じゲームを\n五つも買ってしまった……\nしかし後悔はしていない。	I bought the same game five times just so I could get the store's\npreorder bonus... No regrets. 
+2976	くっそー。　基板屋見てきたら\n狙ってたタイトルが買われてた。\nそしてこの諦念……	Damn it. When I went to go check out the ROM dealer, they sold the\ngame that I was eyeing. Is this what they call despair?
+2977	ししまった！　普通のベルトと間違えて\n変身ベルトを巻いてきてしまった！\n俺ってうっかりさんだなァ……	C-crap! I accidently wore my transformation belt instead of a regular\nbelt! I'm such a klutz...
+2978	この前レアなストプリ設定資料集を\n見つけたんだけど、ヘンな連中が\n買い占めやがったとか許せん！	The other day, I found a rare Striprism art book, but some weirdos were\nbuying them all out. Unforgivable!
+2979	物騒なバケモノがウロウロしてる\nらしいけど、そんなもので俺の\n購買意欲をとめることはできん！	Dangerous monsters are roaming the streets but nothing will stand\nbetween me and purchasing new anime and manga! NOTHING!
+2980	バケモノと戦っているという君に\n取っておきの攻略法を送ろうじゃないか。\n“ここは気合で抜けよう”！	Since you're fighting against monsters, let me give you some advice: \n"Life is a game. So fight for survival and see if you're worth it."
+2981	例のバケモノ騒動の影響か最近よく\n職務質問されるんだが……\n俺はそんなに怪しい外見をしてるのか？	Due to the monster panic, I've been questioned multiple times...\nDo I look that suspicious?
+2982	トレーディングカードを買うときは\n箱買いが常識。　長い目で見れば\nそっちの方がお得なのさ。	When buying trading cards, it's common sense to just get a whole box.\nYou're more likely to find something valuable in the long run. 
+2983	なにジロジロ見てやがンだ？\n勝負してえならシテヤンヨ。\nオラァァァン！	The hell you lookin' at? If you wanna fight, then bring it. HYAAAH!
+2984	なんでこの街は全面禁煙なんだよ！\n食後の一服も自由にできないなんて\nイライラしてくるぜェ。	Why's smoking not allowed at this city?! Not being able have a good\nsmoke after some food really pisses me off.
+2985	少し前に変なバイトの案内が来てたんだよ。\n薬の実験に付き合えば何でも\n欲しいものをくれてやるって怪しいヤツ。	This weird job opening started making the rounds a while back. You had\nto be a guinea pig in some drug experiments, but you could get anything\nyou wanted in exchange.
+2986	アキバの狂犬と呼ばれた俺を知らねえだと？\nテメエとんだニワカだな！\n顔面にメモってやろうか？　あぁ？	You've never heard of the Mad Dog of Akiba? You damned pleb!\nYou want I should staple a reminder to your forehead, huh?!
+2987	へッ……　俺はまだ本気だしてねえんだよ。\nとりあえず来週からボチボチ\n本気出していくかな。	Heh... I didn't even go all out. As time goes on, I'll slowly begin to\nunleash my true power level. 
+2988	お前バケモノと戦ってるって\nウワサになってるヤツだろ？\nまあ死なねえ程度に頑張れや。	You're the crazy bastard who's fighting the monsters, right?\nWell, good luck. Hopefully you won't die out there.
+2989	ケンカのコツってのはな眼力よ眼力。\nメンチパワーで相手に呑まれたら\nその瞬間から負けなンだよ。	They key to winning a fight starts with a good ol' fashioned stare-down.\nYou look away from your opponent's mighty glare, and it's all over. 
+2990	アキバの店はほとんどが２０時に\n閉店するからよ、夜ウロウロしてると\nすぐにポリに目をつけられんだよ。	Most of Akiba's stores close at 8PM. You wander around after that and\nthe cops start sniffing around you. 
+2991	この街を大事にしてんのは\nテメーだけじゃねえからさ……\n困ったことがあったら力を貸してやんよ。	You're not the only one who loves this city... If you ever need anythin',\nhit me up. I'll be glad to help.
+2992	バケモノにこの街を好き勝手に\nさせてたまっかよ。\nおめーらも負けんじゃねえぞ。	We're not gonna allow these monsters to do whatever they want in this\ncity. You guys better not lose, either.
+2993	昔はヒョロイやつばっか歩いてたけどよ\n駅前が再開発されてから\nこの街もパンピーが増えたよな。	Back then, it used to be nothing but a bunch of weirdos and dudes with\nno spine. But after the reconstruction of station entrance, more normal\npeople started hanging out around here. 
+2994	くっそ！　アキバをフラフラしてるうちに\n俺もアニメやゲームにハマっちまった！\nどーしてくれんだよ！	Damn it! It's all Akiba's fault that I got hooked onto anime and games!\nThis sucks!
+2995	修学旅行の記念にメイド喫茶に\n行きたいんだけど、学生でも\nお店に入れるのかなあ……	I want to go to a maid café as part of a school trip, but I wonder if\nstudents can even go in those kinds of places...
+2996	やっぱり映像で見るのと\n実際に来るのは違いますね！\nホンモノの秋葉原は凄いや。	It's a completely different experience seeing this in real life versus\nseeing it on TV. Akihabara's something else. 
+2997	秋葉原を走ってる車は全部痛車だと\n思ったんですけど\nそんなことはないんですね。	I thought all the cars driving around Akihabara would be decaled in\nanime babes, but I guess I was wrong. 
+2998	修学旅行で東京に来たんですけど\nあまりの人の多さにびっくり！\nお祭りやってるのかと思いました。	I came to Tokyo for my school trip and I'm seriously floored by how\nmany people there are! I thought a festival was going on or something.
+2999	え？　前にも修学旅行で\n秋葉原にいなかったかって？\n気のせいじゃないですか。	What? Wasn't I here the last time I was on a school trip? You're just\nimagining things.

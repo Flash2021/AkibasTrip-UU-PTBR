@@ -1,0 +1,81 @@
+﻿=====================================================================
+ AKIBA'S TRIP: UNDEAD & UNDRESSED — TRADUÇÃO PT-BR
+ Versão 1.0
+=====================================================================
+
+ Tradução PT-BR: Flash21
+
+---------------------------------------------------------------------
+ SOBRE A TRADUÇÃO
+---------------------------------------------------------------------
+Tradução completa para português do Brasil, feita a partir do texto
+original em japonês (o inglês foi usado só como referência):
+
+ - Menus, itens, missões, mensagens e tutoriais
+ - Todas as cenas da história, incluindo a rota da Kati (DLC)
+ - Falas de rua dos NPCs e comentários dos parceiros
+ - Títulos de tela que eram imagens (texturas)
+ - Tela de carregamento ("CARREGANDO")
+
+Piadas, memes e referências otaku foram mantidos, assim como os
+honoríficos japoneses (-san, -chan, -kun, -sama, senpai, nii-nii...).
+Os nomes japoneses seguem a ordem do Japão: sobrenome primeiro
+(ex.: Tokikaze Shizuku).
+
+---------------------------------------------------------------------
+ REQUISITOS
+---------------------------------------------------------------------
+ - Versão Steam de Akiba's Trip: Undead & Undressed.
+ - O jogo deve estar sem modificações. Se você usou outra tradução
+   antes, na Steam clique com o botão direito no jogo >
+   Propriedades > Arquivos instalados > "Verificar integridade dos
+   arquivos" e só depois instale esta.
+
+---------------------------------------------------------------------
+ INSTALAÇÃO
+---------------------------------------------------------------------
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o
+   caminho do "AkibaUU.exe" (ou clique em Procurar e selecione o
+   executável na pasta do jogo) e clique em Avançar.
+3. Pronto. É só abrir o jogo pela Steam.
+
+O instalador acrescenta os textos traduzidos ao arquivo "volume.dat"
+(guardando um backup do índice original) e, no executável, troca só a
+palavra "LOADING" por "CARREGANDO". Se uma atualização mudar o
+executável, essa palavra pode voltar ao inglês; o resto da tradução
+continua funcionando.
+
+Antes de aplicar, o instalador confere se os arquivos originais do
+jogo são os esperados. Se não forem (outra versão do jogo ou outra
+tradução instalada), ele avisa e NÃO altera nada.
+
+---------------------------------------------------------------------
+ A TRADUÇÃO SUMIU?
+---------------------------------------------------------------------
+Se a Steam atualizar o "volume.dat" ou se você usar "Verificar
+integridade dos arquivos", o jogo volta ao inglês. Basta executar
+o instalador de novo.
+
+---------------------------------------------------------------------
+ DESINSTALAÇÃO
+---------------------------------------------------------------------
+Pelo Windows: Configurações > Aplicativos > "Akiba's Trip: Undead &
+Undressed - Tradução PT-BR" > Desinstalar.
+Ou execute "unins000.exe" na pasta "PTBR_Traducao", dentro da pasta
+do jogo.
+
+A desinstalação devolve o "volume.dat" e o executável exatamente ao
+estado original.
+Feche o jogo antes de desinstalar.
+
+---------------------------------------------------------------------
+ CRÉDITOS
+---------------------------------------------------------------------
+ Tradução PT-BR: Flash21
+ Gostou? Apoie o tradutor (opcional): https://livepix.gg/flash21
+ Arquivos da tradução: https://github.com/Flash2021/AkibasTrip-UU-PTBR
+
+Akiba's Trip: Undead & Undressed © ACQUIRE Corp. / XSEED Games.
+Esta é uma tradução feita por fãs, gratuita e sem
+vínculo com as empresas detentoras do jogo.

@@ -1,0 +1,150 @@
+4950	冷たい笑みの婦人警官に依頼主の所まで連れて行く様に言われた。\nこうなったら、大人しく従うしかない。\nその方がゾクゾクして楽しいし。\n早速、~cffd700ff「裏通り」~cffffffffで待つ、依頼主のところへ行こう。	The cold smile of the officer compels you to agree to take\nher to your client. But that cold smile sure is exciting!\nTime to get a move on to the ~cffd700ff[Side Streets]~cffffffff.
+4951	サラのインナー	Sara's Underwear
+4952	橙蝶のインナー	Orange Butterfly Underwear
+4953	悪は滅ぶ	Evil Perishes
+4954	結果、依頼主を裏切った形になってしまった。\nでも、やはり、悪の道に進む事は出来ないのだ。	In the end, you betrayed the client. But, just as expected,\nyours is not the path of evil.
+4955	悪い人にはなれません	You Can't Be a Bad Guy
+4956	依頼を全うする事は出来なかった。\nしかし、こんな依頼なら、これで良かったのかもしれない。	You seemed to have been unable to complete the request.\nThough for requests like these, I think it was for the best.
+4957	裏グッズの世界へ	To the World of Underground Merch
+4958	依頼主の裏グッズ製造者に会う。\n依頼主は~cffd700ff「電気街口広場」~cffffffffで待っている。\n\n裏グッズ製造者は、昨今のアイドルブームに乗り一稼ぎしようと考え、オフィシャルの許可を得ない裏グッズの販売をもくろんでいる。\n依頼主は自分に代わってショップを巡り、販売交渉をして欲しいとの事。	Your client is an underground merch maker. He's currently \nwaiting at the ~cffd700ff[Electric Town Plaza]~cffffffff.\n\nThe current idol boom is raking in a lot of cash these days, so\nthe client's scheming to sell some unofficial merch. He wants\nyou to head to various shops in his place and try to set up a\ndeal on lining up his products.
+4959	俺は交渉人	Send in the Negotiator
+4960	無口な依頼主なのでよくわからなかったが、\nどうやら、アイドルグッズの販売交渉の依頼の様だ。\n\n早速、アイドルグッズの販売店のある~cffd700ff「裏通り」~cffffffffに向かい、\nアイドルグッズに詳しそうな店員に相談してみよう。	The client's not much of a talker, but it seems like he's looking\nfor help negotiating sales.\n\nHead over to the ~cffd700ff[Side Streets]~cffffffff and have a\nchat with a clerk who knows their idol merch.
+4961	裏グッズ、表へ！	Made With Love Just Can't Be Beat!
+4962	アイドルグッズに詳しい店員に話しかけた所、\n何だか話の風向きが変わって来たみたいだ。\n\nともかく、店員に紹介された\nアイドルグッズマスターに会う為、~cffd700ff「ジャンク通り」~cffffffffへ向かおう	Somehow the conversation with the clerk derailed...\nRegardless, you were pointed toward the Idol Merch Master,\nwho can be found over on ~cffd700ff[Junk Street]~cffffffff.
+4963	認められた才能	Acknowledged Potential
+4964	依頼主を裏の世界に進ませる事なく解決出来たみたいだ。\n才能は陽の下で輝く方が、きっと幸せな筈だ。	Seems like the client no longer needs to fear legal repercussions.\nI'm sure he's happy now that his potential can shine under the\nsun.
+4965	反儲なんです～	Non-Profit
+4966	人に依頼して儲けようなんて、ダメです～。\n金儲けは卑しい行為なんです～。つまりはそういう事なのだ。	Trying to make money from someone doing your request...\nProfiting like that is pretty scummy. Sorry, but that's life.
+4967	禅夜？　禅夜ぁ？	Zenya? Zenya?
+4968	依頼主の禅夜と一人で会う。\n依頼主は~cffd700ff「ラジオ会館周辺」~cffffffffで待っている。\n\n我が強い、高飛車なオタクな為、他人との距離感が解らない。\nそもそも、友達と呼べる関係の知人を持った経験が無いため、\n作戦以外での付き合い方がよく分かっていない。\n彼なりに色々と考えた結果、依頼と言う形をとったとの事。	Your client is Zenya and he's currently waiting at\nthe ~cffd700ff[Radio Kaikan Area]~cffffffff.\n\nHis strong and overbearing otaku personality has made it so\nhe can't understand why people keep their distance from him.\nHe claims he's got Level 1 EXP in friends, so he has no clue\nhow to hang with people outside of missions. He's thought up\na few ideas, and reached out with this request.
+4969	いったい何なのだ？	What Do You Want?
+4970	依頼主の禅夜からは、依頼の内容が聞けなかった。\nとりあえず、一人でホンキホーテ前に来いということなので\n~cffd700ff「中央通り北東」~cffffffffに向かおう。	Zenya was a little too tight-lipped about the request details,\nso it's time to fly blind. For now, meet him in front of Hon\nQuixote on ~cffd700ff[Main Street Northeast]~cffffffff.
+4971	いったい何なのだ？	Details Would Be Nice
+4972	依頼の内容が分からないまま禅夜に振り回されている。\n次は~cffd700ff「ジャンク通り」~cffffffffらしい。\nはてさて…	Zenya seems to be dragging you around without bothering to\nexplain himself. Apparently the next stop is ~cffd700ff[Junk Street]~cffffffff.\nHow very odd...
+4973	禅夜？　つまり何？	Was That Just...A Thing?
+4974	依頼主である禅夜はとても満足気だ。\nしかし、何だったのだろう？ 禅夜が何を考えているのか解らない。	What was that about? Well, who knows what Zenya's thinking.\nAt least he seems satisfied.
+4975	禅夜？　え、ヤダ。	Zenya? Uh, No.
+4976	禅夜からの依頼だ。失敗しても全然問題ない。\nだって、依頼主は禅夜なのだから。	It was a request from Zenya. So, I think it's okay even if you failed\nit. I mean, look who we're talking about.
+4977	エロpower！	Powered by Erotica!
+4978	同人誌と言えば！	Let It All Out
+4979	どうやら依頼主はアブナイ同人誌を探している様だ。\nアブナイ同人誌といえば、まずはあそこしかない。\n依頼主の希望を叶える為~cffd700ff「中央通り北東」~cffffffffに向かおう。	Seems like the client is looking for a risqué fan comic.\nAnd when you hear "risqué" fan comic, this should be\nthe first store to check out. Head to ~cffd700ff[Main Street Northeast]~cffffffff\nin order to grant the client's wish.
+4980	ある意味、ダンジョン	In Other Words, A Dungeon
+4981	依頼主が欲しがっている同人誌はどうやら地下同人の様だった。\n地下で同人といえば~cffd700ff「中央通り南西」~cffffffffにあるあのお店だろうか？\n\n地下の意味が違う気もするが、行ってみるしかない。	Looks like the fan comic the client is looking for is the\nunderground type. Which means, it has to be at that store\nlocated on ~cffd700ff[Main Street Southwest]~cffffffff, right?\n\nOkay, the "underground" comparison is a stretch, but that\ndoesn't mean you shouldn't check it out.
+4982	秋葉原DEEP	Akihabara DEEP
+4983	地下に詳しい店員に話を聞いたところ、\n依頼主が探している同人誌について\n知っていそうな人物が~cffd700ff「裏通り」~cffffffffにいるらしい。\n\nよく分からないが、同人の世界は思ったよりも深そうだ。\n依頼主の願いをかなえる為、裏通りに向かおう。	According to the clerk, there's a certain someone over on the\n~cffd700ff[Side Streets]~cffffffff who might know something\nabout the book the client is looking for.\n\nI'll admit to being out of my depth on this kind of stuff. The \nonly thing to do is head over and see what happens.
+4984	納得できませんけどね。	Satisfaction Not Guaranteed
+4985	納得は行かないが、依頼主が探している同人誌を手に入れる事が出来た。\n\nだいぶ時間が経ってしまった。\n依頼主が違う意味で爆発しているかもしれない。\n急いで~cffd700ff「電気街口広場」~cffffffffへ戻り、同人誌を届けよう。	I'm not convinced, but I was able to obtain the book the client\nwas looking for.\n\nA lot of time has passed. The client might've already exploded,\nif you know what I mean. You should hurry to the ~cffd700ff[Electric Town Plaza]~cffffffff\nand deliver the fan comic.
+4986	人それぞれ	To Each Their Own
+4987	依頼主は同人誌を受け取り満足げだ。\n趣味は人それぞれ。もう何も言うまい。	The client received the book and seemed satisfied.\nTo each their own. Nothing more to say.
+4988	概要	Outline
+4989	目的地：「モグラ」　パートナー条件：「雫」	Destination: MOGRA / Partner Required: Shizuku
+4990	敵を全て倒す。	Defeat all enemies.
+4991	目的地：「空中闘技場」　パートナー条件：「雫」	Destination: Outdoor Battle Arena / Partner Required: Shizuku
+4992	モグラに向かう。	Head to MOGRA.
+4993	目的地：「ジャンク通り」　パートナー条件：「雫」	Destination: Junk Street / Partner Required: Shizuku
+4994	目的地：「裏通り」　パートナー条件：「雫」	Destination: Side Streets / Partner Required: Shizuku
+4995	目的地：「中央通り北西」　パートナー条件：「トーコ」	Destination: Main Street Northwest / Partner Required: Tohko
+4996	スキャンアプリで、魔骸者を探す。	Find Synthisters by using the Scan App.
+4997	目的地：「裏通り」　パートナー条件：「自分ひとりで」	Destination: Side Streets / Do Not Bring Partner
+4998	ＵＤ＋に向かう。	Head to UD+.
+4999	モグラへ到着する。	Arrive at MOGRA.
+5000	目的地：「中央通り北東」　パートナー条件：「トーコ」	Destination: Main Street Northeast / Partner Required: Tohko
+5001	魔骸者を倒せ_雫と同行	Defeat the Synthisters_Accompany Shizuku
+5002	魔骸者を倒せ_トーコと同行	Defeat the Synthisters_Accompany Tohko
+5003	魔骸者を倒せ_志遠と同行	Defeat the Synthisters_Accompany Shion
+5004	天羽禅夜と戦え	Battle Zenya Amo.
+5005	モグラに報告へ戻れ	Return to MOGRA to report.
+5006	課題をこなして、隙を見て脱がせ	Handle the problem, find an opening, and strip.
+5007	マスターに会いに行け	Go meet Pops.
+5008	魔骸者を倒せ	Defeat the Synthisters.
+5009	目的地：「電気街口広場」　パートナー条件：「雫」	Destination: Electric Town Plaza / Partner Required: Shizuku
+5010	特訓の成果を見せろ！	Show the result of your training!
+5011	目的地：「秋森神社」　パートナー条件：「雫」	Destination: Akimori Shrine / Partner Required: Shizuku
+5012	モグラへ帰ろう	Go back to MOGRA.
+5013	目的地：「秋葉原公園」　パートナー条件：「トーコ」	Destination: Akihabara Park / Partner Required: Tohko
+5014	Rinを援護しろ	Back up Rin.
+5015	この展開を報告だ	Report this development.
+5016	目的地：「ジャンク通り」　パートナー条件：「自分ひとりで」	Destination: Junk Street / Do Not Bring Partner
+5017	鼻の利く魔骸者を倒せ	Defeat the Synthister with a good nose.
+5018	マスターに報告	Report to Pops.
+5019	目的地：「中央通り北西」　パートナー条件：「自分ひとりで」	Destination: Main Street Northwest / Do Not Bring Partner
+5020	雫を支援	Support Shizuku.
+5021	ブルーリズムを援護しろ	Support Sapphrism.
+5022	優勝報告	Report the winner.
+5023	目的地：「中央通り南西」　パートナー条件：「自分ひとりで」	Destination: Main Street Southwest / Do Not Bring Partner
+5024	謎の黒服を倒せ	Defeat the mysterious black suits.
+5025	皆に報告だ	Report to everybody.
+5026	目的地：「秋森神社」　パートナー条件：「自分ひとりで」	Destination: Akimori Shrine / Do Not Bring Partner
+5027	Rinの提案を相談しよう	Discuss about Rin's proposal.
+5028	目的地：「ヨドバシカメラ周辺」　パートナー条件：「雫」	Destination: Yodobashi Camera Area / Partner Required: Shizuku
+5029	魔骸者の集団を排除しろ	Clear out the group of Synthisters.
+5030	天羽禅夜Ex-Sを倒せ！	Defeat Zenya Amo Ex-S!
+5031	とにかくRinを安全な場所へ	Just get Rin to a safe place.
+5032	禅夜の使いを探せ	Find Zenya's messenger.
+5033	魔骸者を倒せ！	Defeat the Synthisters!
+5034	天羽禅夜の歪んだ価値観を破壊しろ！	Destroy Zenya Amo's corrupted values!
+5035	目的地：「モグラ」	Destination: MOGRA
+5036	目的地：「秋葉原公園」　パートナー条件：「雫」	Destination: Akihabara Park / Partner Required: Shizuku
+5037	強化魔骸者を倒せ！	Defeat the Upgraded Synthisters!
+5038	モグラへ緊急招集	Emergency meeting at MOGRA.
+5039	目的地：「中央通り南東」　パートナー条件：「雫」	Destination: Main Street Southeast / Partner Required: Shizuku
+5040	志遠を助けろ	Save Shion.
+5041	立ち話も何なのでモグラへ行こう	Talk more about it at MOGRA.
+5042	目的地：「ラジオ会館周辺」　パートナー条件：「雫」	Destination: Radio Kaikan Area / Partner Required: Shizuku
+5043	不埒な転売ヤーを倒せ	Defeat the rude seller.
+5044	志遠に呼ばれた雫をモグラへ	Go to MOGRA where Shizuku is being summoned by Shion.
+5045	目的地：「電気街口広場」　パートナー条件：「霖」	Destination: Electric Town Plaza / Partner Required: Rin
+5046	志遠にお仕置きだ	Punishment for Shion.
+5047	作戦を聞きにモグラへ戻ろう	Return to MOGRA so you can hear the plan.
+5048	坂口専務たちを倒せ	Defeat Administrator Sakaguchi and his men.
+5049	邪魔な魔骸者集団を蹴散らせ	Defeat the group of Synthisters who are in the way.
+5050	刻風霸の野望を止めろ	Stop Haru Tokikaze's ambition.
+5051	秋葉原を取り戻せ！	Get back Akihabara!
+5052	目的地：「中央通り北西」　パートナー条件：「霖」	Destination: Main Street Northwest / Partner Required: Rin
+5053	強化魔街者を報告	Report about the Upgraded Synthisters.
+5054	目的地：「中央通り南東」　パートナー条件：「霖」	Destination: Main Street Southeast / Partner Required: Rin
+5055	目的地：「裏通り」　パートナー条件：「霖」	Destination: Side Streets / Partner Required: Rin
+5056	邪魔な魔骸者を倒せ	Defeat the Synthisters who are in the way.
+5057	霖をモグラへ連れ帰るお仕事	A job of bringing back Rin to MOGRA.
+5058	目的地：「ジャンク通り」　パートナー条件：「霖」	Destination: Junk Street / Partner Required: Rin
+5059	目覚めよ、トーコ！	Snap out of it, Tohko!
+5060	疲れたからモグラへ戻ろう	You are tired so return to MOGRA.
+5061	目的地：「中央通り南西」　パートナー条件：「トーコ」	Destination: Main Street Southwest / Partner Required: Tohko
+5062	目的地：「中央通り南東」　パートナー条件：「トーコ」	Destination: Main Street Southeast / Partner Required: Tohko
+5063	ガジェット厨の魔骸者を倒せ	Defeat the gadget nut Synthisters.
+5064	モグラへ戻ろう	Return to MOGRA.
+5065	目的地：「空中闘技場」　パートナー条件：「トーコ」	Destination: Outdoor Battle Arena / Partner Required: Tohko
+5066	これが俺たちのユニゾンだ！	This is us in unison!
+5067	志遠の招集でモグラへ	Go to MOGRA for a meeting from Shion.
+5068	目的地：「電気街口広場」　パートナー条件：「トーコ」	Destination: Electric Town Plaza / Partner Required: Tohko
+5069	ジャンク通りの見回りへ	Patrol Junk Street.
+5070	魔骸者集団を倒せ！	Defeat the group of Synthisters!
+5071	カティの拉致をみんなに知らせろ	Tell everybody about Kati's kidnapping.
+5072	志遠と秋葉原公園へ	Go to Akihabara Park with Shion.
+5073	カティの目を覚ませ	Snap Kati out of it.
+5074	志遠とゴーゴーカレーへ	Go to GO! GO! CURRY with Shion.
+5075	組織アジトへ戻ろう	Return to the base of the organization.
+5076	消えた魔骸者の謎を調査に、裏通りへ	Go to Side Streets for an investigation of the missing Synthisters.
+5077	天羽禅夜Bstを倒せ！	Defeat Zenya Amo Bst!
+5078	霸に報告だ	Report to Haru.
+5079	秋森神社で作戦会議	Meeting at Akimori Shrine.
+5080	フォース・オブ・ウィルの元へ	To the Force of Will.
+5081	天羽禅夜Bstを迎え撃て	Engage against Zenya Amo Bst.
+5082	こんどこそカティの目を覚ませ！	This time, make sure to snap Kati out of it!
+5083	カティの拉致をみんなに知らせろ	Let everyone know about Kati's kidnapping.
+5084	目的地：「秋葉原公園」　パートナー条件：「霞会さん」	Destination: Akihabara Park / Partner Required: Ms. Kasugai
+5085	目的地：「中央通り南西」　パートナー条件：「霞会さん」	Destination: Main Street Southwest / Partner Required: Ms. Kasugai
+5086	目的地：「組織アジト」　パートナー条件：「霞会さん」	Destination: Organization's Hideout / Partner Required: Ms. Kasugai
+5087	目的地：「裏通り」　パートナー条件：「霞会さん」	Destination: Side Streets / Partner Required: Ms. Kasugai
+5088	天羽禅夜Bstを倒せ！	Destination: Defeat Zenya Amo Bst!
+5089	目的地：「秋森神社」　パートナー条件：「霞会さん」	Destination: Akimori Shrine / Partner Required: Ms. Kasugai
+5090	目的地：「ラジオ会館」　パートナー条件：「志遠」	Destination: Radio Kaikan / Partner Required: Shion
+5091	刻風霸を倒せ！	Defeat Haru Tokikaze!
+5092	中央通り北東で、エージェントから荷物を受け取れ	Accept the package from an agent at Main Street Northeast.
+5093	目的地：「中央通り北東」　パートナー条件：「自分ひとりで」	Destination: Main Street Northeast / Do Not Bring Partner
+5094	荷物を志遠に届けよう	Deliver the package to Shion.
+5095	刻風雫を倒せ！	Defeat Shizuku Tokikaze!
+5096	目的地：「ラジオ会館」　パートナー条件：「自分ひとりで」	Destination: Radio Kaikan / Do Not Bring Partner
+5097	目的地：「妹の部屋」　パートナー条件：「なし」	Destination: Sister's Room / Partner Required: None
+5098	目的地：「空中闘技場」　パートナー条件：「カティ」	Destination: Outdoor Battle Arena / Partner Required: Kati
+5099	目的地：「空中闘技場」　パートナー条件：「霞会さん」	Destination: Outdoor Battle Arena / Partner Required: Ms. Kasugai

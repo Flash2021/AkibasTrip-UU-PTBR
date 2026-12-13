@@ -1,0 +1,50 @@
+# BB37EAB2.bin JP 10782FDE.bin
+0	Tohko	903	ただいまー。……あれ？　みんなは？	Hey, we're back! ...Huh? Where is everyone?
+1	Rin	4740	みなさん用があるとかで、外出されていますわ。	They said they had things to do.
+2	Rin	4741	……	...
+3	Rin	4742	鷺坂さん、ちょっといいかしら？	Do you have a minute, Sagisaka?
+4	Tohko	904	え？　なになに？　霖から話題を振ってくるなんて珍しいなあ。	Hmm? Well, this is rare. What's the occasion?
+5	Rin	4743	その……今後のことについて少しお話が。	Well, I, uh...just wanted to talk about our strategy, moving\nforward...
+6	Tohko	905	今後のことって？	What do you mean?
+7	Rin	4744	……魔骸者が怪しげな薬を使って\nパワーアップしているという話が本当なら……	I mean, if the Synthisters really are using some weird drug\nto power themselves up...
+8	Rin	4745	これから先の戦いは、一層激しくなりますわ。	...then the battles ahead of us are probably going to get a lot\nmore intense.
+9	Tohko	906	……そうかもしれないね。	Yeah, they probably are.
+10	Rin	4746	これまで、魔骸者の被害を止めるために\n力を貸してくれたのは、大変感謝しておりますが……	Listen, up until now, you've been a great help. We've saved\na lot of people -- YOU'VE saved a lot of people.
+11	Rin	4747	これから先、鷺坂さんは戦いには参加しないほうが賢明かと。	But all things considered, I think the best thing for you\nwould be to sit out the fighting from here on out.
+12	Tohko	907	え、ええっ！？	Wh-Whaaat?!
+13	Rin	4748	もし魔骸者を発見しても、ご自分では戦わずに、\nあたしかねえさま……<player>に任せて下さいな。	I'm just saying, if you find any Synthisters while you're out,\nyou shouldn't take them on yourself. Leave them to me,\nor Sis, or even <player>.
+14	Tohko	908	そ、そんなぁ！	Th-That's not fair!
+15	Tohko	909	だ、だって、これまでしっかり戦ってこられたし、これからだって……！	I've been fighting my ass off this whole time, and now you\nwant me to just, what, stop?!
+16	Rin	4749	……貴女のためを思ってのことですわ。\nとり返しのつかないことになってからでは遅いのですから。	Yes, I do, before it's too late. This isn't a game, and you've\nonly got one life.
+17	Rin	None	<player>もそう思うでしょ？	<player>, tell her I'm right, won't you?
+18	Rin	None	そうかもしれないなあ。	You do make a good point.
+19	Rin	None	トーコなら大丈夫だと思うけど。	I think Tohko can handle herself just fine.
+20	Rin	None	俺も迷っているんだ。	I'm not sure what would be best here.
+21	Tohko	910	ええっ！？　<player>までそんなこと言うの！？	What? Not you too, <player>!
+22	Tohko	911	ほ、ほら！　コイツだってそう言ってるし！	S-See?! He knows what's up!
+23	Tohko	912	な、なによっ！　ハッキリしないわね。	Oh, way to help out! Just make up your damned mind!
+24	Rin	4751	しかたありませんわね……	You are a stubborn one, aren't you...?
+25	Rin	4752	おそらく、鷺坂さんは口で言うより\n身をもってわかって頂いたほうが、手っ取り早いタイプですわね。	All right, maybe you're not the listening type. Maybe I\nshould just show you why I'm so concerned.
+26	Rin	4753	それでは、あたしが貴女の実力を計らせていただきます。	What do you say...we put your confidence to the test?
+27	Tohko	913	え？　あたしの実力を……？	Wait, what? What kind of test?
+28	Rin	4754	闘技場にて、実戦に即したバトルを行いますわ。	We're going to do some combat training at the arena.
+29	Rin	4755	そこで、制限時間内にあたしから一本奪うことができたら、\n貴女の実力を認めます。	Just you and me. No holds barred. We'll set a time limit,\nand if you can beat me before it's up, I'll drop the subject.
+30	Rin	4756	何でしたら、<player>の手を借りてもかまいませんのよ。	In fact, what the hell -- you can even help her, <player>!
+31	Rin	4757	それくらいが、ちょうどよいハンデになると思いますから。	That should be a perfect handicap for my level.
+32	Tohko	914	むっ！？　そこまで言われたら、こっちも引っ込みつかないなぁ。	Grr. I sure as hell can't turn you down after that kind of\nsmack-talk!
+33	Tohko	915	わかったっ。その勝負、受けて立つわよ！	So fine, I accept your challenge. Bring it on!
+34	Rin	4758	結構。あたしは、一足先に闘技場へ赴いてますわ。	Excellent. I'll go on ahead to the battle arena, then.
+35	Rin	4759	準備ができたら、いつでもいらしてくださいな。	Once you're ready, you can meet me there. But do yourself\na favor and take your time!
+36	Tohko	916	うう……	Ugh...
+37	Tohko	917	そ、そりゃあ、雫や霖に比べると、戦力的に劣るかもしれないけど……	I-I'm probably no match for her or Shizuku, honestly.
+38	Tohko	918	あたしだって、アキバを守りたい心はホンキもホンキなんだから！	But I really do want to protect Akiba, with all my heart!
+39	Tohko	919	でも一対一じゃ、苦戦しそうなのは目に見えてるし……	Still, one-on-one with Rin? That sounds like suicide...
+40	Tohko	920	ここは、素直に<player>の力を借りることにするわ。	So why don't I take her suggestion and let you help me out,\n<player>?
+41	Tohko	None	要は、<player>とのコンビネーションの強さが問われているわけよね。	As long as you don't mind pairing up with a mere mortal like\nmyself, that is!
+42	Tohko	None	幼なじみコンビの実力を見せよう。	Let's show her what two childhood friends can do!
+43	Tohko	None	俺は温かく見守っている。	I'll send warm thoughts your way from the stands.
+44	Tohko	None	トーコひとりでも大丈夫。	You'll be fine by yourself, Tohko.
+45	Tohko	922	うんっ！　１＋１が２じゃなくて、\n３以上になるってことを霖に教えてあげようじゃない！	That's the spirit! We'll teach her that one plus one can be\nmore than two. Like, sometimes it can be three or more,\nI guess!
+46	Tohko	923	見守ってる場合じゃないでしょ！　<player>もやるのよっ！	Oh, no, no cheerleading for you. You're going to be fighting\nright beside me, <player>!
+47	Tohko	924	また根拠のないテキトーなこと言って……	There you go again, being all dismissive...
+48	Tohko	925	よぉーっし、んじゃ、霖が待ってる闘技場に乗り込むわよ！	Come on, let's head to the battle arena. We shouldn't keep\nRin waiting!

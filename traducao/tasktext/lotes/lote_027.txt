@@ -1,0 +1,250 @@
+6750	万世橋	Manseibashi
+6751	日本橋　でんでんタウン	Nihonbashi - Denden Town
+6752	日本にロンドンブリッジがある訳ねぇだろ。\n残念だったな。また挑戦してみな。	C'mon, is that even in Japan? Sorry, pal. Maybe some other time.
+6753	万世橋か。やるな、正解だ。	Manseibashi, huh? That's correct. Not bad.
+6754	今の万世橋は1930年にかけられた。\nそれ以前にも歴史があるから調べてみるといい。	The current iteration was built in 1930. Its history is really quite\nfascinating, so look it up when you've got a chance.
+6755	それは大阪の電気街。ここは秋葉原だぞ！\n残念だったな。また挑戦してみな。	That's the electric town in Osaka. We're in Akihabara! Sorry, pal.\nMaybe some other time.
+6756	それでは、次の問題だ。	Now, next question.
+6757	第二問、メイド喫茶の有名な符丁。\n「もえもえ○○○」いったい何？	Second question: There's an iconic phrase for maid cafes.\n"Moe Moe ______."
+6758	ど～ん	Boom
+6759	すぽ～ん	Zoom
+6760	きゅん	Kyun
+6761	メイドさんは、そんなに力強くないぞ！\n残念だったな。また挑戦してみな。	Maids don't have explosive power, sorry, pal. Maybe some other\ntime.
+6762	メイドさんが飛んで行ってしまったぞ！\n残念だったな。また挑戦してみな。	And then the maids took flight! Not. Sorry, pal. Maybe some other\ntime.
+6763	正解だが、男がやってもかわいくないな…。	That's correct, but it's not so cute when a guy does it...
+6764	それじゃ、ワタシがやりましょうカ？	I could do it. Shall I?
+6765	いや、照れるからいい…。	Ah, uh, no, that'd be embarrassing to witness, so I'll pass...
+6766	それでは、最後の問題だ。	Now, the final question.
+6767	第三問、お前にとって秋葉原とは何だ？	Third question: What is Akihabara to you?
+6768	いきなり哲学かよ！	Suddenly a philosophical question outta nowhere?!
+6769	秋葉原は、秋葉原だ！	Akihabara is Akihabara!
+6770	その前に、俺は何だ？	Before I answer, who am I?
+6771	なかなか鋭いツッコミだ。\n気に入ったぞ取引先を教えてやる。	Oh, you're quick. I like that. I think I'll let you in on the client.
+6772	そうだよな。突然、そんな事を聞かれても\nそうとしか答えようがないよな。	You're right. I suppoe, with a question like that, that's the only\nresponse.
+6773	まあ、合格だ。取引先を教えてやる。	Well, you pass. I'll tell you who the client is.
+6774	お前が何者かなんて、\n俺に聞かれても解る訳ないだろ	I've never seen you, so what makes you think I would know?
+6775	しかし、悩む事こそ青春。\nお前の青春に免じて、取引先を教えてやる。	But worrying about questions like that is a sign of youth. So, in\nhonor of that, I'll tell you who the client is.
+6776	古いフィンランドの\n絵本を売ったのは裏通りの店員だ。	I sold the old picture book to a clerk on Side Streets.
+6777	まだ、そんなに日時が経っていないから、\nまだ手元に持っているはずだ。行ってみるといい。	It wasn't that long ago, so if you hurry he should still have it.
+6778	センパイ、裏通りに行って、\n絵本に詳しい店員さんを探しましょう！	Let's head to the Side Streets and find that clerk!
+6779	古いフィンランドの絵本を売ったのは\n裏通りの絵本に詳しい店員だ。	I sold the old book to a clerk on Side Streets. He's fairly\nknowledgeable about picture books.
+6780	ああ、君達の事はバイヤーから\n連絡をもらって聞いているよ。	Oh, the buyer sent word you were coming.
+6781	先日、バイヤーから仕入れた、\nこの古い絵本を欲しがっているんだってね…。	So, you wanted to hear more about this old picture book I obtained\nthe other day...
+6782	この本は、フィンランドの森に住む妖精の\n逸話をまとめた物でね、とても希少性が高いんだ。	This book is a collection of stories about fairies that live in the\nforests of Finland. It's an exceedingly rare find.
+6783	ただ、あまりに古く、知名度もそんなに高くないので\nなかなか買い手が付きにくいという事実もあるが…	It's so old, that unfortunately not many know about it and thus it's\na challenge to find buyers interested.
+6784	君達はこの本が欲しいんだよね？	Are YOU interested in this book?
+6785	ハイ。海外からその本を探しに来た\nヒトの代わりに買いに来たんです。	We are! We came to purchase it on behalf of a foreigner who's been\nsearching for it.
+6786	そんな話を聞いては、\nただで渡すわけにはいかないな…。	Well, now I can't just hand it over...
+6787	な、何を考えているんですカ？\nまたクイズですか？　それともバトルですか？	Wh-What are you planning? Is it another quiz? Or a battle?
+6788	ふふふ、俺はバイヤーや粗暴な輩とは違う。\nこう見えても私は商売人でね…。	Heh heh, I am but a simple businessman, you see. No need for\nanything fancy.
+6789	1500円でお買い上げいただこう！\n領収書はいかがなさいますかっ？	I can sell it to you for...1500 yen! Would you like a receipt with that?
+6790	あ、それじゃ…それでお願いシます…。	Oh, uhhh... That'll be fine...
+6791	いやぁ、嬉しいなぁ。自分が良いと\n思って仕入れた本が即日売れるなんてさ。	I'm so stoked about this sale. To think a day would come when I'd\nsell an incredible book on the same day I acquired it.
+6792	お買い上げ、ありがとうございましたっ！\nまたのご来店をお待ちしております。	Thank you very much for your purchase! Please come again.
+6793	勿体ぶった言い方でしたけど、\n普通に売ってくれましたね…。	That was...regular price, wasn't it?
+6794	あんまり待たせても良くないデス！\n依頼主の待つ、中央通り南東に戻りましょう！	Well, let's not keep our client waiting! Come on, let's hurry back to\nMain Street Southeast!
+6795	あんだ達が、秋葉原自警団の方ですがぁ？\n急に変な依頼をすてしまい、ずみまぜん。	Yee must be the Akiba Freedom Fighters. Ahm soz fo' the sudden\nan' haggard request.
+6796	わだすが、依頼主です。\n今日は、わだすの悩みば聞いて欲しくて呼んだだす。	Ahm the client. Ah caaled yee aaal the'da tuh helpp wi' me problem.
+6797	早速だが、わだすの悩みば聞いてくれっか？	See let's git reet intee it. Cud yee care tuh listen?
+6798	わだすは、声優ばなりたかよ。ぞんで、東京さ出てぎて\n大学に通いながら声優の勉強さ始めたんだ。	I'd leek tuh be a voice actor. An' ah cyem yeut tuh Tokyo an' started\nstudyin' on ha tuh be yen while commutin' tuh a university.
+6799	それを親友のみのりに言ったどころ、\nぜってぇに無理だって言われてもうて、	But when ah asked me best marra, Minori, abyeut it, she said\nthor's na wa in hell ah cud dee it.
+6800	みのりと、ケンカになって落ち込んでしまったんだ。\nわだすはもう、どうじていいっか、わがんね。	Ah got intee a barney wi'hor an'neeo ahm real doon abyeut it.\nAh divvint knar wot tuh dee anymair.
+6801	個性的な言葉だね	That's a...unique way of talking.
+6802	味わいのある言葉だね	You've got quite the accent.
+6803	何言ってんだかわかんねぇ	Sorry. You lost me there.
+6804	そうだっぺか？　あまり気にした事ながったな。\n普通にしゃべれてねえが？	Yee think see? Ah haven't deed thowt abyeut it. Am ah neet talkin'\nneermally?
+6805	ずいぶん、個性的な話し方ですヨ。	I can't say I've heard anything like it before.
+6806	そうだすか？　うぢの方じゃ、これが普通でな。	Deed? This is ha ah neermally crack back hyem.
+6807	そうだべ。うちのじっさまは、\nめんこい喋り方だっていつも褒めてくれでただ。	Wey aye. Granda alwasy said that aa'd a bonny wa iv talkin'.
+6808	個性的で素敵な言葉です。	It's lovely and very distinct.
+6809	そんな事言われると、照れるな。\n特別な事なんて何もしてねえのにな。	Aaw, yas makin wor blush. Ah divvint evon dee owt special.
+6810	何言っているかわがんねぇのか？\nもう一度、最初から説明した方がええが？	Yee divvint knar wot ahm sayin? Yee want wor tuh explain it from\nthe top? 
+6811	いえ、大丈夫ですヨ。\nお話は、ちゃんとわかりましたデス。	No, it's quite all right. We got the gist of the situation.
+6812	ともかく、わだすは夢への情熱を無ぐしてしまった。\nもう一度、情熱を取り戻させてくれねぇか？	Eithor wa, ah lost me passion fo' chasin me dream. Cud yee\nreignite it fo' wor? 
+6813	でぎれば、夢を追って頑張っている人を見でみてぇだ。\nどこかに、そんな人が居たら、案内してくれっぺ。	If possible, I'd leek tuh see people whe are workin' hard tuh\nchase their dreams. If yee find we's, please leed the wa.
+6814	う～ん夢を追って頑張っている人ですカ…。\nそうだ、ベルサールのコスプレイヤーさんはどうですか？	Hmm, someone working hard to achieve their dream... Oh! How\nabout the cosplayers at Bellesalle?
+6815	コスプレイヤーさんが。わだす、生でコスプレイヤーを\n見るの初めてだ。是非、連れて行ってくんねぇか？	Cosplayors? Ah nivvor seen cosplayors in real life befawa.\nCud yee tek wor thor?
+6816	それじゃ、早速、ベルサールの\nコスプレイヤーさんのところへ、レッツゴーなのデス！	Then, let's make our way there right now!
+6817	うっわぁ、すっげぇなぁ。\n本物のコスプレイヤーだぁ。	Wa, this's amazin'. A real cosplayor.
+6818	うふふっ、あなた達、どうしたの？\nそんなに夢中になって私を見て。	Hee hee! What's up, everyone? Why are you all staring at me like\nthat?
+6819	実は、この娘から相談の依頼を受けていて…	Well, this lady has a request that we're assisting her with.
+6820	カティはコスプレイヤーに事情を説明した	Kati explained the situation to the cosplayer.
+6821	そういう事なのね、事情は分かったわ。\nワタシで良ければ協力してあげる。	Oh, I get it! I'd be glad to help!
+6822	熱意が失われた時、大切なのは自信を取り戻す事！\nどんな事も、モチベーションは自前なのよ！	When your passion drains away, it's important to get your\nconfidence back! No matter what, motivation takes priority!
+6823	そんな事を言われでも、\n自信が湧かない時だってあるべ	Evon when yee sa that, thor are times when ah feel nar na\nconfidence.
+6824	そうね、そういう時もある。そんな時は\n嘘でもいいから、自信のあるフリをするのよ！	Yes, days like that happen. But what you have to do then is pretend\nyou have confidence!
+6825	ええっ、嘘でもいいんだべか？	 Wot? It's rites tuh pretend? 
+6826	ええ、そうよ。嘘でも自信のあるフリを続けていると、\n自分自身がだまされて自信が出てくるのよ！	Of course! Fake it until you make it!
+6827	たしかに、自分を信じる事って大切ですネ。	It's true. I know how important it is to believe in yourself.
+6828	おかげで、誰も応援してくれなくても、\n秋葉原でのコスプレを20年続けられたんだもの！	I did it, and I've been cosplaying in Akihabara for 20 years now, all\nwithout a singler person cheering me on!
+6829	わぁ、思っだよりも年季の入った\nコスプレイヤーさんだったっ！	Wa, that's longor than ah thowt! Yas a true veteran cosplayor! 
+6830	あなたも、自分を信じて突き進みなさい！\n人の意見なんて気にしちゃダメ！	So you should believe in yourself and keep moving forward!\nDon't worry about what others think!
+6831	確かに、自分を信じる事は大事だ。\nでも、できればわだすは、みのりに認められたい。	Ah understand neeo that it's important tuh believe in yersel'.\nBut, if possible, I'd leek Minori tuh understand, an' aaal.
+6832	それじゃ、次は裏通りのメイドさんに会ってみまショウ。\n声優を目指している子も多いんですヨ！	Let's go meet with one of the maids on the Side Streets. I know a\ngood number of them are aiming to voice actors, too!
+6833	おかえりなさいませ、ご主人様、お嬢様。\n何か御用がおありでしょうか？	Welcome back, Master and Mistresses. How may I serve you?
+6834	わだす、友人とケンカしてじまって、声優になる夢を\n追うのに気力も勇気もわがなくて、落ち込んでるんだ。	Ah got intee a barney wi' wor bairn an' ah lost me drive an' courage\ntuh becum a voice actor. See ahm real doon.
+6835	そうですか…それは、困りましたね…。\nワタシで良ければ相談に乗りますよ。	I see... That is quite the predicament. If you wish, I can listen to\nyour concerns.
+6836	あんだ、良い人だな。\nすまねぇ、ちょっと相談に乗ってくれっか？	Yas a canny gadgy. Soz, but cud yee heor wor yeut?
+6837	友人は、なんで、\nわだすが声優になるのに反対したんだべか？	Why did wor bairn disagree wi' wor on becomin' a voice actor? 
+6838	そうですね…原因は明らかなのですが、言って\n通じるのであれば、こうなっていないと思うので…	Hmm, well, I can certainly discern her reason. If I were to say it,\nit may very well be something you must bring forward.
+6839	今のあなたの個性をしっかりと活かし、その良さを\n友人に伝える事ができれば良いのではないでしょうか？	It could be that you need to showcase your own uniqueness.\nPerhaps she simply needs to see how wonderful you are.
+6840	わだすの個性の良さを伝える？	Sha ha class me uniqueness is?
+6841	良さと言うものは、\n黙っていて勝手に伝わるものではありません。	Greatness doesn't make itself evident with silence.
+6842	声優のオーディションでも技術だけでなく、自分にしか\nできない自分の個性をわかり易く伝える事は大切です。	During your auditions, it's not just the skills that are important:\nyou must also demonstrate how you stand out from others.
+6843	そういうものだっぺか…。\nなかなか、奥が深いんだな。	See that's ha it is... That's canny deep.
+6844	まずは友人に、自分の良さを隠さず、\n余すところ無く伝える努力をしてみてください	Don't hide your greatness from your friend. Show her everything you\nare so she can accept all of you.
+6845	ああ、わがった。がんばってみる！	Got it. I'll dee me best!
+6846	それでは、私はこれで。頑張ってくださいね。	Very well then, I shall be on my way. Best of luck to you.
+6847	ながなが、勉強になっただ。今なら、みのりに\n自信をもって熱意を伝えられる気がするだ。	That wes bonny educational. Reet neeo, ah feel leek ah gan let\nMinori kna wi' full confidence.
+6848	みのりが、わだすを心配して駅前広場に来たらしい。\n早速行って、思いば伝えてみる事にするだ。	Minori's apparently worreed an' is at the station plaza. Ahm ganin\ntuh go an' let hor knar me feelings.
+6849	やっと来たわね、貴方、何していたの？\nここ最近、連絡が付かなくて心配してたのよ。	Finally, you're here. What kept you? I was getting worried\nsince I hadn't heard from you.
+6850	みのり、すまねぇ。みのりに声優になる夢を\n否定されて落ち込んでいたんだ。	Soz, Minori. Yee deneed me dream iv becomin a voice actor an'\nI wes depressed.
+6851	そうだったんだ…。\nごめんね、厳しい事を言っちゃったみたいで。	Oh. I see. Sorry, guess I was too harsh.
+6852	でも、わだすは、\n自警団の人に協力してもらって解ったんだ。	But, thanks tuh the Freedom Fighters, ah finally understand.
+6853	自信をもって、自分の良さを伝える事ができれば\nみのりも納得してくれるって。	If ahm confident an' tell yee ha class ah am, then ahm sure you'll\nagree.
+6854	へ？	Huh?
+6855	みのりがわだすの夢を否定したのは、わだすが自信を\n持てなくて、自分の良さを出せなかったからでしょ？	The reason why yee deneed me dream wes cos aa'd nar na\nconfidence an' couldn't express me merits, reet?
+6856	いやいやいやいや、ちがう、ちがう！	Oh, no no no. That's not it at all!
+6857	じゃあ、なんでわだすの夢を否定したの？\n違うなら、ちゃんと説明してぐれなきゃわがんねぇ！	Then why did yee deny it? if that wasn't it, then yee hev tuh\nexplain why!
+6858	ワタシが言いたかったのは、まず標準語を\n身に付けないとダメって言いたかったのよ！	I meant to say this before, but you really need to get your speech\npattern standarized!
+6859	標準語？　わだすが喋ってんのが標準語だべ！	Standard speech? Ahm already speakin' in standard speech! 
+6860	そう思っているのはあなただけよ！	You're the only one who thinks that!
+6861	プロの声優さんたちは、イントネーションの勉強を\nしっかりして、美しい標準語を身に付けているのよ	Professional voice actors work on their intonations and strive to\nhave a beautiful standardized speech.
+6862	多少の訛りは個性の範囲だっぺ！	Sum accents add sum uniqueness!
+6863	多少の訛りじゃないから言っているのよっ！	Yours is not one of those!
+6864	……いったいどうしたら？	...What shud ah dee?
+6865	今のタイミングで、ワタシに聞かれても困りま～す！	Don't look at me! I don't have any idea.
+6866	とにかく、基礎からしっかりと勉強しないとダメ。	You have to start from the basics and work your way up.
+6867	私が言っている事を解ってくれないから\nケンカになっちゃったのよ！	Hell, we got into an argument the other day because you couldn't\nfigure out what I was trying to tell you!
+6868	わがった…わだす、イントネーションの勉強がんばる。\n声優の夢、諦めたくないし、みのりとも仲良くしていたいから。	Ah understand... I'll study hard on intonation. ah divvint want tuh give up\non me dream, but ah also want tuh git alang wi' yee.
+6869	うん、わかった。じゃあ私は応援するね。\nあなたが立派な声優さんになれるように祈っているから。	Then, I'll be rooting for you. I'll be hoping that you'll become an\nestablished voice actor just like you wanted.
+6870	そんなわけで、おかげさまで、\nみのりと仲直りする事ができました。	See, thanks tuh yee, ah wes yeble tuh reconcile wi' Minori.
+6871	みのりの祈りと応援に応えられるよう、\nがんばって行ごうと思います。	Fo' Minori's wish an' support neet gan tuh waste, I'll be workin' hard.
+6872	うん、わかりました。\nこれからもガンバってくださいネ。	Oooh, best of luck to you!
+6873	親友がすぐそばで祈り続けてくれるなら、\nきっと夢も叶います。	With your best friend's wishes pushing your forward, I'm sure your\ndreams will come true.
+6874	何かを思い、何かを願う事。とても優しくて、温かい。\nとても素敵なことですよネ。	Believing and hoping for something. Such gentle and warm\nemotions. It's really very wonderful.
+6875	あれ？　なんでですか？　急に涙があふれて…\n胸の奥がチクチクします…。	Huh? How...? Tears are suddenly...? Oh, how my heart aches.
+6876	願う事…祈る事…とても優しくて暖かい事なのに、\n何で胸が苦しくなるんだろう…。	To wish... To pray... It's such a gentle and warm thing. But then why\ndoes my heart hurt...?
+6877	来てくれたのね。\n招待に応じてくれて嬉しいわ。	Greetings. I'm glad you decided to answer my invitation.
+6878	あなた達がマスターに推薦されてここに来た時から、\n見込みのある子たちだとは思っていたけれど、	Ever since Pops recommended that you come here, I knew you all\nhad potential.
+6879	秋葉原の明暗を分ける戦いに挑むほどの存在に\nなるなんて、想像もしていなかったわ。	But never in my wildest dreams did I imagine that you would go into\nbattle for the future of Akihabara.
+6880	秋葉原に住まうものとして、\n是非、協力をさせてちょうだい。	As this affect me as well, please allow me to help.
+6881	あなた達の為に、特別な訓練を用意したわ。\nその名も「100人組手」よ。	I have prepared a special trial for all of you. I call it the 100-Man\nKumite.
+6882	名前の通り、あなた達には\n私が用意した相手100人と戦ってもらうわ。	As the name suggests, you'll be facing against 100 opponents that\nI have prepared.
+6883	100人組手を終えた時、戦う力だけではなく、\n精神的にも強くなっているはずよ。	After clearing all 100, not only will you be physically stronger, but\nyour mental state should be stronger as well.
+6884	ただし、敗北した時、\n命を失う事がある事も覚悟しておいて。	But, if you fail, be prepared to lose your life as well.
+6885	早速、100人組手に挑戦してみる？\n準備はいいかしら？	Would you like to try the 100-Man Kumite? Are you prepared?
+6886	準備OK！	Ready to roll!
+6887	今は遠慮しておきます。	I'll pass for now.
+6888	少しだけやってみようかな？	Maybe I should give it a shot?
+6889	それでは特訓開始よ。\nさあ、心行くまで戦いなさい！	Then let the trial begin. Fight until you've had enough!
+6890	100人組手の試練をクリアするなんて\n信じられない。とても素晴らしいわ。	I can't believe you were able to clear the 100-Man Kumite. Amazing.\nI mean it.
+6891	きっとあなたなら、\n秋葉原を危機から救う事ができるはずよ。	I just know you can save Akihabara from the ominous threat.
+6892	そう、それは残念ね。でも、きっと、\nこの特訓はあなたの力になるはずよ。	I see, well that's too bad. I'm sure this training would be very\nbeneficial for you.
+6893	もし、挑戦したくなったら、\nまた話しかけてちょうだいね。	If you're ever interested in challenging it, please come talk to me\nagain.
+6894	そんな甘い覚悟では、\nこの特訓を乗り越える事はできないわ。	With that kind of attitude, I don't see yourself overcoming this trial.
+6895	もし、100人組手に立ち向かう覚悟が決まったら、\nまた話しかけてちょうだいね。	If you are prepared to face off against the 100-Man Kumite,\nplease come talk to me again.
+6896	すごいわ！　きっとあなた達なら、\n秋葉原を危機から救う事ができるはずよ。	Amazing! I'm sure you would be able to save Akihabara from\nthe ominous threat.
+6897	今度こそ、100人組手に挑戦してみる？\n準備はいいかしら？	Would you like to attempt the 100-Man Kumite this time?\nAre you prepared?
+6898	やっと来たわね、瞳、何していたの？\nここ最近、連絡が付かなくて心配してたのよ。	Finally, you're here, Hitomi. What kept you? I was getting worried\nsince I hadn't heard from you.
+6899	多少の訛りは個性の範囲だでな！	Sum accents add sum uniqueness!
+6900	うん、わかった。じゃあ私は応援するね。\n瞳が立派な声優さんになれるように祈っているから。	Then, I'll be rooting for you, hoping that you'll become an\n established voice actor just like you wanted.
+6901	確かに、自分の信じる事は大事だ。\nでも、できればわだすは、みのりに認められたい。	Ah understand neeo that it's important tuh believe in yersel'.\nBut, if possible, I'd leek Minori tuh understand, an' aaal.
+6902	あんだ達が、アキバ自警団の方ですがぁ？\n急に変な依頼をすてしまい、ずみまぜん。	Yee must be the Akiba Freedom Fighters. Ahm soz fo' the sudden\nan' haggard request.
+6903	わだすが依頼主の夢見 瞳です。\n今日は、わだすの悩みば聞いて欲しくて呼んだだす。	Ahm the client, Hitomi Yumemi. Ah caaled yee aaal the'da tuh\nhelpp wi' me problem.
+6904	わだすは、声優ばなりたいのよ。ぞんで、東京さ出てぎて\n大学に通いながら声優の勉強さ始めたんだ。	I'd leek tuh be a voice actor. An' ah cyem yeut tuh Tokyo an' started\nstudyin' on ha tuh be yen while commutin' tuh a university.
+6905	う～ん夢を追って頑張っている人ですカ…。\nそうだ、ベルサーレのコスプレイヤーさんはどうですか？	Hmm, someone working hard to achieve their dream... Oh! How\nabout the cosplayers at Bellehalle?
+6906	それじゃ、早速、ベルサーレの\nコスプレイヤーさんのところへ、レッツゴーなのデス！	Then we'll take you to see them without delay!
+6907	なるほど、秋葉原の都市伝説で語られている、\n究極のアブナイ同人誌を探しているのか。	I see. You're after Akihabara's urban legend, then.
+6908	よく来てくれた！　私の事は江口厨二。\nもちろん仮の名だが、本名とは一文字違いだ。	Thanks for coming! I'm Chuuni Eguchi. It's a fake name, of course,\ncan never be too careful, but it's a syllable off from my real name.
+6909	そこでキミには私に代わり、アブナイ同人誌を探し出してほしい。\nもちろん、報酬はたわわな果実のごとく弾む！	There's where you come in. I'd like you to search for this infamous\nbook for me. Of course, I'd handsomely reward you for your efforts!
+6910	おお、やっと来たか。俺の名前はアマゲーマー真一。\nゲーム大好き男だ！（上手いとは言っていない）	Oh, you finally came. My name is Shinichi, the Amateur Gamer.\nI love games! (Note, I didn't say I was good at them.)
+6911	ハイ、見つかりマシタよ。どうぞ。	We did! Here you go!
+6912	キレイな曲ですネ。\n確か、フィンランドの妖精の曲…。	Oh, this is a fairy song from Finland! How beautiful...
+6913	あははっ、ホームシックとかじゃないデス！\nさあ、センパイ、元気出してゆきまショウ！	Ha ha, I'm not saying I'm homesick, though! Right! Time to cheer\nup, Kati!
+6914	ああ、自己紹介をしなくちゃな。俺は、碓氷峠 英一。\nこの界隈では名の知れた、抱き枕の愛好家だ。	Ah, yeah, guess I should introduce myself. Name's Eiichi Usuitoge.\nI'm a prominent member of the body pillow community.
+6915	事の経緯を説明すると、俺が部屋で一人の時、 \nいつものように抱き枕を愛でていたんだよ。	See, it's like this. I was in my room, by myself, cuddling with my\nbody pillow like I normally do.
+6916	男ならわかるだろ、抱き枕をこう・・・。\nそう、こうやって愛でるんだよ。	You're a man, so you know how it's like, right? There are certain\nways you have to cuddle a body pillow.
+6917	そしたら、彼女の奴、部屋のドアを\n勝手に開けて入ってきて突然怒り出したんだ。	Out of nowhere, my girlfriend busts in, all kinds of pissed at me.
+6918	抱き枕で楽しんでいる所を、\n見られた被害者は俺の方だってのに、彼女は大激怒。	All I was doing was enjoying my pillow -- I'm the victim here! -- but\nshe was seeing red for whatever reason.
+6919	彼女は俺から、その抱き枕を\n取り上げると、処分すると言って秋葉原に飛び出していった。	She yanked away my body pillow and told me she was going to\nAkihabara to get rid of it.
+6920	英一、ごめんなさい。\n私、アナタが抱き枕を大切にしているのは知っている。	I'm sorry, Eiichi. I know how much you love that pillow.
+6921	それと同じぐらい、私にとってあの部屋は大切な場所なの。\nこの抱き枕のヤバさが原因で、あの場所を失いたくないの。	But that apartment is important to me as well. I don't want to lose\nit over a body pillow of all things.
+6922	英一…私も、英一の事が大好きっ！	Oh, Eiichi... I love you too!
+6923	<えっと…こんなヤバい物を渡されても…。>	<uhhh...what am I going to do with this...thing?>
+6924	彼女が抱き枕を勝手に処分しようとしたのも悪い事だが、\n俺も抱き枕のヤバさに関して配慮が足りなかった…。	I hated her for trying to toss out my pillow like that, but, to be\nhonest, I didn't make any effort take care of it.
+6925	でも、仕方ないじゃない。これ、ヤバイのよ。\n毎日、抱いて寝ているのに、ろくに洗濯もしないから。	But I can't let this keep going. The situation's bad. He sleeps with it\nevery day, and barely washes it. It's so gross.
+6926	（本当だ、具体的に説明できないがヤバイ！）	(She's not joking. Now that I've seen, and smelled, it...)
+6927	大家さんから何度も何度も、\n近所からのクレームが入ってますよと注意されてて。	I've gotten multiple messages from the landlady warning me that\nthe neighbors have been filing claim after claim about it.
+6928	ついに先日…ヤバイ抱き枕を原因に\n退去してくれって泣き付かれたのよ！	And just the other day she came to me, begging in total tears to get\nrid of the dangerous body pillow!
+6929	両隣が逃げる様に引っ越しして、新しい入居者も\n決まらない有り様じゃ、大家さんに何も言えないでしょ！	If tenants are fleeing to get away, and new ones refuse to move\nin, of course the landlady would want something done about it!
+6930	私があんたを雇うわ。一緒に英一を倒しましょう！\nそして、改心させて抱き枕を諦めさせるのよ！	I'll hire you. Let's both beat Eiichi together! Then, we can reform him and\nget him to give up on the body pillow.
+6931	ありがとう。助かるわ。\nそれじゃ早速、英一をぶっ飛ばしにゆきましょう！	Thanks, I mean it. Time to whip some sense into someone who has\nit coming!
+6932	どうぞ、ヤバイ抱き枕は返すわ。\n私は実家に帰って、英一との関係を考え直す事にするわね。	Here, take the pillow, then. I'm going to crash at my parents' place\nwhile I reevaluate whether it's worth it to be with Eiichi.
+6933	もしかして、英一もぶっ飛ばすつもりなの？	Are you planning on beating up Eiichi, too?
+6934	ふふふ、あんたにぶっ飛ばされる事で、\n英一の気持ちも変わればいいんだけど…ね。	Hee hee, I'd be nice if Eiichi's feelings changed after you beat\nhim...One can only hope.
+6935	（えっと…こんなヤバい物を渡されても…。）	(Uhhh...what the hell am I going to do with this...thing?)
+6936	私、プリプリぷり子！　プリティー王国から\nやって来たアイドルを夢見る14歳の女の子！	I'm Puriko Puri Puri, a young girl from the Prettie Kingdom! I've\ndreamed about being an idol!
+6937	それって、あなたの妄想の設定・・・ですよね・・・	Are you...delusional?
+6938	なんて事言うのよ。妄想なんかじゃないわ。\nこれは夢、頑張れば夢はかなうのっ！	How dare you say that? This is my dream! And dreams come true if\nyou work hard, they always say!
+6939	河合エミ、なかなか笑顔のかわいい子ね。 \nまあ、ワタシほどではないけれど。	Emi Kawai. You're pretty adorable and got a nice smile.\nBut not on my level, though.
+6940	ふふん、綺麗菜 声音は歌が得意なのね。\nでも、私の美声にかなうのかしら？	So you're great at singing, are you? But how does it compare to my\nwonderful voice?
+6941	ダンスが得意な、心乃 いやし ね。 \nその名前、憶えておいてあげるわ！	Iyashi Kokorono... You say you're good at dancing. I'll make sure to\nremember your name!
+6942	私の生まれた国、プリティー王国は南の海に浮かぶ\n小国で、大した産業も無い貧しい国なの。	I was born in Prettie Kingdom, a small country floating in the\nsouthern seas. It's not very rich and has no major industries.
+6943	プリティー王国って名前なのに、\n全然プリティーな感じがしないね…	It doesn't exactly sound like your kingdom lives up to its name...
+6944	違う、違うよぉ！　アイドルはキラキラで、\nもっとかわいくて、心を癒してくれる物なのっ！	No way! Idols are shining, sparkling beings who soothe people's\nsouls with their cuteness!
+6945	三人をプリティー王国に連れ帰って、\nアイドル産業樹立の礎にしてあげるわ！	I'm going to take all three of you back to Prettie Kingdom and use\nyou to establish my idol industry!
+6946	ありがとう。もし、プリティー王国に\n来る事があったら声をかけて頂戴。	Thank you. If you ever stop by the Prettie Kingdom, don't hesitate\nto contact me.
+6947	今の発言は問題よ！　日本と\nプリティー王国の間の軋轢になるわよ？	You're being very impertient! Saying a remark like that could cause\nfriction between Japan and the Prettie Kingdom!
+6948	今すぐ、在日プリティー王国大使館に連絡して、\n外務省にクレームを入れてやるんだから。	I'm going to contact the Prettie Kingdom embassy in Japan and\nplace a claim with the Ministry of Foreign Affairs.
+6949	うう、姫である私が負けてしまうなんて…。\nこのままではプリティー王国の未来が…。	Ugh. I'm the princess, so how did I lose? At this rate, the future of\nPrettie Kingdom will be...
+6950	解った！　絶対に応援するよ！	Point me toward your cheering section!
+6951	その設定どうにかした方がいいよ。	You should really do something about that delusion of yours.
+6952	・・・もうダメ、疲れた。早く帰って、風呂に入って寝たい・・・。	...No more. I just wanna go home, bathe, and sleep...
+6953	ステージでする左手のピースは\nキミへのサインだぞ！絶対に見逃すなよ！	I'll make a special sign just for you -- a left-handed peace sign!\nYou better keep an eye out for it, okay?
+6954	推し色のサイリウム買わなきゃ！	Me and my glowsticks are ready for you!
+6955	プリティー王国は設定じゃないもんっ！\n私はプリティー王国のお姫様なのっ！	Prettie Kingdom is not a delusion! I'm a princess from the Prettie\nKingdom!
+6956	まあ…でも、確かに少し盛り過ぎた感はあるのよね…\nプリティ村、村長の娘ぐらいなら…	Well... Okay, maaaybe I overexaggerated a little. Prettie Village is\nprobably more accurate, and I'm the daughter of the chief...
+6957	って、違う、違う！　プリプリぷり子の設定は、\n設定なんかじゃないんだもんっ！	Gah, what am I saying? No! Puriko Puri Puri's background is not a\ndelusion!
+6958	・・・数年後、設定に後悔するんだろうなぁ…。	...I wonder if she'll regret all this in a few years...
+6959	えっ、お風呂？　寝る？\nもしかして、私の事、誘ってるの？	Huh? Bathe? Sleep? Don't tell me you're asking me out?
+6960	でもダメ。私はアイドルなの！ この体は、\nこの笑顔は、私を応援してくれるみんなの物なのよっ！	I’m afraid I'll have to decline. I'm an idol now! This body and smile\nare for everyone!
+6961	独占したい気持ちはわかるけど、\nそんなエッチな事、考えちゃダメダメなんだから！	You may want to keep me all to yourself, but it's time you stopped\nthinking that way.
+6962	それじゃ、サヨナラだね。あなたを虜にした\n魅惑の笑顔とボディでトップアイドル目指すわよっ！	Well, goodbye. I'll take the charm, smile, and body that captivated\nyou and become the top idol!
+6963	・・・やっと、終わった・・・。\n・・・疲れたぁ・・・。	FINALLY. It's over... I'm tired.
+6964	はじめまして！　私、AKWでセンターを\n目指して頑張ってる、河合 エミ （かわい えみ）です！	Hi there! My name is Emi Kawai and I'm doing my best to become\nthe lead in AKW!
+6965	メンバーからは「エミちゃん」って\n呼ばれています。よろしくねっ！	Members call me "Emi-chan." A pleasure to meet you!
+6966	ううっ、笑顔がまぶしい、甘えん坊キャラか…\nあまりの可愛らしさに、思わず優しくしたくなる…。	Ack! Your smile is so bright! Is spoiled part of your image? You're\nmaking me just want to take care of you...
+6967	はじめまして。\n私、AKWの綺麗菜 声音（きれいな こえね） です。	Hello. I'm Koene Kireina from AKW.
+6968	笑顔、笑顔、ステキな笑顔がチャームポイント。\nダンス大好き、心乃 いやし（こころの いやし） ですっ！	Smile big now! I'm Iyashi Kokorono and I love to dance! My charm\npoint is my wonderful smile.
+6969	ねえ、私はダンスが得意なのっ！\n音楽が流れると、体が自然と動き出すのよっ！	Dancing comes so easily for me. When the music starts, my body\nmoves to the rhythm all on its own!
+6970	そうそう、元気に明るく、みんなを癒す！\nそれが私のモットーなんだよっ！	Sure is! My motto is "Bring energy and brightness to all"!
+6971	そう言えば、闘技場で前に会った事があるわね。\nどうあれから？　いい感じにやってるんじゃないの？	Now that I think about it, I believe we met before at the arena.\nSo, how have you been since then? Doing well, I bet.
+6972	ダメよ、フサエ。相手が若いからって手を\n出したりしちゃ。私達、アイドルなんだから。	Cut it out, Fusae. We're idols. You know we're not supposed to\nmingle with the youths.
+6973	アイドルとしてのイベント出演依頼が、\n全く来なくなっちゃったの。	Event appearance requests stopped coming in.
+6974	そんなわけだから、今日はよろしくね。\nさあ、早速、ベルサーレへ行くわよ。	A pleasure working with you. Now, let's get a move on to Bellehalle.
+6975	今日はよろしくね。\nさあ、早速、ベルサーレへ行くわよ。	A pleasure working with you. Now, let's get a move on to Bellehalle.
+6976	がはは、がははっ！　私達よりも目立つなんて\n20年早いんだよっ！　20年後には死んでるけどねっ！	Hardy-har-har! You're 20 years too early if you think you can\noutperform us! Though, to be fair, we'll be dead in 20 years!
+6977	今度、闘技場であったら、\nぶっ飛ばしてやるんだから！	Next time we see you at the arena, we're gonna beat your ass!
+6978	これは闘技場の先輩としても、アイドルの先輩と\nしても、示しを付ける必要があるわね。	As both veterans of the arena and idols, we need to teach them\na lesson.
+6979	闘技場でも、私達よりも若い男たちに人気だって\n言うじゃないかい。絶対に許さないよっ！！	Even at the arena your popularity amongst the young men exceeded\nour own. And that is simply unforgivable!
+6980	（あれ？　この人たちも闘技場で見た事があるな。）	(Huh? I think they were at the arena, too.)
+6981	お二人の事、アイドルでも闘技場でも\n先輩として尊敬していたのに…それなのに…。	We respected both of you as idols, just as much as at the battle\narena... Yet...
+6982	どうしてこんなことするんですか…酷い…。	Why would you interrupt like that...? That was too cruel...
+6983	おや、何かお探しですか？\nえ、レアなセル画を探しているって？	Hm? Can I help you? Oh, you're looking for a rare animation cell?
+6984	お客さ～ん、情報が早いね～。\n確かに伝説級にレアなセル画が出回ってるよ。	My my, word does travel fast. Yes, it's true, there's a cell of\nlegendary status available for purchase.
+6985	なんと、タイムドキュンシリーズの第一作目\nタイムドキュン 第一話のヒロイン登場シーンだ！	It's from the heroine's debut scene in episode one of the first\nseason of Time Kaboom!
+6986	これは、マニア垂涎どころじゃない、\n博物館入りしてもおかしくない逸品だ。	Now, this isn't some obscure item only hardcore fans would know\nabout. Something like this should be displayed in a museum.
+6987	って、こんな事大きな声で言っちゃダメだな。\nヤミーとヨミーが聞いてたら大変な事になっちまう。	Oh, we probably shouldn't be discussing this in the open. Don't\nwant Yamee and Yomee to hear or there'll be trouble.
+6988	ココだけの話、ヤミーとヨミーっていう\nタイムドキュンのマニアが居るんだが評判が悪くてね。	Just between us, those two are crazy hardcore Time Kaboom fans.\nWhich is fine, of course, but they're...not the best people.
+6989	レアもの販売の列に割り込んだり、\n山ほどの小銭で数万円の買い物をしようとしたり	Any time there's a rare item up for sale, they swoop in and yoink it\nfrom other fans. They're notorious for making huge purchases.
+6990	この辺りの店は、みんな\nヤミーとヨミーに苦労させられているんだよ。	This isn't the only store this happens at. All the stores in the area\ndread dealing with them in any capacity.
+6991	その二人の代理で来ました。	Their request is why I'm here.
+6992	気苦労が絶えませんね。	Fans are crazy, but that's just how it is.
+6993	いいから、セル画をよこせ！	Eh, who cares! Just hand over the cell!
+6994	なんだってっ！　あの二人の代理には売れないな！\nどうしてもと言うならバトルするまでだ！	What?! Then there's no way I'm going to sell it to you! If you refuse\nto back down, I'll fight you with all I've got!
+6995	そうなんだ…苦労を解ってくれるのか嬉しいよ。\nところで、キミ達はどうやってセル画の情報を？	It's true. It's good to see you understand what we must go through.\nBy the way, how did you happen to learn about the cell?
+6996	なんだって、あの二人の代理で買いに来た？\nこのセル画を、渡すわけにはいかない。ゆくぞ！	What? You're here to buy it for those two! Then there's no way I'm\ngoing to sell it to you! Let's go!
+6997	なんだと、力ずくで来るのかっ！\nそれなら、相手してやる。ゆくぞっ！	What?! So you're planning on doing this by force! If that's the\ncase, then I'll take you on! Bring it on!
+6998	ううう、負けてしまうとは情けない…。\nこのセル画はキミ達に渡そう…え、いらない？	What a pitiful wretch I am to lose... Fine, you can have the cell.\nHuh? You don't want it?
+6999	戦いを通じて俺の気持ちが分かって、\nヤミーとヨミーにお灸をすえてくれるって？	You mean to say that you share my opinions on Yamee and Yomee\nnow that we've fought, and you'll punish them?

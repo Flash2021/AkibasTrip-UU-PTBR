@@ -1,0 +1,55 @@
+# 0FAE93B6.bin JP 64EED8E2.bin
+0	Master	1812	みんな揃ったようだから、作戦会議をするぞ！	Looks like everybody's here, so let's get this strategy\nmeetin' underway!
+1	Kaito	140	長官！\n会議と同時に爆睡した、当事者という名のバカがいます！	Chief! I'd like to point out that our primary person of\ninterest has just fallen asleep on us!
+2	Tohko	627	ちょっと、起きなさいよ<player>！	Dammit, wake the hell up, <player>!
+3	Yuto	354	やれやれ……、目が覚めたみたいだね。	Well...that did the trick.
+4	Kaito	None	おい、何かうなされてたけど大丈夫か？	You sure weren't sleeping too well, though, judging by all\nthat noise you were making. Are you okay?
+5	Kaito	None	……気が付いたら寝てた。	I didn't even know I'd fallen asleep.
+6	Kaito	None	深夜アニメの見過ぎだわ。	I was up late last night binging on anime.
+7	Kaito	None	さっき撃たれた麻酔銃が効いた。	Tranquilizer dart from earlier must've kicked in.
+8	Yuto	355	疲れているのかもしれないね。	You must be exhausted...
+9	Yuto	356	ハァ……。どうせそんなことだろうと思ったけどさ。	*sigh* That's about what I figured.
+10	Master	1813	……お前はどこの回し者だ！？	What're you, some kind of spy now?!
+11	Kaito	142	ま、それはともかくだな。	Well, okay, never mind why you were sleeping.
+12	Kaito	143	<player>さ……なんか無理してないか？	What worries me is...don't you think you've been pushing\nyourself way too hard out there, <player>?
+13	Kaito	144	何か……使命感とか正義感とかで戦ってるんじゃねぇだろうな？	Like...what are you fighting so hard for? It's not just\nobligation, and I don't think it's even revenge...
+14	Yuto	357	……僕もそれは感じてたな。	I've had that same question.
+15	Yuto	358	元々、余計な問題には首を突っ込むタイプじゃなかったからね。	You were never one to stick your neck where it didn't\nbelong.
+16	Yuto	359	だけど今は……、自ら望んで厄介ごとに巻き込まれてる感じがする……	But now, you dive right in headfirst every time, whether\nor not you can see the water.
+17	Kaito	145	<player>、もしかして……	<player>, you think maybe...?
+18	Kaito	None	それがあるから危険を冒してまで、率先して魔骸者と戦ってるんじゃねえか。\n……とか、思っちまうわけだ。	Maybe you were really a hero inside this whole time, and\nyou just had to get stronger before you could show it. I mean,\nyou are kickboxing with vampires, you know? That takes guts!
+19	Kaito	None	俺はアキバの街を守りたいだけだ。	I just want to do my part to defend dear Akiba.
+20	Kaito	None	考えたこともなかったな……	I hadn't really thought about it, to be honest.
+21	Kaito	None	こまけぇこたぁいいんだよ！！	Don't sweat the small stuff. It ain't nothin'!
+22	Kaito	147	……そっか。	...I see.
+23	Kaito	148	だけど、これだけは忘れんなよ。	Well, just remember this:
+24	Kaito	149	お前は、一人じゃねえからな！	You may be a lot of things, but "alone" isn't one of them!
+25	Tohko	628	そうそう！\n全部一人でしょい込むなんて、<player>には似合わないんだから！	That's right! Taking everything on all by yourself really\ndoesn't suit you, <player>.
+26	Yuto	360	メンタル面のサポートも、僕らに任せなよ！	Even if you just need some moral support, we'll always be\nhere for you.
+27	Yuto	361	愚痴くらい、いつでも聞くからさ！	We'll even listen to you rant if that's what you need.
+28	Yuto	362	あー、女性関係は、兄貴には聞かない方が良いけど……	And we'll always give you our best advice...although don't\nask Kaito's advice about girls.
+29	Kaito	150	なんでだ！　二次元の愛し方を伝授できるぞ！？	What?! Why? I know all the right dialogue options for every\ndating sim there is!
+30	Kaito	151	とにかく！　俺は、お前だけが目立つのが気に食わん！	Anyway! Can we move on? I hate that this whole ordeal's\nbeen all about you, <player>. I want in on the glory!
+31	Yuto	363	……それが本音か……	And the truth comes out...
+32	Master	1814	……いいかげん話を始めんぞ！\nんで、魔骸者の件だがよ……	All right, all right, already! Sheesh. Let's just focus on the\nSynthisters, okay?
+33	Master	1815	マスコミやメディアで取り上げないから、\nアキバ住人ですら、危機感が薄い感じがする！	Ain't been no reports about any o' this in the mass media,\nso the average Akiba citizen probably has no clue anything's\nup.
+34	Yuto	364	「ぽつり。」とかで、時々話題が出ますが、\n大半が、ガセネタ乙で終わってますね。	The subject has been broached on Pitter every now and\nagain, but it generally gets dismissed as bogus by everyone\nelse, and then that's the end of it.
+35	Master	1816	大々的なニュースでなくてもよ、\nもうちょっと魔骸者の危険性を知らせた方が、良いんじゃねぇかと思うんだが。	We should find some way of lettin' people know about the\ndanger they're in, even if it's nothin' quite as large-scale as\na news report.
+36	Yuto	365	人通りの少ないところは避ける、昼でも薄暗いところは注意する……	I agree. We need to get the word out to avoid the roads\nless traveled, and keep out of dimly-lit parts of town even\nduring the day.
+37	Kati	1287	ハイッ！\nユーメージンに頼んで、注意をウナガスのはどうでしょう！	Ooh, yes! I know! How about we have somebody famous\nspread our warning?
+38	Kaito	152	お、それいいんじゃね？　Ｒｉｎちゃんとかよ！	Hey, that's not a bad idea. Like, if we could get Rin to tell\npeople, we'd be set!
+39	Tohko	629	路上ライブで言ってもらえれば、すごい効果になるね！	Especially if she told it to people during her live tour. That\nwould definitely get the message across!
+40	Tohko	630	雫ちゃんはどう思う？	What do you think, Shizuku?
+41	Shizuku	3835	……私は……その……	I...um...
+42	Shizuku	3836	……	...
+43	Shizuku	3837	……外に、出てきます。	...I'm going out for a bit.
+44	Master	1817	ん？　おい！　……って行っちまったか……	Huh? Wait! ...Man, she's fast.
+45	Kaito	153	何か、様子が変だったな……\nひょっとしてアンチＲｉｎ派か？	Something got her flustered in a hurry. Is she one of those\nanti-Rin buzzkills or something?
+46	Tohko	None	そういえば……\nこの間のゲリラライブの時も、様子が変だったけど……	Now that you mention it, she seemed kind of distant when\nwe were heading off to Rin's street show, too...
+47	Tohko	None	心配だから追いかけてくる！	I'm going after her. I'm a little worried.
+48	Tohko	None	一人でウロウロしたら、迷子になるんじゃ？	If she wanders the streets alone, she'll get lost!
+49	Tohko	None	Ｒｉｎのよさを、小一時間伝えてくる！	BRB. Need to sell her on Rin's awesomeness.
+50	Tohko	632	そうだね……手分けして探しましょ。	Yeah, me too. Come on, let's all split up and look for her.
+51	Tohko	633	さすがに、迷子はないと思うけど……	I really don't think she's in any danger of getting lost, but...\ndo what you gotta do!
+52	Tohko	634	好みは、人それぞれ！　押し付けはよくない！	Hey, everyone's tastes are different. Don't be pushy!
+53	Tohko	635	アタシは、中央通りのほうに行くから、\n<player>は裏通りに行ってみて。	I'll check Main Street. <player>, you head to the side streets.\nDon't worry, we'll find her!

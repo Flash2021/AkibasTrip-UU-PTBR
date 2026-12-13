@@ -1,0 +1,150 @@
+2550	液晶画面保護シート	Screen Protector
+2551	インターネットセキュリティソフト	Internet Security Software
+2552	すた丼	Stamina Bowl
+2553	チャーハン	Fried Rice
+2554	すたみなカレー	Stamina Curry
+2555	ピー辛丼	Spicy Bell Pepper Bowl
+2556	塩すた丼	Salty Stamina Bowl
+2557	パンチョの食べ物の説明01	Pancho's Food 01
+2558	パンチョの食べ物の説明02	Pancho's Food 02
+2559	パンチョの食べ物の説明03	Pancho's Food 03
+2560	パンチョの食べ物の説明04	Pancho's Food 04
+2561	パンチョの食べ物の説明05	Pancho's Food 05
+2562	ロースカツカレー	Sirloin Cutlet Curry
+2563	メジャーカレー	Major Curry
+2564	ワールドチャンピオンクラス	World Champion Class Curry
+2565	ゴーゴーカレーの食べ物は3種のみ	GO!GO!CURRY's Food (Only 3)
+2566	ラム肉と鴨肉の串焼き	Lamb and Duck Skewers
+2567	伝説の古炉奈ケーキ	Legendary Korona Cake
+2568	ポテトフライ錬金ソース	Fries with Alchemy Sauce
+2569	人魚の胸当て	Mermaid's Breastplate
+2570	GV名物特製ローストビーフ	Granvania's Special Roast Beef
+2571	アイスラテ	Iced Latte
+2572	バナナジュース	Banana Juice
+2573	キノコうどん	Mushroom Udon
+2574	アボカドパスタ	Avocado Pasta
+2575	カツ丼	Cutlet Bowl
+2576	Tシャツ(ノーマル)用指南書	T-Shirt Guide (Normal)
+2577	Tシャツ(レア)用指南書	T-Shirt Guide (Rare)
+2578	コスプレ(ノーマル)用指南書	Cosplay Guide (Normal)
+2579	コスプレ(レア)用指南書	Cosplay Guide (Rare)
+2580	ジャケット(ノーマル)用指南書	Jacket Guide (Normal)
+2581	ジャケット(レア)用指南書	Jacket Guide (Rare)
+2582	ショートパンツ(ノーマル)用指南書	Shorts Guide (Normal)
+2583	ショートパンツ(レア)用指南書	Shorts Guide (Rare)
+2584	スカート(ノーマル)用指南書	Skirt Guide (Normal)
+2585	スカート(レア)用指南書	Skirt Guide (Rare)
+2586	スクール(ノーマル)用指南書	School Guide (Normal)
+2587	スクール(レア)用指南書	School Guide (Rare)
+2588	ノンスリーブ(ノーマル)用指南書	Sleeveless Guide (Normal)
+2589	ノンスリーブ(レア)用指南書	Sleeveless Guide (Rare)
+2590	フォーマル(ノーマル)用指南書	Dressy Guide (Normal)
+2591	フォーマル(レア)用指南書	Dressy Guide (Rare)
+2592	ヘッドギア(ノーマル)用指南書	Headgear Guide (Normal)
+2593	ヘッドギア(レア)用指南書	Headgear Guide (Rare)
+2594	帽子(ノーマル)用指南書	Hat Guide (Normal)
+2595	帽子(レア)用指南書	Hat Guide (Rare)
+2596	ミニスカート(ノーマル)用指南書	Mini-Skirt Guide (Normal)
+2597	ミニスカート(レア)用指南書	Mini-Skirt Guide (Rare)
+2598	ユニフォーム(ノーマル)用指南書	Uniform Guide (Normal)
+2599	ユニフォーム(レア)用指南書	Uniform Guide (Rare)
+2600	ロリータ(ノーマル)用指南書	Lolita Guide (Normal)
+2601	ロリータ(レア)用指南書	Lolita Guide (Rare)
+2602	ロングシャツ(ノーマル)用指南書	Long-Sleeved Guide (Normal)
+2603	ロングシャツ(レア)用指南書	Long-Sleeved Guide (Rare)
+2604	ロングパンツ(ノーマル)用指南書	Slacks Guide (Normal)
+2605	ロングパンツ(レア)用指南書	Slacks Guide (Rare)
+2606	コスプレ裁縫のすすめ	Cosplay Sewing Recommendations
+2607	等身大ストプリコスチューム	Life-Sized Striprism Costume
+2608	グランヴァニアのケーキ	"Granvania" Cake
+2609	めいどりーみんのケーキ	"maidreamin" Cake
+2610	ぴなふぉあのケーキ	"PINAFORE" Cake
+2611	USBメモリ	USB Flash Memory
+2612	空のおでん缶	Empty Oden Can
+2613	真空管	Vacuum Tube
+2614	オネエの髪の毛	Lock of Hair
+2615	呪われた電源	Cursed Power Supply
+2616	電球	Light Bulb
+2617	衝撃ポニーステーション	"Shougeki PonyStation" Magazine
+2618	注文の多いマザーボード	Motherboard of Many Orders
+2619	サダコのビデオカード	Sadako's Video Card
+2620	秋葉原のゴミ	Just some trash you picked up. Doing your civic duty\nand keeping the streets clean -- nice job!
+2621	秋葉原が独自に行っている宝くじ。\n運が良ければ１０万円が手に入る。\n１０００円で夢が買えるんだ。安いもんだろ。	A ticket for an Akihabara raffle. If you're lucky, you\ncould win ¥100,000, and it only costs ¥1,000 to pursue\nthat dream. How wonderfully affordable!
+2622	太陽の光から地肌を守る女性の味方。\nこれを塗ればどんなに強い光を受けても大丈夫。\n……汗で流れたり、時間で劣化するので過信は禁物。	An ally for delicate female skin to protect it from the\nsun's harmful rays. Wear this and you're golden...but\nbeware, its effects wear off with sweat and over time!
+2623	缶の中におでんが入っている斬新な商品。\nいたるところにおでん缶の自販機が設置されている。\n食べたエリアにいる間、ちょっとだけ力がわく。	A ready-to-eat can of "oden," a classic Japanese\ncomfort food. Mostly sold in vending machines.\nMakes you a little stronger in the immediate area.
+2624	缶の中にラーメンが入っている風変りな商品。\n麺にはこんにゃくが使用されている。\n食べたエリアにいる間、ちょっとだけ打たれ強くなる。	It's ramen...in a can! The noodles are made from\nkonjak. When eaten, you feel a bit tougher, but only\nas long as you remain in the immediate area.
+2625	鶏肉と野菜を用いて作られたケバブ。\nチリやヨーグルトなどお好みのソースでご賞味下さい。\n食べたエリアにいる間、ちょっとだけ運が良くなる。	A kebab consisting of duck meat and veggies. Serve\nwith some chili or yogurt sauce. When eaten, you\nfeel a bit luckier within the immediate area.
+2626	肉厚なのに柔らかいカツと濃厚ソース、\n新鮮な野菜でつくられた至高のカツサンド。\n食べたエリアにいる間、ちょっとだけ物覚えが良くなる。	Juicy pork cutlet with a rich, thick sauce and fresh\nveggies. When eaten, you feel you can learn a bit\nmore within the immediate area.
+2627	ドライブや残業、徹夜麻雀に深夜の並び……\n戦う人に重宝される刺激の強い飲料水。\n飲んだエリアにいる間、ちょっとだけ何かが良くなる。	Whether it be driving, working overtime, late night\nmahjong or overnight lines, this is a warrior's drink\nthat makes...something good happen within you.
+2628	はぁ、素敵…ですよね？\nそれしか感想の出てこないポストカード。\nなんで買ったんだろう？	*sigh* Is it not...beautiful? No...no, it really isn't.\nBut that's pretty much all it has going for it.\nWhy did I buy this, again...?
+2629	ゴージャスでエレガントでキラキラした\n見ていると目が痛くなってくる版画。\n目の毒だ。早く処分してしまおう。	A woodblock print that's gorgeous and elegant. Maybe\nTOO gorgeous: it shines so much that it makes your\neyes hurt. Seems kinda dangerous! Best to get rid of it.
+2630	この絵画を見ていると癒される。\nと思い込もうとすれば思い込めなくもない絵画。\n場所をとるし、売ってしまおう。	Just looking at this puts you in a relaxing state of mind.\nOr...that's the idea. But it's a total lie. Really, it does\nnothing but take up space. Best just to sell it.
+2631	秋葉原で大人気と噂になっているといわれている\n絵師が描いたらしい原画と思われる？\n怪しさ抜群なのでさっさと売ってしまおう。	A drawing that's rumored to have been done by one of\nAkihabara's most famous artists. Problem is, there's no\nprovenance, and it seems really shady. Best just to sell it.
+2632	ごくごく一部のかなり限られた特殊な人々にのみ、\nこの絵画に秘められている芸術性がわかるらしい。\n二束三文でもいいから売ってしまおう……	Only a select few people can see the true beauty of this\npainting. And you...are not among them. But even if you\nare, it's pretty much worthless, so just get rid of it.
+2633	はんだごてを使用して行う、電子工作の初心者用キット。\n新しい世界にチャレンジだ。\n使ったエリアにいる間、物覚えが良くなる。気がする。	An electronics kit for beginners that focuses on soldering.\nChallenge yourself to learn a new skill! When used, you\nfeel you can learn more within the immediate area. Maybe.
+2634	写真撮影の際に光の調整に使われる。\n折りたたむことができるので持ち運びに便利。\n使ったエリアにいる間、打たれ強くなる。	This is used to adjust the lighting during photo shoots.\nAnd it's foldable, making it easy to carry around.\nWhen used, you feel tougher within the immediate area.
+2635	最新ＯＳのドスパラ限定版。\n使用できるＰＣが限られている分、安価になっている。\n使ったエリアにいる間、恐ろしいほど物覚えが良くなる。	The latest OS exclusively from DOSPARA. Very few\ncomputers can run it, though, so it's pretty cheap. When\nused, you feel you can learn a LOT more within the area.
+2636	必殺技のような名前だが、放射線量を計測する機械。\n測定しながら歩き回ると、様々な物を見つけてしまう。\n使ったエリアにいる間、運が良くなる。	Almost sounds like an attack -- "GEIIIIGEEEER!!" -- but\nreally, it just detects radiation. When used, you feel luckier\nwithin the immediate area.
+2637	眠気を吹き飛ばすために作られた、強い刺激のガム。\n毎日かんでいると、刺激に慣れてきてしまう。\nかんだエリアにいる間、力がわく。気がする。	A strong gum that expunges drowsiness. Chewing it every\nday gets you used to the pungent flavor. When used, you\nfeel stronger within the immediate area. Maybe.
+2638	スマートフォンのオリジナリティーを出すため、\nデコレーションをする際に用いられる改造工具セット。\n使ったエリアにいる間、力がわく。気がする。	A kit that lets you hang even more decorations on your\nsmartphone than can possibly be recommended. Makes\nyou feel a bit stronger within the area. Maybe.
+2639	ロボット工作初心者向けの簡易組み立てキット。\nアニメに出ているようなロボットが作れるわけではない。\n使ったエリアにいる間、物覚えが良くなる。	A kit for amateur robotics enthusiasts. Doesn't let you\nbuild robots like the ones you see in anime, though. When\nused, you feel like you can learn more within the area.
+2640	現在のハイテク技術や、その技術を使って作られた\nロボットの情報などが載っている雑誌。\n読んだエリアにいる間、物覚えが良くなる。気がする。	A magazine that features the latest hi-tech gadgets in\nthe field of robotics. When read, you feel you can learn\nsignificantly more within the area. Maybe.
+2641	一世代前の家庭用ＰＣのＯＳ。\n大人気ＯＳのため、最新版よりも使用者が圧倒的に多い。\n使ったエリアにいる間、かなり物覚えが良くなる。	An outdated OS for home PCs. Popular and ubiquitous,\nso most users prefer it over the new OS. When used,\nyou feel you can learn quite a lot more within the area.
+2642	家庭用ＰＣの最新型ＯＳ。\n一般家庭で使う分には十分な性能を持っている。\n使ったエリアにいる間、恐ろしいほど物覚えが良くなる。	The latest OS for home PCs. It has more than enough\nfeatures for anyone to use. Makes you feel like you can\nlearn A LOT more within the immediate area.
+2643	スマートフォンを落下の衝撃などから守る、\nシリコン製のケース。\n使ったエリアにいる間、打たれ強くなる。気がする。	A silicone case to protect your smartphone from damage.\nWhen used, you feel tougher within the immediate area.\nMaybe.
+2644	アルミ製の最高級のハードケース。\nスマートフォンを落下の衝撃などから守る。\n使ったエリアにいる間、打たれ強くなる。	A hard case made from aluminum. Protects your\nsmartphone from drop damage. When used, you feel\ntougher within the immediate area.
+2645	低周波の電流を体に流して患部を治療する機械。\nあくまでも治療用である。\n使ったエリアにいる間、微妙に打たれ強くなる。	A machine that sends out low electric pulses to heal\nvarious afflictions throughout the body. For medical use\nonly! When used, you feel a bit tougher within the area.
+2646	サビついて動かなくなった鉄に使うと、\nサビを落として、滑りを良くしてくれるスプレー。\n使ったエリアにいる間、運が良くなる。気がする。	When a piece of steel is rusted and simply won't budge,\nthis is the item you want! Makes it good as new.\nWhen used, you feel luckier within the area. Maybe.
+2647	イケメンの絵がプリントされたクッション。\n腕枕をしてくれる形になっているのが特徴。\n使ったエリアにいる間、微妙に打たれ強くなる。	A pillow with an attractive anime man lovingly woven into\nit. Like, just a picture of him, though -- no actual dude!\nWhen used, you feel a bit tougher within the area.
+2648	有名映画の刀の形をしたお箸。\nうまく使うと、敵の攻撃を柔軟に受け流すことができる。\n使ったエリアにいる間、打たれ強くなる。気がする。	A pair of chopsticks that closely resemble weapons from\na popular movie franchise. When used, you feel you can\nlearn more within the area. Maybe. But don't "force" it.
+2649	最初の家庭用ゲーム機と同時に販売されたゲーム。\n理不尽な難易度が特徴で、忍耐力を得ることができる。\n使ったエリアにいる間、物覚えが良くなる。	A game that was released alongside the very first home\nconsole. Known for its brutal difficulty, it teaches patience.\nWhen used, you feel you can learn more within the area.
+2650	レトロゲームの攻略本。\n攻略に全く関係のない、編集者のコラムが載っている。\n読んだエリアにいる間、物覚えが良くなる。気がする。	A strategy guide for a retro game. There's an editor's\ncolumn inside, though it's kind of irrelevant. When used,\nyou feel you can learn more within the area. Maybe.
+2651	アニメキャラクターがプリントされている。\n外観だけではシーツか枕カバーか判別ができない。\n使ったエリアにいる間、何かが良くなる。	It has an anime character printed on it, but what is it?\nBed sheets? A pillow case? When used, you feel as if\nsomething inside of you has increased within the area.
+2652	世界的にヒットしたアニメのキャラが描かれている。\nプレミアが付いており、なかなかお目にかかれない。\n使ったエリアにいる間、微妙に打たれ強くなる。	A "fabric poster" depicting an anime character that's\nreached worldwide status. Not easy to find these days!\nWhen used, you feel a bit tougher within the area.
+2653	人気アイドルグループ「ＡＫＷ」をモチーフにした\n大容量のおまんじゅう。\n買ったエリアにいる間、何かが良くなる。気がする。	Steamed buns filled with bean jam and endorsed by the\npopular idol group AKW. When purchased, you feel some-\nthing inside of you has increased within the area. Maybe.
+2654	人気アイドルグループ「ＡＫＷ」の特典付きＣＤ。\nランダム封入特典の種類がおそろしいほどに存在する。\n使ったエリアにいる間、微妙に何かが良くなる。	A bonus CD from the popular idol group AKW. There's a\nlot of random content on here! Don't these girls get any\nprivacy?! When used, boosts something within the area.
+2655	世界中で大人気のトレーディングカードゲーム。\n猛者になるとカードで拳銃をはじけるようになる。\n使ったエリアにいる間、力がわく。	A card from the world's most popular trading card game.\nIf you become a master, you can deflect bullets with it!\nFor now, it just makes you feel stronger within the area.
+2656	一昔前に販売された携帯ゲーム機。\n空爆に巻き込まれても壊れないほど頑丈にできている。\n使ったエリアにいる間、打たれ強くなる。気がする。	An old portable gaming device from way back when. So\nsturdy that it could survive a nuclear winter intact.\nWhen used, you feel tougher within the area. Maybe.
+2657	ついついジョーカーと言いたくなってしまう掃除機。\n強い吸引力でどんなものでも吸いこんでしまう。\n使ったエリアにいる間、運が良くなる。	One in a pair, but where's the other? Can't have Cyclone\nwithout Joker! One thing's for sure, though, this vacuum\nsucks! When used, you feel luckier within the area.
+2658	様々な国の言葉が簡単に調べることができる。\n一部にはＴＶを視聴できる機種もある。\n使ったエリアにいる間、微妙に物覚えが良くなる。	Lets you look up foreign language words with the touch of\na button, but smartphones have made it kind of obsolete.\nMakes you feel you can learn a bit more within the area.
+2659	制作者が自分の欲望に従い作成した同人誌。\n制作者の趣味嗜好がよくわかる。\n読んだエリアにいる間、物覚えが良くなる。気がする。	A fan-made comic created by someone with some very\nspecific fetishes that he's...clearly not shy about. When\nread, you feel you can learn more within the area. Maybe.
+2660	制作者が気合を入れすぎたため、分厚くなった同人誌。\n読んでいる間、腕が鍛えられているのが実感できる。\n読んだエリアにいる間、微妙に力がわく。	A thick fan comic -- the writer clearly got carried away.\nGood workout for the arm muscles, though! When read,\nyou feel a little stronger within the immediate area.
+2661	最近話題のアニメの主題歌。\n聞くとテンションがハイってやつになる。\n使ったエリアにいる間、力がわく。気がする。	A theme from a recently popularized anime. Pumps you up\njust hearing it! When used, you feel stronger within the\nimmediate area. Maybe.
+2662	アニメイトのみで販売されているはずれ無しのくじ。\nにわかから婦女子、転売ヤーなど多くの人が購入を行う。\n買ったエリアにいる間、何かが良くなる。気がする。	A store raffle ticket where everyone's a winner! A hot\nitem for fangirls and resellers alike. When bought, you feel\nsomething inside of you increase within the area. Maybe.
+2663	最近売り出し中のグラビアアイドルの写真集。\nえっちぃのから芸術的な物まで様々な写真が載っている。\n使ったエリアにいる間、微妙に力がわく。	A photo book of a "gravure" idol that just went on sale.\nIncludes everything from artistic shots to risqué poses.\nWhen used, you feel a bit stronger within the area.
+2664	人気急上昇中のアイドルグループのライブＢＤ。\nライブ演出に定評があり、今もファンが増え続けている。\n使ったエリアにいる間、運が良くなる。	Blu-ray footage of a rising idol group's concert. Likely\nthe first of many to be released, as these girls are going\nplaces! When used, you feel luckier within the area.
+2665	安価で大容量が売りのお菓子。\n食べきれないと知りつつも、ついつい買ってしまう。\n食べたエリアにいる間、何かが良くなる。気がする。	Sweets that are cheap and come in bulk. You can't finish\nthem, but how can you say no? When eaten, you feel\nsomething inside of you increase within the area. Maybe.
+2666	適切な重さに調整し、トレーニングできるダンベル。\nちょっと鍛えただけで、強くなった気になれる。\n使ったエリアにいる間、力がわく。気がする。	Dumbbells that can be adjusted to your exact skill level\nwith removable weights. A little training can go a long way!\nWhen used, you feel stronger within the area. Maybe.
+2667	格闘ゲームに特化したゲームパッド。\nこれを使えば入力の厳しいコンボも入れられる？\n使ったエリアにいる間、微妙に力がわく。	A game pad designed for fighting games. With this, you\ncan totally pull off some crazy combos! When used, you\nfeel a bit stronger within the immediate area.
+2668	ヒーローが変身する際に使うベルト。のおもちゃ。\n腰に巻くと、ついついポーズを決めてしまう。\n使ったエリアにいる間、微妙に何かが良くなる。	A belt that an anime hero uses to transform. Just a toy,\nbut it still makes you want to pose! When used, you feel\nsomething inside of you has increased a bit within the area.
+2669	美少女キャラがプリントされている抱き枕カバー。\n枕に被せる物で、自分が被る物ではない。はず……\n使ったエリアにいる間、打たれ強くなる。気がする。	A slip cover for a body pillow depicting a pretty female\nanime character. For use on pillows, not humans! When\nused, you feel tougher within the area. Maybe.
+2670	一部地域でのみ人気のある地下アイドルのＤＶＤ。\n地下アイドルゆえの勢いのあるパフォーマンスが売り。\n使ったエリアにいる間、微妙に力がわく。	A DVD of an idol with a big underground following -- so\nbig that she's practically mainstream. When used, you feel\na bit stronger within the immediate area.
+2671	人気キャラをデフォルメしたフィギュアシリーズ。\n愛らしい形をしており、見ているだけで心がなごむ。\n使ったエリアにいる間、微妙に打たれ強くなる。	A series of super-deformed miniaturized figurines depicting\na popular anime character. The cuteness is too much to\nbear! When used, you feel a bit tougher within the area.
+2672	猟奇的な事件を題材にした同人のアドベンチャーゲーム。\n人気が出たため、プレミア価格で取引が行われている。\n使ったエリアにいる間、微妙に力がわく。	An indie adventure game based off a bizarre incident. Has\na lot of fans now, so the devs are selling it at a premium.\nWhen used, you feel a bit stronger within the area.
+2673	何十年と続いている戦隊シリーズ初期作品ＤＶＤ。\n王道を作った作品で、今でもファンが多い。\n使ったエリアにいる間、微妙に力がわく。	The first DVD of a "sentai" (hero squad) series that's been\nrunning for several years. Highly influential on pop culture.\nWhen used, you feel a bit stronger within the area.
+2674	アイドルの中で自分が一番推しているメンバーの生写真。\nこの笑顔が見ているとどんどん力が湧いてくる。\n使ったエリアにいる間、力がわく。気がする。	A real photo of an idol group member who seems poised to\ngo solo soon. That smile just warms the cockles of your\nheart! When used, you feel stronger within the area. Maybe.
+2675	ごく一般的な革製の男性用ベルト。\n刀をはじいたり相手を締めあげたりするものではない。\n使ったエリアにいる間、微妙に力がわく。	An ordinary men's leather belt. Not used to parry swords or\nchoke people -- just to hold up your pants. When used,\nyou feel a bit stronger within the immediate area.
+2676	カバンや靴に使用する防水スプレー。\nこれをつけておけばゲリラ豪雨が来ても大丈夫。\n使ったエリアにいる間、打たれ強くなる。気がする。	A spray used to waterproof your bags and shoes. Perfect\nfor those times when you fear you might get very wet.\nWhen used, you feel stronger within the area. Maybe.
+2677	一部のコンビニでのみ販売されている限定ドリンク。\n定価販売のため、割高感が否めない。\n飲んだエリアにいる間、何かが良くなる。気がする。	An exclusive drink sold only at select stores. Unsurpri-\nsingly, it doesn't come cheap. When consumed, you feel\nsomething inside of you increase within the area. Maybe.
+2678	コンビニでのみ販売かつ季節限定のお菓子。\n定価販売のため、少し割高だが味は文句なし。\n食べたエリアにいる間、何かが良くなる。気がする。	Exclusive seasonal sweets sold only at select stores.\nExpensive but delicious! When eaten, you feel something\ninside of you increase within the immediate area. Maybe.
+2679	ゲームを遊びながらお勉強ができるゲームソフト。\n大人から子供まで、幅広い層に支持されている。\n使ったエリアにいる間、微妙に物覚えが良くなる。	A video game designed to teach you while you play.\nFor ages 8-80! I guess old fogeys need not apply? When\nused, you feel you can learn a bit more within the area.
+2680	専用コントローラーが付いているガンアクションゲーム。\n今日から君もエージェント。\n使ったエリアにいる間、微妙に物覚えが良くなる。	A shooting game that comes with a special controller.\nYou are now an agent on a mission! When used, you\nfeel you can learn a bit more within the immediate area.
+2681	キャラクターなどは描かれていない普通のマウスパッド。\nマウスの動きを良くするため机に置かれる。\n使ったエリアにいる間、打たれ強くなる。気がする。	An ordinary mouse pad with an anime character embla-\nzoned on it. Quickly becoming obsolete, so buy while you\ncan! When used, you feel tougher within the area. Maybe.
+2682	家庭用ゲーム機のリモコン型のコントローラー。\n放り投げたり筋肉痛にならないように気をつけよう。\n使ったエリアにいる間、力がわく。気がする。	A remote-shaped controller for a home console. Be sure\nto use the strap or you might break your TV! When used,\nyou feel stronger within the area. Maybe.
+2683	ゲーマーズのみで販売されているはずれ無しのくじ。\nにわかから婦女子、転売ヤーなど多くの人が購入を行う。\n買ったエリアにいる間、何かが良くなる。気がする。	A store raffle ticket where everyone's a winner! A hot\nitem for fangirls and resellers alike. When bought, you feel\nsomething inside of you increase within the area. Maybe.
+2684	人気絵師のイラストをプリントしたお菓子。\n実際にお土産に使うには勇気がいる。\n食べたエリアにいる間、何かが良くなる。気がする。	Sweets with character art from a popular illustrator printed\non the box. An acquired taste? When eaten, you feel\nsomething inside of you increase within the area. Maybe.
+2685	さらわれた娘を取り戻すために戦う元軍人が主人公。\nこの映画を見ると、なんでもできる気になる。\n使ったエリアにいる間、力がわく。気がする。	The main character is a former soldier trying to get back\nhis kidnapped daughter. Watching this makes you feel\nstronger within the immediate area, just like him! Maybe.
+2686	ライブなどで遠くからステージを見るときに使われる。\nスナイパーや野鳥の会の必需品。\n使ったエリアにいる間、微妙に運が良くなる。	Perfect for seeing the stage from the back row, sniping,\nbird-watching or...other things of less repute. When used,\nyou feel a bit luckier within the immediate area.
+2687	実施日未定のイベント参加券がついた写真集。\nイベント実施日までは生きていようという気になる。\n使ったエリアにいる間、微妙に打たれ強くなる。	A photo book with an event ticket for...some unspecified\ndate. I hope I can live long enough to shake this person's\nhand! When used, you feel a bit tougher within the area.
+2688	普通の書店に売っている普通の参考書。\nなぜか秋葉原ではあまり見かけない。\n読んだエリアにいる間、微妙に物覚えが良くなる。	A normal study guide sold at normal bookstores. For some\nreason, you don't see too many of these in Akiba. When\nread, you feel you can learn a bit more within the area.
+2689	液晶画面を保護するためのシート。\n防指紋、防反射、光沢など様々な種類がある。\n使ったエリアにいる間、微妙に打たれ強くなる。	A sheet used to protect LCD screens. Some are glossy,\nbut this one is a special anti-glare type. When used, you\nfeel a bit tougher within the immediate area.
+2690	大きなどんぶりにご飯・牛肉・卵を\nどっさりとのせた強き男たちの料理。\n食べたエリアにいる間、力がわく。気がする。	Cuisine for tough men. It's a big-ass bowl full of rice,\nbeef and eggs. What the hell more do you need?! When\neaten, you feel stronger within the area. Maybe.
+2691	外はカリっと、中はもちもち。\n絶妙な火加減でいためられたチャーハン。\n食べたエリアにいる間、微妙に力がわく。	Made with just the right amount of heat, this fried rice is\nhard on the outside and soft on the inside. When eaten,\nyou feel a bit stronger within the immediate area.
+2692	カレーライスに牛肉を乗せた一品。\nカレーと牛肉のハーモニーが体内のスタミナを引き出す。\n食べたエリアにいる間、力がわく。	Japanese-style curry rice with beef on top. The combi-\nnation of curry and beef brings out your inner stamina\nand makes you feel stronger within the immediate area.
+2693	ご飯や牛肉のほかにピーマンなどの野菜や\n温泉卵を乗せたちょっと辛めな一品。\n食べたエリアにいる間、かなり力がわく。	A medium spicy dish that features rice, beef, bell peppers\nand a soft-boiled egg. When eaten, you feel significantly\nstronger within the immediate area.
+2694	強き男たちの料理、すた丼の塩味版。\n卵の代わりにとろろがついている。\n食べたエリアにいる間、恐ろしいほど力がわく。	A cuisine for hardened, manly men. It's a regular stamina\nbowl, but with a crap-ton of salt and grated yams instead\nof egg. Makes you feel A LOT stronger within the area.
+2695	ピナフォアの食べ物01\n未使用	Food from Pinafore 01\nUnused
+2696	ピナフォアの食べ物02\n未使用	Food from Pinafore 02\nUnused
+2697	ピナフォアの食べ物03\n未使用	Food from Pinafore 03\nUnused
+2698	ピナフォアの食べ物04\n未使用	Food from Pinafore 04\nUnused
+2699	ピナフォアの食べ物05\n未使用	Food from Pinafore 05\nUnused

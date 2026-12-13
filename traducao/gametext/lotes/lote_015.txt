@@ -1,0 +1,150 @@
+2250	明日から頑張る	Try Again Tomorrow
+2251	パントマイム通信	Pantomime Connection
+2252	獣として生きる	Live Like a Beast
+2253	ザ・標準	The Standard
+2254	雫の護符	Shizuku's Rune
+2255	霖のチャーム	Rin's Memento
+2256	志遠のアミュレット	Shion's Amulet
+2257	トーコの厄除け	Tohko's Safeguard
+2258	カティのタリスマン	Kati's Talisman
+2259	妹のお守り	Sister's Good Luck Charm
+2260	地味男の生態	Living as a Plain Man
+2261	散策隠者	The Strolling Hermit
+2262	サイトシーイングへの誘い	Let's Go Sightseeing
+2263	出来る！ビジネスパーソン	I Can Do It!
+2264	ガールズウォーク	Girl's Walk
+2265	メイド礼法	Maidly Mannerisms
+2266	早着替えテクニック集	Guide to Quick Change
+2267	実戦格闘技大全	Encyclopedia of Real Fighting
+2268	燃えよプロレスリング	Burning! Pro Wrestling
+2269	酔拳之王	King of the Drunken Fist
+2270	スマイリーメソッド	The Smiley Method
+2271	誰でも出来るテレキネシス	Telekinesis for the Common Man
+2272	ロマンホラー秘伝説	Secrets & Legends of Romantic Horror
+2273	飛鳥流忍術秘録	Record of Asuka Style Ninjutsu
+2274	古典コミックのススメ	Old Comic That's Supposed to be Good
+2275	ＤＬＣ	DLC
+2276	マーヒネンの呪詛	Maahinen's Curse
+2277	エージェントのブローチ	Agent's Brooch
+2278	蝶のアンクレット	Butterfly Anklet
+2279	チャンピオンベルト	Championship Belt
+2280	頭に乗ったともだち	Friend on Your Head
+2281	肩の上のともだち	Friend on Your Shoulder
+2282	みんな、ともだち	Pervading Friend
+2283	ダミーコメント	Dummy Comment
+2284	悠斗の使用しているメガネ。\n青色光をカットする例のアレらしい。	Glasses worn by Yuto. Apparently, they're one of those\npairs that filters out blue light.
+2285	坂口専務の使用しているメガネ。\n30年近く同じようなデザインのものを\n使用している。	Glasses worn by Managing Director Sakaguchi. He's been\nwearing the same design for nearly 30 years now.
+2286	大きなフレームで視野の広いメガネ。\nただし若干重い。	Glasses with a large frame and a wide range of vision.\nThe trade-off is that they're awfully heavy.
+2287	天使の羽根をイメージして造られたアクセサリ。\nおっさんが着けていてもシュールでしかないので\n可愛い女性に着けてもらいたいところ。	An accessory made to look like a pair of angel wings.\nStill looks weird when a guy wears them, even in this day\nand age, so let's stick with putting them on cute girls, okay?
+2288	悪魔の翼をイメージして造られたアクセサリ。\n着けても空を飛べるわけではない。	An accessory made to look like a pair of demon wings.\nSadly, they do not enable flight.
+2289	リボンと鈴のついた黒猫のしっぽ。\n猫耳と一緒に着けて可愛さ倍増。	A black cat tail with a ribbon and bell attached to it.\nDouble the cuteness by adding cat ears to the mix!
+2290	リボンと鈴のついた三毛猫のしっぽ。\n猫耳と一緒に着けて可愛さ倍増。	A calico cat tail with a ribbon and bell attached to it.\nDouble the cuteness by adding cat ears to the mix!
+2291	黒いチョーカー。\n首元にワンポイントのオシャレを。	A black choker. Super duper fashionable these days.\nWear one and your style will grow three sizes.
+2292	眼が腫れた時などに使用する\n医療用の眼帯。\n着けていても決して中二病などではない。	A medical eye patch used to shield an eye from light, strain\nand dust after it's suffered some form of trauma. Also a\nsurprisingly popular accessory due to its "moe" factor.
+2293	昔の剣豪が着けていたであろう眼帯。\nこれを着けたからと言って剣の腕前が\nいきなり上がったりはしない。	An eye patch worn by Japanese swordsmen. Doesn't\nactually improve your swordsmanship, but it sure does\nlook awesome!
+2294	本日発売のゲームソフト。\n待ちに待った漫画の最新刊。\n初回限定アニメBDに特典のポスター。\nとても夢の詰まったリュックである。	A newly-released video game. The latest comic issue, won\nafter standing in line all day. A limited edition poster given\nto those who preordered an anime BD. It's all inside!
+2295	日差しを遮るためのサングラスと\n病原菌を遮るためのマスク。\n別に両方着けてるからといって有名人とは限らない。	Sunglasses used to protect your eyes from deadly UV rays\nand a surgical-style mask used to keep germs at bay. Both\nare common in Japan, so no worries about standing out.
+2296	威圧感のある見た目のサングラス。\nサングラスが怖いからと言って\n本人も怖いとは限らない。	A pair of highly intimidating-looking sunglasses. Just\nbecause the sunglasses are scary, though, doesn't mean\nthe person wearing them is scary.
+2297	大売り出し中の宣伝のためのたすき。\n安くなった商品を皆様にお届けできれば幸せ。\n自分の給料が上がれば更に幸せ。	A sash worn to promote big sales. What bliss when you\ncan deliver discount products to customers! And what\nbliss when your wages go up due to a job well done...
+2298	「アキバ少女☆ストリプリズム」に登場する\n上級戦闘員のマント。	A replica of a high-ranked soldier's cape from the popular\nseries "Akiba Squad Striprism."
+2299	病原菌を遮るためのマスク。\n立体的で呼吸がしやすく、メイクが\n崩れにくいのも女性にとってはうれしい。	A mask used to protect yourself against germs. Doesn't\ninhibit breathing and doesn't smear your makeup.\nA surprisingly commonplace sight throughout Japan.
+2300	宗牙から渡された妖しげな数珠。\n果たしてその力とは…	Strange beads given by Soga. What power do they hold...?
+2301	鉄製のフレームのメガネ。\nキリッとした印象を相手に\n与えることができる。	A pair of steel-framed glasses. With these, your gaze will be\nso sharp that it can almost slice through your enemies all\non its own.
+2302	非常にレアな限定カラーチヨダンの肩乗り型人形。	A rare color variant of the popular plushie based on the\nfairy Chiyodan from "Akiba Squad Striprism." Designed to\nrest on the shoulder like a pirate's parrot.
+2303	可憐な、オレンジ色の蝶の羽。\n森を自由に舞う、妖精たちの可憐さを思わせる。	A pair of elegant orange butterfly wings. They evoke the\nbeauty of fairies dancing joyously about the forest.
+2304	妖艶で美しい、艶めいた黒い蝶の羽。\n青白い光は、夜の月灯を映したものだと言われている。	A pair of bewitching black butterfly wings. They emit a\npale glow said to be a reflection of the moon's light.
+2305	楽しい気分があふれだす歩き方。\nいい笑顔で両手を大きく振りながらスキップ。	A walk style that just exudes happiness. Swing your\narms and skip with a big smile on your face.
+2306	足を引きずり、首はあらぬ方向を向き……\nターゲットを見つけた瞬間に猛ダッシュ！	Drag your feet and crane your neck awkwardly like the\nundead menace you are! When you spot your target, go\nafter it as fast as you can.
+2307	実社会でのスマートフォン等の画面を\n見つめながらの歩行は大変危険です。\n本行為はゲーム内のみでとしていただけますよう、\nご注意ください。	Note: it's dangerous to walk and check your smartphone\nat the same time. Please don't try this at home.\n(Alternate name: The Douche Walk.)
+2308	反重力の基本部分、足を使わず\n浮いて移動することができる。\n残念ながら浮いたまま戦うには反重力応用編が必要。	Float like a butterfly, sting like a bee! Show those pesky\nlaws of gravity who's boss by NOT FOLLOWING THEM.\n(You'll have to learn to fight without gravity too, though!)
+2309	人と目を合わせるなんて怖い……\n上を見てもいいことないし、もう下を\n見るしかないじゃないか……\nそんな人の歩き方。	It's scary to look people in the eye. Nothing good ever\ncomes from looking up, so just keep watching the ground\nand scuttle on by. Bad advice, but...good walk style?
+2310	思いっきりガラ悪く、恐ろしく\n態度がでかい。\n怖いもの知らずの歩き方。	Pronounced "ya-ku-san." Look tough and swagger about\nwith the mother of all pompous attitudes. You got nothin'\nto fear with this walk style!
+2311	どんなに酔っても歩くことはできる。\n誰から見たってフラフラだが何故か倒れない。\n案外器用な歩き方。	No matter how drunk you are, you can still walk. People\nsee you wobbling about, but somehow or another, you\nnever actually fall. An oddly skillful walking style.
+2312	ピシッとしろと言われても困る。\n背の丸まった歩き方。\n明日からは頑張れる……はず。	Don't tell me to straighten up! I'm gonna arch my back\nand show the world my disdain. Today was a bust, but\ntomorrow's gonna be better. Maybe. Hopefully.
+2313	移動は誰かに連れられるように\n止まるときは壁にぶつかったように。\nパントマイムの修行は辛く厳しい。	Move as if you're being pulled along, and stop as if you hit\na brick wall. Pantomime is surprisingly hard work!
+2314	人間が失ってしまった野生を取り戻そう！\nもっとワイルドに！\nもっとたくましく！	Recover those wild instincts humans have forgotten over\nthe millennia. Become more savage! Become prouder!\nBecome...THE BEAST!!
+2315	標準的な歩き方。\n主人公にはこれが相応しい。	A normal walk. Look up "walk" in the dictionary, and this\nis what you'll see (note: not really!). This is perfectly suited\nto the protagonist of a JRPG.
+2316	雫の持っていた護符。\n雫になりきって歩くことが出来る。	A rune from Shizuku.  Now you can walk just like her.
+2317	霖の持っていたチャーム。\n霖になりきって歩くことが出来る。	A memento from Rin. Now you can walk just like her.
+2318	志遠の持っていたアミュレット。\n志遠になりきって歩くことが出来る。	An amulet from Shion. Now you can walk just like her.
+2319	トーコの持っていた厄除け。\nトーコになりきって歩くことが出来る。	A protective safeguard from Tohko. Now you can walk just\nlike her.
+2320	カティの持っていたタリスマン。\nカティになりきって歩くことが出来る。	A talisman from Kati. Now you can walk just like her.
+2321	妹から貰ったお守り。\n妹になりきって歩くことが出来る。	A good luck charm from your sister. Now you can walk just\nlike her.
+2322	歩き方、走り方、暇のつぶし方。\nどれを見ても大して特徴がない。	The way you walk, the way you run, and the way you kill\ntime... Do they stand out? Do you want them NOT to stand\nout? Then you, my friend, need to live the "plain man" way!
+2323	ひょこひょこと、何かを探す歩き方。\nかと思えば、見えない何かにおびえて走り出す。	You wander about in search of some nebulous goal, when\nall of a sudden AAAAAAAAAHHHHHH ohmygodohmygod\ngotta get out of here run run run RUUUUUUN!!
+2324	遂に来ました秋葉原。\n海外、地方からやって来ていろんなものが珍しい。\nそんな観光客の歩き方。	At long last, you arrive in Akihabara from a foreign land.\nEverything is so different and unique. It's almost too much\nto take in! ...Wanna look like that? Well, now you can.
+2325	出来るサラリーマンは歩き方から違う。\n派手さなどはいらない。\nそんな出来る人の歩き方。	A successful business person has a different way of\nwalking from the rest of us. It's not quirky and it doesn't\nstand out, but it is totally cool and confident.
+2326	可愛く、奇麗に。\nガサツなんてもってのほか。\nそんな女の子の歩き方。	Cute and pretty. No masculinity at all. The girliest walk\nstyle you can possibly imagine.
+2327	どんな時でもにこやかに。\nご奉仕の心も忘れずに。\nそんなメイドさんの歩き方。	No matter what, always smile from the heart.\nAnd remember, you're here to serve! Walk like\na true maid with this style.
+2328	忙しい現代人、着替えなどに時間をかけてはいけない。\nそんな貴方に早着替えテクニック。\nみんなの着替えも手伝ってあげよう。	The modern man has no time to change clothes. So here's\na technique to change as fast as can be. Let's do our part\nand help the world get changed in the blink of an eye!
+2329	闘いの芸術、これまさにマーシャルアーツ。\n技の説明は懇切丁寧に載っている。\n練習して実戦で使ってみよう。	The art of fighting... The art of war. Complex moves\nexplained down to the last detail. Practice them, and use\nthem in your everyday combat situations.
+2330	男の子なら一度は憧れたことが\nあるであろうプロレス技。\nこの本で正しい技の出し方をマスターしよう。\n虎になれ！あと龍とかにも！	As a boy, you were at one point inspired to perform\nwrestling moves. Now, with this book, you can finally\nmaster them! Become a tiger...then, become a dragon!
+2331	流れるような動きから繰り出される強打。\n飲めば飲むほど強くなる酔拳の真髄を見よ！\n(お酒は二十歳になってから！)	A strong attack with smooth, flowing movements. The more\nyou drink, the stronger you get. That is the drunken fist\nway! (Do not try this at home. Underage drinking is illegal,)
+2332	みんなを笑顔にする方法満載！\n絶対に効くくすぐりポイントなどを紹介！\nこれを使ってみんなに笑顔を振りまこう。	This tome is full of ways to make everyone smile! Mostly, it\njust introduces exclusive tickle points. But hey, you can\nstill use this to spread the smiles far and wide!
+2333	テレキネシスは基本を覚えれば誰にでも使えます。\nコップを浮かしたり、フォークを曲げたりなど思いのまま！\nあっ、でも人の服を脱がすなんて\nことに使ってはいけません。	If one learns the fundamentals of telekinesis, anybody can\ndo it. Make a cup float! Bend a fork! Just...please don't use\nit to strip clothing off of other people. I mean, duh, right?
+2334	長期連載中のロマンホラーコミック。\n作中に描かれる勇気や覚悟にハートを震わせよう。	A long-running romance horror comic. Feel the courage\nand resolution of the main couple as they struggle to\nsurvive!
+2335	忍者の秘技について詳しく解説。\n素早い動きに何が隠されているのか\n一挙大公開！	A careful explanation of a ninja clan's secret techniques.\nWhat powers lie hidden in their ancient records? Everything\nis laid bare within these pages!
+2336	今となっては少し古めの漫画。\nしかし今読んでも面白い見どころ満載！\nきっと真似したくなる必殺技が盛りだくさん！	A fairly old comic, but still funny to this day! Maybe you can\nimitate some of the hero's moves -- I mean, why not,\nright? (Disclaimer: Never say or do this in real life.)
+2337	太古の妖精の怨念が具現化した呪詛。\n身に着けた者の無事は保証できない。	A physical manifestation of a curse created by an\nancient fairy's hatred. There's no guarantee of\nsafety when this is equipped.
+2338	かつてこの街で活躍したエージェントが\n身に着けていた蝶のブローチ。	A butterfly brooch that was once worn by an active\nagent in this city.
+2339	涼し気なデザインのアンクレット。\nキュートな蝶があしらわれている。	A stylish anklet with a cute butterfly decoration.
+2340	何のチャンピオンかは不明だが\nとりあえずチャンピオンベルト。\nキミはチャンピオンだ！	A champion's belt, but champion of what?\nWell, at least you're a champion when you wear it!
+2341	頭の上からキミを見守るトモダチ。\nボクハ キミヲ ミテイル ズット。	I'm a friend who'll keep an eye on you from above.\nI'll always, always be watching you.
+2342	肩の上でキミを見守るトモダチ。\nボクハ キミノ トモダチ ダヨ。	I'm a friend who'll keep an eye on you from your shoulder.\nI'll always, always be your friend.
+2343	キミの事をじっと見守るトモダチ。\nキミノ ズノウ ハ\nワレワレ ガ センリョウ シタ。	I'm a friend who'll watch you, always.\nWe h@v3 t@k3N 0v3r y0ur m!Nddddd.
+2344	平凡なスニーカー	Ordinary Sneakers
+2345	雫のミュール	Shizuku's Mules
+2346	霖のパンプス	Rin's Pumps
+2347	志遠のパンプス	Shion's Pumps
+2348	トーコのスニーカー	Tohko's Sneakers
+2349	カティのパンプス	Kati's Pumps
+2350	妹のハイカットスニーカー	Sister's High-Tops
+2351	宗牙のロングブーツ	Soga's Long Boots
+2352	禅夜のオックスフォードシューズ	Zenya's Oxfords
+2353	マスターの草履	Pops' Sandals
+2354	戒斗のスニーカー	Kaito's Sneakers
+2355	悠斗のスニーカー	Yuto's Sneakers
+2356	坂口のビジネスシューズ	Sakaguchi's Business Shoes
+2357	雫のミュール【漆】	Shizuku's Mules [Dark]
+2358	霖のパンプス【皇】	Rin's Pumps [Imperial]
+2359	トーコのスニーカー【活】	Tohko's Sneakers [Fiery]
+2360	カティのパンプス【燈】	Kati's Pumps [Bright]
+2361	志遠のパンプス【真】	Shion's Pumps [Expository]
+2362	妹のハイカットスニーカー【愛】	Sister's High-Tops [Loving]
+2363	タモツの靴	Tamotsu's Shoes
+2364	マヨの靴	Mayo's Shoes
+2365	にわかの靴	Niwaka's Shoes
+2366	黒のロリータパンプス	Black Lolita Pumps
+2367	キュートハイヒールサンダル	Cute High Heel Sandals
+2368	ホワイトビーチサンダル	White Beach Sandals
+2369	グラディエーターサンダル	Gladiator Sandals
+2370	黒のローファー	Black Loafers
+2371	黒のパンプス	Black Pumps
+2372	パープルシューズ	Purple Shoes
+2373	ホワイトシューズ	White Shoes
+2374	赤の下駄	Red Geta
+2375	白のロリータパンプス	White Lolita Pumps
+2376	ゴージャスハイヒールサンダル	Gorgeous Kitten-Heel Sandals
+2377	ピンクビーチサンダル	Pink Beach Sandals
+2378	白のパンプス	White Pumps
+2379	赤のパンプス	Red Pumps
+2380	紫の下駄	Purple Geta
+2381	茶色のロングブーツ	Brown Long Boots
+2382	黒のロングブーツ	Black Long Boots
+2383	歌姫のブーツ	Songstress Boots
+2384	ディーバのブーツ	Diva Boots
+2385	白いスニーカー	White Sneakers
+2386	黒いスニーカー	Black Sneakers
+2387	赤いスニーカー	Red Sneakers
+2388	エナメルシューズ	Enamel Shoes
+2389	紳士靴	Gentleman's Shoes
+2390	白いダービーシューズ	White Derbies
+2391	ミリタリーブーツ	Military Boots
+2392	ライダーブーツ	Rider Boots
+2393	フラットサンダル	Flat Sandals
+2394	草履	Straw Sandals
+2395	青いスニーカー	Blue Sneakers
+2396	ぽたるの靴	Potaru's Shoes
+2397	ぽたみの靴	Potami's Shoes
+2398	そに子の靴	Sonico's Shoes
+2399	スズの靴	Suzu's Shoes

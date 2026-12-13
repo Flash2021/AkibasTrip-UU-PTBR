@@ -1,0 +1,150 @@
+4500	闇妖精の復活	The Dark Fairy's Rebirth
+4501	囚われた雫	Shizuku in Bondage
+4502	夜咬を照らす光	The Nighteaters' Guiding Light
+4503	目的地：「モグラ」　パートナー条件：「カティ」	Destination: MOGRA / Partner Required: Kati
+4504	目的地：「組織アジト」　パートナー条件：「カティ」	Destination: Organization's Hideout / Partner Required: Kati
+4505	お店で使う茶葉が切れていると、カティから買い物に誘われた。\n~cffd700ff「ＵＤ＋」~cffffffff の近くに行きつけのお店があるという。\nカティの買い物に付き合おう。	Kati invited me out shopping for tea leaves. Apparently her\nfavorite shop is near ~cffd700ff[UD+]~cffffffff.\nI'll tag along.
+4506	宗牙はカティの内に眠っていた者の覚醒を促したと言っていたが\nいったい何が起こっているのだろう？\n\nまずは、カティを休ませるため~cffd700ff「モグラ」~cffffffff へ戻ろう。	Soga claimed he awakened an ancient existence sleeping inside\nKati. Just what on earth is going on?\n\nEither way, I need to head back to ~cffd700ff[MOGRA]~cffffffff so Kati\ncan rest.
+4507	モグラに戻りカティを休ませてから、ふと考える。\n宗牙が覚醒させた「古の存在」とは何なのだろう？\nそして、それを目覚めさせる目的とは？\n\nいくら考えても答えは見つからない。\nただ、ただ、カティへの心配と不安が心に募っていった。	After returning to MOGRA and letting Kati rest, I thought\nabout what I'd heard. What was Soga talking about when\nhe mentioned an "ancient existence?" And what's the purpose\nof awakening it?\n\nI've been wracking my brain but can't come up with any answers.\nBesides, all I can think about right now is keeping Kati safe.
+4508	主人公	You
+4509	宗牙	Soga
+4510	坂口	Sakaguchi
+4511	暴走トーコ	Ornery Tohko
+4512	洗脳カティ	Brainwashed Kati
+4513	なし	None
+4514	平凡男性１	Ordinary Guy 1
+4515	平凡男性２	Ordinary Guy 2
+4516	平凡男性３	Ordinary Guy 3
+4517	素朴な男性	Simple Man
+4518	地味男	Quiet Man
+4519	ロン毛オタク	Long-Haired Otaku
+4520	体育会系男性１	Fit Dude 1
+4521	体育会系男性２	Fit Dude 2
+4522	肉食系男性	Man's Man
+4523	キザ男	Pompous Douche
+4524	文系男性１	Liberal Arts Man 1
+4525	文系男性２	Liberal Arts Man 2
+4526	弱男	Wuss
+4527	草食系男性	Pacifist
+4528	チンピラ１	Street Punk 1
+4529	チンピラ２	Street Punk 2
+4530	チャラ男	Playboy
+4531	強面	Not Much to Look At
+4532	アキバ系１	Akiba Fanboy 1
+4533	アキバ系２	Akiba Fanboy 2
+4534	アキバ系３	Akiba Fanboy 3
+4535	アキバ系４	Akiba Fanboy 4
+4536	切れ長男性１	Slit-Eyed Male 1
+4537	切れ長男性２	Slit-Eyed Male 2
+4538	切れ長男性３	Slit-Eyed Male 3
+4539	おじさん１	Middle-Aged Man 1
+4540	おじさん２	Middle-Aged Man 2
+4541	スキンヘッド	Shaved Head
+4542	外国男性	Obvious Foreigner
+4543	温厚な女性１	Kind Lady 1
+4544	温厚な女性２	Kind Lady 2
+4545	温厚な女性３	Kind Lady 3
+4546	清純女性	Purest Maiden
+4547	大和撫子	Traditional Japanese
+4548	文系女性１	Liberal Arts Woman 1
+4549	文系女性２	Liberal Arts Woman 2
+4550	活発な女性１	Life of the Party 1
+4551	活発な女性２	Life of the Party 2
+4552	元気娘	Spunky Babe
+4553	ロックガール	Rocker Girl
+4554	ツンデレ	...With a Heart of Gold
+4555	お嬢さま	Ma'am
+4556	高飛車な女性	Bossy Betty
+4557	ゴージャス	Femme Fatale
+4558	華やかな女性１	Got It Flaunt It 1
+4559	華やかな女性２	Got It Flaunt It 2
+4560	勝気な女性１	Determined Spirit 1
+4561	勝気な女性２	Determined Spirit 2
+4562	姉御肌１	Big Sister Type 1
+4563	姉御肌２	Big Sister Type 2
+4564	ゴスロリ１	Gothic Lolita 1
+4565	ゴスロリ２	Gothic Lolita 2
+4566	ゴスロリ３	Gothic Lolita 3
+4567	おばさん	Middle-Aged Woman
+4568	パンクガール	Punk Chick
+4569	外国女性１	Foreign Tourist 1
+4570	外国女性２	Foreign Tourist 2
+4571	ツインテール	Pretty Pigtails
+4572	アキバ女子	Akiba Fangirl
+4573	スペシャルコラボキャラクター１	Taiyo Tenkawa
+4574	スペシャルコラボキャラクター６	Susanna Hopkins
+4575	スペシャルコラボキャラクター２	Potaru
+4576	スペシャルコラボキャラクター３	Potami
+4577	スペシャルコラボキャラクター４	Dejiko
+4578	スペシャルコラボキャラクター５	Sonico
+4579	雫　２ＰＣ	Shizukuigi
+4580	霖　２ＰＣ	Rinmy Lee
+4581	トーコ　２ＰＣ	Tohken
+4582	カティ　２ＰＣ	Katrus
+4583	志遠　２ＰＣ	Shyan
+4584	妹　２ＰＣ	Little Sistails
+4585	雫　髪変更	Shizuku w/ alt. hair
+4586	霖　髪変更	Rin w/ alt. hair
+4587	トーコ　髪変更	Tohko w/ alt. hair
+4588	カティ　髪変更	Kati w/ alt. hair
+4589	志遠　髪変更	Shion w/ alt. hair
+4590	妹　髪変更	Little Sister w/ alt. hair
+4591	雫　髪変更２ＰＣ	Shizukuigi w/ alt. hair
+4592	霖　髪変更２ＰＣ	Rinmy Lee w/ alt. hair
+4593	トーコ　髪変更２ＰＣ	Tohken w/ alt. hair
+4594	カティ　髪変更２ＰＣ	Katrus w/ alt. hair
+4595	志遠　髪変更２ＰＣ	Shyan w/ alt. hair
+4596	妹　髪変更２ＰＣ	Little Sistails w/ alt. hair
+4597	モグラに戻って早々、カティはマスターからお使いを頼まれた。\nあんなことがあったばかりだというのに、\n皆に心配をかけまいと、カティはお使いを引き受けた。\n\nオレは、カティと共に~cffd700ff「ジャンク通り」~cffffffff に向かうことにした	After returning to MOGRA, Pops asked me to take care of some\nerrands. After what just went down, Kati still insisted on going\nso nobody would be worried for her.\n\nI decided to head to ~cffd700ff[Junk Street]~cffffffff with Kati.
+4598	黒服たちは何とかなったが…、カティを見失ってしまった。\nいったい何が起こっているというんだ？\n\nカティを攫った奴は~cffd700ff「ラジオ会館周辺」~cffffffffの方に行ったみたいだ。\n放っておいたら怒られるかも知れない、早く追いかけなければ。	I was able to take care of those agents somehow... But Kati's\nnowhere to be seen. What's going on here?\n\nIt seems the kidnapper ran towards the ~cffd700ff[Radio Kaikan Area]~cffffffff.\nShe probably won't be happy if I don't go after her, so I better\nhurry.
+4599	襲い掛かってきた黒服たちを撃退する事ができた。\n黒服たちはカティを連れて、~cffd700ff「ラジオ会館周辺」~cffffffffへ向かったようだ。\n早く追いかけて、カティを助け出さなくては。	I was able to take down the attacking agents. Apparently, they\ntook Kati to the ~cffd700ff[Radio Kaikan Area]~cffffffff. She's in trouble,\nso I have to head over there and save her.
+4600	カティをさらった黒服たちは、~cffd700ff「組織アジト」~cffffffffに入って行ったようだ。\nカティを助け出すため、組織アジトに乗り込もう。	The agents who kidnapped Kati apparently went inside the\n~cffd700ff[Organization's Hideout]~cffffffff. I need to get inside\nand save her.
+4601	何とか無事に助け出せたが、カティの顔には疲労の色が見える。\n彼女を休ませる為にも~cffd700ff「モグラ」~cffffffffへ戻ろう。	I rescued Kati, but she's exhausted from the ordeal. I'll return to\n~cffd700ff[MOGRA]~cffffffff so she can get some rest.
+4602	カティが目覚めるまで、しばらく時間がかかりそうだ。\n依頼も溜まっている様なので、依頼をこなしながら\nカティが目覚めるのを待つ事にしよう。	It might be a while before Kati wakes up. I have a backlog of\nrequests, so maybe I can take care of them while I'm waiting.
+4603	カティは大丈夫だと言うが、だいぶ疲弊しているように見える。\n黒服たちはいったい何者なのか、目的は何なのか……？\n今はそんな事を考えていても、何も物事が進まない。\nカティのことは心配だが、今は溜まった依頼を消化しよう。	Even asleep, Kati still looks exhausted. Who were those\nagents and what did they want from her? Well, without any leads\nto follow, there's no point obsessing over it. I'll just have to\nfocus on my work with the Freedom Fighters.
+4604	依頼をこなしていたら、だいぶ時間が経過したようだ。\nカティはゆっくり休めただろうか。\nそろそろ~cffd700ff「モグラ」~cffffffffへ戻ろう。	I managed to kill a lot of time doing requests. Kati should\nbe up by now. I hope she was able to relax for a bit.\nI should head back to ~cffd700ff[MOGRA]~cffffffff.
+4605	自警団活動に集中したことで、少し、心が晴れたような気がする。\nこの街のにぎやかな雰囲気が、心を慰めてくれたのだろう。\n\n今なら、不安な気持ちを隠してカティと話をする事も出来る。	Doing work for the Freedom Fighters helped put my mind at ease.\nThere's no better cure for anxiety than this town's energy.\n\nI feel like I can talk to Kati without putting all my worries on her.
+4606	少し休んだカティの顔色はだいぶ良くなっている。\nマスターに頼まれた依頼のついでに、\n外の空気が吸いたいというカティを連れて~cffd700ff「裏通り」~cffffffffへ向かおう。	Kati looks much better with some rest. Pops had another request\nso I decided to take Kati and head to the ~cffd700ff[Side Streets]~cffffffff.\nShe thinks the fresh air will do her some good.
+4607	裏通りで待っていたのは大師本製薬の坂口だった。\n坂口から明かされたカティの中で起こっている変化に、\nカティ自身、驚きの色を隠す事ができないでいる。\n彼女を落ち着かせるためにも~cffd700ff「モグラ」~cffffffffへ戻ろう。	Sakaguchi from Daishihon Pharmaceuticals was waiting for us on\nthe ~cffd700ff[Side Streets]~cffffffff. Kati was unable to hide her shock after\nhe explained what was happening to her body. We should head\nback to ~cffd700ff[MOGRA]~cffffffff so she can calm down.
+4608	坂口が言っていたことが本当だとしたら、カティの命が危ない。\nしかし同時に、それを信じられないという気持ちも少なからずある。\n\nそれに坂口の誘いに乗るという事は、自警団を裏切る事にもなりかねない。\nいったいどうしたらいいのか。今はまだ、答えを出せずにいる。	If what Sakaguchi said was true, then Kati's life is in danger. But at\nthe same time, there's a part of me that can't believe his words.\n\nOn top of that, if I decide to accept Sakaguchi's offer, it would\nmean betraying the Freedom Fighters. What should I do? I can't\nfind the right answer.
+4609	志遠から、~cffd700ff「秋葉原公園」~cffffffffに来て欲しいと声をかけられた。\n話がしたいと言っているが、いったい何の話なのだろうか？\n坂口の事もあるので気になる。急いで話を聞きに行こう。	Shion asked me to meet her at ~cffd700ff[Akihabara Park]~cffffffff.\nJust what does she want to talk about? It could be about\nSakaguchi, so I should go and find out.
+4610	最近、ヤバくない？	Getting scary out there
+4611	ねえ、秋葉原に潜んでる魔骸者が\n強くなっている気がするんだけど。\n\n何だかヤバくない？	I can't explain it, but it feels like the Synthisters\nhave gotten tougher lately.\n\nDon't tell me you haven't noticed it too...
+4612	雰囲気変わった気がしないか？	Something's off, right?
+4613	KAITO	Kaito
+4614	最近、街の雰囲気が変わった気がしないか？\n\nなんだか、禍々しい雰囲気が増したというか…。\n別に、悪い事とか起こらないよな？	Do you get the feeling the vibe is...wrong lately?\n\nIt's like, some kinda sinister aura or force field\nor something.\nOr maybe I'm just imaginging things...right?
+4615	慎重に行動してくれ	Tread carefully
+4616	近頃、魔骸者の様子が変わったように感じる。\nやつら、裏で計画を立てているのかもしれない。\n\n慎重に行動する様にしてくれ。	The Synthisters we've fought recently seem\ndifferent somehow. They might be up to\nsomething.\n\nKeep your guard up out there.
+4617	何だか心配だよなぁ	Open up, will ya?
+4618	杉山 喜八	Kihachi Sugiyama
+4619	話を聞いても、大丈夫としか言わないし。\n\n何だか、心配だよなぁ。	You keep telling me everything's OK, when\nit's clear there's somethin' going on.\n\nYou got this old man worried, y'know?
+4620	何か隠してない？	You hiding something?
+4621	最近のにぃにの様子はおかしい。\n\n妹に隠し事をするのはよくないことだから、\nにぃには速やかに説明するべし。	You're acting very un-brolike, Brotato.\n\nDon't think you can keep anything from me.\nThe faster you explain what's going on, the\nbetter.
+4622	どういう事なの？	Just what are you thinking?
+4623	あんた、今、何処にいるの？\n自警団を抜けるってどういう事？\n\n何か事情があるにしても、\nちゃんと話をしてからにしなさいよ！\n\nとにかく、あんたの事情とかどうでも\nいいから、すぐに戻って来なさいっ！	Where the hell are you right now?\nAnd what's this crap about leaving the\nFreedom Fighters?\nThere must be something crazy going on\nfor you to act this stupid, but you still owe\nme an explanation!\n\nAnyway, get over yourself and get your ass\nback here NOW!
+4624	やっぱり……。	As expected…
+4625	やっぱり裏切ったのね！\nいつかこんな事になるとは思っていたのよ。\n\nどうせ、大したこと考えてないんだろうから、\nバカな事やめて、戻って来なさい。\n\n今なら一発殴るぐらいで許してあげるから。	So you did betray us!\nI had a feeling you might pull a stunt like\nthis someday.\n\nI'm sure you haven't thought this through, so\nhurry on back and we'll straighten things out.\n\nOne free hit is all I require as payment.\nA generous offer, so don't waste it.
+4626	どうしちまったんだ？	WTF?!
+4627	自警団を抜けるだなんて、いったいどうしちまったんだ？\n今まで築き上げた、オタクとしての友情は偽りだったというのか？\n\nお前の突然の裏切りに、俺は憤りを感じている！\nとにかく何でもいい、返事をしてくれ！	You left the Freedom Fighters? Are you\nfor serious right now? Do our bonds as otaku\nmean NOTHING to you?\n\nI'm real mad right now, if you can't tell.\nDon't leave me on read. Hit me back right\naway!
+4628	何か、事情があるのか？	Is there some bigger issue going on?
+4629	あんな手紙だけ残して出てゆくなんて、\nいったいどうしたんだ？\n何か込み入った事情でもあるのか？\n\n俺達も出来る限り力になる。親身に話を聞いてやるから\n心配せずに戻ってこい。待っているぞ。	You just leaving a letter like that. What's going on? Is there something that you can't tell us?\n\nWe'll do whatever we can to help you. I'll listen to you in a professional manner, so come on back without any worry. I'll be waiting.
+4630	今、どうしてるんだ？	What's going on right now?
+4631	お前だけでなく、\nカティちゃんまで一緒に出てゆくなんて。\n\n詳しく事情を聴きたいところだが、\nお前にも考えがあるんだろう。\n\nだから追及はしないでいてやるが、\nカティちゃんに何かあったら、承知しないからな！	It's not just you, but even Kati left.\n\nI want to know what's actually going on, but I'm sure you have plenty of things on your mind.\n\nSo, I won't dig in any further, but if anything happens to Kati, just know you'll be seeing me again!
+4632	にぃに、応援してるからね。	I'll always cheer you on, bro
+4633	にぃにが自警団を出て行っちゃって寂しいけれど、\nにぃにには、大切な事があるんだよね。\n\n妹は何があっても、にぃにの味方だからね。\n影ながら応援してるよ。	I'm sad that you left the Freedom Fighters but I know you have something real important on your mind.\n\nNo matter what happens, I'll always be on your side. I'll continue to cheer you on from the shadows.
+4634	話がしたいわ。	We need to talk
+4635	自警団を抜けたのね。さっき、モグラに行ったら、\nみんなが落ち込んでいてビックリしたわ。\n\nあなたと話がしたいの。\n少しでいいから時間をちょうだい。	It seems you left the Freedom Fighters. When I went to visit MOGRA, everybody was sad and it threw me off.\n\nI need to talk to you. It won't be long so can I have a bit of your time?
+4636	ダイスキですヨ。	I love you
+4637	あんなことがあった後なので、何だか照れくさいデスね。\n\nセンパイ、ワタシのこと、色々考えてくれてありがとう。\nワタシ、とっても、とってもハッピーです。\n\nセンパイ、ダイスキですよ。	After what just happened, this is a bit embarrassing.\n\nThank you for thinking this much about me. I'm SO, SO happy.\n\nI love you.
+4638	照れくさいが……	This is embarrassing, but…
+4639	こんなメールを出すのも照れくさいのだが……。\n俺達は、かつて敵同士だったが、今は共に戦う事が出来て、\n本当にうれしく思っている。\n\n例え、この戦いが意に沿わない形で終焉を迎えたとしても、\nきっと俺は後悔しないだろう。そんな気がする。	It's a bit embarrassing to send you this text, but… We were once enemies, but after battling alongside you, I'm real glad to be working with you.\n\nEven if this battle ends in a way it wasn't planned, I'm sure I have no regrets. Just what I'm feeling at the moment.
+4640	事情は聴いたわ！	I heard what's going on!
+4641	あんたの事情は、志遠さんから聞いたわ。\n\nあんたとは長い付き合いだったのに気が付けなくてゴメン。\n一人でそんな事、抱え込んでいたなんて全然わからなかった。\n\nでも、何で私達に相談しなかったのよ！　\n今度会ったら、アンタの根性、叩き直してあげるんだから！	I heard everything from Ms. Kasugai.\n\nI'm sorry for not noticing. We grew up together, so it should've been obvious.  I didn't know you were carrying that much weight.\n\nBut, why didn't you talk to us about it?! Next time I see you, I'm gonna fix that habit of yours!
+4642	理解はしたわ。	I understand now.
+4643	考えている事、納得はしていないけれど理解はしたわ。\n下僕がカティの事を、そんなに思っていたなんて……。\n\nでも、そうであっても、ねえさまを裏切った事は許せない。\nねえさまに謝る為にも、自警団に戻ってきなさい！	I don't agree with what you're thinking, but I understand. I didn't know that's how you felt about Kati…\n\nBut, I still won't forgive you for betraying Sis. Come back to the Freedom Fighters, so you can apologize to her!
+4644	すぐに返事をくれ！	Respond now!
+4645	お前の事情は、志遠さんから聞いたぜ。\nそんなに大変な事を一人で抱え込んでいたんだな。\n\n相談してくれなかった事は悲しいが、お前の気持ちもわかる。\n俺とお前の友情は、こんな事じゃ揺るがない。返事待っているぜ！	Ms. Kasugai gave us all the info. To think you were carrying all that weight by yourself.\n\nI'm bummed you didn't ask us for help, but I get how you feel. Our friendship won't be shaken up from this. I'm waiting for your response!
+4646	協力させてほしい。	Let us help.
+4647	俺達が気が付かない内に、そんな事になっていたんだな。\n\n志遠さんから話を聞くまで、事態を把握できなかった事、\n自警団の一員として恥ずかしく思うよ。今からでも遅くないはずだ。\n\n俺達に秋葉原を、カティを守る協力をさせてくれると嬉しい。	So all that happened right under our nose.\n\nI'm really embarrassed as a member of the Freedom Fighters that I couldn't figure out the situation until Ms. Kasugai explained it all.  It's not too late, though.\n\nWe would be happy if you would let us help protect Kati and Akihabara.
+4648	力になってやる！	We got your back!
+4649	カティちゃんがそんな事になっていたなんて、\n志遠さんから話を聞くまで気が付かず、本当にすまなかった。\n\nもし、今からでも力になれる事があるなら言ってくれ。\n絶対に、力になってやるからな。	I didn't know all that was happening with Kati. I heard everything from Shion and I feel bad for not noticing.\n\nIf there's anything I can do to help, just say the word. I'll make sure to give you a hand.

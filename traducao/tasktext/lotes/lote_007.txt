@@ -1,0 +1,250 @@
+1750	え？迷惑？？\n認めたくないものだな、\n若さゆえの過ちというものを。	One does not care to acknowledge the mistakes of one's youth.
+1751	もう若くねえだろ！\nそんな大人、修正してやる！	I hate you adults and your lies!
+1752	タクシーに乗せる	Hail a cab for them. 
+1753	（さて、どうしたものか？）	(Now, what should I do?)
+1754	脱がして酔いを覚まさせることにした	Time for the old 'Strip 'n Sober' tactic!
+1755	酔っぱらいたちと一緒に暴れることにした	Time to kick some drunk ass!
+1756	兄者、戦いは数だよ……	Brother, the battle's about numbers...
+1757	！！\nふ、二人しかいない。	I-it's...just the two of us....!
+1758	説得に成功	You've mastered the art of persuasion!
+1759	酔っ払いたちは千鳥足で帰っていた	The drunkards staggered back home.
+1760	酔っ払いたちはタクシーで帰ることにした	The drunkards decided to go home by cab.
+1761	ぺちゃくちゃ！\nぺちゃくちゃ！	*jibber* *jabber*
+1762	こちらの話がまったく聞こえていない	It seems they're not interested in listening to you. 
+1763	なんやのアンタ、なんか用なん？	Who are you, and what do you want?
+1764	やっと話が通じた……	What should you say, Hero?
+1765	特売の情報を教える	Let them know about a bargain sale nearby.
+1766	とにかく解散させる	Force them to disperse. 
+1767	気は進まないが服を脱がす	Strip them! ...Unfortunately. 
+1768	な、なんやて！	W-what?!
+1769	こんなことしてる場合ちゃう！	You're not even the one in charge!
+1770	大変や、はよういかな！	Oh, no, I gotta go!
+1771	気をそらせることに成功	You've successfully diverted their attention!
+1772	おばちゃんたちは特売へ向かった	The ladies dashed ahead towards the sale.
+1773	歩道の真ん中で話されると邪魔だと説く	Tried to explain how much they're inconveniencing people.
+1774	なんやのアンタ、なんの権利があるの。	Who are you, and what gives you that right?
+1775	道路はみんなの道路やん？	Doesn't this path belong to the people?
+1776	みんなの道路は、どうつこてもええやん。	And since it's the people's path, it shouldn't matter where we stand.
+1777	公衆マナーについて説く	Explain to them the importance of common courtesy. 
+1778	おばちゃんを脱がして対処することにした	You're going to...take their clothes?! Seriously?
+1779	二つ名：「熟女マニア」を獲得した	I've earned the 'Cougar Chaser' title!
+1780	あんた……\nええこというな。	You...do have a point. 
+1781	ほんま、涙でてくるわ……	Your lecture has moved me so...
+1782	おばちゃんら感動したで。	I must agree. That was rather...inspiring.
+1783	おばちゃんたちは去っていった……	They've agreed to block the path no longer.
+1784	ああ？\nタバコを吸うな？	Huh? Don't smoke?
+1785	どこで吸おうが自由だろ。	We should be free to smoke wherever the hell we want.
+1786	どっかいけよ。	Get outta here!
+1787	力づくで止めさせる	Use force.
+1788	喫煙所を教える	Inform them of the local smoking areas.
+1789	マナーを説く	Explain common courtesy. 
+1790	なんだ、やろうってのか。	Huh, you wanna go at it?
+1791	おもしろい、相手になってやらあ。	Good, I needed something more to relieve my stress. 
+1792	自警団だか何だか知らねえが\n後悔させてやるぜ。	I don't care if you're a Freedom Fighter or not. You're gonna regret\nordering us around.
+1793	力づくで止めさせることにした	Looks like you have to use force!
+1794	ああ？\nちぇっ、仕方ねえな。	Huh? Damn, guess I got no choice.
+1795	まあ、行くか。	All right, let's go.
+1796	おい、ちょっと待ってくれよ。	Whoa, hold on just a sec.
+1797	素直に応じてくれた	They willingly cooperated.
+1798	いちいちムカツク野郎だな。	You know, just lookin' at you pisses me off.
+1799	やっちまおうぜ。	Time to bring it, bitch. 
+1800	ああ、ちょうどムシャクシャしてたとこだ。	Man, right when I was gettin' antsy, too. 
+1801	結局、力ずくになってしまった	You've got no choice but to use force!
+1802	え？おじさん何か用？	Huh, you got some business with us?
+1803	なに？邪魔だからどけ？	What? "You're blocking traffic, so please move somewhere else"? 
+1804	うるさいなー。	Shut your trap. 
+1805	いい根性してるじゃん。	You got balls, man.
+1806	通行の邪魔になるだろ	You're in the way of traffic.
+1807	ガキが強がってるんじゃねえぞ	Go back to sucking on your mom's titties, kiddos.
+1808	お金あげるから他所へいきなさい	Here's some money. Now beat it. 
+1809	知ったこっちゃないね。	I don't care.
+1810	オレたちをよければいいんじゃね。	Eh, I see where he's coming from.
+1811	お金くれるんならどいてもいいよ。	Maybe a little fair trade will inspire us to move. 
+1812	おじさんかなりウザいんですけど。	How annoying...
+1813	警察を呼ぶぞ	I'll call the cops on you.
+1814	はあ？何言ってんだこいつ。	Huh? What the hell is he talking about?
+1815	やっちゃいますか。	Let's take him out.
+1816	ブチッと切れたぜ。	This is seriously pissing me off.
+1817	しゃあねえな。	Should we take out the trash?
+1818	力ずくで彼らを追い払うことになった	Guess you should move the little snots by force!
+1819	え？マジ！	Huh? Seriously?!
+1820	４０００円を渡した	I gave away ¥4,000.
+1821	ゲーセンいこうぜ。	Let's hit the arcades.
+1822	彼らを解散させることができた	Looks like everything worked out in the end!
+1823	ってか、おじさん。\n財布にお金が全然ないじゃん。	For real? You got, like, no money in your wallet.
+1824	うわー、悲惨。\n俺たちより持ってねー。	Wow, this is pathetic. Even we have more money than this guy.
+1825	可哀想になってきた。	Well, that's depressing. 
+1826	財布のお金を全て渡した	You handed over all the money you have.
+1827	じゃあ、もーらい。	I'll be taking that!
+1828	おじさん、ありがとねー。	Thanks, dude.
+1829	財布の中がスッカラカン。\nウケる。	There ain't shit in this wallet. Lame. 
+1830	どうにか彼らを解散させることができた	Looks like everything worked out in the end. 
+1831	ちっ、大人げないね。	Tch, real mature.
+1832	おいおい、いきなり警察ですか。	Calling the cops already?
+1833	犯罪行為はしてませんけど～。	It's not like we're doing anything illegal.
+1834	めんどくさいから行こうぜ。	This is dumb. Let's get out of here. 
+1835	高圧的だが、彼らを解散させることができた	You got them to move...by force, anyway.
+1836	お呼び立てして申し訳ありません。	I am terribly sorry for calling you out.
+1837	私どもの葉原観光協会から、\n<last>さんへ是非お願いしたい案件が\nございまして、連絡を差し上げました。	I am here on behalf of the Akihabara Tourist Association, and we\nwould like to ask you, Mr. <last>, for a favor. 
+1838	現在、外国の方への秋葉原イメージアップを\n図ろうというキャンペーンをやっていますが、\nなかなか効果をあげていません。	We are currently working to promote the Akihabara image to other\ncountries. Regrettably, we've seen little success thus far. 
+1839	そこで、<last>さんにお手伝いいただいて\nキャンペーンの効果促進をお願いしようかと\n思っております。	That is why we would like you to hire you to help us spread the word\nof Akihabara, Mr. <last>. 
+1840	どうでしょう、お引き受けしてくれませんか？	How do you feel about such a proposal? Will you accept?
+1841	（この依頼をどうしよう）	(What should I do with this request?)
+1842	えぇ！？やってもらえないのですか？	What?! No?
+1843	そ、そうですか。	I...I see.
+1844	気が変わったら、声をかけて下さい。\nお待ちしてます。	If you should change your mind, please come speak to me. I am willing\nto wait. 
+1845	それでは具体的に何をするのか、\n説明致します。	Then I shall explain what you need to do.
+1846	<last>様には、外国の方の記念撮影のお手伝いを\nして欲しいのです。	I would like you to help take commemorative photos for foreign guests.
+1847	町中で記念撮影をしたがっている外国の方が\nいたら、声をかけて記念撮影をしてあげて下さい。	When you see foreign guests touring the city and taking photographs,\noffer them your assistance. 
+1848	目標としては３人。	Start with helping at least three people. 
+1849	できれば６人お願いしいます。	If possible, six people would be best.
+1850	それではよろしくお願いします。	We have a lot of faith in you. 
+1851	<last>様、お疲れ様です。	Wonderful work, Mr. <last>.
+1852	記念撮影はうまくいっていますか？	How are the commemorative photos coming along?
+1853	まだ、外国の方を見つけられていないようですね。	It seems you haven't met any tourists yet. 
+1854	焦らず、マイペースでお願いします。	It's all right. Take it one step at a time.
+1855	１人の方の記念撮影を手伝ったようですね。	I see that you've helped out one person.
+1856	２人の方の記念撮影を手伝ったようですね。	I see that you've helped out two people.
+1857	この調子でお願いします。	Keep up the pace. You're doing very well. 
+1858	３人の方の記念撮影を手伝ったようですね。	I see that you've helped out three people.
+1859	いちおう最低限の合格ラインです。	This meets our minimum requirement. 
+1860	できれば５人までがんばって欲しいのですが。	If possible, I would like you to help out at least two more people.
+1861	まだ続ける	I'll keep going. 
+1862	もう止める	I'd like to stop now. 
+1863	さすが<last>様。	Very impressive, Mr. <last>.
+1864	それでは引き続きお願いします。	Please, continue. 
+1865	お疲れ様でした。	Fine work, Mr. <last>. 
+1866	ちょっと数は少ないですが、十分アピール\nできたと思います。	The number is a little low, but I still think it will still do nicely. 
+1867	それでは、お約束のお礼をお渡しします。	All right, here is the promised reward.
+1868	ご苦労様でした。	Good job.
+1869	４人の方の記念撮影を手伝ったようですね。	I see that you've helped out four people.
+1870	十分の合格ラインです。	This is more than enough to meet our minimum requirement. 
+1871	まだ続けていただけますか？	Would you like to continue?
+1872	秋葉原をアピールすることができたと思います。	I feel we've made our mark in Akihabara.
+1873	５人の方の記念撮影を手伝ったようですね。	I see that you've helped out five people.
+1874	５人でも十分なのですが、\nやっていただけるなら、６人までお願いしたいです。	Five is splendid, but, if possible, I would like to request that you\nassist one more tourist. 
+1875	本当にお疲れ様でした。	Fantastic!
+1876	６人の方の記念撮影を手伝うことが\nできたようですね。	I see that you've helped out six people.
+1877	二つ名：「アキバの伝道師」を獲得した	I've earned the 'Akiba Snap Shooter' title!
+1878	あ、<last>さん！	Oh, Mr. <last>!
+1879	やはり、秋葉原の発展のことを考えていて\nくださったのですね。	I can see how much you truly care about Akihabara's future. 
+1880	次のキャンペーンの時もよろしくお願いしますね。	I hope you're willing to help us on our next promotion. 
+1881	ハーイ！	Hello!
+1882	アキハバラ、スバラシイネ。	Akihabara, so nice.
+1883	記念撮影をしましょうか	Would you like a commemorative photo?
+1884	トイレはあっちですよ	The bathroom is that way.
+1885	やっぱりやめておく	Eh, forget it. 
+1886	＜声をかけてみる？＞	(Should I ask?)
+1887	オー！\nホントウデスカ！	Oh, you serious?!
+1888	ソレデハ、オネガイシマス！	Then, please, yes!
+1889	タスカリマシタ！\nトーイーレッーーートゥーーー！	Very helpful! BAAATHRRROOOOOOOOM!
+1890	ドウカ、シマシタカ？	How can help you?
+1891	マダデスカー！	You done?
+1892	観光客の写真を上手に撮れた	That was a great shot!
+1893	トレマシタカ？	Good shot?
+1894	ヨイ、シャシンガトレマシタネ！	Yes, looks like very good shot!
+1895	ハロー！	Hello!
+1896	アキハバラ、ミライトシ。	Akihabara is growing metropolis. 
+1897	フィギュアならあっちですよ	Figures are over there.
+1898	マジデスカ！\nホントウデスカ！	Really?! Is true?!
+1899	レッツゴー！！	Let's go!!
+1900	ミンナ、ミライヲイキテンナ！	Everybody want to go future!
+1901	モウイイデスカ？	Are we done?
+1902	ドウ？	How is it?
+1903	モデルガ、イイカラ、イイシャシン！	Model good, so take picture!
+1904	ここが有名なジャンク通りネ。	This is famous Junk Street.
+1905	いっぱい買うヨ。	I'm going to buy lot.
+1906	薄い本はあっちですよ	Fan comics are over there.
+1907	ニホンジン、親切ネ。	Japanese are very nice.
+1908	ではお願いするネ。	Then please.
+1909	ななな、なんですト！？	Wha-wha-whaaat?!
+1910	すぐに買いにイクアルヨ。	I'm going to buy now.
+1911	コレ、ワタシのもの。\nアゲないヨ。	This mine. I won't give.
+1912	ハイ、ショウロンポウ！	Hey, steam buns!
+1913	綺麗に撮れたアルカ？	Were you able to get good picture?
+1914	グッドな写真アルヨ！	Good picture!
+1915	パーツだけかと思ったら、食べ物屋も\n沢山アルネ。	I thought only things to buy, but there is much food, too!
+1916	何を食べるアルネ。	What to eat, I wonder?
+1917	あそこのお店は絶品ですよ	That shop has best food.
+1918	猛烈にお腹が空いて来たアルヨ。	I'm starting to get very hungry.
+1919	すぐに食べたいアルネ。	I want to eat now.
+1920	ハア、朝から食べてなくて\n腹ペコアルヨ。	*sigh* Didn't eat since morning. So hungry.
+1921	キレイに撮るアルヨ。	Take good picture.
+1922	うまく撮れたアルカ？	Take good?
+1923	ココが、ジャンク通り！？	This Junk Street?
+1924	ワンダホーなスペースね。	What great space.
+1925	その先にコスプレショップがありますよ	There's a cosplay shop just up ahead.
+1926	ワンダホー。	Wonderful.
+1927	ゼヒお願いするワ。	Please do.
+1928	オレンジ色の忍者のコスプレ衣装が\nホシイノヨ～。	I want orange ninja and blue headband cosplay!
+1929	レッツ、コスプレイ！	Let's cosplay!
+1930	コスプレショップは、ドコかしら。	Where cosplay shop?
+1931	コスプレしてくればヨカッタワ。	I would be happy if you cosplay.
+1932	トレタかしら？	Did you take?
+1933	ワンダホーな写真ネ！	Wonderful shot!
+1934	こちら側は、ショウワ通り側と違って\n近代的なカンジ。	Compared to Showa Street, this place very modern. 
+1935	オフィスガイなのかしらね。	Is that office guy?
+1936	もうちょっと先に行けばヨドバシですよ	Just a little up ahead is YODOBASHI AKIBA. 
+1937	あら、ウレシイわ。	Oh, great.
+1938	お願いネ。	Please.
+1939	欲しいカデンがいっぱいあるのヨ。	There a lot of house appliance here.
+1940	スイハン、レイゾウコ、ウォシュレット！	Rice cookers, refrigerators, toilets!
+1941	ヨドバシはどこなのかしら？	Where is YODOBASHI AKIBA?
+1942	まだかしラ？	Are we there yet?
+1943	写真はとれたかしラ？	Did you take picture?
+1944	キレイにとれたわネ。\nやっぱりカメラは日本製！	Beautiful. Japanese cameras are best!
+1945	よく来てくれた勇者よ！	Great of you to come, fellow warrior!
+1946	この秋葉原を…いや、\n地球を滅ぼすほどの強力なエウリアンが\n現れたのじゃ。	The mighty Artliens have appeared, and they can destroy Akihabara--\nnay, the EARTH-- with ease.
+1947	ぜひとも対決してヤツラを滅ぼしてほしい。\nそして我が無念を・・・ゲフンゲフン	I want you to do battle and eliminate them. I want you to avenge me...\n*cough* *cough*
+1948	わずかだが謝礼もだそう、\nよろしく頼む。	It may not be much, but I can give you something for the job.\nI'm counting on you.
+1949	なん…じゃと…\nおぉ、この地球はエウリアンどもに\n滅ぼさる運命なのか…。	What...did you say? Oh, is it impossible to avoid the fate of earth's\ndestruction by way of the Artlien race...?
+1950	いやいや、お主を責めるつもりは無い。\n誰とて、あの者たちに立ち向かうのは怯むものじゃ。	No, no, I'm not pressuring you or anything. I'm sure anyone would be a\nlittle afraid to fight against those...things.
+1951	お主の気が変わったら、声をかけてくだされ。	If you're ever up to the challenge, come find me. 
+1952	おぉ、引き受けて下さるのか。	Oh, you're going to accept this quest?
+1953	ヤツラは、秋葉原駅南口のラジオ会館\n周辺で、歩いている通行人に声を\nかけておるはずじゃ。	They're at the Radio Kaikan area, at the south exit of Akihabara Station.\nThey 'talk' to walking passers-by. It's like they sink their alien teeth\nin and refuse to let go until your lifeforce has been completely drained. 
+1954	なんとしてでもヤツラを打ち負かしてくだされ。	Do whatever it takes to defeat them.
+1955	この地球の未来は、そなたの双肩にかかっておる。	This world's future rests on your shoulders.
+1956	よろしくなのじゃ。	Good luck.
+1957	退治してくださったか！	You were able to defeat them?!
+1958	これでエウリアンたちに捕まり、\n夢半ばで散っていた者たちも、\n浮かばれるじゃろうて。	With this victory, those souls that have been captured and devastated\nby the Artliens may now rest in peace.
+1959	では約束の褒美を渡そう。	Now, here's that reward I promised you. 
+1960	しかし、退治したといっても、まだまだ\nエウリアンたちは存在しておるようじゃ。	But, though you've staved them off for now, more Artliens exist out\nthere. They've been watching. Learning. Evolving. 
+1961	お主もこの先、捕まらぬよう気をつけるのじゃぞ。	Be careful, fellow warrior, and I hope you are never caught within\ntheir dirty, vile grasp. 
+1962	フォスゥーのご加護のあらんことを。	May the forest be with you. Because, you know...Mother Earth is\nimportant to us all!
+1963	二つ名：「対エウリアン用ヒト型決戦兵器」を獲得した	I've earned the 'Anti-Artlien Human-Shaped Weapon' title!
+1964	おぉ、お主ほどの人物でもダメじゃったか。	Oh, so even a chosen one such as you can't go up against them.
+1965	やはり予言通りにエウリアン暗黒時代の\n到来ということじゃったか。	It seems the prophecies are true. It's the arrival of the Artliens'\ndark era.
+1966	お主には迷惑をかけたな。	I'm sorry for troubling you.
+1967	少ないが手間賃ということで\n受け取ってくだされ。	It isn't much, but here's something for your efforts.
+1968	手間賃として１０００円を受け取った	[ I received ¥1,000 as a consolation prize. ]
+1969	こんにちは！	Hello!
+1970	うふふ。	Hee hee.
+1971	あなたが噂の<last>さんね。	You must be Mr. <last>.
+1972	エウリアン四天王の一人が倒されたから、\n気になってワナを張っていたのよ。	I was interested in the person who defeated one of the Elite Four\nArtliens, so I set up a trap.
+1973	まさか、こんな簡単に引っかかって\nくれるなんて拍子抜けだわ。	But I'm a little disappointed that you fell for it so easily. 
+1974	アナタが倒した彼女は四天王の中では最弱…	The one you defeated was the weakest of the Elite Four...
+1975	ほんと、彼女ったら私たちの業界の中の面汚しね。	Honestly! She's a disgrace to our industry.
+1976	さあ、オルティー、ラッシュいらっしゃい！	Now... Artie! Sculpy! I choose you!
+1977	さあ、私たちのトリプルセールストークを\n受けるがいいわ！	Use your Triple Sales Talk attack!
+1978	私たちは、そこの画廊で働いている者です。	Hello, hello! We work at the gallery here, and are here to assist you in\npurchasing a priceless memory that will stay with you for the rest of\nyour life. 
+1979	素晴らしい絵画との出会いは奇跡です。	Encountering such beautiful artwork suited for you is rare, wouldn't you\nagree? One could even say it's a miracle! Would you not want to snap\nup the chance to purchase such miracles if you saw it?
+1980	今なら素晴らしい絵画を格安の値段で\nお譲りできますよ！	This is a once in a lifetime opportunity! Now, and only now, we can sell\nyou a wonderful piece of art for a low, low price.
+1981	あなたに幸運をもたらしてくれる絵画です！	We guarantee that fortune will smile upon you just for owning such a\nfine piece!
+1982	ぜひともほしい	I want it.
+1983	ちょっと興味がある	I'm kind of interested...
+1984	＜どうする？＞	(What should I do?)
+1985	いやー話が早い！\nさすがでいらっしゃる！	Now we're talking! No need to worry!
+1986	絶対に買う	I'll buy it!
+1987	やっぱり止めた	I don't want it anymore.
+1988	考えなおす	Let me think about it.
+1989	多くの方がそうおっしゃいます。\nそれだけの価値はありますよ！	Oh, many people say that, which means many people are looking at this\nvery same piece. They dream of our works, just like you. And a dream...\nIt's something you do for yourself, not for others.
+1990	欲しくなってきた	I'm starting to want it...
+1991	立ち去る	See ya. 
+1992	まあ、そう言わずに見るだけでも\n見てださい。	Oh, no need to say that. Come! Just a small moment of your time is all\nI need. 
+1993	英断でございますね！	Great decision! You have the drive to reach for your dreams. 
+1994	さすがはお目が高い。	Naturally, you have impeccable taste, even if it's not framed yet. 
+1995	わかる人にはわかるんです。\nえらい人にはそれがわからんのです！\nオホホホホホ！	But the frames are just for show! The brass doesn't understand things\nlike that! Oh ho ho ho ho ho ho!
+1996	お一人様、ご案内～！	One client, coming through!
+1997	戻ってきた	You went to the back...sucker.
+1998	本当に良いものなんですよ！！\nぜひ私達どもの絵を御覧ください！	These are simply priceless! Please, gaze upon these masterpieces. 
+1999	どうでしたか？\n素晴らしい絵だったでしょう！	How was it? Moving to the soul, are they not?

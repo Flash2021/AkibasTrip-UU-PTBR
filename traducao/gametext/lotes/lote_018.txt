@@ -1,0 +1,150 @@
+2700	ディアステージの食べ物01\n未使用	Food from Dear Stage 01\nUnused
+2701	ディアステージの食べ物02\n未使用	Food from Dear Stage 02\nUnused
+2702	ディアステージの食べ物03\n未使用	Food from Dear Stage 03\nUnused
+2703	ディアステージの食べ物04\n未使用	Food from Dear Stage 04\nUnused
+2704	ディアステージの食べ物05\n未使用	Food from Dear Stage 05\nUnused
+2705	パンチョの食べ物01\n未使用	Food from Pancho 01\nUnused
+2706	パンチョの食べ物02\n未使用	Food from Pancho 02\nUnused
+2707	パンチョの食べ物03\n未使用	Food from Pancho 03\nUnused
+2708	パンチョの食べ物04\n未使用	Food from Pancho 04\nUnused
+2709	パンチョの食べ物05\n未使用	Food from Pancho 05\nUnused
+2710	ゴーゴーカレーのＮｏ．１メニュー。\n一度食べたら、また食べたくなること間違いなし。\n食べたエリアにいる間、何かが良くなる。気がする。	GO!GO!CURRY's most popular item. One bite will never be\nenough! When eaten, you feel something inside of you\nincrease within the immediate area. Maybe.
+2711	ゴーゴーカレーが誇るビッグメニュー。\nロースカツに始まり、数多の揚げ物が盛られている。\n食べたエリアにいる間、何かが良くなる。	GO!GO!CURRY's pride and joy. Starts off with sirloin cutlet\nand piles other fried foods on top of it. When eaten, you\nfeel something inside of you increase within the area.
+2712	総重量２．５キロのゴーゴーカレーが最終兵器。\nこれを食べきった人はまさにワールドチャンピオン。\n食べたエリアにいる間、何かが恐ろしいほど良くなる。	Weighing in at over 5 pounds, this is GO!GO!CURRY's\nultimate weapon. He who finishes this, finishes all! When\neaten, something inside of you increases a LOT.
+2713	ゴーゴーカレーの食べ物04	Food from GO! GO! CURRY 04
+2714	ゴーゴーカレーの食べ物05	Food from GO! GO! CURRY 05
+2715	ラム肉と鴨肉を串焼きにし、ヤキトリ風に仕上げた料理。\n濃厚な旨みが特徴。お手軽に注文することができる。\n食べたエリアにいる間、物覚えが良くなる。気がする。	The deep flavors of lamb and duck intermingle in this\nwonderful, fast dish. When eaten, you feel you can learn\na bit more within the immediate area. Maybe.
+2716	秋葉原で２０年間愛されている伝説のチーズケーキ。\n喫茶店古炉奈の味をぶれずに継承している。\n食べたエリアにいる間、微妙に物覚えが良くなる。	A legendary cheesecake that's been spoken of for 20\nyears in Akihabara. Pride of the Korona Cafe! When eaten,\nyou feel you can learn a bit more within the area.
+2717	錬金された２種類のソースをつけて食べるポテトフライ。\nどちらのソースも甲乙つけがたい。\n食べたエリアにいる間、物覚えが良くなる。	French fries served with two sauces fused together, as\nif through alchemy. No one can say which is better! When\neaten, you feel you can learn more within the area.
+2718	男性の夢がふくらむ至極の一品。\nちなみにシーフード料理である。\n食べたエリアにいる間、かなり物覚えが良くなる。	A dish that speaks to the dreams of all men. Seafood, but\nnot actual mermaid (un...fortunately?). When eaten, you\nfeel you can learn significantly more within the area.
+2719	オーブンで焼き上げたグランヴァニアの名物メニュー。\n注文するとメイドさんが切り分けてくれる。\n食べたエリアにいる間、恐ろしいほど物覚えが良くなる。	Gravania's signature dish. Oven-roasted to perfection and\nhand-cut for you by a very cute maid. When eaten, you\nfeel you can learn a LOT more within the area.
+2720	パセラの食べ物01\n未使用	Food from Pasera 01\nUnused
+2721	パセラの食べ物02\n未使用	Food from Pasera 02\nUnused
+2722	パセラの食べ物03\n未使用	Food from Pasera 03\nUnused
+2723	パセラの食べ物04\n未使用	Food from Pasera 04\nUnused
+2724	パセラの食べ物05\n未使用	Food from Pasera 05\nUnused
+2725	ＡＫＷメンバーが写されたコースターが付いてくる。\nコースター欲しさに注文する人もいるとかいないとか。\n飲んだエリアにいる間、打たれ強くなる。気がする。	Comes with a coaster featuring one of the many AKW\nidols. Some order it just for the coaster! When consumed,\nyou feel tougher within the immediate area. Maybe.
+2726	ライブ前、ライブ後の栄養補給に重宝される、\n甘さ満点のバナナジュース。\n飲んだエリアにいる間、微妙に打たれ強くなる。	Often regarded as a nutritional supplement to be enjoyed\nboth before and after a concert. When consumed, you\nfeel a bit tougher within the immediate area.
+2727	キノコをたっぷりつかった、豚汁うどん。\n料理の見栄えも可愛らしい。\n食べたエリアにいる間、打たれ強くなる。	Pork miso udon with a generous helping of mushrooms.\nLooks oddly very cute, as food goes! When eaten, you\nfeel tougher within the immediate area.
+2728	アボカドクリームソースがかけられたパスタ。\n美しく切りそろえられた食材も魅力的。\n食べたエリアにいる間、かなり打たれ強くなる。	A pasta dish with avocado cream sauce. Every one of\nthe ingredients is beautifully cut. When eaten, you feel\nsignificantly tougher within the immediate area.
+2729	リボンの形をした大きなカツが特徴的なメニュー。\nここ一番の大勝負の前にお勧め。\n食べたエリアにいる間、恐ろしいほど打たれ強くなる。	A special dish featuring pork cutlets shaped like ribbons.\nRecommended only for those with a hefty appetite! When\neaten, you feel A LOT tougher within the immediate area.
+2730	アニメカフェの食べ物01\n未使用	Food from Anime cafe 01\nUnused
+2731	アニメカフェの食べ物02\n未使用	Food from Anime cafe 02\nUnused
+2732	アニメカフェの食べ物03\n未使用	Food from Anime cafe 03\nUnused
+2733	アニメカフェの食べ物04\n未使用	Food from Anime cafe 04\nUnused
+2734	アニメカフェの食べ物05\n未使用	Food from Anime cafe 05\nUnused
+2735	めいどりーみんの食べ物01\n未使用	Food from Maidreamin 01\nUnused
+2736	めいどりーみんの食べ物02\n未使用	Food from Maidreamin 02\nUnused
+2737	めいどりーみんの食べ物03\n未使用	Food from Maidreamin 03\nUnused
+2738	めいどりーみんの食べ物04\n未使用	Food from Maidreamin 04\nUnused
+2739	めいどりーみんの食べ物05\n未使用	Food from Maidreamin 05\nUnused
+2740	MAZERUの食べ物01\n未使用	Food from MAZERU 01\nUnused
+2741	MAZERUの食べ物02\n未使用	Food from MAZERU 02\nUnused
+2742	MAZERUの食べ物03\n未使用	Food from MAZERU 03\nUnused
+2743	MAZERUの食べ物04\n未使用	Food from MAZERU 04\nUnused
+2744	MAZERUの食べ物05\n未使用	Food from MAZERU 05\nUnused
+2745	使用しているＰＣをウィルスから守るソフト。\nＰＣが重くなるが背に腹はかえられない。\n使ったエリアにいる間、打たれ強くなる。	Software that protects computers from viruses. The\ncomputer may become a bit sluggish, but sacrifices must\nbe made. When used, you feel tougher within the area.
+2746	普通のTシャツの脱がし方が書かれており、\n読むとTシャツ(ノーマル)の\n脱衣スキルが少し上がる。	Contains techniques on removing normal T-shirts.\nWhen read, your T-shirt (normal) strip skills will\nslightly increase.
+2747	珍しいTシャツの脱がし方が書かれており、\n読むとTシャツ(レア)の\n脱衣スキルが多く上がる。	Contains techniques on removing unique T-shirts.\nWhen read, your T-shirt (rare) strip skills will\nsignificantly increase.
+2748	普通のコスプレ服の脱がし方が書かれており、\n読むとコスプレ(ノーマル)の\n脱衣スキルが多く上がる。	Contains techniques on removing normal cosplay\noutfits. When read, your cosplay (normal)\nstrip skills will significantly increase.
+2749	珍しいコスプレ服の脱がし方が書かれており、\n読むとコスプレ(レア)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing unique cosplay\noutfits. When read, your cosplay (rare)\nstrip skills will greatly increase.
+2750	普通のジャケットの脱がし方が書かれており、\n読むとジャケット(ノーマル)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing normal jackets.\nWhen read, your jacket (normal) strip skills will\ngreatly increase.
+2751	珍しいジャケットの脱がし方が書かれており、\n読むとジャケット(レア)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing unique jackets.\nWhen read, your jacket (rare) strip skills will\ngreatly increase.
+2752	普通のショートパンツの脱がし方が書かれており、\n読むとショートパンツ(ノーマル)の\n脱衣スキルが少し上がる。	Contains techniques on removing normal shorts.\nWhen read, your shorts (normal) strip skills will\nslightly increase.
+2753	珍しいショートパンツの脱がし方が書かれており、\n読むとショートパンツ(レア)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing unique shorts.\nWhen read, your shorts (rare) strip skills will\ngreatly increase.
+2754	普通のスカートの脱がし方が書かれており、\n読むとスカート(ノーマル)の\n脱衣スキルが少し上がる。	Contains techniques on removing normal skirts.\nWhen read, your skirt (normal) strip skills will\nslightly increase.
+2755	珍しいスカートの脱がし方が書かれており、\n読むとスカート(レア)の\n脱衣スキル大幅に上がる。	Contains techniques on removing unique skirts.\nWhen read, your skirt (rare) strip skills will\ngreatly increase.
+2756	男子学生服の脱がし方が書かれており、\n読むとスクール(ノーマル)の\n脱衣スキルが上がる。	Contains techniques on removing male school\nuniforms. When read, your school (normal) strip skills\nwill increase.
+2757	女子学生服の脱がし方が書かれており、\n読むとスクール(レア)の\n脱衣スキルが少し上がる。	Contains techniques on removing female school\nuniforms. When read, your school (rare) strip skills\nwill slightly increase.
+2758	普通のノンスリーブの脱がし方が書かれており、\n読むとノンスリーブ(ノーマル)の\n脱衣スキルが多く上がる。	Contains techniques on removing normal sleeve-\nless shirts. When read, your sleeveless (normal)\nstrip skills will significantly increase.
+2759	珍しいノンスリーブの脱がし方が書かれており、\n読むとノンスリーブ(レア)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing unique sleeve-\nless shirts. When read, your sleeveless (rare)\nstrip skills greatly increase.
+2760	普通のスーツや礼服の脱がし方が書かれており、\n読むとフォーマル(ノーマル)の\n脱衣スキルが少し上がる。	Contains techniques on removing normal suits.\nWhen read, your dressy (normal) strip skills will\nslightly increase.
+2761	珍しいスーツや礼服の脱がし方が書かれており、\n読むとフォーマル(レア)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing unique suits.\nWhen read, your dressy (rare) strip skills will greatly\nincrease.
+2762	普通のヘッドギアの外し方が書かれており、\n読むとヘッドギア(ノーマル)の\n脱衣スキルが少し上がる。	Contains techniques on removing normal headgear.\nWhen read, your headgear (normal) strip skills will\nslightly increase.
+2763	珍しいヘッドギアの脱がし方が書かれており、\n読むとヘッドギア(レア)の\n脱衣スキルが上がる。	Contains techniques on removing unique headgear.\nWhen read, your headgear (rare) strip skills will\nincrease.
+2764	普通の帽子の脱がし方が書かれており、\n読むと帽子(ノーマル)の\n脱衣スキルが上がる。	Contains techniques on removing normal hats.\nWhen read, your hat (normal) strip skills will increase.
+2765	珍しい帽子の脱がし方が書かれており、\n読むと帽子(レア)の\n脱衣スキルが多く上がる。	Contains techniques on removing unique hats.\nWhen read, your hat (rare) strip skills will\nsignificantly increase.
+2766	普通のミニスカートの脱がし方が書かれており、\n読むとミニスカート(ノーマル)の\n脱衣スキルが上がる。	Contains techniques on removing normal \nmini-skirts. When read, your mini-skirt (normal)\nstrip skills will increase.
+2767	珍しいミニスカートの脱がし方が書かれており、\n読むとミニスカート(レア)の\n脱衣スキルが上がる。	Contains techniques on removing unique\nmini-skirts. When read, your mini-skirt (rare)\nstrip skills will increase.
+2768	普通の仕事着の脱がし方が書かれており、\n読むとユニフォーム(ノーマル)の\n脱衣スキルが多く上がる。	Contains techniques on removing normal uniforms.\nWhen read, your uniform (normal) strip skills will\nsignificantly increase.
+2769	珍しい仕事着の脱がし方が書かれており、\n読むとユニフォーム(レア)の\n脱衣スキルが多く上がる。	Contains techniques on removing unique uniforms.\nWhen read, your uniform (rare) strip skills will\nsignificantly increase.
+2770	普通のロリータ服の脱がし方が書かれており、\n読むとロリータ(ノーマル)の\n脱衣スキルが上がる。	Contains techniques on removing normal lolita\noutfits. When read, your lolita (normal) strip\nskills will increase.
+2771	珍しいロリータ服の脱がし方が書かれており、\n読むとロリータ(レア)の\n脱衣スキルが多く上がる。	Contains techniques on removing unique lolita\noutfits. When read, your lolita (rare) strip\nskills will significantly increase.
+2772	普通の長袖シャツの脱がし方が書かれており、\n読むとロングシャツ(ノーマル)の\n脱衣スキルが上がる。	Contains techniques on removing normal long-\nsleeved shirts. When read, your long-sleeved\n(normal) strip skills will increase.
+2773	珍しい長袖シャツの脱がし方が書かれており、\n読むとロングシャツ(レア)の\n脱衣スキルが多く上がる。	Contains techniques on removing unique long-\nsleeved shirts. When read, your long-sleeved\n(rare) strip skills will significantly increase.
+2774	普通のロングパンツの脱がし方が書かれており、\n読むとロングパンツ(ノーマル)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing normal slacks.\nWhen read, your slacks (normal) strip skills will\ngreatly increase.
+2775	珍しいロングパンツの脱がし方が書かれており、\n読むとロングパンツ(レア)の\n脱衣スキルが大幅に上がる。	Contains techniques on removing unique slacks.\nWhen read, your slacks (rare) strip skills will greatly\nincrease.
+2776	コスプレ裁縫について書かれた本。\n中級者から上級者向けの内容。	A book on needlework in cosplaying. Seems targeted at\nintermediate to advanced cosplayers.
+2777	設定どおりのサイズで作られたストプリのコスチューム。\n細部までこだわって作られた素晴らしい衣装である。	A Striprism costume made to look exactly like the one\nfrom the show. Even the fabric is canonically accurate.
+2778	グランヴァニアのメイドさんの手作りケーキ。\n崩さないように注意して持って帰ろう。	A handmade cake from a Granvania maid. Be careful\nnot to ruin it on the way back!
+2779	めいどりーみんのメイドさんの手作りケーキ。\n崩さないように注意して持って帰ろう。	A handmade cake from a maidreamin maid. Be careful\nnot to ruin it on the way back!
+2780	ぴなふぉあのメイドさんの手作りケーキ。\n崩さないように注意して持って帰ろう。	A handmade cake from a PINAFORE maid. Be careful\nnot to ruin it on the way back!
+2781	５００円で買った安物のUSBメモリ。\nそれでも昔に比べれば大容量。	A cheap USB memory card bought for only ¥500.\nIsn't it amazing how much more memory you can buy\non the cheap now compared to only a few years ago?
+2782	自動販売機でしか買えないレアなおでん缶の空き缶。\n店で販売しているものとは違い、萌え萌えな\nデザインの缶になっている。	An empty can of oden from a vending machine. Unlike\nthe oden cans purchased in stores, this one has a\nreally unique and rather cute design on it.
+2783	安物の真空管。\n日常生活ではなかなか使う機会がない。	A cheap vacuum tube. Not really part of most people's\neveryday lives.
+2784	闘技場の管理人、アントワネットの髪の毛。\nはたしてこれは地毛なのだろうか？	Hair from Antoinette, the battle arena manager.\nSomething about it seems...less than legitimate,\nthough.
+2785	触れてもないのに勝手に切れる\nそんな恐ろしい呪いのかかった電源。	It cuts off at random, without even being touched.\nWhat foul voodoo courses through its circuits?
+2786	LEDの電球。\n長寿命で家計に優しいタイプ。	An LED light bulb. Long-lasting and economical.\nGo green or go home, baby!
+2787	カティが待ち望んでいるゲーム雑誌。\nストプリの限定アイテムが付いてくる。	A gaming magazine Kati looks forward to reading every\nmonth. This month's issue comes with a limited edition\nStriprism item.
+2788	ビデオカードだの電源だのの相性に非常にうるさいマザーボード。\n動けば素晴らしい性能だとのこと。	A motherboard that's awfully particular about what video\ncards and power supplies you plug into it. But if anyone\ncan get it running, whoa baby, it's got some real power!
+2789	ＰＣを起動中にサダコが現れるといわれるビデオカード。\nただ出てきたところでＰＣの中なのだがそれでいいのだろうか？	A cursed video card that causes Sadako to show up on\nscreen when it's installed. Does that mean she's stuck\ninside it, though? Poor creepy hair-faced girl...
+2790	アイテムシステム未定義	Item System Undefined
+2791	お金(<MONEY>円)	Money (¥<MONEY>)
+2792	お金(１００円)	Money (¥100)
+2793	お金(５００円)	Money (¥500)
+2794	お金(１０００円)	Money (¥1,000)
+2795	お金(５０００円)	Money (¥5,000)
+2796	お金(１００００円)	Money (¥10,000)
+2797	<MONEY>円を手に入れた	[Acquired ¥<MONEY>.]
+2798	１００円を手に入れた	[Acquired ¥100.]
+2799	５００円を手に入れた	[Acquired ¥500.]
+2800	１０００円を手に入れた	[Acquired ¥1,000.]
+2801	５０００円を手に入れた	[Acquired ¥5,000.]
+2802	１００００円を手に入れた	[Acquired ¥10,000.]
+2803	「%s」を取得しました	[Acquired %s.]
+2804	「%s」を取得できませんでした	[Unable to acquire %s.]
+2805	「%s」を渡しました	[Handed over %s.]
+2806	使用できません	[Item cannot be used.]
+2807	武器を持っていないと使用できません	[Cannot be used without an equipped weapon.]
+2808	これ以上、強化出来ません	[Cannot upgrade any further.]
+2809	重要アイテムなので捨てられません	[Key items cannot be discarded.]
+2810	報酬として %s 円を受け取りました	[Accepted ¥%s for your troubles.]
+2811	二つ名：「%s」を獲得しました	[Earned a new nickname: %s.]
+2812	「%s」のチラシを受け取りました	[Received a flyer for %s.]
+2813	TOYBOX モードでは、チラシを受け取ることができません。	Cannot receive flyers in Toybox Mode.
+2814	用心棒になってほしい　2	Be My Bodyguard 2
+2815	用心棒になってほしい　2　成功	Be My Bodyguard 2 Success
+2816	用心棒になってほしい　2　失敗	Be My Bodyguard 2 Failed
+2817	バルタザール	Balthazar
+2818	非実在周辺機器？	Non-Existing Peripheral Equipment?
+2819	ダメもとで……	That Can't Be...
+2820	距離を置きたいほど	I Want Nothing To Do With This
+2821	引き受けようか、どうしよう？	Do I Accept Or Do I Decline?
+2822	知ることの不幸	Better Off Not Knowing
+2823	カスパー	Kaspar
+2824	お決まりのパターン	The Usual Pattern
+2825	一応、聞いておこう	Gives New Meaning to the Term "Video Capture"
+2826	知ってはいたか……	Knowing Isn't Owning
+2827	自由人、再来	We Meet Again
+2828	井戸から這い寄るもの	Seven Days
+2829	引き受けるべきか……	Do I Accept Or Do I Decline?
+2830	研究期間１８年？	Researching for 18 Years?
+2831	依頼主の目的は達成されなかった。	The client's request could not be completed..
+2832	緊☆急☆召☆喚	E-MER-GEN-CY ☆ SUM-MON
+2833	目指せ！　メイドマスター！	Aim for the Top! Maidmaster!
+2834	ライバルが現れた	A Rival Has Appeared
+2835	ヤツを倒せと心が叫ぶ	My Heart Screams to Defeat Him
+2836	すべては妹とメイドのために	Everything For My Sister and Maids
+2837	あなたってホント最低のクズね	You're Literally the Scum of the Earth
+2838	妹は王女さま	Sister Is Queen
+2839	 緊☆急☆指☆令	E-MER-GEN-CY ☆ MIS-SION
+2840	ケーキに導かれし者	The Bringer of Cakes
+2841	そうそう崩れるものではない	How Is Cake This Delicate?!
+2842	天空に昇れるケーキ	Cake that Reaches the Heavens
+2843	まだだ、まだ崩さんよ	Never Gonna Give You Up
+2844	幻のケーキ	Legendary Cake
+2845	ケーキは妹に召されるであろう	Let Her Eat Cake
+2846	オレの妹はこんなにわがまま	My Little Sister Can't Be This Selfish
+2847	サイズ、形状は問いません	Size Has No Form
+2848	ポイントゲット	You Remembered
+2849	アキバ名物	Akiba's Specialty

@@ -1,0 +1,150 @@
+1650	白を基調としたゴシック＆ロリータのブラウス。\n紫のリボン越しに覗く素肌がまぶしい。	A white Gothic lolita-style blouse. Designed so that the\nlight glints off of the uncovered patches of skin beyond the\npurple ribbons, drawing the eye.
+1651	白色の女子高生シャツ。半袖。\n赤いネクタイが特徴的。	A short-sleeved, white high school shirt complemented\nby a red necktie.
+1652	半袖白地のセーラー服。\n襟下の青いスカーフが特徴的。	A short-sleeved sailor outfit with an eye-catching blue\nscarf.
+1653	白地の長袖セーラー服。\n襟や胸のリボンなども含め、全体的に\n地味な外見をしている。	A long-sleeved sailor outfit. Has a very classic look to it,\nwith ribbons adorning the collar and chest.
+1654	白地に半袖の小学生のシャツ。\n襟の小さいリボンやベルトがかわいらしい。\n大人が着るといかがわしい。	A white, short-sleeved grade school shirt. The small\nribbons and belts around the collar make its wearer look\nabsolutely precious...provided its wearer is in grade school.
+1655	献血嬢が着る制服。\n痛みの無いよう、丁寧に血を抜いていくその姿は\n天使か悪魔か……	A uniform worn by a blood drive nurse who boasts that she\ncan "drain without pain." Does that make her an angel or\na demon? Either way, hellooooooo, nurse!
+1656	白いシャツの上に着る灰色の女性用スーツ。\n会社員から就職活動中の学生まで、\n広く親しまれている服。	A gray ladies' suit jacket worn over a white shirt. When you\njust want to blend in, this is how you do it.
+1657	黒色の女性用スーツ。\n赤いシャツも相まって、着ている女性の\n自信と情熱がうかがえる。	A black ladies' suit jacket worn over a red shirt. Subtly\nsuggests confidence and passion.
+1658	一点の染みもない白色の女性用スーツ。\n昼食の汚れにご用心。	A white ladies' suit jacket without a single drip, splash or\nspeck of dirt on it. Be careful when going out for lunch.
+1659	女性警察官が着用する制服。夏用。\n腕章やネクタイが特徴的。\nコスプレグッズでは断じてない。	A summer uniform worn by a policewoman.\nIts main features are the armband and necktie.\nNOT for cosplay -- I repeat, NOT for cosplay.
+1660	白と赤の生地で作られた\nキャンペーンガールの衣装。\n高い露出と派手目な色が客を呼び寄せる。	An ad girl outfit in a red and white motif. With its revealing\ndesign and sharp colors, it's sure to attract customers.
+1661	水色の生地で作られた\nキャンペーンガールの衣装。\n背中にスポンサーのロゴが入っている。	A light blue ad girl outfit. Her company logo is printed on\nthe back.
+1662	居酒屋で働く女性用の制服。\n一般従業員用の制服で少し地味。	A waitress uniform for a Japanese bar. Kind of a boring\ndesign, honestly. This is Akiba! You need pizazz here!
+1663	巫女装束。\n白衣の下に赤い着物を着ている。	A shrine maiden outfit consisting of a red kimono over\na white gown.
+1664	学校で女子が着用する水着。	A swimsuit worn during P.E. class at school.
+1665	赤い襟の体操服。\n学校での体育の時間に着用される\n動きやすい服装である。	A red-collared gym outfit. Made from a flexible fabric that\nbreathes extremely well, since its wearer is expected to\nmove around a lot and sweat profusely.
+1666	水色の生地で作られたチアガールの衣装。\n胸元がハート型になっている。	A light blue cheerleader outfit. Shaped like a heart in the\nfront.
+1667	隊員服	A standard-issue military outfit.
+1668	タイトなデザインの赤いチャイナドレス。	A tight, red cheongsam "China dress."
+1669	志遠が着ている白衣。\n何の変哲も無いように見えますが、お高いんですって。	A white coat worn by Shion at work. Doesn't look\nespecially flattering, but apparently costs an arm and\na leg (hopefully not literally!).
+1670	淡く青い生地にアサガオが\n描かれた浴衣。	A traditional Japanese yukata designed with a blue\nmorning glory pattern.
+1671	メイドさんが着用するブラウスで\nピンクと黒を基調としている。\n明るく可愛らしいメイド服。	A blouse worn by maids and dyed in pink and black.\nCute and bright.
+1672	メイドさんが着用する\nブラウスで白と青を基調としている。\nおまじないをしてもらうと天国に行った気になれる。	A white and blue blouse worn by maids. For some reason,\nmaids who wear this are known for telling fortunes. Have\nyours read and you're sure to feel like you're in heaven.
+1673	雫が着ているドットデザインの\nシンプルな白い水着。	A simple, white swimsuit worn by Shizuku. Features a dot\ndesign.
+1674	霖が着ている布面積最少な\n赤い水着。	A red swimsuit worn by Rin. They...didn't have a lot of\nmaterial to work with when they made this one, did they?
+1675	志遠が着ている機能性を重視した\nスポーティーな水着。	A sporty swimsuit worn by Shion. It's apparently state-of-\nthe-art, with lots of unique selling points.
+1676	トーコが着ているフリルのついた\n可愛らしいピンクの水着。	A pink swimsuit worn by Tohko with uncharacteristically\ncute frills on it.
+1677	カティが着ている大胆なデザインの\n緑の水着。	A green swimsuit worn by Kati. It has a rather extravagant\ndesign printed on it.
+1678	妹が着ている普段学校で使う\nスクール水着。	Your little sister's official school-issue swimsuit.
+1679	緑色の生地でできたブラウス。半袖。	A green, short-sleeved blouse. Naming it after a precious\ngem is basically just for effect.
+1680	AKWがライブで使用する衣装。\n青と白をメインにしたカラーリングで\nさわやかな印象。	An outfit worn by a member of the AKW idol group during\ntheir most recent concert. Uses blue and white to give the\nwhole ensemble a fresh, vibrant feeling.
+1681	NMWがライブで使用する衣装。\nピンク生地に豹柄の入った\n明るく派手なデザイン。	An outfit worn by a member of the NMW idol group during\ntheir most recent concert. Its bold pink color gives it a\nparticularly flashy feel.
+1682	「ｍ’ｓ」のキャラクター\n「視宮ぽたる」の着ているコスチューム。	A reproduction of the costume worn by the "m's" store\nmascot, Potaru Shimiya.
+1683	「ｍ’ｓ」のキャラクター\n「視宮ぽたみ」の着ているコスチューム。	A reproduction of the costume worn by the "m's" store\nmascot, Potami Shimiya.
+1684	「ニトロプラス」のライブマスコットガール\n「すーぱーそに子」風のコスチューム。	A costume designed to closely resemble that of the\nofficial NITROPLUS mascot, Super Sonico.
+1685	ゲーム「ユングリング サーガ」に登場する\n「白騎士」の装備をモチーフにしたアーマー。	Armor based off of the White Knight equipment set from\n"Yingling Saga."
+1686	「アキバ少女☆ストリプリズム」で\n桃園スズが変身するピンクリズムの\nコスチューム。	A costume worn by Suzu Touen, a.k.a. Pinkrism from\nthe ever-popular "Akiba Squad Striprism" series.
+1687	「アキバ少女☆ストリプリズム」で\n碧海リリが変身するブルーリズムの\nコスチューム。	A costume worn by Lili Oumi, a.k.a. Sapphrism from\nthe ever-popular "Akiba Squad Striprism" series.
+1688	「アキバ少女☆ストリプリズム」で\n黄澄トウカが変身するイエローリズムの\nコスチューム。	A costume worn by Touka Kisumi, a.k.a. Ambrism from\nthe ever-popular "Akiba Squad Striprism" series.
+1689	黒地の反抗的なロゴの入ったTシャツ。\n着ている人が反抗的とはかぎらない。\nと、思って接したら反抗的なこともある。	A black T-shirt with a rebellious something-or-other\nprinted on it. Does that make the wearer a rebel, though?\nOr is the fear of him being a rebel a self-fulfilling prophecy?
+1690	灰色の袖のロンT。\n胸のハートマークがチャームポイント。	It's really more gray than it is yellow. Its charm lies in the\nheart mark on the chest.
+1691	青い生地のノースリーブ。\n腰のリボンが特徴的。	A blue sleeveless shirt. Gotta love those hip ribbons!
+1692	緑色のハートが描かれたノースリーブ。	A sleeveless shirt with a heart design.
+1693	完全無地の白いポロシャツ。\nカレーうどんなど食べたときには\nシミがついて目立つこと間違いなしだろう。	A plain, white polo shirt. When you eat a hamburger,\neveryone is sure to know. Really, when you eat pretty\nmuch anything, everyone is sure to know.
+1694	緑色のチューブトップ。\n生地の色が明るいため、健康的にも見える。	A green tube top. Its verdant appearance can make you\nfeel alive again.
+1695	ピンク地に黒い縞模様が描かれたチューブトップ。\n高い露出度と派手目な色が\n誘惑的な雰囲気を感じさせる。	A pink tube top with black stripes. Its highly revealing\ndesign and extravagant color scheme are sure to get the\ndrool flowing among onlookers.
+1696	水色の女子高生シャツ。半袖。\n青いネクタイが特徴的。	A light blue, short-sleeved schoolgirl shirt. The blue\nnecktie is a snazzy touch.
+1697	半袖白地のセーラー服。\n襟下の赤いスカーフが特徴的。	A white, short-sleeved sailor uniform. The red scarf\nreally catches the eye.
+1698	黒を基調としたシンプルなデザイン。\n赤いリボンが特徴的。	A simple black design with a red ribbon to top it off.
+1699	紺色の生地に花がデザインされた\n淑やかな浴衣。	A graceful, navy blue traditional Japanese yukata with\nflower designs.
+1700	割とリアルな熊の着ぐるみ。\nこの格好で愛想を振りまいては\n子供は泣くだろう。	A realistic bear costume. Spreading the love while\nwearing this is sure to make the kiddies cry...just as\nyou've always planned...
+1701	三色の横縞が入ったTシャツ。	A tri-color horizontal-striped T-shirt. That's a lot of\nhyphens!
+1702	ゲーム「闇鬼戦記」のキャラクター\n「赤光姫」が描かれたTシャツ。	A T-shirt featuring a print of Shakkou Hime from the\npopular game "Yamioni Senki."
+1703	しばらく洗っていない、薄汚れたパーカー。\n早めに洗えばまだ奇麗になる可能性がある……かも。	A dirty parka that hasn't been washed for a long time.\nWash it now and it might look decent...or it might not.\nA lot of these may be perma-stains.
+1704	電気店の店員が着ている赤いハッピ。\n今日もハッピを着てお客様にお買い得\n商品情報を宣伝している。	A red Japanese-style happi coat worn by electronics store\nemployees when addressing the public. Looks like they're\nreally pushing sales today, so it's time to get happi!
+1705	警官が使用しているベスト。\nケブラー繊維や金属板を縫い合わせ\n刃物を通さないようになっている。	A vest worn by police officers. Embroidered with synthetic\nfibers and metallic plates, it's basically knife-proof (which\nis much more useful than bullet-proof, in Japan).
+1706	緑を基調にした\n軍隊や警察などで使用される、各種装備を\n収納するポーチが多数つけられたベスト。	A green vest used by the military and police. Boasts\nseveral pouches to store important equipment.
+1707	工事や警備を行うときの上着。\n夜間作業を行うこともあるため\n反射チョッキも合わせて着用している。	Outfit worn by guards or construction workers. Since\nthey usually work at night, these will often have reflective\nvests layered on top of them.
+1708	オートバイに乗るときに着用する黒いスーツ。\nライダーが地面にたたきつけられた時に\n身を守るため衝撃や摩擦に強くできている。	A black suit designed for motorcycling. Made tough to\nensure the driver's safety should he or she fall off.
+1709	ネットのアスキーアートで有名になった\nキャラクターが描かれた赤いTシャツ。	A red T-shirt with a popular ASCII art character drawn\non it.
+1710	インドっぽいデザインのTシャツ。\n表にはゾウが壁画のようなデザインで\n描かれている。	A T-shirt with an elephant pictured on the front. Seems\nto be inspired by the art and culture of India.
+1711	白い生地に黒い鳥が\n描かれたTシャツ。	A white T-shirt with a black bird printed on it.
+1712	青いチェックの半袖シャツ。\nズボンにインしているのは基本である。	A blue checkered short-sleeved shirt. Looks best when\ntucked into your pants.
+1713	アフリカンなデザインのシャツ。\nワイルドな雰囲気が漂う。	A shirt with an African design. Not everyday Africa, but\nlike, safari Africa. Feels very wild.
+1714	白い生地に青い水玉模様の入ったシャツ。	A white shirt with blue polka-dots on it.
+1715	黒い生地で作られたドレスシャツ。\nシックでおしゃれな感じを出したいときにどうぞ。	A black dress shirt. For those who just want to look hip\nand sexy all the time.
+1716	赤い生地で作られたドレスシャツ。\n派手に行きたいときにどうぞ。	A red dress shirt. If you ever want to feel wild, this shirt's\nlookin' at you, kid.
+1717	カジュアルなデザインのドレスシャツ。\nおしゃれに気を使う方にオススメ。	A dress shirt that strives not to be...TOO dressy. If you\nwant to be hip, but not TOO hip, this might be the shirt\nfor you.
+1718	多くの会社員が着用するスーツ。\n通常の業務から大事なプレゼンまで\n使えるため重宝される。	Many company employees wear this exact suit. It's hard\nto put a value on something so trendy and ubiquitous.\nPerfect for that all-important business presentation.
+1719	白いシャツにニットベストを着た\n男子高生の制服。\n明るい印象を与える。	A high school uniform with a white shirt and knitted vest.\nLooks very "proper."
+1720	下に赤シャツを着た男子高生の制服。	A high school uniform with a red T-shirt underneath.
+1721	献血員の服装。\nスタッフであることを示すカードを\n首からぶら下げている。	A blood drive worker's uniform. A card signifying that the\nwearer is on staff (and thus has all kinds of crazy\nclearance, most likely!) is hanging around the neck.
+1722	攻撃的なデザインの黒いジャケット。\n描かれたドクロの笑顔が相手を威嚇する。	A black jacket with an aggressive design. The smiling skull\nintimidates opponents so they back off. Because that's\nhow intimidation works, according to otaku like me...
+1723	執事が仕事をするときの正装。\nシャツにベスト、ネクタイに手袋、\nそして主人に対する忠誠心。	A uniform worn by butlers. Shirt, vest, necktie and gloves...\nbut you mustn't forget the most important accessory of\nthem all: utter loyalty to your master.
+1724	手頃な価格で入手できるウインドブレーカー。\n着心地に関しては値段なり。\nなぜかゲーム会社のロゴが入っている。	The cheapest possible windbreaker money can buy. But\nfor the price, there's really nothing wrong with it! Oddly,\nthere's a game company logo printed on this one.
+1725	Rinのファンクラブの会員のみが購入できる\nRinが大きく描かれたＴシャツ	A T-shirt that can only be obtained if you're a member of\nthe Rin Fanclub. A biiiig picture of Rin is printed on it.
+1726	居酒屋で働く女性用の制服。\nベテラン用の制服で奇麗な桜色をしている。\nその姿は看板娘と呼ぶにふさわしい。	A waitress uniform from a Japanese bar. This one is for\nveterans and has a beautiful pink hue to it. Looks so good,\neven the ad girls are jealous.
+1727	巫女装束。\n白衣の下に黒い着物を着ている。	A shrine maiden outfit with a black kimono draped over\nthe basic white gown.
+1728	青い襟の体操服。\n学校での体育の時間に着用される\n動きやすい服装である。	A blue-collared gym outfit. Made from a flexible fabric that\nbreathes extremely well, since its wearer is expected to\nmove around a lot and sweat profusely.
+1729	赤色の生地で作られたチアガールの衣装。\n胸元がハート型になっている。	A red cheerleader outfit. Shaped like a heart in the front.
+1730	タイトなデザインの青いチャイナドレス。	A tight, blue cheongsam, also known as a "China dress."
+1731	黄色の生地で作られたパーカー。\n七分袖。	A yellow, three-quarter sleeved parka.
+1732	灰色の生地で作られたパーカー。\n七分袖。	A gray, three-quartered sleeved parka.
+1733	キャバクラで使われる赤いドレス。\n大きく開いた胸元がセクシー。	A red dress used at hostess clubs. The open chest\nmakes everything more exciting.
+1734	キャバクラで使われる青いドレス。\n大きく開いた胸元がセクシー。	A blue dress worn at hostess clubs. The open chest\nmakes everything more exciting.
+1735	青いゴシックドレス。\n中世貴族のような服装で\n着る時にはコルセットを着用する必要がある。	A blue Gothic-style dress worn by nobles during the\nmedieval era -- which means it requires the use of\na corset.
+1736	赤いゴシックドレス。\n中世貴族のような服装で\n着る時にはコルセットを着用する必要がある。	A red Gothic-style dress worn by nobles during the\nmedieval era -- which means it requires the use of\na corset.
+1737	その名の通り白い色のスクール水着。\nちなみに学校で白いスクール水着が採用されたことはない。	Just as the name implies, it's a white school swimsuit.\nIt should be noted, however, that no school ever issues\nwhite swimsuits.
+1738	「ゲーマーズ」のマスコットキャラクター\n「でじこ」が身につけているコスチューム。	The outfit worn by Dejiko, a.k.a. DiGi Charat, the mascot\nfor GAMERS.
+1739	割とリアルな熊の着ぐるみ。\nただし色はピンク。\nこの格好で愛想を振りまいても\n子供は泣くだろう。	A realistic bear costume, but in pink (because Japan).\nSpreading the love while wearing this will be sure to make\nthe kiddies cry...but they'll be smiling underneath!
+1740	いつ洗ったのかわからない、汚れたパーカー。\nもはや洗った程度ではきれいになることもないだろう。	Who knows when this parka was last washed? It honestly\ndoesn't even look like it CAN be cleaned anymore. The dirt\nand stank has been absorbed into its collective.
+1741	電気店の店員が着ている黄色いハッピ。\n今日もハッピを着てお客様にお買い得\n商品情報を宣伝している。	A yellow Japanese-style happi coat worn by electronics\nstore employees when addressing the public. Looks like\nthey're really pushing sales today, so it's time to get happi!
+1742	紺を基調にした\n軍隊や警察などで使用される、各種装備を\n収納するポーチが多数つけられたベスト。	A dark blue vest used by the military and police. Boasts\nseveral pouches to store important equipment.
+1743	オートバイに乗るときに着用する黄色いスーツ。\nライダーが地面にたたきつけられた時に\n身を守るため衝撃や摩擦に強くできている。	A yellow suit designed for motorcycling. Made tough to\nensure the driver's safety should he or she fall off.
+1744	ネットのアスキーアートで有名になった\nキャラクターが描かれた青いTシャツ。	A blue T-shirt with a popular ASCII art character drawn\non it.
+1745	黒い生地に白い鳥が\n描かれたTシャツ。	A black T-shirt with a white bird printed on it.
+1746	緑色のチェックの半袖シャツ。\nズボンにインしているのは基本である。	A green checkered short-sleeved shirt. Looks best when\ntucked into your pants.
+1747	黒い生地にピンクの水玉模様の入ったシャツ。	A black shirt with pink polka-dots on it.
+1748	賢い人にしか見えない素材で\n作られたスーツ。\n貴方なら見えるでしょう？	A custom suit made from materials that only the wise\ncan see. You can see it, can't you...?
+1749	灰色の生地のスーツ。\n地味な色合いで相手に\nおとなしい印象を与える。	A gray suit. A simple color so as to give your opponent the\n"false" impression that you're super-boring.
+1750	青いシャツにニットベストを着た\n男子高生の制服。\n爽やかな印象を与える。	A high school uniform complemented by a blue shirt and\na knitted vest. Has a rather fresh feel to it.
+1751	下に緑シャツを着た男子高生の制服。	A high school uniform with a green shirt underneath.
+1752	攻撃的なデザインの灰色のジャケット。\n描かれたドクロの笑顔が相手を威嚇する。	A gray jacket with an aggressive design. The smiling skull\nintimidates opponents so they back off. Because that's\nhow intimidation works, according to otaku like me...
+1753	執事長が仕事をするときの正装。\nシャツにベスト、ネクタイに手袋、\nそして主人に対する忠誠心。	A uniform worn by a head butler. Shirt, vest, necktie and\ngloves...but you mustn't forget the most important\naccessory of them all: utter loyalty to your master.
+1754	灰色のウインドブレーカー。\n手ごろではあるがとても地味である。	A gray windbreaker. Does its job but is otherwise\nunremarkable.
+1755	借金取りが着ているスーツ。\n白いスーツで目立つため、取り立てられる側から\n見つかりやすいのではないかとか考えてはいけない。	A suit worn by debt collectors. You'd think the ostentatious\ncolor would make these guys stick out like sore thumbs,\nbut nope! They're like ninja in the night. Somehow.
+1756	ゲーム「軌跡」シリーズに登場するテーマパークのマスコットキャラクター\n「みっしぃ」が描かれたTシャツ	A T-shirt featuring a print of Mishy, the recent Nihon\nFalcom Corporation mascot character seen in the Trails\nand Ys series.
+1757	「衝撃ポニーステーション」のマスコット\n「ポニダン」が描かれたTシャツ。	A T-shirt featuring a print of Ponidan, the mascot for\nShougeki PonyStation magazine.
+1758	「大東京トイボックス」に登場するキャラクター\n「天川太陽」が着ているジャージ。	A jersey worn by Taiyo Tenkawa, a character from the\ncomic "Tokyo Toybox."
+1759	ゲーム「超次元ゲイムネプテューヌ」のキャラクター\n「パープルハート」が描かれたTシャツ。	A T-shirt featuring a print of Purple Heart, a character\nfrom the "Hyperdimension Neptunia" series.
+1760	「アキバ少女☆ストリプリズム」の\n「ピンクリズム」が描かれたTシャツ。	A T-shirt featuring a print of Pinkrism, a character\nfrom "Akiba Squad Striprism."
+1761	劇場版「アキバ少女☆ストリプリズム」の上映を記念して作られた\nストプリの３人が描かれたTシャツ。	A T-shirt featuring a print of the three girls from the\nfilm version of "Akiba Squad Striprism."
+1762	青い生地で作られた白い水玉のワンピース。\n胸元のリボンがチャームポイント。	A blue dress designed with white polka-dots. The ribbon\non the chest gives it character.
+1763	赤い生地で作られた白い水玉のワンピース。\n胸元のリボンがチャームポイント。	A red dress designed with white polka-dots. The ribbon\non the chest gives it character.
+1764	ゆったりとルーズな感じのオフショルダーニット。\n腕がすっぽりと隠れている。	A loose off-shoulder sweater. The arms can be easily\nhidden.
+1765	ゆったりとルーズな感じのオフショルダーニット。\nやや挑発的なカラーである。	A loose off-shoulder sweater. Its color really stands out\nfrom the crowd.
+1766	美声に魅了されそうなコスチューム。\n胸元のネクタイが印象的。	She who wears this can charm anyone with her beautiful\nvoice -- because clothing spurs talent in RPGs!\nBoasts a cute little necktie for added appeal.
+1767	美声に魅了されそうなコスチューム。\n袖口の意匠が特徴的。	She who wears this can charm anyone with her beautiful\nvoice -- because clothing spurs talent in RPGs!\nBoasts a unique sleeve design.
+1768	「げんしけん－二代目－」に登場する\n「スザンナ・ホプキンス」が着ていたワンピース。	A dress worn by Susanna Hopkins from the popular\n"Genshiken -Second Generation-" series.
+1769	カレーショップ「ゴーゴーカレー」の\n男性用オフィシャルTシャツ。\nゴリラがキュート。	A men's official T-shirt from the "GO!GO!CURRY"\nJapanese-style curry house. What a cute gorilla!
+1770	汎用コラボ男性店員ポロシャツ	A men's polo uniform for a scrapped collaboration.
+1771	カレーショップ「ゴーゴーカレー」の\n女性用オフィシャルTシャツ。\n黄色の生地が食欲を刺激する。	A ladies' official T-shirt from the "GO!GO!CURRY"\nJapanese-style curry house. What a cute gorilla!
+1772	汎用コラボ女性店員ポロシャツ	A ladies' polo uniform for a scrapped collaboration.
+1773	「デニム岡山」謹製のロングシャツ。\n背面の主張が激しい。	A carefully produced long-sleeved shirt by\nOkayama Denim. Be sure to check out the back!
+1774	ごく普通のバスタオル。\n何故だか無性にコーヒー牛乳を飲みたくなる。	An ordinary bath towel. It's not about how it's made,\nthough, but where it's been...
+1775	青いシャツに白いニットベストを着た\n男子高生の制服。\n健やかな印象を与える。	A high school uniform with a blue shirt and a white\nknitted vest. Makes its wearer look proper and studious.
+1776	「衝撃ポニーステーション」をイメージした限定水着。\n電撃を放てそうだが、そんなことはない。	A limited edition swimsuit customized on behalf of\nShougeki PonyStation magazine. Man, you guys have good\ntaste!
+1777	妹のお気に入りパジャマの上着。\n肌触りが優しく、素材も軽くて着やすい。\n安眠を促してくれる。	The upper half of your sister's favorite pajama suit. Feels\nsoft and warm on the skin and is practically light as a\nfeather. A good night's rest awaits you in this, for sure!
+1778	非常にレアなブラウス。\nリボンがフェミニン。	A hard-to-find blouse with an added touch of femininity\nfrom the attached ribbon.
+1779	「アキバ少女☆ストリプリズム」で\n赤咲フーラが変身するレッドリズムの\nコスチューム。	An outfit worn by late addition character Hula Akasaki\nafter she transforms into the mighty Rubrism in the popular\n"Akiba Squad Striprism" series.
+1780	タモツが着る、青地に白ラインのシャツ。\n折った袖口が特徴的。	A blue shirt with a white stripe worn by Tamotsu.\nThe distinct feature on this shirt are the rolled cuffs.
+1781	マヨが着る、えんじ色のジャージ。\n襟、袖口、裾の黄色がアクセント。	A dark red tracksuit worn by Mayo. The yellow collar, cuffs, and\nhem accent the outfit.
+1782	にわかが着る、白いパーカー。やや大きめ。\n帽子と合わせた裾のパンダ柄が可愛い。	A white hoodie worn by Niwaka. It's slightly oversided. The panda\npattern on the hem combined with the hat is a cute touch.
+1783	森に住む妖精の戦装束。\n静寂の森に住むという木々の精霊たちの加護を受けており、\nあらゆる攻撃から身を守る事が出来ると言われている。	Battle garb worn by forest fairies, it carries a blessing from\ntree spirits that protects the wearer from all attacks.
+1784	邪悪な念に憑りつかれた妖精が人を拘束するため作った着衣。\n呪詛によって生み出されたレザーで出来ており、\n対象者の肉体だけでなく、その心さえも拘束してしまう。	These shackles are the dark work of corrupted fairies, forged\nspecifically to restrain humans. The cursed leather holds not\njust the body in bondage, but the heart as well.
+1785	AKIBA'S TRIPのヒロイン 文月瑠衣が\n身につけていたコート。\nコートは強い日差しから身を守れる様、\n裏地には遮光処理が施されている。	A coat worn by Rui Fumizuki, the heroine from\nAkiba's Trip: Hellbound and Debriefed. In addition to\nprotecting from the harsh sunlight, it's also embedded\nwith light shielding materials.
+1786	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田瀬那のブラウス。\n可愛さ、清楚さを感じさせながらも\nシンプルなデザイン。	A blouse worn by Sena Kitada, a member of Akihabara's\nfamous idol group, Dirty Bloody Princess, a.k.a. DBP.\nIt's simple, but there's no denying it's adorable and clean.
+1787	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田舞那のブラウス。\n爽やかさ、クールさを感じさせながらも\nシンプルなデザイン。	A blouse worn by Mana Kitada, a member of Akihabara's\nfamous idol group, Dirty Bloody Princess, a.k.a. DBP.\nIt has a simple design that's also fresh and cool.
+1788	正統派メイドカフェ「エディンバラ」の\nメイド長 サラのブラウス。\n繊細なレースが施された品性を感じさせる。\n胸のコサージュは手製である。	A blouse that belonged to Sara, the chief maid from\nEdinburgh, the orthodox maid café. The delicate lacings\nis on point. Interestingly enough, the corsage is handmade.
+1789	よくあるジーンズ	Everyday Jeans
+1790	雫のワンピース(下)	Shizuku's Dress (Bottom)
+1791	霖のアイドルスカート	Rin's Idol Skirt
+1792	志遠のオーダーメイドパンツ	Shion's Custom-Made Pants
+1793	トーコのサイクルパンツ	Tohko's Cycling Shorts
+1794	カティのメイドスカート	Kati's Maid Skirt
+1795	妹のスカート	Sister's Skirt
+1796	宗牙のロングパンツ	Soga's Slacks
+1797	禅夜のロングパンツ	Zenya's Slacks
+1798	マスターのハーフパンツ	Pops' Shorts
+1799	戒斗のスリークォータージーンズ	Kaito's Three-Quarter Jeans

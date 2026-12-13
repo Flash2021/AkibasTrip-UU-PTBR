@@ -1,0 +1,16 @@
+# 09302832.bin JP 5E706D5E.bin
+0	Protagonista(pensamento)	65535	（……ん、朝……か……）	(...Rrrg... Mor...ning...)
+1	Protagonista(pensamento)	65535	（……）	(...)
+2	Protagonista(pensamento)	65535	（起きたら夢だった……\nっていうのを期待してたんだけどな……）	(I half expected to wake up and find that this whole thing\nwas just a dream. But no such luck, I guess!)
+3	Shizuku	3647	……起きた？	...Are you up?
+4	Shizuku	3650	起きたばかりでごめんなさい。このあたりで安全な場所はないかしら？	I'm sorry to ask this first thing in the morning, but do you\nknow of any safe havens in the area?
+5	Shizuku	3653	あまり街中を無意味にうろついても仕方がないから……	We won't accomplish anything by wandering aimlessly\nthrough the streets, after all.
+6	Shizuku	None	できれば静かなところがいいのだけど、そんな場所はない？	I'd prefer someplace quiet where we can regroup, but\nanywhere is fine as long as it's secure.
+7	Shizuku	None	アキバ自警団のアジトへ行くか？	How about the Akiba Freedom Fighters' HQ?
+8	Shizuku	None	自警団のアジト「モグラ」へ行こう！	Let's go to MOGRA, the Freedom Fighters' HQ.
+9	Shizuku	None	モグラっていうゲームバーがおススメだ。	I know this great game bar called MOGRA...
+10	Shizuku	3657	アキバじけいだん……	Akiba...Freedom Fighters...?
+11	Shizuku	3659	もぐら……？	MOGRA...?
+12	Shizuku	3661	あまり静かそうに思えないんだけど、仕方ないわ……	That doesn't sound quiet at all, but I suppose it's as good\na suggestion as any.
+13	Shizuku	3663	じゃあ、案内してくれるかしら？	...All right, then. Will you show me the way?
+14	Protagonista(pensamento)	65535	（まずは秋葉原駅の電気街口に行くか）	(First, we should head for the Electric Town exit at\nAkihabara Station.)

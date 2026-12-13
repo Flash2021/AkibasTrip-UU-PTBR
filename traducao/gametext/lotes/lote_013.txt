@@ -1,0 +1,150 @@
+1950	水色の生地で作られた\nキャンペーンガールのスカート。\nベルトに星マークが付いている。	An ad girl skirt in light blue. There's a star mark on the belt.
+1951	極めて薄手の生地で\n作られている赤いスカート。	A red skirt made from lightweight fabric.
+1952	紺の生地で作られたスカート。	Nothing unique about it aside from the color. It's just...\na skirt. Plain Jane all the way.
+1953	灰色の生地で作られたスカート。	Nothing unique about it aside from the color. It's just...\na skirt. Plain Jane all the way.
+1954	黒い生地に赤や白の花がデザインされた\nレトロな雰囲気のスカート。\n履きこなすのはなかなか難しい。	A black, retro-styled skirt with red and white flower\ndesigns. Certainly eye-catching, but a few decades out\nof style!
+1955	居酒屋で働く女性用の制服。\n一般従業員用の制服で少し地味。\n服が汚れないよう前掛けが付いている。	A waitress uniform from a Japanese bar. Fairly benign by\nanyone's standards. There's an apron in the front to keep\nthe uniform itself from getting dirty.
+1956	婦警さんが履いているスカート。\nスカートが正装ではあるが\n外勤の場合はズボンの場合もある。	A skirt worn by policewomen. Skirts are part of the official\ndress code for the force, but some women elect to wear\npants instead.
+1957	淡く青い生地にアサガオが\n描かれた浴衣。	A traditional Japanese yukata decorated with blue morning\nglory designs.
+1958	黒を基調としたゴシック＆ロリータのスカート。\n正統派のおもむきが感じられる。	A black Gothic lolita skirt. Has a certain calculated\nelegance to it.
+1959	白を基調としたゴシック＆ロリータのスカート。\n清純な印象を見るものに与える。	A white Gothic lolita skirt. Gives a clean, pure impression\nof the wearer.
+1960	緑色の生地で作られたスカート。	Nothing unique about it aside from the color. It's just...\na skirt. Plain Jane all the way.
+1961	紫を基調とした一般的なメイドスカート。\nメイドさんたちの戦闘服でもある。	A purple maid skirt. Part of a maid's official "battle gear."
+1962	薄い緑を基調とした一般的なメイドスカート。\nこのスカートを履いたメイドさんをみると\n心にやさしい気持ちが萌えてくる。気がする。	A green maid skirt. When you see a maid wearing\nthis, the kind and nurturing feelings within your heart\nwill begin to bloom. Or so they say.
+1963	水色を基調とした一般的なメイドスカート。\nこのスカートを履いたメイドさんをみると\n心の汚れが落ちていく。気がする。	A light blue maid skirt. When you see a maid wearing\nthis, the corruption within your heart will begin to fade.\nOr so they say.
+1964	メイドさんが\n着用するスカートで黒と白を基調にしている。\n欧州の風を感じることができる。	A black and white skirt for a maid. Has a very European\nlook to it.
+1965	メイドさんが着用するスカートで\nピンクと黒を基調としている。\n明るく可愛らしいメイドスカート。	A pink and black skirt worn by maids. Cute and dainty.
+1966	女性用のデニムパンツ。\n汎用性が高くいろいろな服に合う。	Ladies' denim pants. A versatile choice that matches just\nabout anything.
+1967	灰色の女性用パンツ。\n会社員から就職活動中の学生まで、\n広く親しまれている。	Ladies' gray pants. For use on the job hunt, then continued\nuse in the office. When you just want to blend in, this is\nhow you do it.
+1968	黒色の女性用パンツ。\nピシッと引き締まった印象を与える。	Ladies' black pants. These give off a true professional feel.
+1969	又下がとても短いデニムパンツ。\n最近ではショートパンツとも呼ばれる。	Denim shorts that are shorter than typical shorts, thus\ntheir nickname of "short shorts." Short!
+1970	又下がとても短いパンツ。\nスタイルに自信が無ければ履けそうにない。	Yellow short shorts. Hope you're comfortable with your\nlegs, because people are totally going to stare at them\nwhen you wear these!
+1971	ベージュのキュロット。\nもともとは乗馬のために作られた\n又下のあるスカートである。	Beige culottes. Not quite a skirt, not quite pants, and they\nwere originally designed for horseback riding. True story!
+1972	紺の小学生のスカート。\n子供達にはちょうどいいサイズ。\n大人が履いても、ミニにしかならないのでは。	A navy blue grade school skirt. The perfect size for kids.\nOn an adult, however, it becomes a mini-skirt. Also,\ncreepy.
+1973	花柄のスカート	A flower-patterned skirt. Pretty normal aside from that.
+1974	巫女が履く赤い袴。	A red "hakama" worn by shrine maidens.
+1975	学校で女子が着用する水着。	A standard issue P.E. swimsuit for schoolgirls.
+1976	体育の時間に履かれていた赤いブルマ。\n現在ではショートパンツに取って代わられている。	Red bloomers typically worn by schoolgirls during physical\neducation practices. These days, short pants are becoming\nthe norm.
+1977	水色の生地で作られたチアガールのスカート。	A light blue cheerleader skirt. Gooooo team!
+1978	隊員服(下)	The lower half of a standard issue military outfit.
+1979	タイトなデザインの赤いチャイナドレス。\nスリットがセクシー。	A tightly designed red cheongsam. "China dresses" like\nthese are all about the slit along the side. Awwww yeah!
+1980	メイドさんが着用する\nスカートで白と青を基調としている。\nおまじないをしてもらうと天国に行った気になれる。	A white and blue skirt worn by maids. For some reason,\nmaids who wear this are known for telling fortunes. Have\nyours read and you're sure to feel like you're in heaven.
+1981	「ｍ’ｓ」のキャラクター\n「視宮ぽたる」の履いているコスチューム。	A reproduction of the costume worn by the "m's" store\nmascot, Potaru Shimiya.
+1982	「ｍ’ｓ」のキャラクター\n「視宮ぽたみ」の履いているコスチューム。	A reproduction of the costume worn by the "m's" store\nmascot, Potami Shimiya.
+1983	ゲーム「ユングリング サーガ」に登場する\n「白騎士」の装備をモチーフにしたスカート。	A skirt based off of the White Knight equipment set from\n"Yingling Saga."
+1984	極めて薄手の生地で\n作られている黄色いスカート。	A yellow skirt made from lightweight fabric.
+1985	黒を基調としたシンプルで地味なデザインのスカート。	A black skirt with a simple, plain design to it.
+1986	白い生地に黄色や緑の花がデザインされた\nレトロな雰囲気のスカート。\n履きこなすのはなかなか難しい。	A white retro-styled skirt with yellow and green flower\ndesigns. Outdated to the extreme, but that just might make\nit fashionable again...among hipsters, anyway.
+1987	居酒屋で働く女性用の制服。\nベテラン用の制服で奇麗な桜色をしている。\nその姿は看板娘と呼ぶにふさわしい。\n服が汚れないよう前掛けが付いている。	A waitress uniform from a Japanese bar. This one is for\nveterans and has a beautiful pink hue to it. Looks so good,\neven the ad girls are jealous.
+1988	紺色の生地に花がデザインされた\n淑やかな浴衣。	A graceful, navy blue "yukata" with flower designs.
+1989	ファッション用のスパッツ。\n青い花柄の生地で\n足が引き締まって見える。	These fashionable leggings have a blue flower pattern to\nthem and fit as snugly as can be.
+1990	ファッション用のスパッツ。\n緑色の生地で\n足が引き締まって見える。	These fashionable leggings are made of green fabric\nand fit as snugly as can be.
+1991	ファッション用のスパッツ。\n赤い花柄の生地で\n足が引き締まって見える。	These fashionable leggings have a red flower pattern to\nthem and fit as snugly as can be.
+1992	ファッション用のスパッツ。\nサーモンピンクの生地で\n足が引き締まって見える。	These fashionable leggings are made of salmon pink\nfabric and fit as snugly as can be.
+1993	キャバクラで使われる赤いドレス。\n背面のドレープが特徴。	A red dress worn at hostess clubs. Notable for the cloth\ndraped along the back.
+1994	キャバクラで使われる青いドレス。\n背面のドレープが特徴。	A blue dress worn at hostess clubs. Notable for the cloth\ndraped along the back.
+1995	青いゴシックドレス。\n中世貴族のような服装でスカートは\n足元が見えないほど長い。\n歩くときにはご注意を。	A blue dress straight out of the Gothic era. So long that\nyour feet can't even be seen -- so do watch where you\nstep when wearing it, lest you take quite the spill!
+1996	赤いゴシックドレス。\n中世貴族のような服装でスカートは\n足元が見えないほど長い。\n歩くときにはご注意を。	A red dress straight out of the Gothic era. So long that\nyour feet can't even be seen -- so do watch where you\nstep when wearing it, lest you take quite the spill!
+1997	一点の染みもない白色の女性用パンツ。\n雨天時の泥はねにご用心。	Ladies' white pants that look almost brand new. Beware the\nrain, as there's no greater enemy to these pants than mud!
+1998	割とリアルな熊の着ぐるみ。\nこの格好で愛想を振りまいては\n子供は泣くだろう。\nなぜか前かけを着けている。	A realistic bear costume. The most terrifying part of this\ncostume for anyone suffering from coprophobia.
+1999	カーキ色の生地で作られたハーフパンツ。\n通常のズボンより丈が短く\n夏場はすごしやすい。	Khaki shorts, perfectly suited to the summer months.
+2000	灰色の生地で作られたハーフパンツ。\n通常のズボンより丈が短く\n夏場はすごしやすい。	Gray shorts, perfectly suited to the summer months.
+2001	元々荷物の運搬などを行うときに\n使われていた作業用ズボンである。\nアウトドアファッションとして人気が高い。\n	You ever wanted pants that could multitask? Well, that's\nnot a thing. But this comes about as close as you can get.
+2002	元々荷物の運搬などを行うときに\n使われていた作業用ズボンである。\n迷彩柄で作業をしていた訳ではないが。	You ever wanted pants that could multitask? Well, that's\nnot a thing. But this comes about as close as you can get.\nAnd this pair can even hide from predators in the woods!
+2003	いつ洗ったのかわからない、汚れたチノパン。\n雨風、土埃などいろいろなもので汚れ\nもはや洗濯しても奇麗になりそうにない。	Dirty chino pants that have not been washed since...well,\nnobody really knows. Wracked by weather and...other\ndamage, these may never be truly clean again.
+2004	ダメージジーンズ	Damaged jeans. That is all.
+2005	赤い生地で作られたドレスパンツ。\n程よく光沢があり上品さを演出できる。\n着る側も上品でありたい。	Red dress pants. If shine is class, then these pants have\nclass coming out the ass.
+2006	各種店員が着けている赤の前かけ。\n目立つ色のため客引きなどで使われる。	A red apron that certain employees of certain shops are\nrequired to wear as part of their uniform. The idea is, since\nthe color stands out, customers are drawn to it.
+2007	各種店員が着けている黒の前かけ。\n汚れが目立ちにくいため店内でよく使われる。	A black apron that certain employees of certain shops are\nrequired to wear as part of their uniform. The idea is, since\nblack hides dirt, employees can be a little sloppier with this.
+2008	新品でもなく、ダメージでもない\nほどほどに履かれたジーンズ。	Jeans. Well-worn, but clean. What more needs to be said?
+2009	使い込んだ雰囲気のジーンズ。\n漂泊剤などでジーンズを洗い、意図的に色落ちさせている。	A pair of jeans that look like they've been through a war --\nnot because they actually have, but because they've been\nheavily bleached to fade the color. What's that all about?!
+2010	チェックのジーンズ	Checkered jeans. Somebody tried to invent chessed jeans,\nbut he was promptly sacked.
+2011	軍隊などで使用される迷彩のズボン。\n作戦のときに動きやすいよう作られている。	Camo pants that are used in the military. Designed to be\nflexible and hard to see in natural environments.
+2012	警官が着用しているズボン。\n手錠や警察手帳などポケットには\n大事なものが入っている。	Pants worn by police officers. There are lots of important\nitems, such as handcuffs and little black books, in their\nmany pockets.
+2013	多くの会社員が着用するパンツ。\n通常の業務から大事なプレゼンまで\n使えるため重宝される。	These are the pants you want to wear to your next\ninterview. Trust me on that.
+2014	借金取りが着ているパンツ。\n白いスーツで目立つため、取り立てられる側から\n見つかりやすいのではないかとか考えてはいけない。	Pants worn by debt collectors. You'd think the ostentatious\ncolor would make these guys stick out like sore thumbs,\nbut nope! They're like ninja in the night. Somehow.
+2015	縦縞のデザインのロングパンツ。\nスマートに見せたい方はどうぞ。	Pants with vertical stripes. If you want to look sharp, give\nthese babies a go in the dressing room.
+2016	学生が履いている制服のズボン。	Standard-issue school uniform pants for male students.
+2017	緑色のキュロット。\nもともとは乗馬のために作られた\n又下のあるスカートである。	Green culottes. They're only called "emerald" to make\nthem sound fancier.
+2018	巫女が履く黒い袴。	A black "hakama" typically worn by shrine maidens.
+2019	体育の時間に履かれていた黒いブルマ。\n学年によってブルマの色が違う地方もあった。	Black bloomers typically worn by schoolgirls during physical\neducation class. It used to be that you'd wear different-\ncolored bloomers depending on your year.
+2020	赤い生地で作られたチアガールのスカート。	A red cheerleader skirt. Gooooo team!
+2021	タイトなデザインの青いチャイナドレス。\n必要以上に丈が短い。	A tightly designed, blue cheongsam. Much shorter than it\nneeds to be.
+2022	割とリアルな熊の着ぐるみ。ただしピンク。\nこの格好で愛想を振りまいても\n子供は泣くだろう。\nなぜか前かけを着けている。	A realistic bear costume, but in pink (because Japan).\nSpreading the love while wearing this will be sure to make\nthe kiddies cry...but they'll be smiling underneath!
+2023	軍隊などで使用される迷彩のズボン。\n実際に使われていた品物、というわけでもない。	Camo pants that are used in the military -- though that\ndoesn't necessarily mean this particular pair of pants ever\nsaw military service.
+2024	灰色の生地のパンツ。\n地味な色合いで相手に\nおとなしい印象を与える。	A gray pair of pants. A simple color so as to give your\nopponent the "false" impression that you're super-boring.
+2025	元の色から色落ちし、使い込んだ\n感じのあるスカート。\n味わい深い色合いが特徴。	A skirt that's really been around the block. It's so faded,\nthe color it became has a sort of beauty all its own.
+2026	青い生地に白い水玉模様の入ったワンピース。	A blue dress with white polka-dots.
+2027	美声に魅了されそうなコスチューム。\n白いスカートが目に眩しい。	She who wears this can charm anyone with her beautiful\nvoice -- because clothing spurs talent in RPGs!\nThe white skirt itself is also quite fetching.
+2028	赤い生地に白い水玉模様の入ったワンピース。	A red dress with white polka-dots.
+2029	美声に魅了されそうなコスチューム。\n落ち着いた大人の雰囲気を感じさせる。	She who wears this can charm anyone with her beautiful\nvoice -- because clothing spurs talent in RPGs!\nAlso makes the wearer look a bit more mature.
+2030	「大東京トイボックス」に登場するキャラクター\n「天川太陽」が着ているジーンズ。	A pair of jeans worn by Taiyo Tenkawa, a character from\nthe comic "Tokyo Toybox."
+2031	又下がとても短いパンツ。\nレザー生地がセクシーさを引き立てる。	Short shorts that are made even more provocative due to\nthe fact that they're leather. Ooh baby!
+2032	又下がとても短いパンツ。\nピンクカラーに人目は釘付け。	Bright pink short shorts, as if to say, "LEGS DOWN HERE,\nFOLKS! COME HAVE A LOOK-SEE!"
+2033	オレンジ色のキュロット。\nもともとは乗馬のために作られた\n又下のあるスカートである。	Orange culottes. Not quite pants, not quite a skirt, but all\norange. Because rhyming is for the unfashionable.
+2034	ごく普通のハンドタオル。\n何故だか無性にフルーツ牛乳を飲みたくなる。	An ordinary hand towel with an extraordinary backstory.
+2035	妹のお気に入りパジャマのパンツ。\n肌触りが優しく、素材も軽くて着やすい。\n安眠を促してくれる。	The lower half of your sister's favorite pajama suit. Feels\nsoft and warm on the skin and is practically light as a\nfeather. A good night's rest awaits you in this, for sure!
+2036	非常にレアなスカート。\nガーリーな仕上がり。	A very rare skirt with a very girly flare to it.
+2037	タモツが履く、パッと見普通のズボン。\n裾を折って、短めにするのがポイント。	Normal trousers worn by Tamotsu. An easy tip for\nshortening is to fold the hem.
+2038	マヨが履く、パッと見普通のスカート。\n随分と短いので、いろいろと気になる感じ。	A normal-looking skirt that Mayo wears. Because\nit's fairly short, it can be quite distracting.
+2039	賢い人にしか見えない素材で\n作られたパンツ。\n貴方なら見えるでしょう？	A custom pair of pants made from materials that only the\nwise can see. You can see them, can't you...?
+2040	森に住む妖精の戦装束。\n草原を駆け抜ける風の精霊達の加護を受けており、\nその身を風のごとく軽やかに動かす事が出来ると言われている。	Battle garb worn by forest fairies, it carries a blessing\nfrom wind spirits that allows the wearer to move like a\nfierce gale.
+2041	邪悪な念に憑りつかれた妖精が人を拘束するため作った着衣。\n呪詛によって生み出されたレザーで出来ており、\n対象者の柔肌に食い込み、その心までも拘束してしまう。	These shackles are the dark work of corrupted fairies,\nforged specifically to restrain humans. The cursed leather\nbites deep into the wearer's skin to bind body and soul.
+2042	AKIBA'S TRIPのヒロイン 文月瑠衣が\n身につけていたスカート。\nベルベット調の光沢を帯びた黒は\n彼女の性格と良くマッチしている。	A skirt worn by Rui Fumizuki, the heroine from\nAkiba's Trip: Hellbound and Debriefed. The black\nvelvet really matches her personality.
+2043	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田瀬那のズボン。\nステージで、より動きやすい様に\nデザインされている。	Pants worn by Sena Kitada, a member of Akihabara's\nfamous idol group, Dirty Bloody Princess, a.k.a. DBP.\nIt's designed for easy movement on stage.
+2044	秋葉原の人気アイドル「Dirty Bloody Princess （通称ダブプリ）」\n北田舞那のスカート。\nステージで、よりかわいく目立つ様に\nデザインされている。	A skirt worn by Mana Kitada, a member of Akihabara's\nfamous idol group, Dirty Bloody Princess, a.k.a. DBP.\nIt's designed to project cuteness from on stage.
+2045	正統派メイドカフェ「エディンバラ」の\nメイド長 サラのスカート。\nシンプルなデザインには、\n彼女のメイドへの思いが現れている。	A skirt that belonged to Sara, the chief maid from\nEdinburgh, the orthodox maid café. The simple\ndesign reflects her passion for all things maid.
+2046	無難なインナー	Everyday Underwear
+2047	雫のインナー	Shizuku's Underwear
+2048	霖のインナー	Rin's Underwear
+2049	志遠のインナー	Shion's Underwear
+2050	トーコのインナー	Tohko's Underwear
+2051	カティのインナー	Kati's Underwear
+2052	妹のインナー	Sister's Underwear
+2053	宗牙のインナー	Soga's Underwear
+2054	禅夜のお宝インナー	Zenya's Treasured Underwear
+2055	マスターのインナー	Pops' Underwear
+2056	戒斗のインナー	Kaito's Underwear
+2057	悠斗のインナー	Yuto's Underwear
+2058	坂口のインナー	Sakaguchi's Underwear
+2059	ホワイトドットのインナーとタイツ	White Spotted Underwear with Stockings
+2060	ホワイトドットのインナー	White Spotted Underwear
+2061	ピンクのインナー	Pink Underwear
+2062	レッドチェックのインナー	Red Checkered Underwear
+2063	キュートなインナー	Cute Underwear
+2064	スポーティなインナー	Sporty Underwear
+2065	シンプルなインナー	Simple Underwear
+2066	ゴスロリのインナー	Gothic Lolita Underwear
+2067	ブラックレースとガーターベルト	Black Lace and Garters
+2068	補正下着	Orthopedic Underwear
+2069	パープルレースのインナー	Lacy Purple Underwear
+2070	ピンクレースのインナー	Lacy Pink Underwear
+2071	ネイビーのインナーとレギンス	Navy Blue Underwear with Leggings
+2072	ファンシーなインナー	Fancy Underwear
+2073	清楚なインナー	Innocent Underwear
+2074	セクシーなインナー	Sexy Underwear
+2075	ベビードール	Babydoll
+2076	ピンクシルクのインナー	Pink Silk Underwear
+2077	アクティブなインナー	Active Lifestyle Underwear
+2078	ベビードールとガーターベルト	Babydoll with Garters
+2079	レッドシルクのインナーと網タイツ	Red Silk Underwear with Fishnet Stockings
+2080	シンプルなインナーとホワイトニーソ	Simple Underwear with White Knee-Socks
+2081	シンプルなインナーとブラックニーソ	Simple Underwear with Black Knee-Socks
+2082	サジェスティブなインナー	Suggestive Underwear
+2083	ブルードットのインナーとタイツ	Blue Spotted Underwear with Stockings
+2084	苺のインナー	Strawberry Underwear
+2085	ばんそうこう	Bandages
+2086	歌姫のインナーとニーソ	Songstress Underwear with Knee-Socks
+2087	ディーバのインナーとニーソ	Diva Underwear with Knee-Socks
+2088	正統派ブリーフ	Proper Briefs
+2089	ブルーチェックトランクス	Blue Checkered Boxers
+2090	ブルーストライプトランクス	Blue Striped Boxers
+2091	ピンクストライプトランクス	Pink Striped Boxers
+2092	ボクサーショーツ	Boxer Shorts
+2093	適度に食い込む荒縄	Moderately Uncomfortable Straw Rope
+2094	ヤミースーツ	Yamee's Secret
+2095	ヨミースーツ	Yomee's Secret
+2096	スズのインナーとニーソ	Suzu's Underwear with Knee-Socks
+2097	リリのインナーとニーソ	Lili's Underwear with Knee-Socks
+2098	トウカのインナーとニーソ	Touka's Underwear with Knee-Socks
+2099	イエローチェックトランクス	Yellow Checkered Boxers

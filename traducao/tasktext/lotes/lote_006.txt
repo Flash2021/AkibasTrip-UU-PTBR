@@ -1,0 +1,250 @@
+1500	ソフマップはまだデスカ？	Are we there yet?
+1501	ほしいものが沢山が買えたネ。	I was able to buy a good chunk of the things I wanted. And I do mean\na GOOD chunk. 
+1502	最後はアニメグッズが欲しいネ。	Finally, I'd like some anime merchandise. 
+1503	UD+のアニメセンターに\n行きたいデス！	I'd like to go to the Anime Center in UD+!
+1504	アニメセンターに行きまショウ。	Please, let's go to the Anime Center.
+1505	ここがアニメセンターですネ	This is the Anime Center, yes?
+1506	ま、まずい。\nあいつらをなんとかしてください。	Oh... Oh no. Please do something about them.
+1507	うひゃー。\nワタシ、センター内に逃げるので、\nあとはヨロシク。	Goodness! I'm going inside the Anime Center, so please take care of\neverything. 
+1508	いやー、災難だったネ。	Wow! That was some trouble you suddenly had on your hands, hm?
+1509	実はキミに依頼する前に、チンピラどもに\n絡まれたのヨ。	The truth is, I was tangled with some bad people before I requested you.
+1510	それで、とっさに持っていた熱々のコーヒーを\nぶっかけて逃げたのよネ。	I threw hot coffee at them and ran away as fast as my legs could carry\nme!
+1511	買い物はしたいけど、ヤツラ探しまわってる\nだろうから、アナタに依頼したネ。	I wanted to shop, but I knew they were looking for me. That's why I\nrequested you.
+1512	全員追っ払ってくれるとは、\nさすがにワタシが見込んだだけあるネ。	I knew you would be able to chase them away.
+1513	アナタが追っ払ってくれている間に、\nワタシ沢山買い物できてシ・ア・ワ・セ。	And as you beat baddies to a pulp and happily stripped them of their\nclothing, I was able to purchase all the things I wanted!
+1514	これぞ「ＷＩＮ－ＷＩＮ」の関係というやつネ。	They would call this a WIN-WIN, yes?
+1515	買いたいものも買えて満足したので、\nアナタに報酬を渡すヨ。	I am satisfied with my shopping spree, so here is your reward.
+1516	また絡まれたら、頼むあるネ。	When I get in trouble, I want to come to you again. 
+1517	オゥ	Ooh...
+1518	すごく痛いネ！あなた最悪ダ！	That really hurt! You are the worst!
+1519	痛いデス、何するんですか。	That hurt. What're you doing?
+1520	おい、そこのあんちゃん。	Hey, you there.
+1521	あんたが連れいている、そこのヤツに\nちょっくら用事があるんだけどよ。	That dude you got right there. We got some business with him.
+1522	なんだと、このヤロウ！	What'd you say, ya little punk?!
+1523	おい、ヤロウどもやっちまうぞ。	Hey, we gotta take care of this bastard.
+1524	こんにちは、\n来てくれてありがとうございます。	Hello, and thank you for coming.
+1525	ボクには以前から好きな女性が\nいるのですが、勇気がなくて\n告白できずにいます。	See, I've had a crush on this girl for a long time, but...I don't have the\ncourage to ask her out. Not as I am right now. 
+1526	そこで、２つお願いがあります。	That's why I have two favors to ask of you:
+1527	ひとつ目は、ボクの見た目を\nカッコ良くしてほしいのです。	First, I need you to make me look cooler. 
+1528	２つ目のお願いは、ボクは上がり症で\n彼女の前に立つと頭が真っ白になって\nしゃべれなくなってしまうんです。	And second, I have major stage fright whenever I even get close to her.\nMy mind is blank. I can't even speak without fumbling all over myself!
+1529	ボクの後ろに立って、告白のセリフを\nこっそりと教えて欲しいのです。	I want you to stand behind me and feed me the lines I need to say.
+1530	情けないのを百も承知で、\nどうかお願いします！	I know this is pitiful and all, but I really like her. Please, help a guy out!
+1531	ええ！\nそんなヒドイ……	No way! That's so messed up...
+1532	せっかく勇気を振り絞って依頼したのに。	And I mustered up all the courage I had to request this, too...
+1533	お願いします！	Please!
+1534	快諾する	Okay, I'll help!
+1535	しぶしぶ引き受ける	Have fun on your own, loser. 
+1536	それでは、最初はファッション\nコーディネートをお願いします。	First thing's first: I need to look fashionable. 
+1537	お店まで移動するので、\n僕について来てください。	I'll take you to this store I want to try out, so please follow me. 
+1538	このお店で、僕なりの\n告白ファッションに着替えてきます。	I need to change into something more suitable for a confession.
+1539	この衣装だったらバッチリと\n思える服装をアドバイスして下さい。	Can you let me know if I look good or not?
+1540	では、早速着替えてきます。	I'm gonna go get changed now. 
+1541	ここで待っていてください。	Wait right here, okay?
+1542	この服装は、どうですか？	What do you think?
+1543	この服装でOK！	Perfect!
+1544	いまいちだね	Don't even think about it. 
+1545	（この服装で告白か……）	(Pretty standard, I guess.)
+1546	いまいちですか。	Not good enough, huh. 
+1547	じゃあ、着替えなおしてきます。	Let me try on something else. 
+1548	あ、ありがとう。	Th-thank you.
+1549	少し勇気がでてきました。	I'm feeling a bit better about this. 
+1550	もうすぐ彼女との待ち合わせ時間です。	It's almost time.
+1551	ＵＤ＋へ急ぎましょう。	Let's hurry to UD+.
+1552	もうすぐ彼女が来ます。	She'll be here any minute.
+1553	僕の後ろに立って告白のセリフを\n手伝って下さい。	Remember, stand behind me and help feed me my lines.
+1554	あ！彼女がきた！！	OH! She's here!!
+1555	それでは、お願いします。	I'm counting on you, man. 
+1556	ずっと前から	From the moment I first saw you,
+1557	昨日から	Ever since yesterday,
+1558	今日から	Ever since this morning,
+1559	（後ろからささやく……）	(Good. Feels like I'm helping him out!)
+1560	母が	my mother
+1561	ボクが	you
+1562	あなたが	I
+1563	普通です	thought you were totally plain.
+1564	好きです	fell in love with you.
+1565	嫌いです	grew to hate you. 
+1566	付き合ってください	Please go out with me!
+1567	別れてください	Please break up with me!
+1568	友達でいてください	Let's stay as friends.
+1569	ほほほほ、本当ですか！？	R-r-r-r-r-really?!
+1570	ゆゆゆゆ、夢じゃないよね！？	A-a-a-a-a-a-am I dreaming?!
+1571	オレもリア充の仲間入りだ！！！	I can't believe this is real! This is really, really, real! It's happening!
+1572	よろしければ是非、あそこのお店で\nもっとお話をしませんか。	P-please, can we talk more at that shop over there? I-If it's all right\nwith you.
+1573	ちょっとだけ用事があるので\n先に行っていて下さい。	I have something to take care of first, so I'll follow you in just a sec. 
+1574	おかげ様でうまくおきました。\n本当に夢のようです！	Thanks to you, everything went perfectly. I feel like I'm still dreaming.
+1575	ありがとうございました。\nこれお礼です。	I can't thank you enough. Here's your reward. You've earned it.
+1576	では、彼女を待たせているので、\nこれで失礼します。	Well, she's waiting for me, so I'll be seeing you.
+1577	ほっ、本当ですか！	R-really?!
+1578	おかげ様でうまくおきました。\nありがとうございます！	Everything went perfectly because of you. I can't thank you enough. 
+1579	これ報酬です。	Here's your reward.
+1580	とても残念です。\nあなたに頼んだボクが\n間違ってました……	I'm really disappointed. I can't believe I thought asking you was a good\nidea...
+1581	（この学生服か……）	(This school uniform...)
+1582	やっぱり学生服じゃダメですか。	So school uniform is no good, huh?
+1583	着替えなおしてきます。	I'll go change.
+1584	（あ～、うん……）	(Yeah, about that...)
+1585	ちょっと気合が入り過ぎですか。	Probably too much based on the look you're giving me. 
+1586	UD+へ急ぎましょう。	Let's hurry to UD+.
+1587	二つ名：「龍が五徳」を獲得した	I've earned the 'Scary Dragon' title!
+1588	う、うん…OKなんじゃない	It's okay, I guess...
+1589	熊はちょっと	You look beary ready to maul her to death with a great, big bear hug!
+1590	（……何がなんだか）	(What the hell?)
+1591	やっぱり狙いすぎですか。	Unbearable, huh?
+1592	コレでOK！	That's good!
+1593	やっぱり違う服がいいかな	I'm not sure this suits you.
+1594	（元の服装か……）	(The first outfit, huh?)
+1595	オタクっぽいのはダメですか。	So the otaku look is no good?
+1596	急にこんなところに呼び出されて……	You called me out so suddenly...
+1597	私、少しとまどってます。	I'm a little flustered, I guess. 
+1598	こんな告白、ひどすぎるわ！	Your confession sucks!
+1599	二度と私の前に顔を出さないで！	I don't ever want to see your stupid face again!
+1600	学生のくせにナメた口を\nきいてるんじゃないわよ。	Er... How old are you again? Try confessing again in ten years. 
+1601	そのサングラスなんなの！？\nあー、もうイライラしする！！！	What's with those sunglasses?! You look like a total douchebag!
+1602	フゥ……	*phew* ...
+1603	二度と私の前に顔を出さないでくれる？	Can you, like...go away? Forever?
+1604	っていうか、なんでクマなの？\nわけわかんない！	...And why a bear? Is there a joke I'm missing here?
+1605	そのだっっっっっさい格好\nなんとかしたほうがいいよ。	That outfit is so U-G-L-Y that you ain't got no alibi. 
+1606	ごめんなさい。	I'm sorry.
+1607	私アナタのことよく知らないので。	I don't know you very well.
+1608	私、年上の人が好きなんです。	I prefer older guys.
+1609	私、サングラスをかけた人\n苦手なんです。	I don't like the sunglasses look much. It makes me uncomfortable. 
+1610	クマさんは好きなんですけど、\nそんな格好で告白してくる人が\n趣味じゃないんです。	I think bears are cute, but I don't know if a guy who confesses to me\nin a bear suit is the type of guy I'd want to date...
+1611	オタク系の人は苦手なんです。	I'm no good with otaku.
+1612	え？あ、はい！	Wha--? Um, yes! Yes, yes!
+1613	よろこんで……	I'd be more than happy to.
+1614	私も前からあなたのことが好き\nだったんです。	You see, I... I also kind of have a crush on you.
+1615	よろしくおねがいします。	This is great.
+1616	よく来てくれたね。\nあんたたちを待ってたよ。	Nice of you to come. I've been waiting for you.
+1617	私はとある研究をしているんだが、	I'm currently conducting research nearby. 
+1618	呪われた電源というアイテムが\n必要になってしまってね。	In order to complete said research, I'm in need of what you'd call a\n'Cursed Power Supply'. 
+1619	あちこち探したんだが、どうにも\n見つからないんだよ。	I've looked everywhere for it, but it has somehow managed to elude\nmy grasp. 
+1620	それで、あんたたちを呼んだってわけさ。	That's when I thought of you.
+1621	きっと秋葉原の事情に詳しい\nあんたたちならきっと探し出して\nくれると思ってるよ。	You know everything there is to know about Akihabara, correct?\nIt stands to reason that you'd know the best places to search for what\nI seek. 
+1622	報奨ははずむからよろしく頼むよ。	I have a fair reward waiting for you once it's in my hands. 
+1623	頼むよ、あんたたちが頼りなんだ。	Please. You're my last resort. 
+1624	ついに手に入れてくれたのか。	So you've found one, have you?
+1625	呪われた電源を慎重に手渡した	[ I gingerly handed over the Cursed Power Supply. ]
+1626	おお！こりゃあ凄まじい妖気だね。	Ooh... Yes! What a fierce, fiery aura. 
+1627	間違いなく本物だよ。	This has to be the real deal.
+1628	ありがとう！\nこれはお礼さ。	You've done great work in the name of science! Here's your reward.
+1629	二つ名：「人類を補完する者」を獲得した	I've earned the 'Humanist' title!
+1630	おいおい、気をつけてくれたまえ。	Hey, hey, be careful, now. 
+1631	なぜ痛い目にあわなければならないのだ。	And do I have to be the one to risk it?
+1632	何をする！	What are you doing?!
+1633	の、呪われた電源！？	A Cursed Power Supply?!
+1634	なんだってそんな危険なアイテムを\n探してるんだ？	Why are you looking for something so dangerous?
+1635	まあいい、ちょっと仲間に電話して\n聞いてみるから待っててくれ。	Never mind. I don't want to know. I'll need to make a few calls first,\nso one moment, please.
+1636	呪われた電源についてなんだけど……	Hello? This is in regards to a Cursed Power Supply...
+1637	うん……うん……	Uh huh... Mm hmm...
+1638	なるほど、なるほど。	I see... Really?
+1639	わかった、ありがとね！	I understand. Thanks for the help. 
+1640	お待たせ。	Thanks for waiting.
+1641	どうやら、「中央通り北東」にいる\n自由人のおじさんが情報を持って\nいるらしい。	It appears there's a homeless man on Main Street Northeast who might\nhave a few answers. 
+1642	一筋縄じゃいかないらしいから\n気をつけろよ。	He's not the easiest man to deal with, so be careful. 
+1643	呪われた電源か…。	A Cursed Power Supply, huh?
+1644	手にい入れられたのか。\nなにか禍々しい気配を感じるな。	Were you able to find it? I sense a sinister aura coming from you...
+1645	おっとっと。	Whoa, there.
+1646	ちょっと、ちょっと。	Hey, hey.
+1647	なんだお前は。	Who are you?
+1648	ああ？\n呪われた電源？？	Huh? Cursed Power Supply?
+1649	そんな物知るか。	Dunno what you're talking about.
+1650	ま、わしとジャンケンして３回連続で\n勝ったら思い出すかもしれんがの。	B-u-u-u-t maybe my memory needs a little refreshing. I think a few\ngames of Rock-Paper-Scissors'll do the trick. You beat me three times,\nI might even know something that'll help you out. 
+1651	ふぉふぉふぉふぉ。	Heh heh heh heh.
+1652	する	I'll take you on!
+1653	しない	I don't play RPS with plebeians. 
+1654	（ジャンケンを……）	(Rock-Paper-Scissors, huh?)
+1655	ジャンケン、ほれっ！	Rock... Paper... Scissors!
+1656	グー	Rock.
+1657	チョキ	Scissors.
+1658	パー	Paper.
+1659	（ジャンケン！）	(Rock... Paper... Scissors!)
+1660	ワシは「パー」じゃ！	I got Paper!
+1661	ワシは「グー」じゃ！	I got Rock!
+1662	ワシは「チョキ」じゃ！	I got Scissors!
+1663	ワシの勝利じゃの。\nふぉふぉふぉふぉ、お主弱いのぅ。	Heh heh, looks like I won. You're not too good at this game, are you?
+1664	またのお越しをお待ちしておるぞい。	I'll be waiting for your next visit.
+1665	むむむ、引き分け…じゃと…	Hmmm. A tie?
+1666	もう一度じゃ！	One more!
+1667	ぐぬぬ！	Arrrgh!
+1668	たまたま負けただけじゃ。	Luck has failed me. 
+1669	さあ２回目のジャンケンじゃぞ。	Now, onto round 2.
+1670	ジャジャジャ、ジャンケン、ほれっ！	Ro-Ro-Ro Rock... Paper... Scissors!
+1671	今度はワシの勝利じゃの。\nふぉふぉふぉふぉ。	And victory goes to me. Heh heh heh.
+1672	なんと！引き分けじゃ！	What?! A tie?!
+1673	むー、もう一度じゃ！	C'mon, one more round!
+1674	ぐぬぬぬぬ！	ARRRGH!
+1675	真の強者は、背水の陣を敷くものじゃ。	A true warrior has no need for an escape route.
+1676	さあラストバトルのジャンケンじゃ。	We've come to the final battle. No turning back. This is Rock-Paper-\nScissors. Whom will fate smile upon?
+1677	ふぉふぉふぉふぉ。\nやはり真の強者はワシじゃったな。	I have emerged the true warrior. 
+1678	引き分けじゃ！	A tie?!
+1679	さあ、雌雄を決するジャンケンをもう一回じゃ！	No, this won't be how it ends! One more round!
+1680	ぐぬぬぬぬ…わしの負けじゃ。	GAAAAAAAAH... Balls. I lost.
+1681	裏通りにいる元エージェントに\n合言葉を言うてみい。	Say the password to the former agent. He's hanging around the side\nstreets.
+1682	合言葉は「カゲヤシ」じゃ。	The password is "Mr. Tiddles".
+1683	ふぉふぉふぉふぉ。\n勝負を恐れて逃げたようじゃな。	Heh heh heh. Do you fear the bloodlust of battle so?\nDoes it scare you?
+1684	ふぉふぉふぉふぉ。\nジャンケンをしたければ、いつでも\n声をかけるといいぞ。	If you ever decide you want to play Rock-Paper-Scissors,\ncome talk to me.
+1685	な、なんじゃ？	W-what?
+1686	ワシは暴力がキライじゃ。	I'm not a fan of violence.
+1687	何の用だ。	What's your business?
+1688	呪われた電源？\n何のことだ。	Cursed Power Supply? What are you talking about?
+1689	言う	Say it.
+1690	言わない	Don't say it.
+1691	（合言葉を……）	(Should I say the password?)
+1692	カゲヤツ	Mr. Tamale.
+1693	カゲヤシ	Mr. Tiddles.
+1694	カケヤシ	Mr. Tidus.
+1695	（合言葉は……）	(The password is...)
+1696	ふう、オレの役目も終わりに\n近づいてきたようだな。	*phew* My role in this story has reached its end. 
+1697	呪われた電源を受け取った	[ I received Cursed Power Supply. ]
+1698	とても危険なアイテムだ。	This is a very dangerous item.
+1699	取り扱いには十分注意しろ。	Be careful when handling it.
+1700	出直してこい。	Get out of my face, you little punk.
+1701	ご苦労さんだったな、\nこれ、報奨だ。	Nice work. Here, I got somethin' for you.
+1702	また、何かあったら頼むぜ。	If I need anythin' else, I'll give you a holler.
+1703	二つ名：「ポール・カージー」を獲得した	I've earned the 'Disciplinary Officer' title!
+1704	今日はついてるわ。	I'm feelin' lucky today.
+1705	白けたからゲーセンでも行こうぜ。	I'm bored. Let's go hit up the arcade.
+1706	これだから大人は。	This is why adults...
+1707	マナーの悪い連中は、いなくなったようだ	Looks like those brats are finally gone.
+1708	「自警団アジト」に戻ろう	Let's head back to the base.
+1709	うわっ！	Whoa!
+1710	ガキどもを手荒に追っ払った	You've successfully chased away those ne'er-do-wells!
+1711	超ラッキー！	Lucky!
+1712	大人のくせに全然お金持ってないの。\n笑える。	You're adults, but you got no money on you. What's up with that?
+1713	警察とかありえねー。	Cops are nothin'. 
+1714	おじさんいい人だね。	You're all right, dude. You're all right.
+1715	貧乏って大変だな。	It must suck to be so poor.
+1716	どこにいけってんだよ。	Where do you want us to go?
+1717	ひゃっほー。	Woo hoo!
+1718	何して遊ぶ？	What do you wanna play?
+1719	子供いじめだよな。	This is straight child abuse!
+1720	に、任務完了！	Mi-mission complete!
+1721	いきまーす！	Ready to launch!
+1722	父さんにもぶたれたことないのに～。	Not even my own father hit me before!
+1723	戦いに敗れるとは、こういう事だぁー！！	In the middle of battle, I forgot to fight!
+1724	酔っ払いたちを撃退した	I defeated the drunkards!
+1725	ボクには帰るところがあるんだ！	I still have a place to go home to. 
+1726	さよなら、ぼうや。	Because you're a spoiled brat. 
+1727	少佐～助けてください～。	Please save me, Major!
+1728	ひ、火が！\nかっ、母さん！	F-fire!\nIt's hot... Mother!
+1729	に、肉ー！	M-m-meat!
+1730	胸にジーンときたわ。	I felt it right here, right in my heart. 
+1731	いや～ん。	Ooooh!
+1732	おばちゃんたちを追っ払った	You've successfully chased away those middle-aged ladies!
+1733	さ、魚ー！	F-fish!
+1734	泣けるわ～	I could just cry.
+1735	あらら～	Oh, dear.
+1736	あ～れ～	Oh, no.
+1737	や、野菜ー！	V-veggies!
+1738	ひさびさの感動やわ。	Haven't felt like this in a while.
+1739	仕方ねえな。	Nothing I can do about it. 
+1740	マジかよ。	You serious?
+1741	喫煙者たちに教育的指導を行った	You've 'educated' the smokers! Good show!
+1742	吸えるんならいいか。	As long as I can smoke, I don't care. 
+1743	知らなかったぜ。	Huh, didn't know all that before.
+1744	うほっ	Whoa!
+1745	なにやってんの！\n左舷弾幕うすいよ！	What are you doing?! Keep up the barrage!
+1746	服をぬがせて酔いをさます	Strip them to sober them up. 
+1747	説得してみる	Try to persuade them. 
+1748	いっしょに暴れる	Behave violently with them.
+1749	（この酔っぱらい達をどうしたものか？）	(What should I do with these drunkards?)

@@ -1,0 +1,150 @@
+450	依頼：「ゴスロリへの一歩」についての確認	Status update: [So You Want to Be a Gothic Lolita]
+451	お前が受けている依頼の「ゴスロリへの一歩」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "So You Want to Be a Gothic\nLolita" request, the client sent a reminder.\nIf you don't finish it soon, they're gonna\ncancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+452	依頼：「脱衣入門書」についての確認	Status update: [Dummies' Guide to Stripping]
+453	お前が受けている依頼の「脱衣入門書」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Dummies' Guide to Stripping"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+454	依頼：「マナーモード２」についての確認	Status update: [Silent Mode 2]
+455	お前が受けている依頼の「マナーモード２」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Silent Mode 2" request, the\nclient sent a reminder. If you don't finish it\nsoon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+456	依頼：「マナーモード３」についての確認	Status update: [Silent Mode 3]
+457	お前が受けている依頼の「マナーモード３」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Silent Mode 3" request, the\nclient sent a reminder. If you don't finish it\nsoon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+458	依頼：「可愛い妹のお願い」についての確認	Status update: [Adorable Little Sister's Request]
+459	お前が受けている依頼の「可愛い妹のお願い」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Adorable Little Sister's\nRequest”...er, request, the client -- that is\nto say, your sister -- sent a reminder. If you\ndon't finish it soon, she's gonna cancel, and\nyou're gonna be in deep trouble.\n\nI know you're busy but it's best just to get\nit over with. Do it for <sister>, man!
+460	依頼：「アイドルへの一歩２」についての確認	Status update: [How To Be An Idol 2]
+461	お前が受けている依頼の「アイドルへの一歩２」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "How To Be An Idol 2" request,\nthe client sent a reminder. If you don't finish it\nsoon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+462	依頼：「ネギ品切れ中」についての確認	Status update: [Leekless]
+463	お前が受けている依頼の「ネギ品切れ中」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Leekless" request, the client\nsent a reminder. If you don't finish it soon,\nthey're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+464	依頼：「これからはじめる楽器のすすめ」についての確認	Status update: [The Instrument For Me]
+465	お前が受けている依頼の「これからはじめる楽器のすすめ」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "The Instrument For Me"\nrequest, the client sent a reminder. If you\ndon't finish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+466	依頼：「運動不足解消のすすめ」についての確認	Status update: [Reversing Sedentary Atrophia]
+467	お前が受けている依頼の「運動不足解消のすすめ」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "Reversing Sedentary Atrophia"\nrequest, the client sent a reminder. If you don't\nfinish it soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+468	依頼：「モニターを求めて」についての確認	Status update: [My Dream Monitor]
+469	お前が受けている依頼の「モニターを求めて」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "My Dream Monitor" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+470	依頼：「ノートＰＣを求めて」についての確認	Status update: [My Dream Laptop]
+471	お前が受けている依頼の「ノートＰＣを求めて」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "My Dream Laptop" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+472	依頼：「痛Ｔを求めて」についての確認	Status update: [My Dream Outfit]
+473	お前が受けている依頼の「痛Ｔを求めて」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "My Dream Outfit" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+474	依頼：「ケバブを求めて」についての確認	Status update: [My Dream Kebab]
+475	お前が受けている依頼の「ケバブを求めて」について、\n依頼人から催促の連絡がきているぞ。\n早く片付けないと依頼を取り消すそうだ。\n\n忙しいだろうが、早めに受けた依頼をこなした方がいいぞ。\nアキバ自警団の評判を上げる為にも、頑張ってくれ。	Regarding your "My Dream Kebab" request,\nthe client sent a reminder. If you don't finish\nit soon, they're gonna cancel.\n\nI know you're busy but it's best just to get\nit over with. Do it to raise the reputation of\nthe Akiba Freedom Fighters.
+476	pop life department. m's	pop life department. m's
+477	イオシス 買い取りセンター	Iosys KAITORI Center
+478	Hey	Hey
+479	タイトーステーション	TAITO STATION
+480	モグラに向かっている途中、追手に見つかった。\nどうやら魔骸者は太陽光に弱いらしい。\n服を脱がして広範囲の肌を太陽光に当てて倒した。\n\n魔骸者を倒したとき、妹と出会った。\nどうやら自警団のメンバーも心配してくれているようなので、\n早くＵＤ＋の向こうにある~cffd700ff「モグラ」~cffffffffを目指そう。	While heading toward MOGRA, our pursuers caught up with us.\nFortunately, it seems the Synthisters are weak against sunlight.\nAfter stripping their clothes and exposing most of their skin,\nthey were put out of commission.\n\nImmediately after the fight, I ran into my little sister. She said\nthe Freedom Fighters are worried about me, so we'd best hurry\non our way past UD+ to ~cffd700ff[MOGRA]~cffffffff.
+481	闘技場での修業を終えた。\n魔骸者との戦いに備えたスキルアップは出来たと思う。\nとりあえずマスターに報告するため~cffd700ff「モグラ」~cffffffffへ戻ろう。	I finished my training at the arena. I think my skills have gone up!\nI should return to ~cffd700ff[MOGRA]~cffffffff and let Pops know.
+482	ジャンク通りに向かうと魔骸者を発見した。\n雫とともに魔骸者を討伐した。\n報告のため~cffd700ff「モグラ」~cffffffffへ戻ろう。	When we arrived on Junk Street, we discovered a Synthister.\nShizuku and I took him out. We have to return to ~cffd700ff[MOGRA]~cffffffff\nand report on the mission.
+483	霞会志遠という人が現れた。\n魔骸者について調べているらしいが……。\nこの情報を~cffd700ff「モグラ」~cffffffffに戻ってみんなに知らせよう。	A person named Shion Kasugai appeared before us. She seems\nto be investigating the Synthisters as well. I think the other\nFreedom Fighters at ~cffd700ff[MOGRA]~cffffffff need to know about this!
+484	買い物が終わったので、モグラへ戻ろう。\n天気も良いし~cffd700ff「ＵＤ＋」~cffffffffを経由してカティとゆっくり戻るとしよう。	We got everything we needed, so it's back to MOGRA we go! The\nweather is great, however, so let's take our time and head back\nby way of ~cffd700ff[UD+]~cffffffff.
+485	カティとＵＤ＋を散歩中、\n怪しい感じの雰囲気をまとった人と遭遇した。\n妙な縁を感じつつも、今は~cffd700ff「モグラ」~cffffffffへ戻ろう。	There was a man in UD+ with an inescapably suspicious aura\nabout him. I'm sure it's nothing, though...right?\n\nOh well, no time to worry about that; our arms are full of groceries!\nWe need to get to ~cffd700ff[MOGRA]~cffffffff before anything melts.
+486	妹からおつかいを頼まれた。\n「サブミッション請負」アプリに登録しているので、\nここから妹のおつかいを受けよう。	My little sister wants me to do something for her.\n\nThe Side Missions app is now installed on my smartphone,\nso I can review and accept her request there.
+487	妹からのおつかいを終えた。\n~cffd700ff「モグラ」~cffffffffで雫が待ってくれているので、\n一度そこで行く準備を整えよう。	With that side mission out of the way, it's time I return to\n~cffd700ff[MOGRA]~cffffffff, where Shizuku awaits.
+488	パトロール先で魔骸者を発見した。\n雫と協力して倒すことに成功。\nどうやら報酬付きで魔骸者たちから狙われ始めているようだ。\n秋葉原を歩くときは気を引き締める必要がありそうだ。\n報告しに~cffd700ff「モグラ」~cffffffffに戻ろう。	Didn't take us long to encounter Synthisters. And fortunately, we\nwere able to defeat them with little difficulty, but it sounds like there\nare bounties on our heads now! We'll need to be on guard at all times\nfrom here on out. Let's head back to ~cffd700ff[MOGRA]~cffffffff and let everybody\nknow.
+489	パトロール先で魔骸者を発見した。\nトーコと協力して倒すことに成功。\n秋葉原を歩くときは気を引き締める必要がありそうだ。\n報告しに~cffd700ff「モグラ」~cffffffffに戻ろう。	Didn't take us long to encounter Synthisters. And fortunately, we\nwere able to defeat them with little difficulty, but it sounds like there\nare bounties on our heads now! We'll need to be on guard at all times\nfrom here on out. Let's head back to ~cffd700ff[MOGRA]~cffffffff and let everybody\nknow.
+490	パトロール先で魔骸者を発見した。\n偶然遭遇した霞会さんと協力して倒すことに成功。\n秋葉原を歩くときは気を引き締める必要がありそうだ。\n報告しに~cffd700ff「モグラ」~cffffffffに戻ろう。	Didn't take me long to encounter Synthisters. And fortunately, I was\nable to defeat them with little difficulty, thanks to some help from Ms.\nKasugai (who just so happened to be in the area). Less fortunately,\nhowever, it sounds like there are bounties on our heads now! We'll\nneed to be on guard at all times from here on out. Let's head back\nto ~cffd700ff[MOGRA]~cffffffff and let everybody know.
+491	雫を見つけたと思ったら、天羽禅夜と遭遇した。\n戦闘は避けられず、苦戦を強いられたが\nRinが現れたことで事態が収束した。\n現状を整理するために~cffd700ff「モグラ」~cffffffffに戻ろう。	I found Shizuku, but also stumbled upon Zenya Amo in the process.\nA fight unavoidably broke out, and I might have lost everything were\nit not for some timely intervention by Rin. Things are starting to get\nawfully dramatic now -- let's head back to ~cffd700ff[MOGRA]~cffffffff and see if we\ncan straighten this whole situation out.
+492	特訓の結果、\nお互いの息を合わせた協力技が使えるようになった。\nひとまず、~cffd700ff「モグラ」~cffffffffに戻ってマスターに報告しよう。	Through exhaustive training, I learned to sync my breathing with\nmy partner's. We're now able to perform a powerful unison attack\ntogether! Let's head back to ~cffd700ff[MOGRA]~cffffffff and tell Pops.
+493	雫の正体を聞いた。\n驚きはしたが、どうしたらいいのか正直判断が難しい。\n雫から聞いた話を~cffd700ff「モグラ」~cffffffffのみんなにも\n説明しに行こう。\nオレの考えは戻りながらどうするかを整理しよう。	I learned Shizuku's true identity, and am frankly kind of speechless.\nI need to explain the situation to the others back at ~cffd700ff[MOGRA]~cffffffff.\nAlong the way, I'll try to figure out how to deal with this new\ninformation, and where to go from here.
+494	トーコと秋葉原公園へ行ったところ追われているRinと遭遇した。\nエージェントを撃退し、助けたら忠告と警告をもらった。\nこの情報をどう扱うか、\n一度~cffd700ff「モグラ」~cffffffffのメンバーに相談してみよう。	We ran into Rin at the park, who was being chased by agents of...\nsomething. She didn't seem to want us to get caught up in her\nbattle, but we kind of didn't have any choice. We defeated the\nagents successfully, but were left with a warning and a piece of\nadvice (in that order). I need to run all this by the others back\nat ~cffd700ff[MOGRA]~cffffffff and see what they think.
+495	秘蔵品とやらを届ける道中、\nレアものに鼻が利く魔骸者に襲われたが撃退することができた。\n秘蔵品を無事に届けることもできたし、\n~cffd700ff「モグラ」~cffffffffに戻ってマスターに報告しよう。	The rare game rom was placed in danger when I was attacked by\na treasure-hunting otaku Synthister, but I was able to take him\ndown and deliver the game safely. I need to head back to ~cffd700ff[MOGRA]~cffffffff\nand let Pops know.
+496	コスプレフェスタ中、魔骸者が紛れ込んでいた。\n雫が率先して魔骸者に向かったので、\n援護のため戦闘に加わった。\n観客はパフォーマンスの一つとして見てくれたので\n騒ぎにならずに討伐できた。\nついでにパフォーマンス賞ももらえたので、\n~cffd700ff「モグラ」~cffffffffに戻って報告しようと思う。	Is nothing sacred to these Synthisters?! Even Cosplay Fest isn't\nsafe from their evil! Shizuku was the first to attack those who\ndared prey on the innocent attendees, leaving us little choice but\nto back her up. The crowd assumed it was all part of the show,\nhowever, so there were no legal repercussions. In fact, we even\ngot a prize for best performance! All in a day's work for the Akiba\nFreedom Fighters. Back to ~cffd700ff[MOGRA]~cffffffff, gang!
+497	パトロール中、Rinを探している黒服に絡まれた。\n襲われたので応戦したが、なぜRinを追っているのか。\n~cffd700ff「モグラ」~cffffffffに戻ってこの事を報告しに行こう。	While patrolling, we got tangled up with the black suits that are\nlooking for Rin. We were able to hold them at bay, but we're left\nwondering why Rin is being chased in the first place. We should\nhead back to ~cffd700ff[MOGRA]~cffffffff and fill everyone in on what\nhappened.
+498	・詮索はしないこと\n・雫を追い出すこと\n上記二つを条件にRinが自警団に加わってくれるそうだ。\nRinと雫の関係は一体……？\n皆に相談するため~cffd700ff「モグラ」~cffffffffに戻ろう。	- No inquiring about her past/backstory.\n- Expunge Shizuku from the group.\n\nIf these two requirements are met, Rin says she'll join the Akiba\nFreedom Fighters. What relation does Rin have with Shizuku,\nthough? This all seems very suspicious. I should head back to\n~cffd700ff[MOGRA]~cffffffff and discuss this with the others.
+499	ヨドバシカメラ周辺で天羽禅夜とはち合わせた。\n以前と様子の変わった天羽禅夜、もといハイパー禅夜と戦闘。\n勝ったと思った一瞬の油断をつかれて雫が襲われた。\nしかし、Rinが突然現れてかばってくれたおかげで\n雫は無事だったがRinが怪我を負ってしまった。\nタイミング良くハイパー禅夜も強化による副作用のようなもので\n苦しみだしたため、一度退却してくれた。\n今はRinを~cffd700ff「モグラ」~cffffffffまで連れて治療を急ごう！	We encountered Zenya Amo at the Yodobashi Camera Area...\nor should I say, HYPER ZENYA! We thought we'd beaten him,\nbut apparently that's just what he wanted us to think -- when\nwe let our guard down, Shizuku was attacked!\n\nFortunately, Rin showed up to save the day, but she was injured\nin the process. She still managed to drive Hyper Zenya away,\nbut we need to hurry back to ~cffd700ff[MOGRA]~cffffffff and see what we\ncan do for her.
+500	天羽禅夜を倒した。\nその矢先に謎の男、輝月宗牙が姿を現した。\n以前ＵＤ＋で出会った男だ。\n今回の秋葉原で起きている事件の首謀者らしいが……。\nとりあえず、みんなが待ってる~cffd700ff「モグラ」~cffffffffへ帰ろう。	We defeated Zenya Amo, but a mysterious man named Soga\nKagutsuki immediately took his place. He's the strange man\nKati and I encountered at UD+ earlier. He seems to be the\none behind this whole mess! Something tells me life is going\nto get a lot more complicated for us from here on out. We'd\nbetter head back to ~cffd700ff[MOGRA]~cffffffff and fill the others in.
+501	魔骸者が変な薬でパワーアップした。\nこれからは厳しい戦いになるかもしれない。\n悠斗から呼び出しメールをもらったので、\n~cffd700ff「モグラ」~cffffffffに戻ろう。	The Synthisters used a strange drug to power themselves up.\nDon't try this at home, age-appropriate gamers! Winners don't\nuse drugs. And if you're not age-appropriate for this mature\ntitle, what are you doing playing it? Where are your parents?!\n\nAnyway, this is SRS BSNS. Shit just got REAL.\n\nBut it sounds like Yuto may have figured something out. He\njust sent me a text asking me to come back to ~cffd700ff[MOGRA]~cffffffff\nfor some important revelation. I wonder what it could be...?
+502	指定の場所へ行くと霞会さんは追われていた。\nそれに巻き込まれてしまう形で戦いになった。\n追いかけていた人たちを追い払うことはできたが、\nゆっくりと話ができる~cffd700ff「モグラ」~cffffffffへ戻ることに。	Ms. Kasugai seems to have a bounty on her head as well...or\nsomething. And we got caught up in her fight. Fortunately,\nwe're pretty used to this by now, so it was an easy victory.\n\nLet's discuss this further at ~cffd700ff[MOGRA]~cffffffff.
+503	少し邪魔が入ったが、雫の求めるフィギュアを\n無事入手することができた。\n霞会さんが雫に用事があるようなので、\n一足先に~cffd700ff「モグラ」~cffffffffへ戻るとしよう。	We ran into a little trouble from otaku gettin' all up in our grill,\nbut in the end, we rumbled and we shook and we shimmied\nand all is right with the world again. Or...well, not really that at\nall, but you get what I'm saying, right?\n\nShizuku got her figurine, but on the way back to ~cffd700ff[MOGRA]~cffffffff,\nshe got a text from Ms. Kasugai and left to meet up with her.\nGuess I'm walking back alone.
+504	雫と霞会さんを見つけた。\n霖の思い過ごしだったようで、事は収まった。\n\n~cffd700ff「モグラ」~cffffffffに戻ろう。	We found Shizuku and Ms. Kasugai and...erm...alleviated Rin's\nfears from her mind (and Ms. Kasugai's clothes from her\nbody!).\n\nThe bottom line is, everything's cleared up now. So let's all\nhead back to ~cffd700ff[MOGRA]~cffffffff to...freshen up...
+505	怪しい薬を使って異常な力を発揮していた魔骸者たち。\n一体、何が起きようとしているのか。\n~cffd700ff「モグラ」~cffffffffに戻ってみんなに報告しよう。	The Synthisters seem to be using some sort of drug to augment\ntheir power. This adds a whole new dimension to our struggle!\nI'll need to return to ~cffd700ff[MOGRA]~cffffffff and report this development.
+506	霞会さんはＣＥＯの座を追われ、\nエージェントから狙われていた。\n追跡してきたエージェントたちを追い払ったが、\nなぜ追われていたのか~cffd700ff「モグラ」~cffffffffに戻り、詳しい話を聞こう。	Ms. Kasugai was driven from her CEO position and is now being\nhunted down by black-suited agents. We were able to fend off\nthe opposition, but we're left with a number of questions as to\nwhy she's being pursued, and what bearing this may have on the\nwhole Synthister dilemma. We'll need to return to ~cffd700ff[MOGRA]~cffffffff and\ndiscuss matters further.
+507	買い物中に自称Rinファンの魔骸者と戦いになった。\n討伐し、買い物も無事に済ませたので\n霖と一緒に~cffd700ff「モグラ」~cffffffffへ戻ろう。	One of Rin's fans happened to notice her while we were out\nshopping...and just our luck, he turned out to be a Synthister!\nWe were attacked, but of course, we won and continued our\nshopping unabated.\n\nSatisfied, it's time to return to ~cffd700ff[MOGRA]~cffffffff.
+508	暴走したトーコを追いかけ正気に戻すことに成功した。\n周りに被害も出なかったので良しとして~cffd700ff「モグラ」~cffffffffへ戻ろう。	Successfully able to snap Tohko out of her trance (with no\ncasualties, thank goodness!), it's time once again to return to\n~cffd700ff[MOGRA]~cffffffff.
+509	謎の薬によって強化したメイドさん、\nというか魔骸者を相手に戦うことに。\n何とか勝利できたが、これからの戦いが厳しくなりそうだ。\n悠斗から呼び出しメールをもらったので~cffd700ff「モグラ」~cffffffffへ戻ろう。	The Synthisters are using a strange drug to power themselves\nup. Don't try this at home, age-appropriate gamers! Winners\ndon't use drugs. And if you're not age-appropriate for this\nmature title, what are you doing playing it? Where are your\nparents?!\n\nAnyway, this is SRS BSNS. Shit just got REAL.\n\nBut it sounds like Yuto may have figured something out. He\njust sent me a text asking me to come back to ~cffd700ff[MOGRA]~cffffffff\nfor some important revelation. I wonder what it could be...?
+510	中央通りに向かうと追われている霞会さんを見つけた。\n巻き込まれる形で戦いになったが、\nなんとかエージェントたちを撃退することができた。\n事の経緯を説明してもらうため~cffd700ff「モグラ」~cffffffffへ戻ることになった。	Ms. Kasugai seems to have a bounty on her head as well...or\nsomething. And I got caught up in her fight. Fortunately,\nI'm pretty used to this by now, so it was an easy victory.\n\nLet's discuss this further at ~cffd700ff[MOGRA]~cffffffff.
+511	スマホを購入した。\n初のスマホということでトーコは喜んでいるようだ。\n用件も済んだので~cffd700ff「モグラ」~cffffffffへ戻ろう。	Tohko's smartcherry is history. Our business done (and Tohko\npleased with her new phone!), it's ~cffd700ff[MOGRA]~cffffffff time.
+512	霖に勝利し、認めてもらうことができた。\n霞会さんからの招集がかかったので、~cffd700ff「モグラ」~cffffffffへ戻ろう。	Rin-sensei has recognized the potential we hold within us.\nWhich is basically her way of admitting we kicked her ass,\nonly without directly stating as such.\n\nMs. Kasugai has something to discuss, however, so we need\nto head back to ~cffd700ff[MOGRA]~cffffffff right away.
+513	ジャンク通りに現れた魔骸者たちを倒したが、\nカティが輝月宗牙にさらわれてしまった！\n追いかけようにも目的地が分からず手の打ちようがない。\nここは一度~cffd700ff「モグラ」~cffffffffへ戻り、\n自警団のメンバーに報告して対策を考えよう。	We were able to defeat the Synthisters on Junk Street but\nKati was kidnapped by Soga Kagutsuki! And unfortunately, we\nhave no idea where he went. Our best bet for the moment is\nto head back to ~cffd700ff[MOGRA]~cffffffff and discuss rescue options\nwith the rest of the Freedom Fighters.
+514	魔骸者を襲っていたのは、倒したはずの禅夜だった！\nパワーアップして禅夜バーストとなっていたが\n倒せそうだったところで逃がしてしまった。\n自警団メンバーがやってきたので、急いで立ち去ることにした。\n輝月宗牙のいる~cffd700ff「ラジオ会館」~cffffffffへ戻ろう。	The man attacking the Synthisters was none other than\nZenya Amo! He's become more powerful than ever (in true\nvideo game style), now calling himself Zenya Burst.\n(Wait, really? When was that revealed? Uhh...I guess we'll\njust assume it happened off-camera!)\n\nHe's still a total wuss, however, retreating with his tail\nbetween his legs just as we're about to kick his ass. And to\ntop it off, his showboating seems to have attracted the attention\nof the Freedom Fighters, creating a rather awkward situation for\nus! We need to regroup back at ~cffd700ff[Radio Kaikan]~cffffffff.
+515	トーコたちを倒した後、雫も現れた。\n彼女には何の恨みはないが、ご退場願った。\n\n事情を知らない彼女たちにとってみれば\n今は敵に寝返った悪者にみえるだろう。\nだが、今は自分の信じる道を行くしかない！	After defeating Tohko and the others, I came face-to-face\nwith Shizuku. I bear her no ill will, but we really can't have\nher interfering at this late stage. I asked her to leave.\n\nThe girls don't know what's really going on, so I wouldn't\nbe surprised if they think I'm a traitor. But I believe in what\nI'm doing, and I have to stay strong. Akiba's future may\ndepend on it.
+516	目的地：「モグラ」　パートナー条件：「雫」	Destination: MOGRA / Partner Required: None
+517	目的地：「モグラ」　パートナー条件：「なし」	Destination: MOGRA / Partner Required: None
+518	目的地：「ＵＤ＋」　パートナー条件：「カティ」	Destination: UD+ / Partner Required: Kati
+519	依頼主のカティに会う。\n依頼主は~cffd700ff「モグラ」~cffffffffにいる。\n\n衝撃ポニーステーションの最新号を\n買ってきて欲しいとのこと。\nまずは詳しい話を聞きに行こう。	Your client is none other than Kati! She's at ~cffd700ff[MOGRA]~cffffffff.\n\nShe wants you to go buy her the latest issue of Shougeki\nPonyStation magazine. See her for more information.
+520	衝撃ポニーステーションを買いに行こう。\n\n手近なところで~cffd700ff「ヨドバシアキバ」~cffffffffへ行ってみよう。	Go purchase a copy of Shougeki PonyStation from\n~cffd700ff[YODOBASHI AKIBA]~cffffffff.
+521	~cffd700ff「ヨドバシアキバ」~cffffffffではすでに売り切れていた……\n\n~cffd700ff「ラジオ会館周辺」~cffffffffの~cffd700ff「ゲーマーズ本店」~cffffffffに\n行ってみよう。	They were completely sold out at ~cffd700ff[YODOBASHI AKIBA]~cffffffff.\n\nTry going to the ~cffd700ff[GAMERS Main Store]~cffffffff located in the\n~cffd700ff[Radio Kaikan Area]~cffffffff.
+522	~cffd700ff「ゲーマーズ本店」~cffffffffでも売り切れていた……\n誰かが買い占めているのだろうか？\n\n~cffd700ff「アニメイト　本館」~cffffffffに行ってみよう。	They were completely sold out at the ~cffd700ff[GAMERS Main Store]~cffffffff\ntoo! Is somebody just...buying them all up, maybe?\n\nYou should try going to the ~cffd700ff[Animate Main Store]~cffffffff.
+523	衝撃ポニーステーションを買い占めている\n奴を発見した。\n\n奴は~cffd700ff「裏通り」~cffffffffに逃走したようだ。\n探し出して一冊譲ってもらおう。	You found the person buying up all the issues of Shougeki\nPonyStation. He ran off toward the ~cffd700ff[Side Streets]~cffffffff. You should be able\nto secure a copy from him.
+524	こうなったら剥いででも一冊譲ってもらおう。	You have to get a copy, no matter what!
+525	衝撃ポニーステーションを手に入れた。\n\nカティに届けよう。	You've obtained a copy of the newest Shougeki PonyStation issue.\nDeliver it to Kati.
+526	街の平和を堅持しろ！	Hold the Peace of the Town!
+527	われらアキバ自警団！	We're the Akiba Freedom Fighters!
+528	強化装備選択	Select Equipment for Upgrade
+529	合成素材選択	Select Fusion Materials
+530	確認	Confirm
+531	合成中……	Fusing...
+532	合成結果	Fusion Results
+533	強化したいものを選んで	Choose an item to upgrade.
+534	素材にするものを選んで	Choose your upgrade materials.
+535	これでいい？	That everything?
+536	ちょっと待ってて	All right...
+537	できた！	Here we go!
+538	お金たりない……	You don't have enough money.
+539	何も着ないなんて、とんでもない！	You can't go out like that, you fool!
+540	スクール(レア)	School (Rare)
+541	ノンスリーブ(ノーマル)	Sleeveless (Normal)
+542	ノンスリーブ(レア)	Sleeveless (Rare)
+543	フォーマル(ノーマル)	Dressy (Normal)
+544	フォーマル(レア)	Dressy (Rare)
+545	ヘッドギア(ノーマル)	Headgear (Normal)
+546	ヘッドギア(レア)	Headgear (Rare)
+547	帽子(ノーマル)	Hat (Normal)
+548	帽子(レア)	Hat (Rare)
+549	ミニスカート(ノーマル)	Mini-Skirt (Normal)
+550	ミニスカート(レア)	Mini-Skirt (Rare)
+551	ユニフォーム(ノーマル)	Uniform (Normal)
+552	ユニフォーム(レア)	Uniform (Rare)
+553	ロリータ(ノーマル)	Lolita (Normal)
+554	ロリータ(レア)	Lolita (Rare)
+555	ロングシャツ(ノーマル)	Long-Sleeved (Normal)
+556	ロングシャツ(レア)	Long-Sleeved (Rare)
+557	ロングパンツ(ノーマル)	Slacks (Normal)
+558	ロングパンツ(レア)	Slacks (Rare)
+559	NMWメンバー	NMW Member
+560	ライトヲタク	Light Otaku
+561	ヲタク	Otaku
+562	レジェンドヲタク	Legendary Otaku
+563	軽いヲタク。	Easy Otaku.
+564	普通のヲタク。	Regular Otaku.
+565	伝説のヲタク。	Legendary Otaku.
+566	サブカルに興味を持ちはじめた人。\nアニメやゲームが好き。\nかるーくたしなむ程度に趣味として。	You've only just started taking an interest in anime and game\nsubculture. This is a hobby to you, nothing more. (Newb!)
+567	自分の趣味にかなりのめり込んでいる人が呼ばれる。\nやりたいことがやるべきことになっている事も……。\n家に帰ってアニメを見る仕事に戻ろう。	You have a vested interest in everything video game and anime\nthat borders on the obsessive. You no longer "want to" pursue\nthe latest trends -- rather, you "must." Go forth, otaku!
+568	ライトを超え、オタクを超え、\nついにたどり着いたこの境地。\nこんなオタク、めったにいないんだからね⑭	You've surpassed light otaku. You've surpassed normal otaku.\nYou've finally become the ultimate super otaku++. Not many\ncan claim to have reached this lofty height! ⑭
+569	ジョン	John
+570	カガ	Kaga
+571	タンバ	Tanba
+572	ナガト	Nagato
+573	ヤマシロ	Yamashiro
+574	スオウ	Suoh
+575	アキ	Aki
+576	ノト	Noto
+577	サド	Sado
+578	元エージェント	Former Agent
+579	９位	9th
+580	１０位	10th
+581	カメラ操作の設定を行います	Settings for camera configuration.
+582	音の設定を行います	Settings for sound.
+583	表示物の設定を行います	Settings for display.
+584	壁紙の設定を行います	Your in-game smartphone wallpaper.
+585	設定の初期化を行います	Reset all options to default.
+586	表示領域の設定を行います	Setting for screen adjustment.
+587	カメラ操作の左右の設定を行います	Right stick camera's horizontal configuration.
+588	カメラ操作の上下の設定を行います	Right stick camera's vertical configuration.
+589	BGM音量の設定を行います	Background music volume.
+590	SE音量の設定を行います	Sound effect volume.
+591	ボイス音量の設定を行います	Voice volume.
+592	ダメージ表示の設定を行います	Damage display status.
+593	経験値表示の設定を行います	Experience display status.
+594	カウンター表示の設定を行います	Counter display status.
+595	広告表示の設定を行います	Load screen advertisement display status.
+596	表示領域	Screen Adjustment
+597	キャラクター変更⑫ 	Change Character ⑫ 
+598	主人公設定⑫ 	Main Character Settings ⑫ 
+599	AKIBA'S TRIP 2 メインビジュアル	AKIBA'S TRIP: Undead & Undressed Main Visual

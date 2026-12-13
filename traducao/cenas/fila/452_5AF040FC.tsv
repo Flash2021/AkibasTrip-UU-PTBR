@@ -1,0 +1,55 @@
+# 5AF040FC.bin JP B0308628.bin
+0	Shizuku	4517	魔骸者たちがおかしな薬を……？	The Synthisters were taking some sort of drug...?
+1	Rin	5075	これはもう、間違いなく大師本製薬が絡んでいますわ！	I think this proves beyond a shadow of a doubt that\nDaishihon Pharmaceuticals is tangled up in all this!
+2	Shizuku	4518	……ありえない話ではないわね。	...It's not outside the realm of possibility.
+3	Yuto	477	お話のところ悪いけど、みんな集まってくれないか。	Sorry to intrude on the conversation, but would you all\nmind gathering around for a moment?
+4	Master	1976	お、何だ何だ。作戦会議か？	Oh, what's up? Strategy meeting?
+5	Yuto	445	この地図を見てほしいんだ。	Take a look at this map.
+6	Kati	1601	これは……アキバマップですネ。マップの上の点はなんデス？	This is...a map of Akiba. But what are the points you placed\non it?
+7	Yuto	446	その点は、魔骸者事件が起こった場所だよ。	Those are the locations of all known Synthister incidents\nthus far.
+8	Master	1977	おお～、よく作ったな。	Wow. Nice work!
+9	Master	1978	さすが悠斗だな。\nこういう気の利いたもんは戒斗じゃ無理だからな。	This is why you're the dependable one. Your brother never\ncould've put that together.
+10	Kaito	270	ぬうううう！　俺だって本気を出せばそれぐらい……	Oh, come on! I totally could have! Just 'cause I don't always\nwork hard doesn't mean I can't...
+11	Tohko	823	……で？　それがどうしたの？	...So, what did you find out?
+12	Yuto	447	秋葉原駅を中心として、ちょうど円形。	The incidents are all contained within a near-perfect\ncircle around Akihabara Station.
+13	Yuto	448	半径四百メートルの範囲内に、すべての事件が収まっているんだ。	Every single attack has taken place within a 400-meter\nradius of that one spot.
+14	Kaito	271	わかった！　つまり…………	Oh, whoa! So what you're saying is...
+15	Kaito	272	……どういうことだ？	...What are you saying, exactly?
+16	Tohko	824	………。	...
+17	Yuto	449	何がどうって事は言えないけど……、\nやっぱりアキバである理由があるんだと思う……この事件。	Well, I'm still not entirely certain about anything, of course,\nbut a distinct pattern like this may be the smoking gun that\ntells us why Akiba was targeted.
+18	Master	1979	ふむ。ただ人が多い場所を選ぶなら、新宿や池袋、\n何だったら、お隣の東京でもいいはずだからな。	Hmm. You got a point. If all that mattered was havin' lots of\npeople around, they coulda picked Shinjuku, or Ikebukuro,\nor...hell, downtown Tokyo.
+19	Yuto	453	だから、その理由がわかれば、事件解決にも繋がると思うんだ！	Exactly. And if we can determine the reason Akiba was\nchosen, we might have an easier time figuring out how to\nput a stop to all this.
+20	Tohko	826	なんだろうねー。\nアキバにしかないもの……メイドとか同人誌とか？	Right, so what it is about Akiba that you can't find anywhere\nelse? Um...maids, or fan comics, maybe?
+21	Rin	5076	そういった意味では、特殊すぎる街ですから……\n特定は容易じゃないと思いますわ……	There's a lot around here you can't find anywhere else.\nIf that's all we have to go on, we're not much better off\nthan before...\n
+22	Kati	1602	あれ？　霞会サンからメールですね。	Hmm? I received a mail from Ms. Kasugai.
+23	Tohko	827	え？　何の用だろ。	Oh? What about?
+24	Kati	1603	えーっと、「助けて！中央通りのスーツ専門店近くの路地」\nって、書いてありますねー。	Let's see. It says, "Help! In alley near suit shop\non Main Street."
+25	Yuto	454	……なんだって！	What?!
+26	Tohko	828	霞会さんに何かあったんじゃ……助けに行かないと……！ 	If Ms. Kasugai is in trouble, we have to go save her!
+27	Rin	5077	ちょっと待ちなさい！\nあたし達をおびき寄せる罠かもしれませんわ。	Hold it! How do we know this isn't a trap?
+28	Rin	5078	あたしは……あの人を信用することはできませんわ………	I don't know about you, but I've never had a reason to\ntrust that woman.
+29	Kati	1604	そうはいいますケドー。心配デスよ。	Maybe it is a trap, but it's still very worrying.
+30	Shizuku	4519	でも、もし罠じゃなかったら……	And what if it's a legitimate call for help?
+31	Master	1980	ま、アキバで助けを乞うものは助けるってーのが\n自警団のモットーだからな！	Yeah, it's the Freedom Fighters' motto: No cry for help'll\never go unanswered!
+32	Rin	5079	……わかりましたわ。	...All right.
+33	Rin	5080	なら、あたしが救援に行きますわ。	In that case, I'll go take care of her myself.
+34	Tohko	1166	えっ……霖ちゃんが？	Uhh...you?
+35	Rin	5081	ええ。一番彼女を疑っているあたしなら、罠にはまる事はありませんわ！	That's right. Whatever she's up to, I'm the least likely\nto fall for it!
+36	Tohko	1165	でっ、でも、霖ちゃん一人で行かせるのも心配だよ？	But...by yourself? That doesn't really seem like the\nbest idea...
+37	Rin	5082	それなら……、この便利な下僕を連れていきますわ。	Well, then I'll just take our handy-dandy little minion\nalong for the ride.
+38	Tohko	None	えっ？　<player>を？	You mean...<player>?
+39	Tohko	None	俺は別にいいけど。	I'm okay with that.
+40	Tohko	None	ねえさまの許可が先じゃないか？	Shouldn't you get permission from your sister first?
+41	Tohko	None	霖さんからご指名入りましたー！	Yaaay, Rin picked me!
+42	Rin	5083	ま、もとより<player>に選択権なんてありませんけど。	Aww, did you hear that? He thinks he has a choice.
+43	Shizuku	4520	……私は……、別に……	I...don't mind.
+44	Rin	5084	これでＯＫですわね！	And there you have it!
+45	Rin	5085	何ですの、その言い方！	Come on, really?
+46	Rin	5086	これは指名ではありませんわ！　命令ですのよ！	I didn't "pick" you. I gave you an order!
+47	Rin	5087	話がまとまったところで、さっそく行動開始ですわ。	Anyway, enough chit-chat. Time for action.
+48	Rin	5088	さあ、行きますわよ、マネージャー！	Come on, "Manager"! Let's get going!
+49	Kaito	306	……ん？　いつから<player>、霖のマネージャーになったんだ？	Hmm? When did <player> become Rin's manager?
+50	Yuto	478	マネージャーというか、なんというか……	Well, he does have a lot to manage where she's involved...
+51	Shizuku	4521	……霖、ほどほどにしてあげてね。	Rin, please try not to be so hard on him.
+52	Rin	5089	大丈夫ですわ、ねえさまっ！\n馬車馬のようにこき使ってやりますわ！	Not to worry, Sis! I'm just gonna saddle him up, take him\n'round the corral, and bring him right back to the stall for\nyou!
+53	Shizuku	4522	大丈夫かしら……	That's not very reassuring...

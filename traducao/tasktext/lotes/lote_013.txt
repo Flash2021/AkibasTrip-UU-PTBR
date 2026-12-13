@@ -1,0 +1,250 @@
+3250	当店自慢のラブラブオムライス！\nご主人様のお名前を\nケチャップでキュートにお書きします☆	Our specialty is the Love-Love Omelet Rice! We would be happy\nto write your name on top of the omelet with ketchup, along with little\nhearts!
+3251	怪しい人ですか？　そうですね……\n私たちのお店にも\n困ったお客様はいらしてませんね。	Strange people? Let's see... I don't believe we've have any customers\nthat would match the description you've provided, Master. 
+3252	女性のご主人様ももちろん歓迎ですよ。\nその場合は“お嬢様”という\n呼び方をさせていただくんですけどね。	We welcome female patrons as well. 'Mistresses,' I suppose would be\nthe right word.
+3253	以前はレイヤーとしてイベントに\n行ってたんですけど、最近は\nメイド喫茶のほうが本業になっちゃいました。	I used to go to events as a cosplayer, but lately, the maid café has\ncompletely taken over my life.
+3254	アニメやゲームのことを知らなくったって\nメイドさんにはなれますよ。\n大事なのはご主人様を癒す心ですから。	Even if you know nothing about anime or games, you can still be a maid.\nWhat matters is the ability to soothe your master's heart.
+3255	連日のパトロールお疲れ様です！\nお時間があれば是非とも\nウチのお店にも寄って下さいね。	Master, you've done wonderful work on your patrols! If you have the\ntime, please stop by our shop and relax. 
+3256	バケモノ騒動は困りものですよね。\n早く平和なアキハバラに戻って\n皆さん笑顔で過ごせるとよいですね！	The monster riots are quite troubling. I hope peace will quickly return to\nAkihabara so I can see everyone's smiling faces!
+3257	実は私メイド喫茶考察の\n同人誌も出してるんですよー。\nよかったら今度お見せしますね。	I recently released a fan comic detailing the world of maid cafés.\nIf you have the time, I would love for you to take a look!
+3258	海外の方と記念撮影をすることは多いですね。\nアキハバラの顔として失礼のないように\n振舞うことを心がけてます。	We take a lot of photographs with foreign guests. As we represent\nAkihabara, we must always be on our best behavior so as not to taint\nthe image of the city. 
+3259	さっき店員さんに携帯電話の説明聞いたけど\n横文字だらけで全然わからなかったわ。\n日本語で説明してほしいわね。	A cell phone clerk kindly explained to me the benefits of owning a\ncell phone, but all the written information was in English. I wish I could\nunderstand... Would you know how to explain it in Japanese?
+3260	昔の秋葉原に比べると風景は\nか～な～り変わっちゃったけど\n今の秋葉原も活気があっていいわね。	Akihabara is so different compared to how it used to be... It's much\nmore lively these days. But I must admit, I do enjoy that liveliness.
+3261	今日は炊飯器を買いに\n秋葉原に来たのよぉ。\nついでに電話も新しいのが欲しいわね。	I came to Akihabara to buy a rice cooker today. Perhaps I should finally\ngive in and get a cell phone too...
+3262	家は茨城県のほうなんだけど\nつくば線ができてから\n秋葉原に出てきやすくなって助かるわ。	My home is in the Ibaraki prefecture, but thanks to the Tsukuba line\nopening up, it's quite a bit easier to visit here now. 
+3263	秋葉原で物騒な事件が起こってるって\n本当？　テレビと新聞ではみないけど……\n不安ねえ。	Is what they say about those monsters in Akihabara true? I didn't see it\nin the paper, but the rumors are frequent enough to worry me. 
+3264	駅の裏手に昔は果物市場があったのよね。\n小さい頃はおばあちゃんと一緒に\nよく買いに来たものよ。	They used to have a farmer's market near the station. I used to go there\nwith my grandmother when I was young.
+3265	ふふふ……　さっき店員さんとの\n値引き交渉で勝っちゃったわよ。\nまだまだ甘いわね！	Hee hee hee... I just haggled my way into a fine deal. I still got it!
+3266	長居できる喫茶店の数が少ないのが\n困りものよ～。　お客のほとんどが\n商談だゲームだで…落ち着かないのよねぇ。	It really bothers me that there aren't many cafés where I feel like I can\njust sit back. It's all business talk or talk about games... I can't relax.
+3267	知り合いのお子さんがねえ\nバケモノに襲われそうになったんだって。\n間一髪で誰かに助けてもらったらしいけど。	This acquaintance I have... Their son was assaulted by those monsters.\nThankfully, someone came to his rescue right in the nick of time. 
+3268	秋葉原自警団とかいう人たちが\nバケモノ退治に頑張ってるんでしょ？\n怪我しなきゃいいけどねえ……	The Akiba Freedom Fighters are trying to stop those monsters, right?\nI do hope they aren't pushing themselves too hard...
+3269	今度は知り合いみんなで秋葉原に\n行こうって話してるのよ。　オバちゃんパワーで\n値切りまくってやろうかしら。	I'd like to bring my friends to Akihabara next time. May we use our\nyears of wisdom to haggle for the best prices possible! Hee. 
+3270	秋葉原に通ってるうちに息子よりも\n電化製品に詳しくなっちゃったわ。\n今じゃ私が家族で一番精通してるのよ。	Ever since coming to Akihabara, I've started getting into all sorts of\ntechnology. Pretty sure even my son isn't as up to date as I am. 
+3271	うっわすっごーい！　右を見ても左を見ても\nアニメやゲームの看板ばっかり！\n想像以上に濃い街なんだね秋葉原って！	Woooow! Everywhere I look, it's anime and game ads galore!\nAkihabara is a lot more colorful than I thought!
+3272	観光で秋葉原に来たの。\n一度行ってみたかったのよー。\n地元にはこんな街ないからね。	I came to Akihabara as a tourist. I've always been curious about this\nplace... We don't have this kind of city in my area.
+3273	行きたい店が多すぎて\nとても一日じゃ回りきれない……\n明日もこようかな。	There are so many shops that I can't possibly see them all in one day...\nMaybe I should come back tomorrow?
+3274	ドネルケバフのおいしい店\n探してるんだー。\n場所知らないかな？	I'm trying to find a good place that serves a good doner kebab...\nYou know what I'm talking about?
+3275	最初は地図なしじゃ歩けなかったけど\nよーやく秋葉原にも慣れてきたかな？\nでも裏道に入るとすぐ迷うけどね。	At first I couldn't walk around without a map, but I think I finally got the\nhang of Akihabara. But once I go into the side streets, I feel like I'm in\na whole new city all over again. 
+3276	さっきとんこつラーメンの店に行ってきたの。\n本場出身の私が食べても\n太鼓判を押せる味だったわ！　うん！	I just went into a tonkotsu ramen shop. I have fairly high standards for\nramen thanks to how I grew up, but this place is as authentic as can be!
+3277	さっき喫茶店で話してる人がいたけど\n秋葉原にヘンなバケモノが出るらしいね。\nうーんのんびり観光もできないわね。	I overheard a conversation at a café saying there's some strange\nmonsters roaming the streets of Akihabara. I'll have to be more careful\nwandering around out here. 
+3278	この街を歩いてる人って\n半分以上は観光客かしら？\nま私もその一人だけどね。	Huh? Is everyone here a tourist? How would I know? I AM a tourist. 
+3279	秋葉原　すっごく楽しかったから\nまた来年も長期休暇とって\n遊びにこようと思うの。	Akihabara sure was a lot more fun than I ever expected! I think I'll\ntake an extended vacation here next year. 
+3280	さっき警察の人に職務質問されちゃったわ。\n周囲をキョロキョロ見てたからかしら\n観光客なんだから しょうがないわよね。	I was questioned by the police earlier. I guess they thought I looked\na little suspicious. I'm a tourist, so it's not like I know how to blend in...
+3281	うわわ……　お土産買いすぎて\n危うく帰りの旅費まで\n使ってしまうところだったわ……	Oooh... I bought so many souvenirs that I don't have any more money\nfor the way back home!
+3282	服を脱がしあうパフォーマンスが\n流行ってるって聞いたんだけど……\nえ？　あれってパフォーマンスじゃないの？	I heard this performance that involves ripping off clothing in broad\ndaylight is all the rage these days... What? That's not a performance?
+3283	クニからトーキョーまで飛行機で\n２０時間かかりまシタ！　直行便ナイから\nトランジット…トランジットなんですヨ。	Flight from country to Tokyo was twenty hours! No direct flight so\ntransit... Transit only.
+3284	カワイイ女の子が駅前で\nライブパフォーマンスをしてまシタ。\nシャシンもバッチリ撮ってありマス。	Cute girl was live performing in front of station. I took clear picture.
+3285	アサクサのお寺もエキサイティングでしたが\nアキハバラも見所が多くて\nとても楽しいデース！	Exciting to see Asakusa temple but Akihabara has more things to look\nat. Is fun!
+3286	テレビのクイズ番組で\nニッポン旅行を当てまシタ！\nタダでアキハバラに来れてラッキー☆	I got Japan vacation from TV quiz show. I am lucky to go to Akihabara\nfor free.
+3287	アキハバラってハロウィンパーティを\n毎日やってるような街デスネ。\nニギヤカで飽きないネ。	Akihabara is like Halloween party every day. So many spirit! WHOOO!!
+3288	向こうのショップで可愛らしいドールが\nたくさん売ってまシタ！\nあれってビスクドールとは違うのカシラ？	Many cute dolls sold at that shop! Is different from porcelain doll?
+3289	さっきコンビニで“オベントウ”かってみたネ。\nその場で温めてくれるなんて\nとてもオドロキまシタ！	I just bought lunch box at convenient store. They warm them up there!\nGreat surprise from me. 
+3290	ニンゲンを襲うモンスターがアキハバラに\n出るって本当ですカ？\nまるでホラームービー！	Is true monsters show up and attack in Akihabara? KA-POW!! ROOOAR!\nIs like horror movie! So scary!
+3291	以前にもアキハバラで\nバンパイア騒動があったって聞きまシタ！\nえ？　それはノベルのフィクション？	I heard Akihabara had many vampires before. Huh? Is not real?
+3292	電化製品だけじゃなく\nファンシーなアイテムが多いのも\n日本の誇れるカルチャーだと思いマス！	Not just electronics, but Japan shared culture with many fancy items!\nFANCY!!
+3293	この街は夜になるとほとんどの店が\n閉まってしまうんデスね。\n昔からそういうルールがあるのカシラ？	At night, a lot of stores in this city close. Why? I am not old!
+3294	サムライやニンジャには出会えなかったけど\nジャパニーズカルチャーを\nアキハバラで満喫できましたー。	I did not meet samurai or ninja, but I enjoyed Japanese culture from\nAkihabara.
+3295	子供の頃から動画サイトでアキハバラを\nチェックしてマーシタ！\nここはオタクにとって憧れの地ネ！	I checked Akihabara through video site when I was child! This otaku's\ndream land!
+3296	今日は「ウタッテミタ」動画を\nアップするためのビデオレコーダーを\n買いにきマーシタ！	I come here to buy video recorder so can upload "Watch Me Sing"\nvideo.
+3297	やっと遊びにきまシタ！\n私のクニでもジャパンアニメや\nゲームのコスプレ流行ってマース！	I finally come to play! My country also popular with Japan anime and\ngame cosplay!
+3298	ソーファンタスティック！\nメイドさんの衣装も店ごとに違ってて\n見ているだけで楽しいデース！	So fantastic! FANTASTIC!! Maid uniforms different from one another so\nis fun just looking at them.
+3299	フーム。　この街に住んでる人も\n“エドッコ”って呼んじゃっても\nいいんデスか？	I learn to call people born to Tokyo "Edokko" because Tokyo was Edo.\nIs true? 
+3300	ずっと欲しかったレアなマンガや\nゲームが簡単に手に入りマシタ！\nやっぱりアキバはナンバーワンデース！	I got rare manga and rare game I wanted! Akiba is definitely number\none! SUPER NUMBER ONE!
+3301	フレンドに頼まれてカードゲームの\nレアカードを買い集めてマス。\n日本語版がクールなのデス。	I am to collecting rare cards for my friend who play card game.\nJapanese version is very cool!
+3302	伝説のアイテム“ウスイホン”を探してマス！\n売っている場所を知っていたら\nティーチミープリーズ！	I am looking for the legendary item, the fan comic! Doujin! If you know\nstore, tell me, please!
+3303	この街にはモンスターと戦う\nヒーローがいると聞きまシタ！\nゲームの世界から飛び出してきたみたい！	I heard there is hero in this city that fight monsters! It is almost\nlike he jumped out of game!
+3304	ソーリィロスのフレンドに写真を送るから\n記念撮影手伝ってくれませんカ？\nワンショットでオーケーね。	Sorry, I am going to send picture to friend, so can you help take\npicture? One picture is fine.
+3305	毎週毎日深夜までアニメ番組が\n流れているのは日本らでは！\nしかも無料で観れるのは感動デス！	Only Japan where anime runs every day and every week! On top\nof that, it's free! So happy! HA HA HA!
+3306	アキバに住むと決めまシタ！\nただいま日本人のハニー募集中！ネ\nん…キミ？　ステキね！　私のコト…どう？	I decide to live in Akiba! I am currently to look for Japanese honey!\nHey... You there? You very nice! What you think me?
+3307	粉ミルク売ってる場所知りたいヨー。\nその中でもイチバン安いところ\n教えてくれるとウレシイネ。	I'd like know where they sell powdered milk. Would be great appreciation\nif you tell me. 
+3308	アキハバラはアジアの街の中でも\n特別な場所ヨー。\nみんな一度は行きたいと思ってるネ！	Akihabara is special city among all Asian cities. I think everyone wants\nto come here once in their lives!
+3309	ガイドブックを見てても\n行き方がわからない店も多いネ！\nお店密集しすぎ！　ゴチャゴチャヨ！	Even with guidebook, there are many stores I don't know to get to!\nStores are too close together! Too jumbled!
+3310	ワタシの国でも漢字は使われてるから\n看板の文字とかは\n何となくワカルから便利ネ。	My country uses many same written characters, so I can sometimes\nunderstand what signs say. Very useful.
+3311	家電品は現地に来て買ったほうが\n飛行機代入れても断然\nオトクなことがわかったネ！	When I was buying my airplane ticket, I learned that buying appliances\nhere has good pricing!
+3312	テレビだけでもたくさん種類があって\n売り場で選びきれないネ！　\n何を基準に買えばいいのヨ！	There so many selection with TVs that I can't choose! What should be\nstandard when buying TV? 
+3313	ニンゲンを襲うバケモノ？\n私のクニならまだしも、日本だったら\nもっと大騒ぎになってるデショ！	Monsters that attack humans? We have no worries in our country, but\nI am surprised there is not more panic here. 
+3314	メイド喫茶が大繁盛してるなら\n私のクニの民族服茶屋を作ったら\nモットオキャクサンいっぱいきてくれそうネ。	Maid cafés very popular, but if my country made café with traditional\nclothing, it would get more customers!
+3315	ワタシのクニにも人を襲う\nキョンシーというバケモノの話があるネ。\nでも実際に見たことはないアル。	There is story in my country about monsters called "jiangshi" who\nattack humans. But I never seen in real life.
+3316	アキバに来て一番気に入ったのは\n電化製品じゃなくてラーメンだったネ。\nナマモノは持ち帰れないのが残念ヨ……	My favorite thing in Akiba is not electronics, but ramen. Too bad I can't\ntake back fresh food...
+3317	これだけの人が歩いているのに\n全然ゴミが落ちてないのは凄いネ！\n皆がこの街を愛している証拠ヨ。	With so many people, I am surprised there no trash on ground anywhere!\nIt's proof that everybody love this city.
+3318	アナタ最近カオが疲れてるネ！\nオイシイものタクサン食べて\n精力つけなきゃダメよ！	Your face look very tired lately. You have to eat lot of delicious food!\nPut on some energy!
+3319	アキハバラ観光に来ましタ。\n私の国も観光で賑わってますけど\nアキハバラの賑わいも凄いですネ。	I came to see Akihabara. There are lot of tourist in my country too,\nbut it is impressed how popular Akihabara is with tourist.
+3320	キョートのほうにも観光にいきましたケド\nアキハバラは違った味わいがあって\nとてもいいですネ。	I also went to go see Kyoto, but Akihabara has different...flavor?\nIt is very nice. 
+3321	一人旅での記念写真は\n自分を写すためのテクニックが必要よ。	Technique to take picture of yourself is required for one-man trips.
+3322	駅前の混んでるところは\nマッスグ歩くのもタイヘンですね。\n人の数が多くてビックリ！	It's hard to walk straight when front of station is crowded. It is a\nsurprise, this many people!
+3323	ニンゲンを襲うバケモノのウワサ\nアレって本当なんですか？\nさすがシンピの国です謎イッパイ！	Are rumors true about monsters that attack humans? What a mysterious\ncountry this is!
+3324	アキハバラは街全体がノースモーキング\nなのですネ！　タバコの煙は苦手なので\nとても助かりマス。	Entire city of Akihabara is "no smoking"! I don't like cigarette smoke\nso it is very helpful.
+3325	駅前を歩いているといつも\n絵をススメられます。　絵のことは\nわからないので断ってますケド・・・・・・	Whenever I walk in front of station, someone recommends me a picture.\nI don't know much about art so I decline...
+3326	ニンゲンを襲うモンスターの話……\n本当なのでしょうか？\n何かのショーの間違いでは……？	The story about monsters that attack humans... It is real?\nAre you sure it's not show...?
+3327	ニホンに来て知ったのですが\n水道から出る水も凄くオイシイです！\nボトルに汲んで持って帰りたいくらい！	I realize this when I'm in the Japan, but water from faucet is very good.\nI want to fill up bottle and take it back home!
+3328	私のクニは雨季と乾季の二つなので\n四つもキセツがあって\nニホンがうらやましいデス。	My country only has wet and dry season, but Japan has four seasons.\nVery jealous.
+3329	この前シンセツな方に\n駅までニモツもってもらいまシタ！\nアキハバラの人たち優しいですネ。	The other day, very nice person carried my stuff to station!\nPeople at Akihabara very kind.
+3330	カレシがアキバでデートしたいって言うから\nついてきたけど……　なんか微妙じゃない？\nデートする雰囲気じゃないよね……	I came here because my boyfriend said he wanted to go on a date\nin Akiba... Isn't that a little weird? I mean, it's not really what comes to\nmind when you think 'date'. 
+3331	さっきからカレシったらメイドを見るなり\n鼻の下伸ばしまくり\nデートだってこと忘れてんじゃないの？	One look at a maid and my boyfriend just stares and stares. Does he...\nDoes he remember that we're on a date?
+3332	なんかまわりは全部アニメやゲームの\n看板ばっかりで落ち着かない……\nやっぱり渋谷とか原宿がいいな……	I'm not really comfortable with these anime and game signs all over the\nplace... Shibuya or Harajuku would've been so much better.
+3333	買い物するにもアクセサリーや\nブティックとか無いんだよねこの街。\nデートには向かないと思うけど……	This city doesn't have any accessory shops or boutiques anywhere.\nWhy would anyone think a date here is a good idea...?
+3334	子供の頃に見てたアニメのグッズが\nまだ店に売ってたの！　放送終わっても\n一部のマニアには人気があるのかしら？	They were still selling merchandise from an anime that I used to watch\nwhen I was a kid! Is it really still that popular? It ended forever ago!
+3335	この前アキバに来た時、適当にラノベを\n一冊買ってみたら意外に面白くて\n気になるから続きを買いにきちゃった。	The last time I came to Akiba, I bought a random light novel and it was...\nsurprisingly good. I needed to know what happened next, so I came right\nback here and bought the next volume. 
+3336	深夜にたまたま見たアニメが結構面白くて……\nレンタルで最初から借りたんだけど\n続きが気になるわ……	This anime I saw last night was pretty good... So I hurried here and\nrented up to the latest episodes. But now I'm all caught up... Boo, I want\nthe next episode already...
+3337	この前のアキバデートが\n結構おもしろかったら\nまたカレシと一緒にデートきたんだー。	Our last date in Akiba was pretty fun, so me and my boyfriend are back!
+3338	最初はカレシに連れられて\nアキバに来たけど、今じゃワタシの方が\nこの街にハマっちゃったって感じ！	You know, I only came to Akiba before because of my boyfriend,\nbut now I think I like it even more than he does!
+3339	今度メイドのバイトの面接\n受けてみようかな。\nアキバで働けるって楽しそうでいいよね！	Maybe I should try to get a part-time job here as a maid. I bet it'd be\nreally fun to work here in Akiba!
+3340	ラノベって面白いよね！　ワタシ\n何で今まで読んでなかったんだろ？\n今じゃ週に三冊買ってるのよ。	Light novels are so awesome! Why didn't I get into these sooner?\nI'm buying at least three books a week now!
+3341	次のデートももちろんアキバだよ！\nもうここ以外の街にいっても\n物足りないしね。	Our next date is obviously going to be in Akiba! I don't think there's any\nother city I love more. 
+3342	掘り出し物はあるかな？	I wonder if there are any good bargains?
+3343	うわ、もうこんなに値段が落ちてる。	Wow, the prices dropped quite a bit here. 
+3344	買うべきか、買わざるべきか。	To buy or not to buy? That is the question...
+3345	あっちのお店のほうが安いな。	I think that store over there's cheaper.
+3346	ちょっと、押すなよ！	Hey, stop pushing!
+3347	気をつけろよ！	Careful!
+3348	あ？	Huh?
+3349	ぁんだよ！？	What the hell?!
+3350	痛ってぇなぁ！！	That hurt!!
+3351	あー、タバコ吸いてぇー。	Aah, I need a smoke.
+3352	どっかでヤニ成分を補給しないとなー。	I need to get my nicotine fix from somewhere...
+3353	喫煙所はどこだぁ？	Where's the smoking section?
+3354	んだよ、邪魔すんな。	What? Get outta my way.
+3355	うるせーよ、あっちいけ。	Shut up. Get the hell outta here.
+3356	はいはい、邪魔だからあっち行って。	Fine, whatever. You're in the way, so get lost. 
+3357	あ？なんか文句あっか？	Huh? You got a problem?
+3358	いちいち、うるせーぞ。	You're really pissing me off.
+3359	いたーい	Owwww.
+3360	もう、押さないで	Hey! No pushing.
+3361	きゃ！なにするのよ	Aah! What are you doing?
+3362	やめてよ	Stop it.
+3363	私たちは商品じゃないー、人間だー！	I'm not just some object. I'm human!
+3364	恋愛したっていいじゃないかー！	What's wrong with being in love?!
+3365	丸刈りはいやだー！	My haircut SUCKS!
+3366	勝手に卒業させるなー！	Don't make us graduate!
+3367	私たちの青春を返せー！	Give us back our youth!
+3368	４８人もいたら目立たないー！	How can we stand out if there's forty-eight of us?!
+3369	別グループに左遷するなー！	Don't just relegate us to other groups!
+3370	彼女たちの労働時間を守れー！	Defend our labor laws!
+3371	握手券商法はコリゴリだー！	We know you guys are sick of hand-shake events!\n(But we still want to shake your hands!)
+3372	AKW４８はワシが育てたーー！	You guys are the ones who raised AKW48 from the ground-up!
+3373	総選挙ってなんじゃそりゃー！	What the hell's up with the election?!
+3374	Ｐが一人だけいいもの食ってるんじゃねーぞー！	Why does the producer get to piggyback off of your hard work?!
+3375	やめないでー！	Don't quit!!
+3376	俺たちは飼いならされたブタだーーー！	We unworthy pigs are here to serve you!!
+3377	どこまでもついていくぞー！	We'll follow you wherever you go!
+3378	うぉーーーうぉーーー！！	YEEEEAAAH! YEEEEAAAH!
+3379	俺たちはいつまでも搾取されるだけじゃないぞー！！	You guys should never have been exploited like this!
+3380	本日いよいよ噂の新OS【インドアーズXP】の発売ですー。	Today's the release of the world's most anticipated OS, InDoors XP!
+3381	インドアーズXPにアップグレードしないと時代に\n乗り遅れますよーー！さあもうすぐ発売だー！	If you don't upgrade to InDoors XP, you'll be left behind! The time is now!
+3382	いよいよ、あの革新的なインターフェースがあなたのもとに！	Finally, this revolutionary interface will be yours!
+3383	OSは最新版を使うことに意義があるんですよー！\nインドアーズXPはまもなく発売だーー！	Remember, this is the very latest OS! InDoors XP could be yours at any\nminute!
+3384	俺に売ってくれー！！	Sell it to me!!
+3385	世界的ですもんね\n乗るしかない　このビッグウェーブに！ 	This is big. This is like, worldwide big! I'm ready to get with the times!
+3386	インドアＸＰたん、ハァハァ	Oh, InDoors XP, you beautiful, sexy thing... I need you in my life.
+3387	物売るっていうレベルじゃねぇぞ！	This isn't just ANY good they're selling, here. It's on a whole different\nlevel!
+3388	これ危ない！危ないよこれ！	This is sick! This is too sick!
+3389	俺によこせー！！	Hand it over!!
+3390	本日、噂の新OS【インドアーズXP】の発売されました	The world's most anticipated OS, InDoors XP, is now on sale!
+3391	革新的なインターフェースの新OSがあなたのもとに！	The latest OS with a new, revolutionary interface is now yours!
+3392	さあ、ついに新OSが発売だーー！	Now, the latest OS is on sale!
+3393	次はどの娘に声かけようか？	Which girl do you want to talk to next?
+3394	最近、アキバの女の子のレベルが上がったよな	Akiba girls are on in a league of their own these days.
+3395	今さっき、チョ～きゃわいい娘が通ったぜ	A really cute girl just walked by right now.
+3396	イイネイイネ	Nice, nice.
+3397	モンドギャー家の奴らめ、決着をつけてやる	Those Montokyu bastards! That's the final straw...
+3398	うちのお嬢に手を出すとは、ふてぇ野郎だ	You got some serious cojones for laying your hands on our girl.
+3399	長年の因縁に決着をつけてやる	This has gone on long enough. This ends here!
+3400	積年の恨みを晴らすチャンスがやってきたぜ	The time has come to settle our score. 
+3401	キャピレッド家の奴らめ、決着の時だ	Time to end this, Capuretto scum.
+3402	うちの坊をたらしこむとは、なんて女だ	Damned whore, seducing one of our own like that...
+3403	奴らを全員血祭りにあげるぞ	It is time to paint this town red with their blood.
+3404	モンドギャー家の名誉を守らねば	We must protect the Montokyu name!
+3405	ハァハァ	*pant* *pant*
+3406	まだ、来ないのかな…	Is it here yet?
+3407	（ぷひゅーぷひゅー）	(whoo... whoo...)
+3408	もうすぐ時間だぞ	It's almost time.
+3409	ウヒヒ、いよいよ３次元で見れるのか	Hee hee, I can finally see it in 3D.
+3410	昨日、Nuko生で見たけど可愛かったなー	I saw it yesterday on Nuko Live, and it was really cute.
+3411	俺たちで盛り上げるぞ！	Let's get this party started!
+3412	本当にくるのか？	Will she really come?
+3413	ざわざわ	ZAWAZAWA 
+3414	ざわっ…　ざわっ・・・	ZAWA... ZAWA...
+3415	ざわざわ．．．	ZAWA ZAWA...
+3416	ざわ．．．ざわ．．．	ZAWA... ZAWA...
+3417	肌が…焼けて…	My skin...burns...
+3418	グアァ…焼け…て…	Ugh...It...burns...
+3419	バ…カ…な…	Im...poss...ible...
+3420	いや…だ…	N...no...
+3421	肌が…崩れて…いく…	My...skin's...falling apart...
+3422	ギャ…焼け…イタイ…	Agh...it burns...it hurts...
+3423	いや…よ…	No...No...
+3424	うま…かゆ…	Tasty... Itchy...
+3425	あっ！<last>くんだ	Oh! It's you, <last>.
+3426	キャーキャー、<last>くんだ	AAH! AAH! It's <last>.
+3427	<last>さん、付き合ってる人いるのかなぁ？	Mr. <last>, are you going out with anybody right now?
+3428	うふふ、<last>くんだー	Hee hee, it's <last>!
+3429	うわ、最悪！	Wow, how pathetic!
+3430	こっち来んなよ	Don't come here.
+3431	勘弁	Please forgive me.
+3432	お？<last>さんだ	Oh? It's <last>.
+3433	あれが噂の<last>さんか	Is that the rumored <last>?
+3434	やっぱり<last>さんは貫禄があるなぁ	That <last> has some presence, eh?
+3435	<last>さん、カッコイイ	<last> is so cool.
+3436	げっ！<last>だ！	Ugh! It's <last>!
+3437	嫌なヤロウを見かけちまった	I totally just saw someone I didn't want to see. 
+3438	あっちいけ、<last>	Get outta here, <last>.
+3439	こっち来るなよ	Stay away from me.
+3440	二割、三割あたり前！\n驚く価格で売ってるよー！	We sell at shockingly low prices! 20% off, 30% off, and more!
+3441	本日限りの大特価！	We've got a massive discount on our products for today only!
+3442	健全な一品から、ちょっと怪しい一品まで。\n店は狭いが品揃えは一流だよ。	From the popular to the uncommon to the shady stuff you don't want\nyour momma finding out about! We have it all!
+3443	店内を探せば、掘り出し物が見つかるはずだ！\nさあ寄ってった！寄ってった！	I guarantee that if there's something you're looking for, you'll find it\nright here! Come and take a look!
+3444	他のお店に行く前に、まずはウチに寄ってくべき。\nグルっと他の店をまわって、ウチに戻ってくることうけあいだ！	Before you check out any other store, check us out instead. You're only\ngoing to come back here after looking at them anyway. I'm saving you\nsome time!
+3445	そうだそうだ！	That's right!
+3446	がんばれ！	Good luck!
+3447	応援してるぜ！	I'm rootin' for ya!
+3448	搾取してるやつらを倒せ！	Take out the bastards who would dare exploit you!
+3449	君たちは物じゃない！	You guys aren't just things!
+3450	みんな、かわいいよ！	You're all so cute!
+3451	萌えキュン！	Moe moe KYUUUUN!
+3452	ぐうかわ！	Too frickin' adorable!
+3453	ウチらは金もうけの道具とちゃう！	We're not just machines that pump out money!
+3454	もっと休みくれや！	Give us more breaks!
+3455	労基法まもれや！	Defend our labor laws!
+3456	手取り１５万てどんだけやねん！	What the hell's up with making only ¥150,000 a month?!
+3457	坊主になればええんかい！	You want us to shave our heads?!
+3458	豚野郎でてこいや！	Bring that pig out right now!
+3459	握手してんのはウチらやで！	We're the ones shakin' hands!
+3460	若さゆえの過ちじゃすまへんで！	Ignorance isn't an excuse anymore! You'll never get away with this!
+3461	とにかく金よこせや！	Just give us the money!
+3462	お前、<last>だな！	You must be <last>!
+3463	<nick>の称号を持つ<last>だな。\nこの街から出て行け！	You must be <last> the <nick>.\nGet the hell outta this city!
+3464	貴様は<nick>！！	You're the <nick>!!
+3465	お前を消せとオレの血が言っている！	My blood is screaming to erase you from this world!
+3466	貴様は<nick>！！\nちょうどいい、オレの糧になれ！	You're the <nick>!!\nPerfect, I'm starving!
+3467	<last>だな、貴様の命もらい受ける！	You're <last>, right? Well, I'm here to take your life!
+3468	あなた、<last>ね！	You're <last>!
+3469	あなたが<nick>の称号を持つ<last>ね。\nこの街から出ていってもらうわ。	You're <last> the <nick>.\nAfraid this city's not big enough for the two of us. 
+3470	あなたは<nick>！！\nもう許せないわ！	You're the <nick>! Prepare to meet your doom!
+3471	アナタを消せとワタクシの血が語っているわ！	My blood is screaming to erase you from this world!
+3472	貴様は<nick>！！\nフフフ、ワタクシの糧になるといいわ。	You're the <nick>!!\nHee HEE hee. You'll make for a perfectly balanced meal!
+3473	<last>ね、アナタの命もらい受けるわ！	You're <last>, right? I have come to claim your life!
+3474	今日はいい天気だな。	This weather is amazing, huh?
+3475	さて、そろそろアキバ散策を再開するか。	All right, time to keep up my little walk through Akiba. 
+3476	ふいー、歩き通しだったから足がパンパンだ。	Whew! All that walking is really making my legs cramp. 
+3477	おっ、あの店の方が安いのか！	Oh, that shop is cheaper?
+3478	さてと、ニュースニュース。	Now then, what's on the news...
+3479	ぷっ、まとめサイトって面白いなぁ。	Pfft. These message board sites are always so entertaining.
+3480	ぽつりの更新はあるかな？	Is there an update on Pitter?
+3481	ゴーゲルマップは便利だよなー。	Goggel Maps is so useful.
+3482	うぉ！やべ！死ぬ！！回復回復！！！	Oh! Crap! I'm gonna die! Cure! Cure!!
+3483	うそ、こんなところに隠し通路があったのか！	No way, there was a hidden passageway here?
+3484	ちょっと、邪魔しないでよ。	Hey, don't bother me.
+3485	無理無理、無理ゲーだよ、コレ！！	No, no.... This game is frickin' impossible!!
+3486	わたしの歌を聴きに来てくれてありがとう！\n今日も盛りあがろうね♪	Thanks for coming out to listen to my songs!\nLet's all have fun today. ☆
+3487	この前、初めてファンレターを\nもらっちゃいました♪\nもっとがんばろうって気持ちになりますね。	I got my first fan letter the other day. ☆ I feel so motivated now!
+3488	わたし、ストプリが大好きなんです！\nこの前もここで主題歌を歌っちゃいました☆	I love Striprism! I sang the theme song here last week. ☆
+3489	いつも応援してくれてありがとう！\n自主製作のCDもあるから\nよかったら聞いてみてください♪	Thanks for always supporting me! My new CD just came out, so be\nsure to pick it up when you have a chance! ☆
+3490	わたしの歌を聴けー！\n……一度行ってみたかったんです。	Now, listen to my song! ...I've always wanted to say that.
+3491	宝くじ一等が当たったら、どうしようかな。	What should I do if I win the lottery?
+3492	当たるも八卦当たらぬも八卦……ってね。	Fortune-telling is hit-or-miss, okay?
+3493	オレの勘が言っている！\nこの宝くじは当たると！！	I can sense it... It's happening! I'M GOING TO WIN THE LOTTERY!!
+3494	宝くじで一攫千金！目指せリッチマン！！	I'm going to get rich quick with the lottery!\nI'M GOING TO PIERCE THE HEAVENS!
+3495	ガチャは男のロマンだよな。\nストプリの次のガチャはいつ出るんだろうか。	Capsule toys are every man's dream. I wonder when the next Striprism\ncapsule figures are gonna come out?
+3496	このデフォルメ具合が最高にカワイイなー。	I love the SD look! You know, super deformed? Where they have these\nsuper big heads with grapefruit eyes and petite little bodies? SO CUTE.
+3497	欲しいレアが出るまでガチャを回すのが男。\n店でコンプしたものを買うなんて邪道だよね。	Man will continue to turn the knob in search of the rare capsule toys\nhe's always wanted. Buying complete sets at a store is a disgrace.
+3498	熱くなって、ついつい回しすぎちゃうんだよな。	You get so into it, you know? It's like that...that rush of battle. 
+3499	あー、ガチャやりすぎて今月の小遣いがもうピンチだ。	Damn. I spent so much on capsules that I'm gonna have a hard time\nmanaging the rest of my finances this month.

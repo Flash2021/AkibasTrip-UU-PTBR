@@ -1,0 +1,150 @@
+3150	[Câmera]
+3151	[Panfletos]
+3152	[Irmãzinha]
+3153	[Arena]
+3154	[Polícia]
+3155	[Lojas]
+3156	[Loja Junk]
+3157	[Minigame "Akiba Shoujo☆Striprism"]
+3158	[Minigame "AdrenaRin"]
+3159	[Ouvir Músicas]
+3160	[Modo Fácil]
+3161	[Tentar de Novo]
+3162	[Deixar Akihabara]
+3163	[Jogar de Novo]
+3164	[Criação de Personagem]
+3165	[AR]
+3166	[TOYBOX MODE]
+3167	[Editor Visual]
+3168	[Pegar Itens]\nInimigos derrotados às vezes deixam armas ou itens.\nArmas pegas vão para "Trocar Roupa",\ne itens vão para "Itens".
+3169	[Sobre a Parceira]\nVocê pode andar por Akihabara\njunto com uma parceira.\nQuando começa uma luta,\na parceira luta junto com você.
+3170	[Trocar de Parceira]\nFale com uma garota no MOGRA\npara trocar de parceira.\nChame aquela que te interessa.\nQuando quiser avançar a história,\nande com a parceira adequada.
+3171	[Como Usar o Smartphone]\nNo smartphone você gerencia os dados do jogo\ne acessa a ajuda e as opções.\nQuase tudo o que dá para fazer no jogo\nestá reunido no smartphone.
+3172	[Como Usar o TODO]\nMostra o conteúdo das missões e os destinos.\nSe não souber o que fazer,\nabra a tela de TODO.
+3173	[Potsuri.]\nO Potsuri. é uma rede de postagens curtas\nonde circula todo tipo de informação.\nPode ter coisa útil no meio,\nentão dê uma olhada de vez em quando.
+3174	[E-mail]\nChegam e-mails dos seus companheiros\ne propagandas das lojas de Akihabara.\nQuando receber um e-mail,\nvale a pena dar uma lida.
+3175	[Como Usar Itens]\nExistem 3 tipos de itens. Tirando os importantes,\ntodos podem ser vendidos por dinheiro.\nOs que aumentam atributos têm tempo de efeito.
+3176	[Enciclopédia]\nAqui fica registrado tudo o que você\nviu e ouviu sobre Akihabara.\nPara completar tudo,\nexplore as ruas de Akihabara!
+3177	[Trocar Roupa]\nAqui você troca as armas\ne as roupas que conseguiu.\nAnde por Akihabara com\no seu visual favorito!
+3178	[Registros]\nVeja todo tipo de registro até agora.
+3179	[Status]\nVeja os parâmetros do jogador,\no equipamento e as habilidades de strip.\nCom a habilidade de strip em 100%, você\nconsegue a roupa correspondente sem rasgar.
+3180	[Aceitar Missões Secundárias]\nResolver os problemas de Akihabara\né o papel dos Guardiões.\nVocê pode aceitar missões secundárias\ne fazer até 3 ao mesmo tempo.
+3181	[Salvar e Carregar]\nSalvando e carregando,\nvocê continua o jogo de onde parou.\nTirando algumas situações, dá para salvar\ne carregar em qualquer lugar.
+3182	[Opções]\nTela de configurações de câmera, som,\nexibição da tela e afins.\nDá para trocar o papel de parede e ativar extras.
+3183	[Mapa de Akiba]\nNo Mapa de Akiba você vai rapidinho\npara onde quiser.\n\nVá até a borda da área\nou use a ~c05d30aff⑫ tecla~cffffffff para se mover.
+3184	[Missões Principais]\nSão as missões que movem a história.\nCumprindo as missões principais,\na verdade da história vai aparecendo.\nConfira o "TODO" no smartphone!
+3185	[Missões Secundárias]\nNão têm ligação direta com a história,\nmas ao concluí-las você ganha\ndinheiro e itens.\nÓtimas para juntar grana.
+3186	[Reforçar Armas]\nFundindo armas umas com as outras,\nelas ficam mais fortes.\nArmas do mesmo tipo dão bônus.\nPara fundir, precisa de uma mesada.
+3187	[Reforçar Roupas]\nFundindo roupas umas com as outras,\nelas ficam mais fortes.\nRoupas do mesmo tipo dão bônus.\nPara fundir, precisa de uma mesada.
+3188	[Subir de Nível]\nCom ataque alto na tela de Status, você\ncausa mais dano nos inimigos; com defesa alta,\nsuas roupas ficam menos bagunçadas.
+3189	[Game Over]\nSe tirarem todas as suas roupas,\né game over.\nAí você vai para a tela de Tentar de Novo.
+3190	[Roupas que Rasgam ao Despir]\nPara ficar com a roupa que você tirou,\né preciso ter a habilidade de strip dela.\nSem habilidade de strip suficiente,\nela rasga em vez de sair inteira.
+3191	[Defesa]\nSegurando <defkey>, você desvia\nautomaticamente dos ataques inimigos.\nAlto, médio ou baixo, tanto faz:\nisso sozinho desvia de tudo.
+3192	[Ataques Indefensáveis]\nContra a Defesa, que desvia de tudo,\nexistem os ataques indefensáveis.\nUse ⑩ para trás + ataque.
+3193	[Recuperar Durabilidade]\nRoupas bagunçadas, quase saindo,\npodem ser ajeitadas segurando <waitkey>.\nMas nessa hora você fica todo aberto,\nentão é bom se afastar um pouco antes.
+3194	[Como Tirar Roupas]\nPara tirar a roupa de um inimigo, primeiro\nbaixe a durabilidade dela com ataques.\nContinuando a atacar com durabilidade 0,\nvocê pode até rasgar a roupa daquela parte.
+3195	[Strip Forçado]\nMesmo com durabilidade sobrando,\ndá para tirar a roupa à força.\nNo cabo de guerra, aperte sem parar qualquer\nbotão de ataque para baixar a barra.\nZerando a barra, o strip acontece.\nMesmo falhando, a durabilidade cai.
+3196	[Unison Strip]\nCom a barra de Unison cheia,\nvocê pode fazer um Unison Strip.\nAperte o direcional para cima para ativar.
+3197	[Strip em Cadeia]\nQuando um strip dá certo, se houver\noutras roupas com a durabilidade baixa,\né a chance de um Strip em Cadeia.\nApertando os botões que aparecem,\nvocê emenda vários strips seguidos.
+3198	[Modo de Combate]\nAperte <combatkey> para trocar do modo normal\npara o modo de combate.\nPara atacar inimigos numa luta,\né preciso estar no modo de combate.
+3199	[Contra-Ataque]\nDepois de desviar com a Defesa, aperte\nqualquer botão de ataque no momento certo\npara acertar um contra-ataque.\nNão precisa combinar com o ataque inimigo:\no contra-ataque vai na parte\ndo botão que você apertou.
+3200	[Counter Strip]\nAo desviar com a Defesa, se a roupa\ndo inimigo estiver com a durabilidade baixa,\nem vez do contra-ataque sai\nautomaticamente um Counter Strip.
+3201	[Strip de Finalização]\nEmendando strips em cadeia o bastante,\nsai o Strip de Finalização,\nque tira até a roupa de baixo.\nApertando o último botão que aparece,\nvocê vê uma cena especial.\nE se martelar o botão durante a cena...
+3202	[Câmera]\nCom a câmera você distingue\npessoas comuns de Magaimono.\nTambém dá para ver o que as pessoas\nandando pela cidade estão vestindo.
+3203	[Panfletos]\nFuncionários das lojas distribuem panfletos por Akiba;\nfale com eles para pegar um.\nOs panfletos pegos ficam na Enciclopédia.\n\nObs.:\nAs lojas dos panfletos existem de verdade em Akihabara.\nSe um dia for a Akihabara, dê uma passada.\nObs. 2:\nAs informações das lojas no jogo são de 2013.\nPodem estar diferentes hoje.\n
+3204	[Irmãzinha]\nConversando com a irmãzinha, dá para bater papo\ne reforçar armas e roupas.
+3205	[Arena]\nNa arena, lutadores fortíssimos esperam por você.\nQuando já tiver pegado o jeito do jogo,\nvale a pena desafiar esses adversários.
+3206	[Polícia]\nAs ruas de Akihabara são protegidas pela polícia.\nSe você brigar na rua, ela pode chegar\ne te imobilizar.\nSe for pego, é solto pagando uma multa.
+3207	[Lojas]\nAkihabara tem lojas de todo tipo.\nItens, armas, roupas, comida...\nSe algo chamar sua atenção, compre!
+3208	[Loja Junk]\nRoupas rasgadas ou tiradas que não voltaram\npodem estar à venda aqui.\nO estoque tem limite, então recupere logo.
+3209	[Minigame "Akiba Shoujo☆Striprism"]\nO game da história das garotas que protegem Akihabara\ndos vilões que querem invadir a cidade.\nDerrote os inimigos com a Prism Ball.\n<INPUTACTION#GAME2_SHOT>: Tiro\n<INPUTACTION#GAME2_SPECIAL_SHOT>: Tiro Especial (com Poder no MÁX.)\n\n"Regras extras"\n* Se a Prism Tower no centro da fase\nfor destruída, é game over.
+3210	[Minigame "AdrenaRin"]\nA idol de Akihabara "Rin" virou game!?\nCorra pelas ruas de Akihabara.\nNo caminho aparecem obstáculos; desvie deles.\n<INPUTACTION#GAME1_ATTACK>: Ataque\n<INPUTACTION#GAME1_JUMP>: Pulo\n\n"Regras extras"\n* Se pular por cima de uma maid, ela vem atrás.\n* Se atacar um homem, ele vem atrás.
+3211	[Ouvir Músicas]\nNos karaokês de Akihabara\ndá para ouvir as músicas do jogo.\nQuando der vontade, passe por lá.
+3212	[Modo Fácil]\nUm modo com combate mais simples.\nNo Modo Fácil, diferente da regra normal,\nnão existe ataque alto, médio e baixo.\nSe não confia na sua habilidade, comece por aqui!
+3213	[Tentar de Novo]\nMesmo se morrer, você continua do estado\nde antes de entrar naquele mapa.\nNão tem nenhuma penalidade,\nentão tente de novo à vontade.
+3214	[Deixar Akihabara]\nVocê pode deixar Akihabara.\nAssim, a história recomeça do início.\nParte dos dados se perde, mas você joga\nlevando dados como armas e roupas.
+3215	[Jogar de Novo]\nCarregando os dados de jogo zerado,\nvocê começa do início levando\nparte dos dados.\nAlguns bônus de conclusão também são liberados.
+3216	[Criação de Personagem]\n- Digite o nome do personagem\n- Escolha a aparência do protagonista\n- Finalize em "Pronto"
+3217	[AR / Realidade Aumentada]\nNeste modo, usando os cartões especiais "AR MARKER",\nas heroínas fofíssimas deste jogo aparecem no mundo real!\nE, veja só, você pode fazer o que quiser com elas!\n(Não nos responsabilizamos.)\n\nSe você não tem os cartões AR (ou comprou o jogo digital),\nbaixe as imagens dos cartões no nosso site oficial (~cffd700ffakibastrip.com~cffffffff).\nQualquer tamanho serve, colorido ou preto e branco.\n\nEntão, divirta-se!\n...Só não se divirta demais, hein!
+3218	[TOYBOX MODE]\nNeste modo, você começa o jogo\ncom todos os equipamentos.\nRecomendado para quem quer vestir\nde tudo logo e fazer gameplay comentada!\n\n<Atenção!>\nJogando no "TOYBOX MODE",\nconquistas e dados de conclusão não são levados.\nTambém não é possível passar para o modo normal.
+3219	[Editor Visual]\nCustomize a aparência\ndo jogo inteiro.\nCurta uma Akihabara diferente do normal!
+3220	A versão de avaliação termina aqui.\nPara viver tudo o que Akiba tem,\ncompre a versão completa!\n\nPara sair do jogo,\nvá em "Save/Load" na tela do smartphone\ne escolha "Exit Game".
+3221	[Unison Strip]\nCom a barra de Unison cheia,\nvocê pode fazer um Unison Strip.\nAperte o botão para cima para ativar.
+3222	[Mapa de Akiba]\nNo Mapa de Akiba você vai rapidinho\npara onde quiser.\n\nVá até a borda da área\nou use o ~c05d30aff⑫ botão~cffffffff para se mover.
+3223	Karaokê é divertido, né.
+3224	Queria que tivesse um onde estou hospedada...
+3225	Da próxima vez, quero vir com a Rin também.
+3226	Ouça bem a minha voz!
+3227	Show solo da Rin♪
+3228	Da próxima vez, quero vir com a Nee-sama.
+3229	Vou mostrar como eu canto.
+3230	Presta atenção direito, hein!
+3231	Pode não parecer, mas eu sou confiante no canto!
+3232	Tô no clima de alta tensão, desu!
+3233	Dedico esta música, desu~!
+3234	Senpai! Senpai! Que tal?
+3235	Um momento assim não é nada mau.
+3236	Cantar de vez em quando faz bem, sabia?♪
+3237	Até parece um encontro, né?♪
+3238	Acabo ficando toda animada.
+3239	Nii-nii! Aqui é a hora de cantar com a irmãzinha!
+3240	Deixe-se embriagar pela voz da irmãzinha♪
+3241	Não tem música de Striprism...!?
+3242	Barra de Ataque Especial
+3243	Maior Distância
+3244	Tempo Limite
+3245	Ele quer ver os painéis de Striprism por Akihabara, mas tem preguiça de\nandar, então quer que eu tire as fotos. Ouvi isso e recusei uma vez.\nMas... pedido é pedido. Mesmo sem vontade, é engolir e ir...\n\nO cliente está na ~cffd700ff[Rua dos Fundos]~cffffffff.
+3246	O Homem que Queria Fotos de Striprism
+3247	Mão Única para a Queda
+3248	Não Tenho Asas nas Costas, Mas...
+3249	Consiga os itens abaixo e entregue à cliente:\n- Blusa Gothic Lolita Preta\n- Saia Lolita Preta\n- Headdress Negro
+3250	Tingida de Preto
+3251	A cliente foi embora inquieta e envergonhada.
+3252	A Demanda por Manuais
+3253	O cliente é um rapaz comum. Ele deve estar na\n~cffd700ff[Saída Cidade Elétrica]~cffffffff da estação.\n\nEle não pode dizer o motivo, mas quer um manual.
+3254	Pra Que Ele Vai Usar Isso?
+3255	Consiga um ~cffd700ff[Manual de Saia (Normal)]~cffffffff e entregue ao cliente.\nVendem na ~cffd700ff[march-rabbit Loja Nº 3]~cffffffff, na ~cffd700ff[Rua Junk]~cffffffff,\nou na ~cffd700ff[KOTOBUKIYA]~cffffffff, na ~cffd700ff[Rua dos Fundos]~cffffffff.
+3256	Não Vá Despir Quem Passa na Rua
+3257	O pedido do cliente foi concluído.\nPode ter sido má ideia, mas agora não é mais problema seu!
+3258	Começa a Operação Limpeza de Akihabara
+3259	O cliente é da Associação Antecrime de Akiba.\nEle está na ~cffd700ff[Av. Central Sudeste]~cffffffff.\n\nOs grupos sem boas maneiras voltaram a aumentar.\nPara que turistas passeiem com um pouco mais de segurança,\nele quer que você enquadre os infratores, nem que seja à força.
+3260	Executar a Operação Limpeza de Akihabara
+3261	Patrulhe Akihabara e enquadre os infratores.\nOs lugares para vigiar com mais atenção são:\n- ~cffd700ff[Área da Rádio Kaikan]~cffffffff\n- ~cffd700ff[Praça Cidade Elétrica]~cffffffff\n- ~cffd700ff[Rua Junk]~cffffffff\n- ~cffd700ff[UD+]~cffffffff\n- ~cffd700ff[Parque de Akihabara]~cffffffff\n- ~cffd700ff[Saída Avenida Showa]~cffffffff\n\nDepois de dar uma lição em 3 grupos, volte e relate.
+3262	Operação Limpeza de Akihabara Concluída
+3263	Você enquadrou os infratores.\nVá relatar ao cliente.
+3264	A cliente é a Julieta. Ela está ao lado da escada,\nna ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nUma moça que não consegue ver o namorado:\nas famílias dos dois se odeiam e não deixam.\nEla pediu ajuda decidida a vê-lo custe o que custar.
+3265	O Romio está preso no ~cffd700ff[UD+]~cffffffff.\nÉ preciso eliminar todos os que\nimpedem o encontro dos dois.
+3266	Os guarda-costas das famílias Montéquio e Capulóteo estão brigando.\nSem derrotá-los, não dá para chegar ao ~cffd700ff[UD+]~cffffffff.
+3267	Você encontrou o Romio preso.\nResgate o Romio.
+3268	Derrote os guarda-costas da família Montéquio.
+3269	Finalmente, o Romio foi resgatado.
+3270	Os dois foram embora, felizes.
+3271	O cliente é um otaku. Ele está em frente à\n~cffd700ff[NEWNEYS]~cffffffff, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nUm grupo de idols famoso está fazendo protesto.\nO pedido vem de um fã que se cansou da confusão\ne quer que você acalme o protesto.
+3272	O grupo de idols "AKW" está protestando em frente ao\n~cffd700ff[AKW Café]~cffffffff, na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.
+3273	Não tinha clima para conversa.\nO jeito é derrotar todas as integrantes do AKW.
+3274	Relate o resultado ao cliente otaku.\n\nEle está em frente à ~cffd700ff[NEWNEYS]~cffffffff,\nna ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
+3275	O cliente otaku ainda está em frente à ~cffd700ff[NEWNEYS]~cffffffff,\nna ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nParece que ele quer muito que você acalme\no protesto daquele grupo de idols famoso.
+3276	O pedido do cliente foi concluído,\nmas ele ficou com uma cara de desgosto.
+3277	A cliente é uma colegial. Ela está na\n~cffd700ff[Saída Avenida Showa]~cffffffff da estação.\n\nPedido de uma moradora da região.\nUns marginais tomaram o lugar onde as crianças brincam.\nConvença eles a irem para outro lugar.
+3278	Os marginais estão de bobeira\ndentro do ~cffd700ff[Parque de Akihabara]~cffffffff.
+3279	Derrote os marginais.
+3280	Relate o resultado à cliente colegial.
+3281	A cliente foi embora rumo ao parque.
+3282	O cliente é o "Freeman", um espírito livre\nque mora na ~cffd700ff[Rua dos Fundos]~cffffffff.\n\nEle quer conhecer os lugares bizarros de Akihabara,\nmas tem preguiça de sair, então quer que você\ntire fotos e mostre para ele.
+3283	Fotografe os 4 lugares pedidos!\nDepois, relate ao cliente.\n\nAs fotos pedidas são:\n- ~c0cff00ff[Máquina do Estacionamento]~cffffffff, na ~cffd700ff[Rua Junk]~cffffffff\n- ~c0cff00ff[Banca de Loteria]~cffffffff, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff\n- ~c0cff00ff[Caixa de Correio]~cffffffff, no ~cffd700ff[Parque de Akihabara]~cffffffff\n- ~c0cff00ff[Pandas Pintados no Muro]~cffffffff, na ~cffd700ff[Área da Yodobashi Camera]~cffffffff\n\nTire de um pouco longe para pegar tudo.
+3284	O cliente espera, sem pressa, alguém aceitar o pedido.\nEncontre o Freeman na ~cffd700ff[Rua dos Fundos]~cffffffff e aceite.
+3285	Satisfeito, o cliente foi embora.
+3286	O cliente é um gerente de loja. Ele está na\n~cffd700ff[Av. Central Noroeste]~cffffffff.\n\nVai ser lançado o superpopular InDoors XP.\nUma multidão, incluindo quem virou a noite na fila,\nestá invadindo a loja de software.\nO gerente teme que os clientes virem uma turba.
+3287	A contagem regressiva vai começar.\nCorra até a frente da ~cffd700ff[sofmap Prédio Principal]~cffffffff,\nna ~cffd700ff[Av. Central Nordeste]~cffffffff!
+3288	Aconteceu o que o gerente temia.\nO jeito é segurar os clientes à força.
+3289	Todos os clientes se acalmaram.\nVolte até o gerente.
+3290	Aliviado, o cliente foi embora.
+3291	A cliente é uma moça. Ela espera\nna ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nPedido de uma net idol famosa no Potsuri.\nSem pensar, ela potsurou algo tipo "encontro em Akihabara"\ne juntou um monte de rapazes.\nEla não esperava que viesse tanta gente.\nEla quer que você disperse todo mundo e mande para casa.
+3292	Siga a moça e veja como estão as coisas!
+3293	Aconteceu o que ela mais temia.\n\nGaranta a segurança dela e\nrepela os otakus que viraram uma turba.
+3294	Você derrotou os otakus e protegeu a moça.\nVá falar com ela.
+3295	A cliente voltou para casa em segurança.
+3296	A cliente é uma maid-chefe. Ela espera\nna ~cffd700ff[Rua dos Fundos]~cffffffff.\n\nUm maid café vai abrir na "Rua dos Fundos",\ne ela quer que você encontre a equipe de inauguração.\nA própria maid-chefe vai junto para\ndecidir quem é aprovada ou não.
+3297	Procure candidatas a maid na ~cffd700ff[Rua Junk]~cffffffff!
+3298	Faltam 3 candidatas.\nProcure candidatas a maid na ~cffd700ff[Av. Central Noroeste]~cffffffff!
+3299	Faltam 2 candidatas.\nProcure candidatas a maid na ~cffd700ff[Área da Yodobashi Camera]~cffffffff!!

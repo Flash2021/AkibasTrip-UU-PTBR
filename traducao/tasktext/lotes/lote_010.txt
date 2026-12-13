@@ -1,0 +1,250 @@
+2500	とりあえず買い物のほう、\nよろしくな。	You got some shopping you need to take care of.
+2501	さっき自警団の連中から連絡があってな。\n<sister>が魔骸者に襲われているらしい。	I just got word from the Freedom Fighters. Seems like <sister> is being\nattacked by Synthisters!
+2502	妹のピンチだ。\n早く助けに行ってやりな。	Your sister's in danger. Hurry up and go save her!
+2503	おう、帰ったか。\n<sister>も一緒か。	Yo, you came back. Is <sister> with you?
+2504	<sister>、さっき、\nお前を訪ねて友達が来たぞ	<sister>, your friend was asking for you.
+2505	何だ何だ？\nもしかして、友達とケンカでも\nしてんのか？	What's this? Did you get in a fight with your friend?
+2506	うーむ。詳しいことはわからんが……	Well, I don't know all the details, but...
+2507	<sister>がヒキコモリをはじめた\n原因は、このあたりに\nあるのかもしれんなあ。	The reason <sister> became a shut-in can probably be found around\nhere. 
+2508	おっと、忘れてた。\nほい、コレはお駄賃だ。	Oh, I almost forgot! Here you go. Your payment.
+2509	ま、とっととけよ。\n使わないなら、売っ払っちまっても\nかまわんぞ。	Just go on and take it. If you don't wanna use it, then go right ahead\nand give it away.
+2510	報酬として２万５０００円を受け取った	[ I received ¥25,000 as a reward. ]
+2511	二つ名：「自宅警備員マニア」を獲得した	I've earned the 'Stalker Maniac' title!
+2512	おぅ、来てくれたか。	Oh, you actually came.
+2513	ちょいと頼みたいことが…。\nっと、お前いろいろ頼まれてて忙しいみてぇだな。	But it looks like you've got a lot of other stuff going on right now.\nI'll ask once your plate's a little less full. 
+2514	またあとで話を聞いてくれ。	Talk to me again later, okay?
+2515	おう。\n特に今は頼むことはねえなぁ。	Yo. I don't really have anything to ask you right now.
+2516	……あの、すみません。	...Um. Yeah, sorry about that.
+2517	い、いえ、その、客というか……	N-no, I'm not here as a c-customer...
+2518	と、友達っていうか、その……	But I'm not here as a f-friend, either...
+2519	え？　そ、そうなんですか？	Huh? R-really?
+2520	じゃあ、私たちはこれで！	If you'll excuse us, then!
+2521	<sister>ちゃん、いますか？	Is <sister> there?
+2522	あの、その……っ\nこの店にいつも出入りしてるって\n聞いたんで……	Uh... Um... I heard she comes to this store often...
+2523	い、いえ、結構です！	N-no, I'm fine.
+2524	あれは……マイシスター？	That 's...your sister?
+2525	おっ、奇遇だな……	Oh, what a coincidence...
+2526	<sister>、なにやってんだ？	What's <sister> doing?
+2527	……はぁ……	...Huh...
+2528	……どうしてこんなことに\nなっちゃったんだろ……	...How could this happen?
+2529	私だって……本当は……	I'm...actually...
+2530	……っ！　誰！？	...! Who's there?!
+2531	ま、まさか、魔骸者……！？	A-are you Synthisters...?!
+2532	俺の妹に何をするだァーッ！	What are you doing to my sister?!
+2533	あ、待てい！	Hey, wait!
+2534	ウェウェウェイツ！	Wai-wai-wait!
+2535	……にぃに！？	...Bro?!
+2536	だ、大丈夫、にぃに？	A-are you all right, Bro?
+2537	び、びっくりしたよ……\n突然、ヘンなのに絡まれちゃって	I was really freaked out... All these weirdos surrounded me all of a sudden...
+2538	でも、どうしてにぃにが\n私の近くにいたのかな？	But why are you here?
+2539	様子がヘンだったから、つけてきた	I knew something was up, so I tailed you.
+2540	たまたまだよ、たまたま	I was just around the area, that's all.
+2541	妹の危機に駆けつけるのが兄だ	It's a brother's sworn duty to protect his little sister. 
+2542	べ、別にヘンなトコなんて\n……ないよ。いつも通りだよ。	N-nothing's up, or wh-whatever. Just another day in the life of your\nadorable little sister! Nothing suspicious at all!
+2543	ふーん。たまたま、ねえ……	Just around the area, you say?
+2544	そんな急ごしらえの\n設定はいらないですから。	Can't you come up with a better lie than that?
+2545	なんにせよ、助かったのは事実。\nありがとう、にぃに。	But either way, I'm safe, and that's what matters. Thanks, Bro. 
+2546	では、モグラに帰ろう。	Let's head back to MOGRA. 
+2547	私もすぐに帰るから、にぃには先に戻ってて。	I'll head back shortly, so go on without me. 
+2548	……友……達？	...Fr... Friend?
+2549	私に友達なんて……いないもん。	I don't...have any friends.
+2550	いらっしゃいませ。\n何をお求めでしょうか。	Welcome. How can I help you?
+2551	ＬＥＤ電球ですね。\n少々お待ち下さい。	An LED bulb? One moment, please. 
+2552	むおっ！　こんなところで\nょぅじょ発見！	Whoa! A Little Girl spotted!
+2553	ょぅじょのエナジーを吸収すれば\nたいそう捗るという話をききますた。	I've heard that sucking out the energy of a Little Girl will grant me\ngreat power... 
+2554	そのエナジー、吸ってやる！\nじょうっ！	I'll suck out all that delicious energy! YEEEEEE-HAAAAAW!!!
+2555	何だてめぇは！？\n邪魔するなら神田川に\n叩き込んじまうぞオラァン！	Who the hell are you?! You get in my way and I'll drown you in the\nKanda River!
+2556	にぃに、頼みがある。	I have a favor to ask you, Bro.
+2557	これから、ヨドバシカメラまで\n買い物に行きたい。	I want to go buy something at YODOBASHI AKIBA. 
+2558	にぃにには、\n私のボディガードを頼みたい。	And I want to request you as my bodyguard.
+2559	私を狙ってる邪悪な存在がいるのです。	There's an evil something-or-other targeting me out there.
+2560	狙われてる？　誰に？	Targeting you? What is it?
+2561	まさか、魔骸者に狙われている？	Could it be a Synthister?
+2562	またまたご冗談を	Don't even joke about things like that.
+2563	詳しくは話せませんが、\n何かあったらにぃに、\n私を守って下さい。	I can't go into details, but if something happens, I want you there to\nprotect me.
+2564	悩みがあるなら、話してくれよ。	You know you can talk to me about anything. 
+2565	今なら人生相談、無料で実施中。	I don't charge for advice. Just sayin'. 
+2566	やっぱ、様子がヘンだぞ？	Is something weird going on with you? 
+2567	べ、別に悩みなんてないです。	Th-There's nothing to talk about!
+2568	にぃにに人生相談するくらいなら、\nぽつりにスレ立てたほうがマシ。	I'd rather start a new thread on Pitter than come to you about anything.
+2569	私は平常運転です。\n余計な勘ぐりはノーサンキューです。	I'm operating quite normally. Cease your suspicions at once.
+2570	それじゃあ、ヨドバシカメラまでお願いします。	Now, let's head on out to YODOBASHI AKIBA. 
+2571	にぃに、早くヨドバシへ行こう。	Let's hurry up and go to YODOBASHI AKIBA, Brocrastinator. 
+2572	にぃにはここで待ってて。\nすぐに買い物してくる。	Wait right here, okay? I'll be in and out in just a sec. 
+2573	沙紀……優美……？	Sayuki... Yumi...?
+2574	き、貴様らに……話す言葉はない。	I...don't have anything to say to you jerks. 
+2575	は、離してっ！	L-Let me go!
+2576	わ、私のこと……\n嫌いになったんでしょ……	You...hate me now, don't you?
+2577	マンガやアニメばっか見てるヤツ、\nキモイとか……	You find it creepy for someone to watch all that anime and read all\nthat manga!
+2578	う、う、うそだッ……！	Th-th-that's not true...!
+2579	話くらい聞いてやれよ	Just listen to them.
+2580	まぁまぁ、落ち着けよ<sister>	Calm down, <sister>.
+2581	こいつらが<sister>をいじめてるのか？	Are you being bullied?
+2582	う、うん……	Y-yeah...
+2583	こいつらが……私のこと、\nキモイとかオタクだって……	They said... They said I was creepy, and they called me an otaku.
+2584	そ、そんなことは……っ	Th-that never...
+2585	沙紀は私が、\nマンガやアニメばっかりみてて……\nキモイとか思ってるんでしょ……	You said all I did was watch anime and read manga. You think I'm some\nsort of freak, don't you?
+2586	あの時だって……\nそんなこと言ってたし……	You know...when you said that...
+2587	あ、あの時、沙紀の言い方が……\n少し、恐かったから……	Like... Like, it was the way you said it... It was so scary. 
+2588	だから……私、嫌われてるって……	S-so I knew that you hated me. 
+2589	じゃ、じゃあ……\nアニメやマンガばっかり見てて\nキモイとかって言うのは……	I mean, calling me "creepy" just because of something I liked...
+2590	ご、ごめん……	I-I'm sorry...
+2591	私、趣味のこと……\n沙紀や優美に……馬鹿にされてると\n勘違いしてて……	Maybe I was wrong about Sayuki and Yumi making fun of me..
+2592	それでこっちも……\n意地になって……\n距離を……おいちゃって……	But I've got my pride, you know? I didn't know what to do. So I just...\ndidn't do anything. I kept my distance. 
+2593	あ、ありがとう……にぃに。	Bro...? Thanks.
+2594	にぃにのおかげで、\n大事なものを……失わずにすんだ。	Thanks to you, I was able to get back something I thought I'd lost. 
+2595	い、いや、その、あの……\nてれりてれり……	Um...Uh... How should I put this...
+2596	これ……にぃににあげる。\n今日の……お礼。	Here... This is for you. It's today's...payment.
+2597	大事に、使ってね。	Use it well, all right?
+2598	うん、いいよ。\nじゃあ、にぃに、また後でね！	Okay! I'll see you later, Bro!
+2599	だ、黙れっ。ネタはあがってる。	Sh-Shut up! I already know. 
+2600	……やる気ね、面白い。	...You wanna rumble? Interesting.
+2601	にぃに、手伝って。\n私が通信教育で覚えた赤真少林拳、\nいまこそ火を噴くとき。	Help me out, Bro! I need a practice dummy to test out the Shaolin Kung\nFu I've been learning online, and you're the perfect subject!
+2602	ひ、ひどいよ……\nにぃにも私をいじめるんだ……！	Y-you're so mean... Do you like bullying your cute little sister, too?!
+2603	もういい、わかった！\nみんな敵だ！　敵だ敵だ敵だ敵だ！	Fine, be that way! Everybody's my enemy! You're ALL enemies!
+2604	ううううううううっ！\nまとめて滅殺してやるんだからっ！	Uuuuuuuuuuuh! I'll make you ALL disappear!
+2605	ふしゅーふしゅー……！\nカリノジカンダ……！	Ssh... Ssh... Time to hunt...
+2606	……にぃに、\n言ってる意味がわからない。	...Bro, what are you talking about?
+2607	にぃに……少しばかり\n強くなったからといって、\nちょーしに乗らないことです。	You know... You might've gotten a little stronger, but that doesn't mean\nyou're the top dog yet. 
+2608	私たちが裁きの鉄槌を下してあげます。	You shall feel the wrath of my iron judgment.
+2609	本当に、これでよかったのか？	Is this really what you want?
+2610	正義は勝つ！	Justice always prevails!
+2611	ついムキになってしまった	I'm starting to get pissed off now.
+2612	ありがとう、にぃに。	Thanks, Bro.
+2613	にぃにだけが私の味方なら……\nそれでいいから。	Even if you're the only ally I have left, I'll be okay. 
+2614	報酬として３万円を受け取った	[ I received ¥30,000 as a reward. ]
+2615	二つ名：「妹マニア」を獲得した	I've earned the 'Sister Maniac' title!
+2616	……じゃあ、モグラに戻りましょう。	...'Kay, let's get back to MOGRA. 
+2617	あ……	Oh...
+2618	あなた、この前アレゴムにいた……	You're the one who was at Alegom the other day...
+2619	<sister>の兄貴だよ	I'm <sister>'s brother.
+2620	<sister>のカッコイイ兄だ	I'm <sister>'s super cool brother.
+2621	<sister>の王子様こと兄です	I'm <sister>'s princely brother. 
+2622	ちょうどよかった。\n<sister>について、話を\n聞きたかったんです。	That's perfect. I actually really want to talk to you about <sister>.
+2623	私たち、<sister>の友達で……	We're <sister>'s friends, and...
+2624	あ、<sister>……！　やっと会えた！	Oh, <sister>! We haven't seen you in forever!
+2625	<sister>、どうして\n私たちを避けてるのよ！？	Why have you been avoiding us, <sister>?!
+2626	電話してもメールしても出ないし、\n説明してもらえるかな？	We tried calling and emailing, but you never answer. What's going on?
+2627	はァ？\n何言ってんのよ、<sister>っ！	Huh? What are you talking about?
+2628	そんなこと言ってないって！	I never said that!
+2629	私、<sister>のこと、\n嫌いになんてなんかないよ。	I don't hate you at all, <sister>.
+2630	むしろ、<sister>が\n私たちのことを\n避けてるんじゃないの？	If anything, isn't it you who's been avoiding us?
+2631	お互い、勘違いしてるんじゃないのか？	This sounds like one big misunderstanding. 
+2632	それは<sister>が悪いな	<sister>'s in the wrong on this one. 
+2633	ｋｗｓｋ話を聞こうか	Could you go into further detail?
+2634	違うよ！　テスト前だから、\nマンガやアニメばっかりハマってないで、\n勉強もしなきゃねって言っただけよ！	No, I didn't mean that at all! All I meant was that you should study more\nfor the upcoming test instead of getting hooked on manga and anime!
+2635	これから<sister>が\n勝手に勘違いしたのか、私たちのこと\n無視し始めたんじゃない！	Is that why you started to avoid us? Over a misunderstanding?
+2636	何だか誤解があったみたいだな。	Seems there was some miscommunication.
+2637	まあまあ、ふたりとも落ち着けよ。	Okay, let's all calm down.
+2638	ケンカ両成敗だ、まとめてかかってこい！	If you guys wanna fight, then I'll take you on!
+2639	ご、ごめん。\n確かに誤解を招くような言い方を\n……したかもしれないけど……	I'm really, really sorry. M-maybe I was a little too harsh, but...
+2640	そんなこと、\nあるわけないじゃない！	I could never think that!
+2641	私だってマンガも読むし、\nときどきアニメも観てるし。	I read manga and watch anime sometimes too, you know?
+2642	<sister>にとって、それが\nどんなに大切なものか、\nちゃんと知ってるよ。	Of course we know how important those things are to you.
+2643	<sister>、ヒキコモリなんて\nもうやめようよ。\n前みたいに、一緒に遊ぼう？	Please stop being a shut-in. Let's hang out again, like we used to!
+2644	私たち、友だちじゃない。	We're friends, remember?
+2645	いいお兄ちゃんだね、<sister>。	You've got a great brother, <sister>.
+2646	じゃ、さっそくこれから\nどこかに遊びにいこう！	Okay, now that that's settled, let's go hang out somewhere!
+2647	ちょっと<sister>、何言ってるのよ！？	Hey <sister>, what the hell's up with that?!
+2648	むっかー！　あったまきたっ！\nそんなこと言うなら、\nこっちにだって考えがあるんだからっ！	That's it! I'm pissed off! If that's how you're gonna be, we've got other\nways to 'talk' this out!
+2649	口で言ってわからないなら、\n身体でわからせてあげるわよ！\nやるわよ、優美！	If you don't get it with words, maybe our fists will help you understand!\nLet's go, Yumi!
+2650	優美、アンタ空手の有段者なんでしょ！\n<sister>の目を覚まさせてあげなさいよ！	Yumi, you're a black belt in karate, right? Snap <sister> out of this!
+2651	きゃっ、何すんのよっ！？	Ah! What are you doing?!
+2652	だ、ダメだ、我を失ってるみたい。	Oh, no... She's totally lost it. 
+2653	お兄さん、ここは力を合わせて\n<sister>を止めましょ。	Let's work together and stop <sister>.
+2654	はぁっ！？\nべ、別に私たち、ケンカとか\nしにきてるわけじゃないし。	Huh?! We-we're not here to fight or anything.
+2655	でも、私たちの仲直りの\n邪魔をするってんなら\n相手になるわよ！	But if you're gonna get in our way of our reconciliation, then we'll take\nyou on!
+2656	こう見えても、優美は空手の\n有段者なんだからねっ。	She might be small, but Yumi has a black belt in karate.
+2657	向こうが“かかってこい”って\n言ってるんだから仕方ないでしょ！	You asked for it, so say your prayers!
+2658	よってたかってって、\nお兄さんは<sister>を止めようと\nしてただけじゃない！	We thought you were trying to stop us, but you were here to stop <sister>,\nweren't you?
+2659	あっ！　待って、<sister>……！	Ah! Wait, <sister>...!
+2660	……もう、どうして\nこうなっちゃったのかしら。	...Oh, how did this happen?
+2661	ごめんなさい、お兄さんにも\n迷惑かけちゃって。	I'm sorry for being such a burden. 
+2662	……私たちは、\nただ仲直りしたかった\nだけなのに……	...We just wanted to make up again...
+2663	じゃあ、私たちはこれで。	We'll be on our way.
+2664	いたたた……っ。\n女の子相手にマジになるとか。	Owww... How can just you go all-out on girls?
+2665	もういいよ！\n<sister>なんて知らないんだから！	Forget it! We don't even know <sister>!
+2666	行こう、優美。	Let's go, Yumi.
+2667	こ、こんにちは。	H-hello.
+2668	し、心配、してたんだよ？\n<sister>ちゃん、ヒキコモリに\nなっちゃったんだじゃないか、って。	W-we're worried about you. You've practically become a shut-in.
+2669	ええっと、そのっ……	Umm... Well...
+2670	<sister>ちゃんも沙紀ちゃんも、\nうまく自分の気持を\n伝えきれてないと思うの。	I think communication's not really <sister>'s nor Sayuki's strong suit.
+2671	<sister>ちゃん、沙紀ちゃんね、\n本当に心配してたんだよ。	Sayuki's only worried about <sister>, you know?
+2672	だからちょっと、\nきつい言い方……しちゃったんだと\n思うんだ。	So she might've been a little too harsh, but it's only because she cares. 
+2673	きちんと勉強もして、\n生活に支障がなければ、\nいくらでも観ていいと思う。	If it's not interrupting your daily life or your studies, then you should be\nable to read and watch as much as you want.
+2674	ううん。\n悪いのは<sister>ちゃん\nだけじゃないよ。	No. She's not the only one who's wrong.
+2675	私だって、ふたりとも\n何か勘違いしてるんだろうなって\n気付いてたのに……	The problem's with both of you. 
+2676	それを言い出せなくて……ごめんね。	I'm sorry... For not being able to say that when I should have. 
+2677	じゃあ、みんなで握手。\nこれで……仲直りだね。	Now, let's all shake hands. We're... We're friends again, right?
+2678	よかったな！	Great!
+2679	これで一件落着だな	The case is finally closed.
+2680	友だちは大事だもんな	Friends are irreplaceable.
+2681	うらやましいな。\nこんな素敵なお兄さんがいて。	I'm really jealous that you have such a princely brother!
+2682	これまでのぶんを、\n取り戻さなきゃね。	We're gonna have to catch up.
+2683	私たち、そんなこと言ってないよぉ。	We never said that, right?
+2684	ふ、ふえぇ、や、やめようよぉ、\n沙紀ちゃぁん……	*sniff* *sniff* L-let's stop, Sayuuuki...
+2685	うう……気が進まないけど、\nそれが<sister>ちゃんの\nためになるなら……	Uuuh.... I-I'm not exactly up for this, but if it's for <sister>, then...
+2686	ふぇっ！　や、やめようよぉ……！\nこんなのダメだよぉ。	*sniff* S-stop...! We can't let this happen.
+2687	ふぇっ！\nた、確かにそうだけど、\n喧嘩とかしちゃダメだよ。	*sniff* Y-you're right, but we can't fight.
+2688	ふぇぇぇ……	Uuuuh....
+2689	ふぇぇぇん！\nひどいよ、ひどいよぉ！	Whaaaaa! You're mean. You're so mean!
+2690	行っちゃったね、<sister>ちゃん。	<sister> left.
+2691	沙紀ちゃん……	Sayuki...
+2692	ううっ……！\nみんな、よってたかって\n私をいじめるんだ……	Arrgh! Everybody just gangs up on me, and teases me...
+2693	もういい！\nみんな時元連結システムに巻き込まれて\n酷い目にあっちゃえ！	That's it! I hope you all get caught up in the battle between La'cryma and\nShangri-La and suffer a terrible fate!
+2694	ラわぁぁぁぁぁん！	WHAAAAAAAA!
+2695	い、痛いよ……にぃに……	It... It hurts...
+2696	いくらケンカ両成敗だからといって、\n妹にまで手をあげるのは……どうかと。	You wanted to fight us, I get that...but you shouldn't have raised a hand\nagainst your own sister. 
+2697	ご、ごめん、つい熱くなって……	Guess I went overboard... 
+2698	本気を出しすぎてしまったか	I fought with everything I had!
+2699	失敬失敬！	I have failed. 
+2700	にぃにのこと……ちょっとだけ\n嫌いになりました。	I SO hate you right now, Brother.
+2701	とりあえず、服を返して下さい。	Just give me back my clothes.
+2702	あ、自警団の方ですね？\n来ていただいてありがとうございます。	Oh, so you're a Freedom Fighter? Thanks for coming out.
+2703	早速依頼についてなのですが\n今度アキ通の記事1ページをかけて\n脱衣競技大会をすることになりまして……	Here's my request: the Strip Wars are coming up, and first place\ngets featured in Akitsu. 
+2704	うちの会社としてはどうしても記事を\n勝ち取りたいところなので是非この\n大会に参加して勝っていただきたいのです。	We want our company to win that feature, and we want your help getting it.
+2705	大会は闘技場で行われます。\nどうかよろしくお願いします。	The tournament will be held at the arena. Please help us.
+2706	大会で勝っていただけたんですね！？	You won the tournament?!
+2707	ありがとうございます。\nこれで無事アキ通に記事を載せることができます。	Thank you very much! With this, we'll finally get the exposure we need!
+2708	これ、少ないですがお礼です。\n是非受け取ってください。	I know it's not much by comparison, but please take this as our token\nof appreciation.
+2709	パントマイム通信を受け取った	[ I received Pantomime Weekly. ]
+2710	どうもありがとうございました。	Thank you very much.
+2711	脱衣競技大会参加者のかい？\nこれで選手がそろったみたいだね。\nそれじゃあ大会を開始しよう。	You a competitor in the Strip Wars? Looks like we got all\nthe players assembled, then. Let the tournament begin!
+2712	それでは、レディ～……	Participants, are you ready? Well, then...
+2713	ファイ！！	STRIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIP!!
+2714	いや～、いい戦いだった！\nそして優勝おめでとう！	What a fantastic battle! Congratulations on your victory!
+2715	アキ通の１ページを獲得したのは\nバグワイアに決定！	The winner of the full-page spread in Akitsu is BCQUIRE!
+2716	来てくれたようだな。\nそれでは依頼について話そう。	Looks like you came. Let's get straight to business.
+2717	近頃魔骸者が増加してきているようだ。\nこのまま放置しておくのはまずい。	There's been a massive increase in Synthister activity recently. If we\nleave things as-is, there's bound to be trouble down the line. 
+2718	そこで君には少しでも魔骸者を\n倒してきてもらいたい。	I need you to take out as many Synthisters as possible.
+2719	わかっているとは思うが、\n相手が魔骸者かどうかカメラで\n調べてから倒すようにな。	I believe you know this already, but make sure to properly identify who's\na Synthister and who isn't by using the camera app. 
+2720	そうだな……５体ほど倒したところで\nまたここにきてくれ。報酬を渡そう。	Hmm... Come back here after defeating five of them. There is a cash\nreward should you successfully complete your task. 
+2721	それでは、頼んだぞ。	Good luck.
+2722	依頼のほうは順調か？\n目標が達成できたらまたここにきてくれ。	When you've finished your task, come back here.
+2723	約束の人数、魔骸者を\n倒してくれたようだな。	I see that you've taken down enough Synthisters.
+2724	報酬だ、受け取ってくれ。	Here's your reward. You've earned it. 
+2725	魔骸者の数はなかなか減らないな。\nこれ以降も仕事を依頼するかもしれん。\nそのときはまたよろしく頼む。	Synthister activity is still all around us, however. I may request your\nservices again in the future, so I hope we can rely on you again. 
+2726	目標達成	Mission complete.
+2727	おぉ、よくきてくれた。	Oh, thanks for coming.
+2728	どうも最近秋葉原の治安が\n悪くなっているようでね……	I feel as if Akihabara has become fairly unsafe these past few years...
+2729	君には治安維持のため\n秋葉原の見回りを行ってほしいんだ。\n必要なら懲らしめてやってほしい。	In the name of a safer Akihabara, I'd like you to patrol the city and take\ncare of those you see promoting unlawful activity. 
+2730	私たちもなかなか表だってこういう\nことはできないからね。\nすまないがよろしく頼むよ。	We men in uniform stand out too much; everyone just runs or hides when\nthey see us coming. So I'm counting on you to take care of this.
+2731	見回り、よろしく頼んだよ。	Good luck.
+2732	町の治安もだいぶ良くなってきたようだ。\n君のおかげだな。	The streets appear to be a little more safe now, thanks to your efforts. 
+2733	これはお礼だ、受け取ってくれ。	Here's a little something as my way of saying thanks. 
+2734	町の治安を維持することは難しい。\n次もまたよろしく頼むよ。	Enforcing safety is a tough, never-ending job, but I'll never give up.\nThanks again, and I hope to work with you again in the future.
+2735	あぁ？じゃま？\n邪魔なのはてめぇだよ！\nとっとと失せろや！	Huh? Ever think you're the problem? Get lost, asshole!
+2736	衝撃ポニーステーションを買ってきてくれたんデスネ！？	Did you buy Shougeki PonyStation?!
+2737	ありがとうございマス。\nこれで無事に限定アイテムを\n手に入れることができました。	Thank you very much! I finally have the limited edition!
+2738	これ、お礼デス。\n受け取ってくだサイ。	Please accept this.
+2739	報酬の２万円を受け取った	[ I received ¥20,000 as a reward. ]
+2740	どうもありがとうございマシタ。	Thank you very much.
+2741	センパイ、どうもありがとうございました。	Oh, thanks a lot for getting this.
+2742	いらっしゃいませ。\n何かお探しですか？	Welcome. How may I help you?
+2743	衝撃ポニーステーションですか？\n当店では今月号は完売いたしました。	Shougeki PonyStation? We're completely sold out of this month's issue.
+2744	先ほどいらっしゃったお客様が\n残り全てを購入されましたので…。\n申し訳ございません。	The last customer who came by up and purchased all the remaining\nstock. I am terribly sorry.
+2745	またのご利用をお待ちしています。	Please come back soon.
+2746	先ほどいらっしゃったお客様が\n残り全てを購入されましたので…。	The last customer that came by and up and purchased all the remaining\nstock.
+2747	どうも他のお店でもを買い占めて\n回っているいるみたいですね。	Looks like this customer is going to other shops and buying them all out.
+2748	あ、あの方ですね。\n今とらのあなから出てこられた。	Oh, that person, is it? They just came out of TORANOANA.
+2749	どうやらあのお客様はいろいろな店舗で\n衝撃ポニーステーションを買い占めているようですね。	It seems like they're going to other shops and buying out all the\nShougeki PonyStations in the area.

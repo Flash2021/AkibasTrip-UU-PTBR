@@ -1,0 +1,15 @@
+# DFDB1361.bin JP 351B588D.bin
+0	Kati	1471	センパイ、おかえりなさい。\nマーヒネンの調査が終わって、やっと目が覚めました～。	Welcome back, <player>. The Maahinen analysis is\nfinished and I just woke up.
+1	Sakaguchi	3209	必要なマーヒネンに関するデータはそろったので、\nアークに組み込むカティさん用のプログラムの作成に入ります。	We've gathered enough data on the Maahinen to\ncreate an Ark program for Ms. Räikkönen.
+2	Sakaguchi	3210	マーヒネンの内包するエネルギーが膨大で想定外の数値も散見されます。\nデータの整頓とプログラムの作成には少々時間がかかりそうですね。	The Maahinen's energy readings were even greater\nthan I expected. We need a little more time to process\nthe data.
+3	Sakaguchi	3211	カティさんは長い間、拘束されて疲れたでしょう。\n少しの時間なら自由にしていて構わないですよ。\nここの守りなら、禅夜がいてくれれば問題は無いでしょうし。	You've been constrained for quite some time, Ms.\nRäikkönen. If you'd like to get some fresh air,\nI think we can allow a brief excursion. Zenya\nwill keep watch here.
+4	Zenya	3073	あ、ああ。そうだな。少しの時間なら問題ない。\n<player>も、思う所あるだろうから少し、羽を伸ばしてこい。	R-Right. I don't mind looking after the place for a little\nwhile. He probably has some errands to run too, so go\nstretch your legs.
+5	Kati	None	という事らしいです。\nそれじゃセンパイ、少しお出かけしましょう。	You heard him. Well then, shall we go?
+6	Kati	None	そんな、危険じゃないかな？	But wouldn't that be dangerous?
+7	Kati	None	大丈夫かな？　ちょっと心配。	Are you sure? I'm a little worried.
+8	Kati	None	二人きりで出かけるなんてデートみたいじゃないか！	Just the two of us? That's basically a date!
+9	Zenya	3074	アキバ自警団とアレだけの騒ぎを起こした後だ。\n宗牙も、雫と霖の動向に気を取られているだろうから\n少しなら大丈夫だ。　それとも、俺が信用できないか？	Things are really stirred up out there after our little\nrun-in with the Freedom Fighters, and Soga's got his\nhands full looking for Shizuku and Rin. What, don't\nyou trust me?
+10	Zenya	3075	鈍い奴だな。時間を作ってやったから、\n二人でデートして来いと言ってるんだよ。	Always saying the quiet part loud. I'm giving you an\nopportunity, so get out there and enjoy your time\ntogether.
+11	Kati	1473	アハハ、禅夜さん、気を使ってくれてありがとうございます。	Hee hee. Thank you for looking out for us.
+12	Zenya	3076	そ、そんなんじゃない。\nなんだその…ヤツは良く戦ってくれたし\nカティもサンプル収集で頑張っていたからな。	It-It's not like that. It's well... Look, he did his part by\nfighting, and you did yours by providing a sample.
+13	Kati	1474	センパイ、禅夜サンもそう言ってくれていますから、\n遠慮なんてナシでお出かけしましょう！	C'mon, <player>. Zenya's giving us plenty of reasons,\nso let's just take him up on his offer!

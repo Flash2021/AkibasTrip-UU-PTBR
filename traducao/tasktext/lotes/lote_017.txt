@@ -1,0 +1,250 @@
+4250	忍丼も食べたい……	Was it really 'Instant Balls'? Crap, I might've heard it wrong...
+4251	ウホッ	Oh ho ho.
+4252	ウホホーッ！	Oho ho ho!
+4253	次鋒、行きます！	I'm second-at-bat! Ready to go!
+4254	ぼくは、役に立っているんだろうか？	How'm I doing? 
+4255	名前を入れてください。	Please enter your name.
+4256	自分の作ったものには胸を張れ！	Stick out your chest and take pride in your work!
+4257	嫌な事件だー！	That was a lot worse than I expected...
+4258	エコのため空き缶はリサイクルへ！	Reduce! Reuse! Recycle!
+4259	ルールなんかくそくらえだ！	Screw the rules!
+4260	専門家なのにー！	I'm an expert, you know!
+4261	貴様、今のは遅出しだぞ！	So zetta slow!
+4262	諦めんなよ！	Don't give up!
+4263	脱衣という悪を許すな！	We must eliminate the very possibility of this "stripping" existing!!
+4264	小宇宙を感じるの……	I feel it. I feel the microcosmos. 
+4265	みなぎる笑顔、ピンクリズム！	Overflowing with smiles, I am Pinkrism!
+4266	もっと……\nもっと熱くなろうぜ！	Things are starting to heat up now!
+4267	やーられたー	Oh, nooooo! I lost...
+4268	VはビクトリーのV！	V is for "victory"!
+4269	ねんがんのサイリウムソードを手に入れたぞ！	I finally got the Psyllium Sword I always wanted!
+4270	あふれる希望、イエロリズム！	Brimming with hope, I am Ambrism!
+4271	夢を与える大人になるんだ！	I only wished to evolve from a chrysalis into a beautiful butterfly!
+4272	おーおー。\n怖いねぇ。	Ooh. Ooh. So scary.
+4273	地球を割って見せます！	I'll split the earth in half!
+4274	きらめく純真、ブルーリズム！	Glistening with purity, I am Sapphrism!
+4275	イイッーーーッ！	YEEEEESSS!
+4276	オーッホッホッホ！	Oho ho ho ho ho ho!
+4277	あら、よく来たわネ。\n熱いバトルをご所望かしら？	Oh, how nice of you to come. Perhaps you are...hunting for battle?
+4278	熱いヴェーゼをお願いします。	I'm hunting for a kiss. 
+4279	(ここは闘技場だ……)	(So this is the Outdoor Battle Arena...)
+4280	あら、残念ね。\nアタシ、弱いオトコには興味がないの。	Oh, that's too bad. I have no interest in weak boys.
+4281	もっと強くなったら考えてあげてもいいワ。	But I'll think about it if you get much, much stronger.
+4282	あら、生半可な実力でアタシに挑むと\nヤ・ケ・ドしちゃうわよ⑭	You may challenge me if you'd like, but I warn you: fire at me with such\nhalf-baked abilities as you have now, and you're likely to get burned. ⑭
+4283	そうこなくっちゃネ。	That's what I like to see!
+4284	この闘技場でキミには\n三回戦勝ち抜きの勝負をしてもらうワ。	At this arena, I'll have you compete in three consecutive battles.\nThe winner moves on to the next round. 
+4285	<first>君のグレードは<grade>ネ。	<first>, your current rank is <grade>.
+4286	準備はいいかしら？	Are you ready?
+4287	ちょっと準備したい	I need a bit more time. 
+4288	あまりレディを待たせちゃダメよ⑭	Don't keep a lady waiting. ⑭
+4289	よくよく考えたらキミはチャンピオンじゃない。\nもうキミと戦える人はいないわねェ。	Now I think about it, you're already the champion. There isn't anyone\nleft in all of Akiba who could pose a fitting challenge to you. 
+4290	チーム\n戦地より帰還した漢！	...The Man who Would Choose War over Peace!
+4291	緒戦だからって気を抜いちゃダメよ。	Don't get careless just because this is a mock battle. 
+4292	一回戦クリア！\nナイスファイト⑭	You've cleared round one! Excellent work. ⑭
+4293	次は第二回戦！\nさぁ。どんどん行ってみまショウ！	Here comes round two! Ready yourself!
+4294	チーム\n美しか追求しない漢！	Introducing: The Man who Would Choose Boys over Flowers!
+4295	流石ネ！　三回戦！\nこれでラスト！油断しちゃダメよ！	Impressive! Now for the third and final round. Don't drop your guard now!
+4296	チーム\n燃え上がる漢！	Introducing: The Men who Choose Fury over Tranquility!
+4297	さすがネ！\n<first>君がグレード<grade>に昇格することを認めるワ！	Spectacular! I believe you've finally earned rank <grade>.
+4298	グレード<grade>に昇格した	I've earned rank <grade>!
+4299	賞金３０００円を受け取った	[ I received ¥3,000 as a reward. ]
+4300	アクセサリ「酔拳之王」を受け取った	I've earned the 'King of the Drunken Fist' accessory!
+4301	次の対戦相手を呼んでおくから\n暫くしてからまた来て頂戴ネ。	I'll gather new opponents for you to challenge,\nso come back a little later. 
+4302	チーム\n一人乙女！	...The Single Fangirl!
+4303	キミの熱い戦いを見せてネ⑭	Show me your moves. ⑭
+4304	次は第二回戦ネ！\nさぁ。次へ行きましょう！	Here comes round two! Ready yourself!
+4305	チーム\n超美魔女！	Introducing: The Sexy Pussycats!
+4306	いいわァ！　三回戦！\nこのグレードもこれでラスト！\nしっかりやりなさいネ！	Impressive! Now for the third and final round. Don't drop your guard now!
+4307	チーム\nちいさなともだち！	Introducing: The Deceptive Daycare Damsels!
+4308	凄いわァ！\nこれで<first>君はグレード<grade>に昇格ネ！	Incredible! I believe you've finally earned rank <grade>.
+4309	賞金５０００円を受け取った	[ I received ¥5,000 as a reward. ]
+4310	アクセサリ「ロマンホラー秘伝説」を受け取った	I've earned the 'Secrets & Legends of Romantic Horror' accessory!
+4311	チーム\nビッグバン！	...The Big Bang Brothers!
+4312	まだまだキミは上にいけるワ。	Looks like this won't be a problem for you.
+4313	次は第二回戦！\nもっと……もっと熱いのをお願い。	It's time for the second round. Show me more of what you're made of!
+4314	チーム\n外国人枠！	Introducing: Team Foreign Borders!
+4315	とっても素敵ヨ！　三回戦開始！\nここをクリアすれば昇格ヨ！	Flawless, as always. Clear round three and you'll rise in rank for sure!
+4316	チーム\n神・業忌！	Introducing: The Super Safety Rangers!
+4317	凄いわァ！\n<first>君がグレード<grade>に昇格することを認めるワ！	Amazing! I believe you've finally earned rank <grade>.
+4318	賞金１００００円を受け取った	[ I received ¥10,000 as a reward. ]
+4319	アクセサリ「実戦格闘技大全」を受け取った	I've earned the 'Encyclopedia of Real Fighting' accessory!
+4320	チーム\n偽りの友情！	...Like, Best Friends Forever (not)!
+4321	煌めく世界をアタシに見せてちょうだい！	Show your sparkling world to me!
+4322	次は第二回戦！\nさぁ。どんどんイキましょう。	It's time for the second round. Show me more of what you're made of!
+4323	チーム\n自爆民衆党！	Introducing: The Self-Destruct Parties!
+4324	もう感じちゃう！　三回戦開始！\nラストスパートよ！	I can feel it... Round three! The final stretch!
+4325	チーム\nキラキラネイマーズ！	Introducing: The Butchered Baby Names!
+4326	すごく良かったわァ！\nこれで<first>君はグレード<grade>ネ！	Unbelievable! I believe you've finally earned rank <grade>.
+4327	賞金１８０００円を受け取った	[ I received ¥18,000 as a reward. ]
+4328	アクセサリ「古典コミックのススメ」を受け取った	I've earned the 'Recommendations to Old Comics' accessory!
+4329	チーム\nワゴンからの使者！	...The Graceful Trinity!
+4330	油断はダメよォ。全力できて⑭	Don't hold back, now. I like a man who goes all-out. ⑭
+4331	次は第二回戦！\nキミの戦いは惚れ惚れしちゃう！	Next is round two. I don't mind a man who goes all-in, either! ⑭
+4332	チーム\n手抜き！	Introducing: Cutting Corners!
+4333	素晴らしいワ！　三回戦開始！\nラストよ！　アタシのハートも打ち抜いて！	Oh, my...\nWe're only at third base, yet you've hit a home run in my heart. ⑭
+4334	チーム\nアダルトクソガキン！	Introducing: People Who Need to Get Off the Internet!
+4335	おめでとう！\n<first>君がグレード<grade>に昇格することを許可するワ！	Congratulations! I believe you've finally earned rank <grade>.
+4336	賞金３００００円を受け取った	[ I received ¥30,000 as a reward. ]
+4337	アクセサリ「飛鳥流忍術秘録」を受け取った	I've earned the 'Record of Asuka Style Ninjutsu' accessory!
+4338	チーム\nアニマルスピリット！	...Animal Spirit!
+4339	キミの強さでアタシのハートを\n熱くしてちょうだい⑭	Do work your hardest to penetrate my heart. ⑭
+4340	次は第二回戦！\n良い感じよ。アタシも熱くなってきたワ⑭	Round two!\nOur chemistry is heating up more and more by the minute. ⑭
+4341	チーム\n仮面武闘会！	Introducing: The Mysterious Masked Men!
+4342	うっとり！　三回戦開始！\nさあ、ラストよ。アタシを高みまで導いて⑭	Round three! I'm looking forward to your...climactic...performance. ⑭
+4343	チーム\nマッポノテサキ！	Introducing: The Police! 
+4344	賞金５００００円を受け取った	[ I received ¥50,000 as a reward. ]
+4345	アクセサリ「燃えよプロレスリング」を受け取った	I've earned the 'Burning! Pro Wrestling' accessory!
+4346	<first>君……\nとうとうここまで来たわネ……\n次はグレード<grade>、最終ステージよ……	<first>... You finally made it here... Next is rank <grade>. The final rank.
+4347	グレード<grade>に君臨するのは\n選ばれた猛者のみ……\n全てを賭する覚悟で来てちょうだい……	Those that bear rank <grade> are the chosen ones...\nPrepare to put everything you have on the line. 
+4348	チーム\n熊もんもん！	...The Uncaring Bears!
+4349	もうキミの熱意に\nアタシのすべてを捧げたいくらい！	Oh, how your enthusiasm sets my heart ablaze!
+4350	次は第二回戦！\nもっとアタシのハートを燃やしてちょうだい⑭	Round two is coming up!\nTurn that blaze in my heart into an inferno. ⑭
+4351	チーム\n栄光の大日本！	Introducing: Glory to the Great Nation of Japan!
+4352	フォーリンラブ！　三回戦開始！\nチーム 二次元人！	I've been burned by the flame of love! Final round! Team: 2Ds!
+4353	泣いても笑ってもこれが最後。\nこれまでの全てをぶつけてちょうだい！	Laugh or cry, this is the final battle. Fight with everything you've got!
+4354	まさかキミがこのグレードを制覇してしまうなんてネ……	Who would have guessed you would come this far...
+4355	この闘技場を制覇した以上\n<first>君がアキバ最強であることは\n認めざるを得ないワ。	Since you have completely conquered this arena, I have no qualms in\npronouncing you the strongest in all of Akiba. 
+4356	おめでとう。\nキミにチャンピオンの称号を与えるワ。	Congratulations. You have earned the title of 'Champion'. 
+4357	二つ名：「チャンピオン」を獲得した	I've earned the 'Champion' title!
+4358	賞金１０００００円を受け取った	[ I received ¥100,000 as a reward. ]
+4359	アクセサリ「誰でもできるテレキネシス」を受け取った	I've earned the 'Telekinesis for the Common Man' accessory!
+4360	キミの勝ち抜いた姿に\nアタシはとっても蕩けちゃってるワ⑭	My heart simply melted as I watched you sweat your way to the top. ⑭
+4361	あら、ダメよ坊や。\nここは昼間は営業していないの。	Oh, my. I'm afraid we mustn't, you and I.\nI'm not 'open' during the day.
+4362	また夜に来なさいナ。	Come back at night.
+4363	せっかく来てくれたところ悪いケド、\nまだ次の相手が揃ってないのヨ。	I feel bad for you coming all the way out here, but the next opponent\nhasn't been called yet. 
+4364	暫くしてからまた来て頂戴ネ。	Come back at a later time.
+4365	キミはさっきギブアップしたじゃないの。\n対戦相手は帰っちゃったわヨ。	When you gave up, your opponent left for the day.
+4366	また対戦相手を呼んでおくから\n暫くしてからまた来て頂戴ネ。	I'll call them back some other time, so come back later. 
+4367	あら、チャンピオンじゃない。\nごきげんよう。	Oh, it's the champion. How do you do?
+4368	キミが頑張ってくれたおかげで\nこの闘技場も凄く盛り上がったワ。	Thanks to your hard work, the arena has become much more lively. 
+4369	闘技場の次回開催にご期待頂戴ネ。	Please wait for the next opening.
+4370	ギブアップかしら？	How do you do?
+4371	しょうがないわネェ。\nまたいらっしゃい。	Oh, well. Come back again soon.
+4372	そうよネ。\nギブアップしたら試合終了だものネ。\nがんばりなさい。	You chose well. Giving up means forfeiting. Forfeiting is for the weak.
+4373	あら、キミはチャンピオンじゃない。	Oh, you must be the champion.
+4374	何か御用カシラ？	How do you do?
+4375	もう挑戦者はいないの？	Are there any other challengers?
+4376	ウフフ……\nチャンピオンにまでなったキミになら\nあげても良いけれど……	*giggle* I wouldn't mind giving in --I mean, that-- to the one who\nconquers this coliseum. 
+4377	もう少し大人になったら……ネ。	Wait a few more years, okay?
+4378	それまでは……お・あ・ず・け⑭	Until then... ⑭
+4379	残念だけどチャンピオンであるキミを\n満足させてくれそうな相手はいないわネ。	Unfortunately, there are no more challengers that will satisfy one such\nas yourself.
+4380	そうねェ……\nここまで昇り詰めたキミなら\nアタシを楽しませてくれそうネ。	Oh, my... Well, someone who has climbed his way to the top like you\nwould no doubt bring me great pleasure. 
+4381	いいわァ。\n戦いましょう。	I accept. Let us battle.
+4382	アタシを熱くさせてちょうだい⑭	Hee hee... I'm getting a little too excited. ⑭
+4383	だめネ。\nいくらチャンピオンだろうと戦う気はないわ。	...No. Even if you are the champion, I have no intention of fighting those\nwho've earned that title by taking the easy route. 
+4384	イージーモードなんて軟弱者と\n戦っても面白くないもの。	Fighting weaklings is like playing on easy mode: No fun.
+4385	アタシと戦いたければ\nせいぜい小学校は卒業してくることネ。	If you wish to battle me, come back when you graduate grade school.
+4386	でも……だ・め⑭\nカノジョ連れのコとは戦えないわァ。	But... N.O. ⑭ I can't fight someone who brings their girlfriend.
+4387	やるなら二人きりになれる時に……ね⑭	If we're going to do it...it just has to be the two of us. ⑭
+4388	アタシは待っててあげるから\nいつでもいらっしゃい。	I'll be waiting, so come back any time.
+4389	イージーモードだなんて\n戦っても熱くなれないもの……	I'm afraid easy mode does nothing for me. Hard mode is much more...\nstimulating. 
+4390	まさかアタシが負けるなんてネ……	How could I lose...?
+4391	こんなにアタシを熱くさせてくれたのは\nマスター以来かしら……⑭	The only who could turn me on like this before was Pops... ⑭
+4392	お礼にその服とアクセサリーはあげるワ。	As a reward, I'd like you to keep the clothes. The accessory, too. 
+4393	とりあえず着替えを取りに戻るわネ。\nまた後でネ⑭	And while this is quite the opportune moment for you to consensually\nhave your way with me, I'm going to go get dressed. See you later. ⑭
+4394	まさかキミがこのグレードを突破してしまうなんてネ……	Who would've guessed you would surpass this rank...
+4395	チャンピオン昇格おめでとう！\nまた来てネ。待ってるワ⑭	Congratulations on rising up to Champion! Come back again soon.\nI'll be waiting. ⑭
+4396	ん？\n「闘技場」なら、「ジャンク通り」から行けるぞ。	Hm? You can get to the Outdoor Battle Arena through Junk Street. 
+4397	「ジャンク通り」は中央通北西の裏だ。\n宜しく頼むぜ。	Junk Street is on the other side of Main Street Northwest...\nI'm counting on you.
+4398	ちょっと「中央通り」を一回り\nパトロールしてくれないか。	Could you do one full patrol of Main Street?
+4399	ラジオ会館周辺のメイドの撮影を行った	I took a shot of the maid in the Radio Kaikan Area.
+4400	中央通り北西のメイドの撮影を行った	I took a shot of the maid on Main Street Northwest.
+4401	中央通り南東のメイドの撮影を行った	I took a shot of the maid on Main Street Southeast.
+4402	中央通り南西のメイドの撮影を行った	I took a shot of the maid on Main Street Southwest.
+4403	ジャンク通りのメイドの撮影を行った	I took a shot of the maid on Junk Street.
+4404	このメイドさんは既に撮影済みだ	I've already taken a picture of this maid.
+4405	ここがアニメセンターですネ。	This is the Anime Center, yes?
+4406	マ、マズイ。\nあいつらをなんとかしてください。	Oh- Oh, no. Please do something about him.
+4407	やぁ！よく来てくれた！	Hey! Nice of you to come!
+4408	僕はいろんな町を回って食べ物の\n看板を撮っているんだ。	I've gone to cities all around the world, and one of my hobbies is taking\npictures of all the different food ads. 
+4409	秋葉原でも当然撮るつもりだったんだけど\nちょっと東京に滞在できる日数が少なくてね。	I was planning on taking pictures in Akihabara, but it seems I have to\nleave Tokyo a little earlier than I thought. 
+4410	是非、秋葉原の食べ物の\n看板を君にお願いしたい。\nその間に僕は他の町の看板を撮りに行くよ。	So, I'd like you to go take pictures of food ads in Akihabara in my place.\nWhile you do that, I'll be shooting in other areas.
+4411	どうかな、引き受けてくれるかい？	How about it? Will you accept?
+4412	それは残念だなぁ……	That's too bad...
+4413	もし気が変わったらまた連絡を頼むよ。	If you ever change your mind, do come back.
+4414	引き受けてくれるか！\nありがとう！	You'll accept?! Thanks!
+4415	それじゃ、撮ってきて欲しい\n看板を教えるから、よろしく頼むよ。	All right, I'll tell you what I want you to take, so try to get good shots\nof them.
+4416	全部で４つ、よろしく頼んだよ！	There are four in total, so good luck!
+4417	撮ってきてくれたのかい？	Were you able to get them?
+4418	じゃあちょっと拝見するよ。	All right, then let me take a look.
+4419	１枚目のケーキは、見ただけで\nにおいまで伝わってくるようだね。	Just looking at the cake in the first shot brings to mind a pleasant\naroma...
+4420	良い写真だと思うよ。	I think it's a great shot.
+4421	いやぁ、素晴らしいね。	Wow, this is amazing!
+4422	ソーセージの焼き色がなんとも\n食欲をそそるね。	Even from a picture, the cooked sausage is mouth-watering!
+4423	３枚目はどうかな？	Now, about the third shot...
+4424	この団子もよく撮れているね！	Whoa! Check it out! Just how round is this dumpling?!
+4425	ここまで美しい丸にはなかなか\nお目にかかれないと思うよ。	You don't often see dumplings this perfectly shaped anymore. 
+4426	次で最後だね。	Next one is the last.
+4427	ゴーゴーカレーのゴリラは\nまぁ食べ物じゃないんだけど\nついつい撮っちゃうんだ。	The GO!GO!CURRY Akihabara No.1 Store's gorilla isn't really a food,\nbut I just had to take a picture. He begs to be recorded in photographic\nform. 
+4428	今度君にも僕のゴーゴーカレーの\nゴリラコレクションを見せてあげるよ。	In fact, he begs so much that I've got an entire collection of him.\nI'll show them to you next time, if you want. 
+4429	うん、お願いした４か所の写真\n確かに受け取ったよ。	Well! That's all four photos that I asked for. 
+4430	これで僕の看板撮影もはかどるよ。	My collection's making some real progress thanks to you.
+4431	ありがとう、これはお礼だ。	Please, take this. 
+4432	まだ撮っていない写真が\nあるみたいだね。	It looks like you still have some missing shots.
+4433	『ケーキ』は、\n中央通り南東のパセラ前にあるよ。	The cake ad can be found near Pasela on Main Street Southeast.
+4434	『ホットドッグ』は、秋葉原公園にある。	The hot dog can be found in Akihabara Park.
+4435	『団子』は、闘技場にあるらしいね。	The dumplings can be found at the Outdoor Battle Arena.
+4436	『ゴーゴーカレーのゴリラ』は、\n中央通り南西にあるよ。	And the GO!GO!CURRY Akihabara No.1 Store gorilla can be found on\nMain Street Southwest.
+4437	じゃ、残りもよろしく頼むね。	I'm counting on you to get the remaining shots.
+4438	僕も他の町の撮影をしてこないと。	I have to go to the other cities to take pictures.
+4439	お、もしかして依頼を受けてくれる\n気になったのかい！？	Oh, are you interested in accepting my request?
+4440	じゃあもう一度依頼について話すね。	Then allow me to explain one more time. 
+4441	ここが有名なアキバの裏通りネ。	This is the famous Akiba side streets.
+4442	にぃに、お願いしてたミッションは\nもうやらなくていいよ。	You don't have to do that side quest I asked of you anymore. 
+4443	にぃににも、色々と都合があるもんね……。	Side quests are only good if you have free time. And Broccupied,\nI don't think you have much time to spare. Or you're just lazy. 
+4444	おう、あんまりにも遅いから\n自分で電球を買ってきちまったよ。	You took too long, so I went and bought the bulb myself.
+4445	ということで、もう電球はいらないからな。	So don't worry about it, got it?
+4446	あら、何かしら？	Oh, what is this?
+4447	それってコスプレですか？	Is that cosplay?
+4448	……ホラー映画の撮影ですか？	...Shooting for a horror movie?
+4449	見苦しいから脱がしましょうね	Naw, dude. Just...naw. Let's get that off of you.
+4450	（うーん……）	(Hmmm...)
+4451	ええ、そうなのよ！	Yes, that's right!
+4452	いつもは家で\n着るだけだったんだけど	I always wore it around the house, but...
+4453	なんだか我慢できなくなっちゃって	I just couldn't contain myself anymore!
+4454	ついにアキバデビュー\nしちゃった☆	I've made my Akiba debut! ☆
+4455	うふふ\nどうかしら？	Hee hee. What do you think?
+4456	すごく可愛いですね	You look cute! 
+4457	はい、無性に殴りたい	I can't explain why, but I really want to punch you in the face.
+4458	でしょでしょ！	Right, right?!
+4459	私もそう思ってたところなのよ～	That's what I thought.
+4460	見てよ。	Check this out: 
+4461	このリアルとバーチャルが\n見事に融合した奇跡！	This miraculous fusion of realism and fantasy!
+4462	見て…、このスカートから覗く生足…	See how my skirt's only covering only just enough, exposing my pale,\ncreamy legs?
+4463	全てにおいてパーフェクトよね。	If this were an anime, I'd be considered perfect. 
+4464	特別に写真撮ってもいいわよ	In fact, I feel so anime right now that I'll even allow you to take\npictures of me. 
+4465	サービスしちゃうわ⑭	This fanservice is exclusively for you. ⑭
+4466	……！？　って、えぇぇ！！！	...?! H-huh, whaaaaat?!
+4467	二度とそんなこと思わないように\n私の可愛さを教え込んであげるわ！	Not if I punch my cuteness into your stupid face first!
+4468	ちょっと！\nそれはどういう意味かしら！	Hey! What do you mean by that?!
+4469	なるほど。	I see.
+4470	わかるわ。\nホラー映画のヒロインってことね。	Oh, I get it. I'm like the heroine of a horror film.
+4471	この愛くるしい姿と\nホラー映画の恐怖による	It's my angelic, sweet appearance which contrasts so well with the dark, \nfear-driven atmosphere of a horror film... I know how cute I am.
+4472	まさにギャップ萌え。	...I am cute, right?
+4473	あなたはそう言いたいわけね。	That's what you want to say, right?
+4474	いえ、あなたの格好がホラーです	I'd say that outfit's scarier than any film. 
+4475	そうですねー	You're right...
+4476	わたしの……格好が……\nホラー……？	My...outfit...is scarier...?
+4477	……ふふ	...Hee hee.
+4478	ふふふ……	...Hee hee hee...
+4479	面白いこと言うわね、あなた	You say such interesting things.
+4480	二度とそんなこと言えないように\n私の可愛さを教え込んであげるわ！	I'm going to pound my cuteness right into that little brain of yours!\nI. AM. CUTE. 
+4481	そうでしょう\nそうでしょう	Right, right?!
+4482	この愛くるしい奇跡の一ページを\n撮影してもいいわよ⑭	You can take a picture of my cuteness, if you want. ⑭
+4483	え？　えっ？	Huh? Huh?
+4484	ちょっとどういうことよ！？	And just what does that mean?!
+4485	私の柔肌が狙われてる！？	Are you looking to caress my soft, succulent skin inappropriately?!
+4486	ちょっと、いくら私がカワイイからって\n押さないでよ！	Just because I'm cute doesn't mean you can push me around!
+4487	ちょっと、いくら私がカワイイからって\nヒドイ！！！	Just because I'm cute doesn't mean you can push me around!
+4488	ギャー！\nもう外ではコスプレなんてしない！	GYAAAAH! I don't want to cosplay outside anymore!
+4489	あっ！\n<player>さん、こっちです！	Ah! <player>, over here!
+4490	え？\n殴りたい……？	Huh? Punch me in the...
+4491	それは新しい褒め言葉かしら？	Is that some new kinda compliment?
+4492	え？\nちょっと待って、何よその目は！？	Wait a second. I know that hungry, devilish look in your eyes!\nNow let's play rough!
+4493	あいつ……　この前駅前で誰かと\nケンカしてたな。弱そうな顔してるけど\n実はムチャクチャ凶悪なんじゃねえか？	That guy... He was fighting someone in front of the station the other\nday. He looks weak, but I bet he's pure evil on the inside.
+4494	あ　アキバの店ってほとんど２０時には\n閉まるよね。健全なの不健全なのか\nいまいちわからない街だよなあ。	Oh, the Akiba stores usually close around 8PM. I don't know\nit's because this city's full of do-gooders who are early to bed or\nif everyone's just afraid of punks wandering around at night.
+4495	くっそー。基板屋見てきたら\n狙ってたタイトルが買われてた。\nそしてこの諦念……	Damn it. When I went to go visit the local ROM dealer, they'd\nalready sold the title that I was eyeing. I accept this despair.
+4496	トレーディングカードを買うときは\n箱買いが常識。長い目で見れば\nそっちの方がお得なのさ。	When buying trading cards, it's common courtesy to just buy a box.\nYou're more likely to get rares with more than less anyway, so it's\nsmarter in the long run. 
+4497	アキバ自警団って連中がバケモノと\n戦ってるらしいな。どこの誰かは知らないが\n頑張って欲しいよな	It looks like the Akiba Freedom Fighters are fighting against the\nmonsters. I dunno who they are, but I hope it all works out for them.
+4498	街中のメイドさん、実は勝手に撮影したら\n怒られるでゴザル。撮影する時は\nちゃんと許可を貰うでゴザルよ。	If thou shouldst try to take pictures of maids unsolicited, thou shalt be\npunished from on high. Be certain thou dost ask them 'ere snapping.
+4499	僕の国でもジャパニメーションは\n大人気さ。視聴率１００パーセントの番組が\nあったって信じるかい？	Anime's very popular in my country. Would you believe me if I said\nthere used to be an anime that had a 100% viewer rating?

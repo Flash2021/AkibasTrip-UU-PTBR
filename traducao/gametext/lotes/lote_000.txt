@@ -1,0 +1,150 @@
+0	はい	Okay
+1	いいえ	Nope
+2	×	x
+3	決定	OK
+4	やめる	CANCEL
+5	戻る	BACK
+6	次へ	NEXT
+7	……もし何か事件がおこってたとしても、\n素人が顔を突っ込まないほうがいいと思う	Amateurs like us shouldn't snoop around if we don't want to get hurt.
+8	お、火消しの警告か？	Ooh, a warning from the culprit?
+9	好奇心は猫を殺すわよ	Curiosity will kill the cat.
+10	大丈夫だよ、僕は犬派だから	yeeeeah I'm more of a dog person
+11	そもそも、今と昔を対立させることに\n意味がない。判断基準もないのに	There's no point in comparing now and then. They're two different things.\n
+12	セイロンティー	Nice argument.
+13	華やかな空気になったことは、\n悪いとは感じないけどね	but i guess that means its more upscale and hip now so its not a bad thing
+14	ドールやコスプレ衣装の店も増えたと聞く	I heard doll and cosplay shops are on the rise too.
+15	昔は女の子お断り、な雰囲気だったんでしょ？\n今は女の子向けの店も多いわよね	Old Akiba was a sausage fest but now a lot of stores cater to girls like me
+16	コスフェスでは知り合いに\nストプリ衣装を着て貰う予定	I'm planning to have my friend wear a Striprism costume at Cosplay Fest.
+17	既製品？	Commissioned? 
+18	いや、ハンドメイドです	No, handmade.
+19	俺買ったよ。出来自体は結構いいし、\n原型師も好きだしな	I bought it. The build quality is nice and I love the detailing.
+20	私も買った。オプションについてる\n落ち武者チヨダンの造り込みも神過ぎ	I also bought it for the optional fallen warrior version of Chiyodan. The best. 
+21	おお、アンタわかってるな！	See, you get it!
+22	マップUI	Map UI
+23	マップUIの表示の設定を行います\n非戦闘時に③を押してもON／OFFができます	This will display the map UI. Outside of battles,\npress ③ to toggle the map ON/OFF.
+24	妹から頼まれた目的は達成した。\n後は、報告して終了だ。	I completed my little sister's request. All I have to do now is\nreturn to her room and let her know the deed is done!
+25	持ち物がいっぱいで脱げません	Your closet is too full. There's no room to remove this item.
+26	持ち物がいっぱいで外せません	Your closet is too full. There's no room to remove this item.
+27	全ルートクリア特典を手に入れました。\n次回プレイから駅前の「５Ｄａｙ’ｓ」に入荷されます。\n反重力入門	You have obtained a special bonus for completing all routes.\nYou can purchase it from "5Day's" in front of the train station\non your next playthrough:\n\nAnti-Gravity Primer
+28	ミッションクリア特典を手に入れました。\n次回プレイから駅前の「５Ｄａｙ’ｓ」に入荷されます。\n明日から頑張る	You have obtained a special bonus for completing a mission.\nYou can purchase it from "5Day's" in front of the train station\non your next playthrough:\n\nTry Again Tomorrow
+29	全ミッションクリア特典を手に入れました。\n次回プレイから駅前の「５Ｄａｙ’ｓ」に入荷されます。\n下を向いて歩こう	You have obtained a special bonus for completing all missions.\nYou can purchase it from "5Day's" in front of the train station\non your next playthrough:\n\nWalk With Your Head Down
+30	捨てることはできません	Cannot be discarded.
+31	~c00000000ff	~c00000000ff
+32	~c0000ffff	~c0000ffff
+33	~c00ff00ff	~c00ff00ff
+34	~cff0000ff	~cff0000ff
+35	~cff00ffff	~cff00ffff
+36	~cffff00ff	~cffff00ff
+37	~cffffffff	~cffffffff
+38	~c4fbc51ff	~c4fbc51ff
+39	まずはモグラに行って安全を確保しよう。	Let's first return to MOGRA and ensure your safety.
+40	引き継データをロードしました。\nタイトル画面で再度ロードしてください。	Carryover data has been loaded.\nPlease return to the title screen and reload.
+41	ロードしたシステムデータが壊れています。\nシステムデータを削除します。	The system data is corrupted\nand will be deleted.
+42	他ユーザーのシステムデータのため、使用できません。\nゲームデータから開始します。	System data belongs to another user and cannot be\nused on this account. Loading from game data.
+43	トロフィーセットのインストール中	Installing trophies...
+44	トロフィーセットの再インストール中	Reinstalling trophies...
+45	トロフィーセットの設定中	Setting up trophies...
+46	トロフィーセットの更新中	Updating trophies...
+47	武器スキル	Weapon Skill
+48	クローゼットがあふれています。売却してください。	Your closet is comically over-full. Please sell some clothes items.
+49	武器の倉庫がいっぱいです。売却してください。	Your weapon storage is at capacity. Please sell some items.
+50	クローゼットがいっぱいです。入手した服を自動売却しました。	Your closet is full. Obtained outfits have been sold.
+51	キャラクター好感度のヒント表示がアンロックされました。\nオプション画面から、キャラクター好感度のヒント表示が可能になります。	Display of a character's affection level has been unlocked.\nYou may now view a character's affection level toward\nyou via the Options menu.
+52	好感度が変化するときに、ヒントを表示します。	Clearly label conversation choices that increase affection levels.
+53	まだ近くに敵がいるようだ！　まず安全を確保しよう！	There's still an enemy nearby! Let's first ensure your safety!
+54	バトルの最中だ！　まず安全を確保しよう！	You're in the middle of a battle! Let's first ensure your safety!
+55	まわりがあわただしい！　まず安全を確保しよう！	Everything around you is chaos! Let's first ensure your safety!
+56	今はまだ着替えられない	You are not yet able to wear this.
+57	私はこの服でいいわ	I like what I'm wearing now.
+58	あたしはこの服がいいの！	Hey! This outfit is me! Don't try to change who I am!
+59	動きやすいからこの服でいいよ	I don't want to change. These clothes are super-comfy.
+60	この服はワタシの制服なのデス！	This outfit is my uniform!
+61	今はこの服を着てたい気分かな	I think I'm good with what I have on now, thanks.
+62	にぃに、今は着替える気分じゃないよ	I always wear this. Don't push your luck.
+63	今はまだ着替えられない	You can't change your clothes right now.
+64	この装備には着替えられない	You are unable to wear this.
+65	……何を見てるの	...What are you looking at?
+66	何を考えてるんですの	What are you thinking?!
+67	ん、どうかした？	Hmm? Did I spill something? What are you looking at?
+68	今日は暑いですネ～	Today is very hot.
+69	ん～、何を見ているのかな～	Well, now, what could you be trying to see, I wonder?
+70	にぃに、着せ替えしたいなんて変態ですか	What I'm wearing there doesn't concern you, Brovert!
+71	タイトルへ戻りますか？\nセーブしていないデータは失われます。	Are you sure you want to return to the title screen?\nAll unsaved data will be lost.
+72	全て初期化してよろしいですか？	Are you sure you want to reset everything to default values?
+73	何を合成したい？	What would you like to fuse?
+74	<combatkey>で~c05d30affバトル態勢~cffffffffに入りましょう	Press the <combatkey> button to go into a ~c05d30affbattle stance~cffffffff.
+75	<defkey>押しっぱなしで敵の攻撃を避けてみましょう	Hold the <defkey> button to avoid enemy attacks.
+76	⑩後ろ+攻撃で~c05d30affディフェンス不能攻撃~cffffffffを敵に当ててみましょう	Unleash an ~c05d30affunblockable attack~cffffffff by pushing ⑩ away from the enemy and attacking.
+77	強化する服	Selected Clothing Item
+78	完成した服	Enhanced Clothing Item
+79	はじめてのおつかい	My First Errand
+80	妹からの依頼だ。\n注文した本が入荷したので受け取ってきて欲しいとのこと。\n\n妹の代わりに~cffd700ff「Ｋ－ＢＯＯＫＳ」~cffffffffへ行って本を受け取ってこよう。\nＫ－ＢＯＯＫＳは、~cffd700ff「裏通り」~cffffffffにある大きな本屋だ。	This is a request from your sister.\n\nA book that she ordered has arrived and she wants you to\ngo pick it up at the bookstore. The store is called ~cffd700ff[K-BOOKS]~cffffffff\nand it's located along the ~cffd700ff[Side Streets]~cffffffff.
+81	妹に届けよう	Brovon Calling!
+82	「コスプレ裁縫のすすめ」を受け取った。\n妹の部屋に戻って、本を渡そう。	You obtained "Cosplay Sewing Recommendations."\nReturn to your sister's room and give her the book.
+83	ヒロインのインナーチェンジが解除されました。\n着替え画面でヒロインのインナーを変更することができます。	Partner's underwear may now be changed.\nUndergarments may now be selected via the\nChanging screen for partner characters.
+84	一括選択③ 	Select All ③ 
+85	パートナーのお気に入りには着替えられない	You cannot change into your partner's favorite clothes.
+86	通り	 kinds
+87	どんな衣装をつくるのだろうか？	What Kind of Outfit Will You Make?
+88	妹の目的は達成された。	Your little sister's request has been successfully completed.
+89	ダメージ	 damage
+90	円	 yen
+91	すごいよ、にぃに！\n強すぎてそれもうムリ！	Whoa, Brotoman! It's so strong now that\nit's impossible to upgrade any further!
+92	★クリアデータ	★CLEAR DATA
+93	総プレイ時間	TOTAL PLAY TIME: 
+94	最多クリア回数	MAX CLEARS: 
+95	妹の目的は達成されなかった。	Your little sister's request could not be completed.
+96	関西のアイドル	Kansai Idol
+97	依頼主の勤め人に会う。\n勤め人は~cffd700ff「電気街改札口」~cffffffffにいるらしい。\n\nＮＭＷのファンで彼女たちの\nステージ衣装が欲しいという依頼。	Your client is an office worker. He's apparently waiting for\nyou at the station's ~cffd700ff[Electric Town Exit]~cffffffff.\n\nHe's a huge fan of the pop group NMW, and he desperately\nwants one of their stage outfits.
+98	はたして手に入れられるのか？	Is This Even Possible?
+99	衣服が乱れています。	Your clothes are a mess.
+100	クローゼットがいっぱいです。取得した服は自動売却します。	Your closet is full. Any further outfits obtained will be sold automatically.
+101	防御力があがりました	Your defense has gone up.
+102	腕力があがりました	Your strength has gone up.
+103	防御力、腕力があがりました	Your defense and strength have gone up.
+104	%sのレベルが上がりました。	Your %s level has gone up.
+105	%sを脱がすコツを掴んだ！	You have learned a technique to remove %s!
+106	「ＮＭＷのアイドルリボン」\n「ＮＭＷのアイドルコスチューム(上)」\n「ＮＭＷのアイドルコスチューム(下)」\nを手に入れて依頼主に渡そう。	Obtain the following items and deliver them to the client:\n- NMW Idol's Ribbon\n- NMW Idol Costume (Upper)\n- NMW Idol Costume (Lower)
+107	ＮＭＷファンにとって貴重な一品	The Ultimate Collectibles
+108	依頼主の目的は達成された。	The client's request has been completed. And that is one\nsatisfied-looking client!
+109	依頼主の目的は達成されなかった。	The client's request could not be completed.
+110	今夜の晩御飯	Tonight's Dinner
+111	依頼主のおばちゃんに会う。\n依頼主は~cffd700ff「中央通り北東」~cffffffffにいる。\n\n晩御飯の買い物で見つからなかった\nネギが欲しいという依頼。	Your client is a middle-aged woman. She's waiting for you\non ~cffd700ff[Main Street Northeast]~cffffffff.\n\nShe was out shopping for dinner but couldn't find any leeks,\nand she'd like it very much if you'd do her the honor of\ntracking some down for her.
+112	振り回すものではない	No Spinning Please; Not (I)Even For Polka
+113	ネギなら何でもいいそうだ。\nネギを手に入れて依頼主に渡そう。	Obtain a leek (doesn't matter what kind) and deliver it\nto the client.
+114	晩御飯は守られた	Dinner Is Saved
+115	依頼主の目的は達成された。	The client's request has been completed. You could almost\nsay a roof has been placed on this leek!
+116	音楽のすすめ	Music Is Subjective, Man
+117	Tシャツ(ノーマル)	T-Shirt (Normal)
+118	Tシャツ(レア)	T-Shirt (Rare)
+119	コスプレ(ノーマル)	Cosplay (Normal)
+120	コスプレ(レア)	Cosplay (Rare)
+121	ジャケット(ノーマル)	Jacket (Normal)
+122	ジャケット(レア)	Jacket (Rare)
+123	ショートパンツ(ノーマル)	Shorts (Normal)
+124	ショートパンツ(レア)	Shorts (Rare)
+125	スカート(ノーマル)	Skirt (Normal)
+126	スカート(レア)	Skirt (Rare)
+127	スクール(ノーマル)	School (Normal)
+128	システムデータをセーブしています。	Saving system data...
+129	システムデータをロードしています。	Loading system data...
+130	ゲームデータインストール	Game Data Install
+131	インストールが完了しました。	Installation is complete.
+132	既にインストール済みです。	Installation already completed.
+133	ハードディスクの空き容量が不足しています。¥n空き容量があと%dKB以上必要です。	There is not enough space on the storage media.\nAn additional %d KB is required.
+134	ハードディスクの空き容量が不足しています。¥n空き容量があと%dMB以上必要です。	There is not enough space on the storage media.\nAn additional %d MB is required.
+135	インストールに失敗しました。(%x)	An error has occurred during installation. (%x)
+136	秋葉少女	Akiba Squad
+137	インストール準備中	Preparing installation...
+138	インストールデータ作成中	Creating installation data...
+139	インストール実行中	Performing installation...
+140	インストール終了中	Finishing installation...
+141	インストール中断中	Installation paused.
+142	受ける② 	Accept ② 
+143	透明モード	Invisible Mode
+144	戻る⑪ 	Back ⑪ 
+145	武器スキル④ 	Weapon Skill ④ 
+146	戻りますか	Go back?
+147	三角の外側の白枠が見えるように画面調節をしてください	Please adjust your screen so the white borders outside the triangle can be seen.
+148	⑩画面の位置を調整	⑩ Adjust Screen Position
+149	合成	Fuse
