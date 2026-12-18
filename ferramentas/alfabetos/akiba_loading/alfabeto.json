@@ -1,0 +1,36 @@
+{
+ "nome": "akiba_loading",
+ "k": 0.04,
+ "traco": 30.0,
+ "gap": 40.0,
+ "H0": 160,
+ "TOPO": 70,
+ "BAIXO": 50,
+ "espaco": 80.0,
+ "letras": {
+  "L": "U004C.png",
+  "O": "U004F.png",
+  "A": "U0041.png",
+  "D": "U0044.png",
+  "I": "U0049.png",
+  "N": "U004E.png",
+  "G": "U0047.png",
+  ".": "U002E.png",
+  "C": "U0043.png",
+  "E": "U0045.png",
+  "R": "U0052.png"
+ },
+ "fontes": {
+  "L": "8D202375 LOADING...",
+  "O": "8D202375 LOADING...",
+  "A": "8D202375 LOADING...",
+  "D": "8D202375 LOADING...",
+  "I": "8D202375 LOADING...",
+  "N": "8D202375 LOADING...",
+  "G": "8D202375 LOADING...",
+  ".": "8D202375 LOADING...",
+  "C": "O aberto à direita",
+  "E": "L + barras do L",
+  "R": "O (metade) + perna na grossura do traço"
+ }
+}

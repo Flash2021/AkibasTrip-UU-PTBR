@@ -1,0 +1,42 @@
+{
+ "nome": "akiba_side",
+ "k": 0.0,
+ "traco": 28.235294117647058,
+ "gap": 44.705882352941174,
+ "H0": 160,
+ "TOPO": 70,
+ "BAIXO": 50,
+ "espaco": 25.882352941176478,
+ "letras": {
+  "S": "U0053.png",
+  "i": "U0069.png",
+  "d": "U0064.png",
+  "e": "U0065.png",
+  "M": "U004D.png",
+  "s": "U0073.png",
+  "o": "U006F.png",
+  "n": "U006E.png",
+  "a": "U0061.png",
+  "t": "U0074.png",
+  "r": "U0072.png",
+  "x": "U0078.png",
+  "E": "U0045.png",
+  "õ": "U00F5.png"
+ },
+ "fontes": {
+  "S": "0F1C0AC2 SideMissions",
+  "i": "0F1C0AC2 SideMissions",
+  "d": "0F1C0AC2 SideMissions",
+  "e": "0F1C0AC2 SideMissions",
+  "M": "0F1C0AC2 SideMissions",
+  "s": "0F1C0AC2 SideMissions",
+  "o": "0F1C0AC2 SideMissions",
+  "n": "0F1C0AC2 SideMissions",
+  "a": "d sem a ascendente",
+  "t": "haste do d + travessão",
+  "r": "n sem a perna",
+  "x": "diagonais no traço da fonte",
+  "E": "haste do d + barras do e",
+  "õ": "o + til"
+ }
+}

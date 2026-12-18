@@ -70,7 +70,7 @@ def main(src, out, prev):
         d = ImageDraw.Draw(cov)
         t0 = f.getbbox('YAS')[1]
         for i, ch in enumerate(txt):
-            d.text((lx + i * pitch, top - t0), ch, font=f, fill=255, stroke_width=1, stroke_fill=255)
+            d.text((lx + i * pitch, top - t0), ch, font=f, fill=255)
         c = np.asarray(cov).astype(np.float32) / 255
         reg[..., 3] = (reg[..., 3] * (1 - c)).astype(np.uint8)
         a[y0:y1, x0:x1] = reg

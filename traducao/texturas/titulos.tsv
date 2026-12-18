@@ -4,7 +4,7 @@ D3DB1501	1755	2	1965	56	Items	Itens	Jost.ttf	900	3	maxw=280
 34D788AD	676	134	860	186	Email	E-mail	Nunito.ttf	900	5	maxw=240
 B6415B46	1900	400	2040	458	Data	Dados	Candara.ttf	0	0	maxw=140
 24066398	1866	128	2015	190	Help	Ajuda	Nunito.ttf	800	3	maxw=175
-0F1C0AC2	820	105	1205	158	SideMissions	Missões Extras	Candara.ttf	0	3	maxw=420
+0F1C0AC2	824	110	1205	158	SideMissions	Missões Extras	alfa:akiba_side	0	0	cor=C80039	maxw=385	altura=34	tol=45
 663A054B	1410	155	1730	218	Records	Recordes	-	0	0	glifos	tol=40
 0B08A053	0	266	314	302	Character Model	Modelo	Orbitron.ttf	500	1	maxw=300
 0B08A053	314	266	600	302	Current Outfit	Roupa Atual	Orbitron.ttf	500	1	maxw=280
@@ -12,36 +12,36 @@ B6415B46	1900	400	2040	458	Data	Dados	Candara.ttf	0	0	maxw=140
 # (refeito em tex_retoques.py) DD70B4FB	905	4	1090	72	Style	Estilo	verdanab.ttf	0	1	maxw=175	brilho=FFFFFF:4
 DD70B4FB	1385	10	1560	68	Style	Estilo	verdanab.ttf	0	1	maxw=175
 DD70B4FB	1572	0	1840	34	Clothing Type	Tipo de Roupa	Orbitron.ttf	500	2	maxw=265
-# letreiros (fonte Audiowide engrossada, inclinada)
-8D202375	0	3864	1190	3960	MISSION START!	MISSÃO INICIADA!	Audiowide.ttf	0	2	traco=3	sx=1.12	minsx=0.95	ital=0.22	maxw=1175	cor=FFFFFF	apaga=10300D	tol=40	borda=10300D:3	bordaalfa=204	encaixa	altura=100	preenche
-8D202375	1200	2555	1700	2616	MISSION	MISSÃO	Audiowide.ttf	0	2	traco=3	sx=1.3	ital=0.22	maxw=480	limpa=ret	pad=3	cor=FF0000	apaga=4A0000	tol=50	sombra=4A0000:4:5	encaixa	altura=62	preenche	largalvo=440
-8D202375	1200	2624	1700	2694	FAILURE	FALHOU	Audiowide.ttf	0	2	traco=3	sx=1.5	altura=47	ital=0.22	maxw=485	limpa=ret	pad=2	cor=FF0000	apaga=4A0000	tol=50	sombra=4A0000:4:5
-F478D301	1135	305	1480	355	MISSION	MISSÃO	Audiowide.ttf	0	2	traco=3	sx=1.3	ital=0.22	maxw=335	retabs=1150,302,1474,356	encaixa	altura=52	preenche	largalvo=320	center	cor=009A8C	apaga=F7EF00	tol=30	sombra=F7EF00:3:3
-F478D301	1118	360	1500	414	SUCCESS	CUMPRIDA	Audiowide.ttf	0	2	traco=3	sx=1.4	altura=40	retabs=1150,362,1470,414	minsx=0.9	ital=0.22	maxw=370	center	cor=009A8C	apaga=F7EF00	tol=30	sombra=F7EF00:3:3
+# letreiros (alfabeto com as letras originais: ferramentas/alfabetos/akiba_letreiro)
+8D202375	0	3864	1190	3960	MISSION START!	MISSÃO INICIADA!	alfa:akiba_letreiro	0	0	minsx=0.95	maxw=1175	cor=FFFFFF	apaga=10300D	tol=40	borda=10300D:3	bordaalfa=204	encaixa	altura=100	preenche
+8D202375	1200	2555	1700	2616	MISSION	MISSÃO	alfa:akiba_letreiro	0	0	maxw=480	limpa=ret	pad=3	cor=FF0000	apaga=4A0000	tol=50	sombra=4A0000:4:5	encaixa	altura=62	preenche	largalvo=440
+8D202375	1200	2624	1700	2694	FAILURE	FALHOU	alfa:akiba_letreiro	0	0	altura=47	maxw=485	limpa=ret	pad=2	cor=FF0000	apaga=4A0000	tol=50	sombra=4A0000:4:5
+F478D301	1135	305	1480	355	MISSION	MISSÃO	alfa:akiba_letreiro	0	0	maxw=335	retabs=1150,302,1474,356	encaixa	altura=52	preenche	largalvo=320	center	cor=009A8C	apaga=F7EF00	tol=30	sombra=F7EF00:3:3
+F478D301	1118	360	1500	414	SUCCESS	CUMPRIDA	alfa:akiba_letreiro	0	0	altura=40	retabs=1150,362,1470,414	minsx=0.9	maxw=370	center	cor=009A8C	apaga=F7EF00	tol=30	sombra=F7EF00:3:3
 8D202375	1843	4026	2046	4070	PAUSE	PAUSA	-	0	0	glifos	chave=cor+alfa	tol=40
-8D202375	272	2766	462	2806	LOADING...	CARREGANDO...	Michroma.ttf	0	1	maxw=250	cor=FFFFFF	tol=40
-03E6BF9A	50	55	510	83	Press Any button	Aperte qualquer botão	Audiowide.ttf	0	6	traco=1	ital=0.2	maxw=455	sx=1.0	minsx=0.85	encaixa	altura=26	cor=FFFFFF	tol=40
+8D202375	272	2766	462	2806	LOADING...	CARREGANDO...	alfa:akiba_loading	0	0	maxw=250	cor=FFFFFF	tol=40
+03E6BF9A	50	55	510	83	Press Any button	Aperte qualquer botão	alfa:akiba_press	0	0	maxw=455	minsx=0.85	encaixa	altura=18	cor=FFFFFF	tol=40
 # lista de tarefas (TODO)
-6C09795C	1558	0	1760	52	TODO	LISTA	Audiowide.ttf	0	2	traco=3	sx=1.3	minsx=0.8	ital=0.22	maxw=196	cor=31D944	tol=40
-6C09795C	1757	0	2047	52	MAIN	PRINCIPAL	Audiowide.ttf	0	1	traco=3	sx=1.0	minsx=0.6	ital=0.22	maxw=288	cor=154110	tol=20
-6C09795C	1480	44	1965	99	MISSION	MISSÃO	Audiowide.ttf	0	2	traco=3	sx=1.3	ital=0.22	maxw=400	cor=154110	tol=30	encaixa	altura=50	preenche	largalvo=360	xpos=1566
-6C09795C	1400	99	1720	142	SIDE	EXTRA	Audiowide.ttf	0	2	traco=3	sx=1.3	minsx=0.9	ital=0.22	maxw=320	cor=154110	tol=30	retabs=1400,99,1720,142
-6C09795C	836	105	1227	151	MAIN MISSION	MISSÃO PRINCIPAL	Audiowide.ttf	0	2	traco=1	sx=1.1	minsx=0.6	ital=0.22	maxw=385	cor=18A775	apaga=004E33	tol=35	borda=004E33:3	encaixa	altura=40	preenche	largalvo=385
-6C09795C	1227	123	1612	170	SIDE MISSION	MISSÃO EXTRA	Audiowide.ttf	0	2	traco=1	sx=1.1	minsx=0.6	ital=0.22	maxw=380	cor=18A775	apaga=004E33	tol=35	borda=004E33:3	encaixa	altura=40	preenche	largalvo=370
-6C09795C	462	64	830	108	MISSION	MISSÃO	Audiowide.ttf	0	2	traco=3	sx=1.3	ital=0.22	maxw=360	cor=FF0000	tol=40	opac=0.5	encaixa	altura=44	preenche	largalvo=330
-6C09795C	462	124	830	170	FAILURE	FALHOU	Audiowide.ttf	0	2	traco=3	sx=1.5	altura=32	ital=0.22	maxw=360	cor=FF0000	tol=40	opac=0.5
-6C09795C	44	152	400	204	MISSION	MISSÃO	Audiowide.ttf	0	2	traco=3	sx=1.3	ital=0.22	maxw=330	cor=334F08	tol=25	encaixa	altura=52	preenche	largalvo=310	center
-6C09795C	30	210	410	266	SUCCESS	CUMPRIDA	Audiowide.ttf	0	2	traco=3	sx=1.4	altura=33	minsx=0.9	ital=0.22	maxw=350	center	cor=334F08	tol=25
-1A7E4C99	925	155	1490	235	VISUAL EDITOR	EDITOR VISUAL	Orbitron.ttf	900	1	maxw=555	limpa=ret	pad=7	brilho=FFFFFF:5	cor=000000	tol=30
+6C09795C	1558	0	1760	52	TODO	LISTA	alfa:akiba_letreiro	0	0	minsx=0.8	maxw=196	cor=31D944	tol=40
+6C09795C	1757	0	2047	52	MAIN	PRINCIPAL	alfa:akiba_letreiro	0	0	minsx=0.6	maxw=288	cor=154110	tol=20
+6C09795C	1480	44	1965	99	MISSION	MISSÃO	alfa:akiba_letreiro	0	0	maxw=400	cor=154110	tol=30	encaixa	altura=50	preenche	largalvo=360	xpos=1566
+6C09795C	1400	99	1720	142	SIDE	EXTRA	alfa:akiba_letreiro	0	0	minsx=0.9	maxw=320	cor=154110	tol=30	retabs=1400,99,1720,142
+6C09795C	836	105	1227	151	MAIN MISSION	MISSÃO PRINCIPAL	alfa:akiba_letreiro	0	0	minsx=0.6	maxw=385	cor=18A775	apaga=004E33	tol=35	borda=004E33:3	encaixa	altura=40	preenche	largalvo=385
+6C09795C	1227	123	1612	170	SIDE MISSION	MISSÃO EXTRA	alfa:akiba_letreiro	0	0	minsx=0.6	maxw=380	cor=18A775	apaga=004E33	tol=35	borda=004E33:3	encaixa	altura=40	preenche	largalvo=370
+6C09795C	462	64	830	108	MISSION	MISSÃO	alfa:akiba_letreiro	0	0	maxw=360	cor=FF0000	tol=40	opac=0.5	encaixa	altura=44	preenche	largalvo=330
+6C09795C	462	124	830	170	FAILURE	FALHOU	alfa:akiba_letreiro	0	0	altura=32	maxw=360	cor=FF0000	tol=40	opac=0.5
+6C09795C	44	152	400	204	MISSION	MISSÃO	alfa:akiba_letreiro	0	0	maxw=330	cor=334F08	tol=25	encaixa	altura=52	preenche	largalvo=310	center
+6C09795C	30	210	410	266	SUCCESS	CUMPRIDA	alfa:akiba_letreiro	0	0	altura=33	minsx=0.9	maxw=350	center	cor=334F08	tol=25
+1A7E4C99	925	155	1490	235	VISUAL EDITOR	EDITOR VISUAL	alfa:akiba_editor	0	0	maxw=555	limpa=ret	pad=7	borda=8C8C8C:1	brilho=505050:3	cor=000000	tol=30
 # mapa da enciclopédia
 EC897837	812	566	995	602	Main Street	Avenida Central	arialbd.ttf	0	0	center	fundo=auto	maxw=260	tol=60	cor=FFFBE0
 EC897837	843	1262	1050	1296	Showa Street	Avenida Showa	arialbd.ttf	0	0	center	fundo=auto	maxw=260	tol=60	cor=FFFBE0
 # minigame Striprism (fonte Fredoka)
-A857846F	1515	1202	2140	1270	STAGE CLEAR!	FASE CONCLUÍDA!	Fredoka.ttf	700,100	2	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=62	maxw=625
-A857846F	0	1845	690	1930	ALL CLEAR!	TUDO CONCLUÍDO!	Fredoka.ttf	700,100	2	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=78	maxw=685
-A857846F	1040	859	1210	926	GO!	VAI!	Fredoka.ttf	700,100	2	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=62	maxw=168
-A857846F	2840	1903	3545	1990	Are you ready?	Tudo pronto?	Fredoka.ttf	700,100	4	espaco=20	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=62	maxw=700
-A857846F	3355	722	3818	791	RANKINGS	RANKING	Fredoka.ttf	700,100	4	limpa=alfa	cor=FF00FF	cores=FFF000,FF0A6D,00FF2B,C05BFF,057DFF,FF7B1B,05CDFF,FF4041	borda=3C3C46:2	encaixa	center	altura=62	maxw=460
+A857846F	1515	1202	2140	1270	STAGE CLEAR!	FASE CONCLUÍDA!	alfa:akiba_striprism	0	0	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=62	maxw=625
+A857846F	0	1845	690	1930	ALL CLEAR!	TUDO CONCLUÍDO!	alfa:akiba_striprism	0	0	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=78	maxw=685
+A857846F	1040	859	1210	926	GO!	VAI!	alfa:akiba_striprism	0	0	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=62	maxw=168
+A857846F	2840	1903	3545	1990	Are you ready?	Tudo pronto?	alfa:akiba_striprism	0	0	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=62	maxw=700
+A857846F	3355	722	3818	791	RANKINGS	RANKING	alfa:akiba_striprism	0	0	limpa=alfa	cor=FF00FF	cores=FFF000,FF0A6D,00FF2B,C05BFF,057DFF,FF7B1B,05CDFF,FF4041	borda=3C3C46:2	encaixa	center	altura=62	maxw=460
 A857846F	3330	609	3882	660	Defend the Prism Tower!	Defenda a Torre Prisma!	Fredoka.ttf	700,100	1	espaco=10	limpa=alfa	cor=FF00FF	cores=00FD05,FF471E,3182FF,FF9C00,00E5E9,FF3A65,CE47E9,A5F300,2B3DEC,FFA210,15E499,FF305D,47E836,C351EC,2BC7EF	borda=FFFFFF:3	borda2=3149B5:6	encaixa	center	altura=50	maxw=548
 A857846F	512	1374	955	1434	For the good of all!	Pelo bem de todos!	Fredoka.ttf	700,100	2	espaco=12	limpa=alfa	cor=FF00FF	cores=00FD05,FF471E,3182FF,FF9C00,00E5E9,FF3A65,CE47E9,A5F300,2B3DEC,FFA210,15E499,FF305D,47E836,C351EC,2BC7EF	borda=FFFFFF:3	borda2=3149B5:6	encaixa	center	altura=56	maxw=441
 A857846F	1948	1967	2516	2036	Press Any button	Aperte qualquer botão	Fredoka.ttf	700,100	3	espaco=16	limpa=alfa	cor=FF5A00	borda=FFFFFF:5	encaixa	center	altura=66	maxw=566
@@ -50,13 +50,13 @@ A857846F	3340	172	4070	229	Please keep a safe distance from	Mantenha uma distân
 A857846F	3340	251	4070	309	the screen when playing video games.	da tela quando jogar videogame.	Fredoka.ttf	600,75	0	limpa=inpaint	dil=5	cor=00B2D3	tol=70	apaga=FFFDEC/28	center	maxw=700
 A857846F	3340	330	4070	388	Your eyes will thank you later!	Seus olhos vão agradecer depois!	Fredoka.ttf	600,75	0	limpa=inpaint	dil=5	cor=00B2D3	tol=70	apaga=FFFDEC/28	center	maxw=640
 # minigame de ação (AdrenaRin)
-C72C9E13	2572	7	3585	129	STAGE CLEAR!	FASE CONCLUÍDA!	Audiowide.ttf	0	2	retabs=2560,0,3598,140	limpa=alfa	cor=FF00FF	grad	gradmin=170	traco=2	borda=0B5A3A:3	brilho=7CFF6A:5	ital=0.22	encaixa	center	altura=100	maxw=1010	preenche	largalvo=990
+C72C9E13	2572	7	3585	129	STAGE CLEAR!	FASE CONCLUÍDA!	alfa:akiba_quadrada	0	0	retabs=2560,0,3598,140	limpa=alfa	cor=FFFFFF	estilo=expr=(a>200)*(g>150)*(r>90)	encaixa	center	altura=100	maxw=1010	preenche	largalvo=990
 C72C9E13	3600	8	3990	56	Press any Button	Aperte qualquer botão	Exo2.ttf	600	1	limpa=alfa	cor=FFFFFF	ital=0.25	encaixa	altura=40	maxw=470
 C72C9E13	3594	139	4095	216	Are You Ready?	Tudo pronto?	Exo2.ttf	700	1	limpa=alfa	cor=FFFFFF	brilho=FFFFC8:2	ital=0.25	encaixa	center	altura=70	maxw=495
-C72C9E13	1320	867	1844	936	START!	VALENDO!	RussoOne.ttf	0	3	limpa=alfa	cor=FFFFFF	ital=0.25	sx=1.2	encaixa	center	altura=64	maxw=520	preenche	largalvo=515
-C72C9E13	1886	866	2495	953	オールクリアっ!	TUDO CONCLUÍDO!	Fredoka.ttf	700,100	1	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=80	maxw=606
+C72C9E13	1320	867	1844	936	START!	VALENDO!	alfa:akiba_letreiro	0	0	limpa=alfa	cor=FFFFFF	encaixa	center	altura=64	maxw=520	preenche	largalvo=515
+C72C9E13	1886	866	2495	953	オールクリアっ!	TUDO CONCLUÍDO!	alfa:akiba_striprism	0	0	limpa=alfa	cor=FF00FF	grad	borda=3C3C46:2	encaixa	center	altura=80	maxw=606
 C72C9E13	2494	900	3056	940	Are you ready?	Tudo pronto?	RussoOne.ttf	0	10	limpa=alfa	cor=1E1E1E	ital=0.25	sx=1.3	espaco=14	encaixa	center	altura=37	maxw=556
-C72C9E13	3064	907	3573	1029	START!	VALENDO!	Audiowide.ttf	0	2	limpa=alfa	cor=FF00FF	grad	retabs=3058,905,3585,1040	gradmin=120	traco=2	borda=FFD0DC:3	brilho=FF8CB4:5	ital=0.22	encaixa	center	altura=110	maxw=505	preenche	largalvo=500
+C72C9E13	3064	907	3573	1029	START!	VALENDO!	alfa:akiba_quadrada	0	0	limpa=alfa	cor=FFFFFF	retabs=3058,905,3585,1040	estilo=expr=(a>200)*(r>140)*(g<150)	encaixa	center	altura=110	maxw=505	preenche	largalvo=500
 # rótulos pequenos — câmera (checagem de equipamento)
 4B5DFAEB	774	361	1008	382	EQUIPMENT CHECK RESULT	RESULTADO DA ANÁLISE	bahnschrift.ttf	700,75	1	cor=E8F818	tol=70	ital=0.2	sx=1	minsx=0.6	maxw=232
 4B5DFAEB	783	386	945	412	ANALYZING	ANALISANDO	Orbitron.ttf	400	7	cor=FFFFFF	tol=200	cobre=000000:2	minsx=0.7	maxw=160
@@ -70,7 +70,7 @@ FFC821D8	1808	244	1882	265	Here	Aqui	Exo2.ttf	900	1	limpa=alfa	cor=E8E8E8	borda=
 8C0F5EAC	1512	1540	1874	1566	Operating System not found	Sistema operacional não encontrado	consola.ttf	0	0	cor=707170	tol=45	minsx=0.7	maxw=360
 # rótulos pequenos — comum
 8D202375	1118	2660	1196	2701	MONEY	GRANA	RussoOne.ttf	0	0	limpa=alfa	cor=FFFFFF	opac=0.51	rot=15	encaixa	center	altura=40	maxw=78
-8D202375	1488	2963	1680	2989	LOCATION	LOCAL	Audiowide.ttf	0	4	limpa=alfa	cor=FFFFFF	traco=1	ital=0.15	sx=1.25	opac=0.51	encaixa	altura=22	maxw=190
+8D202375	1488	2963	1680	2989	LOCATION	LOCAL	alfa:akiba_letreiro	0	0	limpa=alfa	cor=FFFFFF	opac=0.51	encaixa	altura=22	maxw=190
 8D202375	1503	3403	1745	3460	EXP Bonus	Bônus de EXP	RussoOne.ttf	0	1	limpa=alfa	cor=52EF8C	borda=102800:6	rot=4	espaco=6	encaixa	center	altura=56	maxw=240
 8D202375	1408	3461	1638	3484	EQUIPMENT CHECK RESULT	RESULTADO DA ANÁLISE	bahnschrift.ttf	700,75	1	cor=E8F818	tol=70	ital=0.2	sx=1	minsx=0.6	maxw=226
 8D202375	1055	3487	1212	3514	ANALYZING	ANALISANDO	Orbitron.ttf	400	7	cor=FFFFFF	tol=200	cobre=000000:2	minsx=0.7	maxw=158

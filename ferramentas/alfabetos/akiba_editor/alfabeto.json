@@ -1,0 +1,36 @@
+{
+ "nome": "akiba_editor",
+ "k": 0.0,
+ "traco": 37.64705882352941,
+ "gap": 14.117647058823529,
+ "H0": 160,
+ "TOPO": 70,
+ "BAIXO": 50,
+ "espaco": 67.2,
+ "letras": {
+  "V": "U0056.png",
+  "I": "U0049.png",
+  "S": "U0053.png",
+  "U": "U0055.png",
+  "A": "U0041.png",
+  "L": "U004C.png",
+  "E": "U0045.png",
+  "D": "U0044.png",
+  "T": "U0054.png",
+  "O": "U004F.png",
+  "R": "U0052.png"
+ },
+ "fontes": {
+  "V": "1A7E4C99 VISUAL EDITOR",
+  "I": "1A7E4C99 VISUAL EDITOR",
+  "S": "1A7E4C99 VISUAL EDITOR",
+  "U": "1A7E4C99 VISUAL EDITOR",
+  "A": "1A7E4C99 VISUAL EDITOR",
+  "L": "1A7E4C99 VISUAL EDITOR",
+  "E": "1A7E4C99 VISUAL EDITOR",
+  "D": "1A7E4C99 VISUAL EDITOR",
+  "T": "1A7E4C99 VISUAL EDITOR",
+  "O": "1A7E4C99 VISUAL EDITOR",
+  "R": "1A7E4C99 VISUAL EDITOR"
+ }
+}

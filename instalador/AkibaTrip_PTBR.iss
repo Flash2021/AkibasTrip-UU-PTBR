@@ -262,9 +262,9 @@ begin
     end else begin
       WizardForm.DirEdit.Text := Dir;
       if FileExists(AddBackslash(Dir) + 'SRLx32.dll') or FileExists(AddBackslash(Dir) + 'BRFlag.dll') then
-        MsgBox('Parece que há outra tradução (antiga) nesta pasta (SRLx32.dll / BRFlag.dll).' + #13#10 +
+        SuppressibleMsgBox('Parece que há outra tradução (antiga) nesta pasta (SRLx32.dll / BRFlag.dll).' + #13#10 +
                'Ela pode sobrepor os textos desta tradução. Recomendo removê-la e usar' + #13#10 +
-               '"Verificar integridade dos arquivos" na Steam antes de continuar.', mbInformation, MB_OK);
+               '"Verificar integridade dos arquivos" na Steam antes de continuar.', mbInformation, MB_OK, IDOK);
     end;
   end;
 end;
