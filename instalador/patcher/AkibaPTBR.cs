@@ -1,7 +1,7 @@
 // Aplicador da tradução PT-BR de Akiba's Trip: Undead & Undressed.
 // Não depende da versão do .exe: acrescenta arquivos ao volume.dat (append + reindexação) e troca o
 // "LOADING" do .exe localizando o trecho pelo conteúdo (se não achar, ignora).
-// Uso:  AkibaPTBR.exe instalar    "<pasta do jogo>" "<payload.bin>"
+// Uso:  AkibaPTBR.exe instalar    "<pasta do jogo>" "<payload.bin>" ["<prologo.mp4>"]
 //       AkibaPTBR.exe desinstalar "<pasta do jogo>"
 //       AkibaPTBR.exe verificar   "<pasta do jogo>" "<payload.bin>"   (só confere, não altera nada)
 // Códigos de saída: 0 ok | 2 volume.dat ausente/inválido | 3 arquivos originais diferentes (outra versão)
@@ -212,8 +212,55 @@ static class AkibaPTBR
         return "exe: " + (traduzir ? "traduzido" : "restaurado");
     }
 
+    // Vídeo do prólogo: o texto em inglês faz parte da imagem, então o arquivo inteiro é trocado.
+    // Só troca se o vídeo do jogo for o original da Steam; o original fica guardado em PTBR_Traducao.
+    const string VIDEO = @"lang_us\movie\mov_110_prologue_win32.mp4";
+    const string VIDEO_EN = "5F837186EBDD068C12B4E881B7518CB52E64B079";
+    const string VIDEO_BAK = "prologo_original.mp4";
+    const string VIDEO_PT = "prologo_ptbr.sha1";     // SHA-1 do vídeo que nós colocamos
+
+    static string ShaArq(string p)
+    {
+        using (var sha = SHA1.Create()) using (var f = new FileStream(p, FileMode.Open, FileAccess.Read, FileShare.Read)) return Hex(sha.ComputeHash(f));
+    }
+
+    static string InstalaVideo(string game, string novo)
+    {
+        string dir = Path.Combine(game, PASTA), alvo = Path.Combine(game, VIDEO), bak = Path.Combine(dir, VIDEO_BAK), marca = Path.Combine(dir, VIDEO_PT);
+        if (!File.Exists(alvo)) return "vídeo: não encontrado (ignorado)";
+        string atual = ShaArq(alvo), pt = ShaArq(novo);
+        if (atual == pt) { File.WriteAllText(marca, pt); return "vídeo: já estava traduzido"; }
+        bool nosso = File.Exists(marca) && File.Exists(bak) && atual == File.ReadAllText(marca).Trim() && ShaArq(bak) == VIDEO_EN;
+        if (atual != VIDEO_EN && !nosso) return "vídeo: diferente do original (ignorado)";
+        string tmp = Path.Combine(dir, "prologo.tmp");
+        File.Copy(novo, tmp, true);
+        if (ShaArq(tmp) != pt) { File.Delete(tmp); throw new Fail(5, "falha ao copiar o vídeo"); }
+        if (nosso) File.Delete(alvo);
+        else { if (File.Exists(bak)) File.Delete(bak); File.Move(alvo, bak); }
+        File.WriteAllText(marca, pt);
+        File.Move(tmp, alvo);
+        return "vídeo: traduzido";
+    }
+
+    static string RestauraVideo(string game)
+    {
+        string dir = Path.Combine(game, PASTA), alvo = Path.Combine(game, VIDEO), bak = Path.Combine(dir, VIDEO_BAK), marca = Path.Combine(dir, VIDEO_PT);
+        if (!File.Exists(bak) || !File.Exists(marca)) return "vídeo: sem backup";
+        string r = "vídeo: já não é o nosso (mantido)";
+        if (!File.Exists(alvo) || ShaArq(alvo) == File.ReadAllText(marca).Trim())
+        {
+            if (File.Exists(alvo)) File.Delete(alvo);
+            File.Move(bak, alvo);
+            r = "vídeo: restaurado";
+        }
+        else File.Delete(bak);
+        File.Delete(marca);
+        return r;
+    }
+
     static void Uninstall(string game)
     {
+        Console.WriteLine(RestauraVideo(game));
         Console.WriteLine(PatchExe(game, false));
         string vol = Path.Combine(game, "volume.dat");
         string bakPath = Path.Combine(Path.Combine(game, PASTA), BAK);
@@ -227,7 +274,7 @@ static class AkibaPTBR
     {
         try
         {
-            if (a.Length >= 3 && a[0] == "instalar") { Install(a[1], a[2]); Console.WriteLine(PatchExe(a[1], true)); }
+            if (a.Length >= 3 && a[0] == "instalar") { Install(a[1], a[2]); Console.WriteLine(PatchExe(a[1], true)); if (a.Length >= 4) Console.WriteLine(InstalaVideo(a[1], a[3])); }
             else if (a.Length >= 2 && a[0] == "desinstalar") Uninstall(a[1]);
             else if (a.Length >= 3 && a[0] == "verificar")
             {

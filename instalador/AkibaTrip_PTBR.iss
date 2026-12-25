@@ -47,6 +47,7 @@ BeveledLabel=Tradução PT-BR: Flash21
 ; cópias temporárias usadas para aplicar a tradução antes de instalar qualquer coisa
 Source: "patcher\AkibaPTBR.exe"; DestDir: "{tmp}"; Flags: dontcopy
 Source: "payload\payload.bin"; DestDir: "{tmp}"; Flags: dontcopy
+Source: "payload\prologo_ptbr.mp4"; DestDir: "{tmp}"; Flags: dontcopy nocompression
 Source: "imagens\creditos.bmp"; DestDir: "{tmp}"; Flags: dontcopy
 ; cópias que ficam na pasta do jogo (desinstalação)
 Source: "patcher\AkibaPTBR.exe"; DestDir: "{app}\PTBR_Traducao"; Flags: ignoreversion
@@ -289,8 +290,9 @@ begin
   Result := '';
   ExtractTemporaryFile('AkibaPTBR.exe');
   ExtractTemporaryFile('payload.bin');
+  ExtractTemporaryFile('prologo_ptbr.mp4');
   if not Exec(ExpandConstant('{tmp}\AkibaPTBR.exe'),
-              'instalar "' + WizardDirValue + '" "' + ExpandConstant('{tmp}\payload.bin') + '"',
+              'instalar "' + WizardDirValue + '" "' + ExpandConstant('{tmp}\payload.bin') + '" "' + ExpandConstant('{tmp}\prologo_ptbr.mp4') + '"',
               '', SW_HIDE, ewWaitUntilTerminated, Code) then
     Result := 'Não foi possível executar o aplicador da tradução.'
   else if Code <> 0 then

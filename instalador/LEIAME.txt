@@ -16,6 +16,7 @@ original em japonês (o inglês foi usado só como referência):
  - Falas de rua dos NPCs e comentários dos parceiros
  - Títulos de tela que eram imagens (texturas)
  - Tela de carregamento ("CARREGANDO")
+ - Vídeo do prólogo (o texto que sobe na tela no começo do jogo)
 
 Piadas, memes e referências otaku foram mantidos, assim como os
 honoríficos japoneses (-san, -chan, -kun, -sama, senpai, nii-nii...).
@@ -42,7 +43,9 @@ Os nomes japoneses seguem a ordem do Japão: sobrenome primeiro
 
 O instalador acrescenta os textos traduzidos ao arquivo "volume.dat"
 (guardando um backup do índice original) e, no executável, troca só a
-palavra "LOADING" por "CARREGANDO". Se uma atualização mudar o
+palavra "LOADING" por "CARREGANDO". O vídeo do prólogo é trocado
+pela versão em português, e o original fica guardado na pasta
+"PTBR_Traducao". Se uma atualização mudar o
 executável, essa palavra pode voltar ao inglês; o resto da tradução
 continua funcionando.
 
@@ -65,8 +68,8 @@ Undressed - Tradução PT-BR" > Desinstalar.
 Ou execute "unins000.exe" na pasta "PTBR_Traducao", dentro da pasta
 do jogo.
 
-A desinstalação devolve o "volume.dat" e o executável exatamente ao
-estado original.
+A desinstalação devolve o "volume.dat", o executável e o vídeo do
+prólogo exatamente ao estado original.
 Feche o jogo antes de desinstalar.
 
 ---------------------------------------------------------------------

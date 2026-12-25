@@ -20,6 +20,7 @@ Retradução completa para português do Brasil, feita do zero a partir do **tex
 - Todas as cenas da história, incluindo a rota da Kati (DLC)
 - Falas de rua dos NPCs e comentários dos parceiros
 - Títulos de tela que eram imagens e a tela "CARREGANDO"
+- Vídeo do prólogo (o texto que sobe na tela no começo do jogo)
 
 Piadas, memes e referências otaku foram mantidos, assim como os honoríficos (-san, -chan, -kun, -sama, senpai, nii-nii...). Nomes japoneses na ordem do Japão (sobrenome primeiro).
 
@@ -39,6 +40,7 @@ A tradução é **gratuita**. Se ela te ajudou e você quiser apoiar o trabalho 
 | `dados/` | Textos originais extraídos (cenas, tabelas, falas pareadas JP/EN, TaskChangeText) |
 | `DOCUMENTACAO_PERSONAGENS_E_ESTILO.md` | Vozes dos personagens, glossário e regras de estilo |
 | `texturas/` | Texturas com texto: `original_en/` e `pt/` (PNG, para comparar) |
+| `prologo_video/` | Texto do prólogo e scripts usados para refazer o vídeo |
 | `ferramentas/` | Scripts Python (`volume.dat`, cenas, tabelas, texturas Phyre DXT5, build) |
 | `instalador/` | Script do Inno Setup, patcher em C# (`patcher/AkibaPTBR.cs`), LEIAME e imagens |
 
@@ -51,7 +53,8 @@ Requer Python 3.12 e o jogo instalado.
 
 1. `build_gametext.py`, `build_cenas.py`, `build_tasktext.py` (em `ferramentas/`) — geram os textos em `build/patch`.
 2. `build_texturas.py` — gera as texturas (Pillow, numpy, scipy, opencv-python-headless, quicktex).
-3. `build_instalador.py "<pasta do jogo>\volume.dat"`, compile `instalador/patcher/AkibaPTBR.cs` (csc do .NET 4) e `instalador/AkibaTrip_PTBR.iss` no Inno Setup 6.
+3. Coloque o vídeo do prólogo em português em `instalador/payload/prologo_ptbr.mp4` (ver `prologo_video/`).
+4. `build_instalador.py "<pasta do jogo>\volume.dat"`, compile `instalador/patcher/AkibaPTBR.cs` (csc do .NET 4) e `instalador/AkibaTrip_PTBR.iss` no Inno Setup 6.
 
 ## Aviso
 
