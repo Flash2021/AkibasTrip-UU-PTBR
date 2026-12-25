@@ -40,7 +40,7 @@ A tradução é **gratuita**. Se ela te ajudou e você quiser apoiar o trabalho 
 | `dados/` | Textos originais extraídos (cenas, tabelas, falas pareadas JP/EN, TaskChangeText) |
 | `DOCUMENTACAO_PERSONAGENS_E_ESTILO.md` | Vozes dos personagens, glossário e regras de estilo |
 | `texturas/` | Texturas com texto: `original_en/` e `pt/` (PNG, para comparar) |
-| `prologo_video/` | Texto do prólogo e scripts usados para refazer o vídeo |
+| `prologo_video/` | Vídeo do prólogo em português, o texto e os scripts usados para refazê-lo |
 | `ferramentas/` | Scripts Python (`volume.dat`, cenas, tabelas, texturas Phyre DXT5, build) |
 | `instalador/` | Script do Inno Setup, patcher em C# (`patcher/AkibaPTBR.cs`), LEIAME e imagens |
 
@@ -53,7 +53,7 @@ Requer Python 3.12 e o jogo instalado.
 
 1. `build_gametext.py`, `build_cenas.py`, `build_tasktext.py` (em `ferramentas/`) — geram os textos em `build/patch`.
 2. `build_texturas.py` — gera as texturas (Pillow, numpy, scipy, opencv-python-headless, quicktex).
-3. Coloque o vídeo do prólogo em português em `instalador/payload/prologo_ptbr.mp4` (ver `prologo_video/`).
+3. Copie `prologo_video/prologo_ptbr.mp4` para `instalador/payload/`.
 4. `build_instalador.py "<pasta do jogo>\volume.dat"`, compile `instalador/patcher/AkibaPTBR.cs` (csc do .NET 4) e `instalador/AkibaTrip_PTBR.iss` no Inno Setup 6.
 
 ## Aviso
