@@ -14,7 +14,7 @@
 13	Mas não acho ruim o clima ter ficado mais descolado
 14	Dizem que abriram mais lojas de bonecas e de cosplay.
 15	Antigamente era meio "proibido pra meninas", né?\nHoje tem um monte de loja voltada pra garotas
-16	No Cosplay Fest vou pedir pra uma amiga\nusar um cosplay de Striprism
+16	Na Cosplay Festa vou pedir pra uma amiga\nusar um cosplay de Striprism
 17	Comprado pronto?
 18	Não, feito à mão.
 19	Eu comprei. O acabamento é bem bom,\ne eu curto o escultor também
@@ -27,7 +27,7 @@
 26	Guarda-roupa cheio. Não há espaço para remover este item.
 27	Você obteve um bônus por concluir todas as rotas.\nEle estará à venda na "5Day's", em frente à estação,\na partir do próximo jogo:\n\nIntrodução à Antigravidade
 28	Você obteve um bônus por concluir uma missão.\nEle estará à venda na "5Day's", em frente à estação,\na partir do próximo jogo:\n\nAmanhã Eu Começo
-29	Você obteve um bônus por concluir todas as missões.\nEle estará à venda na "5Day's", em frente à estação,\na partir do próximo jogo:\n\nAnde de Cabeça Baixa
+29	Você obteve um bônus por concluir todas as missões.\nEle estará à venda na "5Day's", em frente à estação,\na partir do próximo jogo:\n\nAnde Olhando para Baixo
 30	Não é possível descartar.
 31	~c00000000ff
 32	~c0000ffff
@@ -38,7 +38,7 @@
 37	~cffffffff
 38	~c4fbc51ff
 39	Primeiro, vamos até a MOGRA ficar em segurança.
-40	Os dados herdados foram carregados.\nVolte à tela título e carregue novamente.
+40	Os dados herdados foram carregados.\nVolte à tela de título e carregue novamente.
 41	Os dados do sistema estão corrompidos\ne serão apagados.
 42	Os dados do sistema pertencem a outro usuário e não\npodem ser usados nesta conta. Carregando dados do jogo.
 43	Instalando troféus...
@@ -69,7 +69,7 @@
 68	Hoje está muuuito calor, né~
 69	Hmm~ O que será que você está tentando ver~?
 70	Nii-nii, querer trocar a roupa da irmã... É tarado, é?
-71	Voltar para a tela título?\nTodo o progresso não salvo será perdido.
+71	Voltar para a tela de título?\nTodo o progresso não salvo será perdido.
 72	Tem certeza de que deseja restaurar tudo ao padrão?
 73	O que você quer fundir?
 74	Pressione <combatkey> para entrar em ~c05d30affposição de batalha~cffffffff.
@@ -104,7 +104,7 @@
 103	Sua defesa e força aumentaram.
 104	Seu nível de %s aumentou.
 105	Você pegou o jeito de tirar %s!
-106	Consiga os itens abaixo e entregue ao cliente:\n- Laço de Idol do NMW\n- Roupa de Idol do NMW (Parte de Cima)\n- Roupa de Idol do NMW (Parte de Baixo)
+106	Consiga os itens abaixo e entregue ao cliente:\n- Laço de Idol do NMW\n- Roupa de Idol do NMW (Superior)\n- Roupa de Idol do NMW (Inferior)
 107	Relíquia para Fãs do NMW
 108	O pedido do cliente foi concluído.\nEsse aí saiu satisfeito!
 109	O pedido do cliente não foi concluído.
@@ -125,7 +125,7 @@
 124	Short (Raro)
 125	Saia (Normal)
 126	Saia (Rara)
-127	Colegial (Normal)
+127	Escolar (Normal)
 128	Salvando dados do sistema...
 129	Carregando dados do sistema...
 130	Instalação de Dados do Jogo

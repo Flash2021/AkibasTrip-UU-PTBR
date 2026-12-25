@@ -1,4 +1,4 @@
-3033	~Romio e Julieta~
+3033	~Lolimeu e Julieta~
 3034	~O Grito dos 48~
 3035	~Expulse os Encrenqueiros!~
 3036	~Passeio pelos Lugares Bizarros de Akiba~
@@ -70,9 +70,9 @@
 3102	O cliente é o Wang. Ele está na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nEle quer fazer compras em Akihabara,\nmas fica inseguro sozinho e pede companhia.\nO objetivo é protegê-lo para que nada de ruim aconteça.
 3103	O cliente é o Toshiya. Ele está na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nEle quer ajuda para se declarar a uma moça.\nEscolha uma roupa que não faça ela odiá-lo\ne ajude-o na declaração.
 3104	A cliente é a Magi. Ela está na ~cffd700ff[Rua Junk]~cffffffff.\n\nEla quer que você reúna materiais de pesquisa.\nSão de vários tipos, então vai precisar de informação.\nPara detalhes, vá falar com a cliente.
-3105	O cliente é o Master. Ele está no ~cffd700ff[MOGRA]~cffffffff.\n\nEle quer que você patrulhe a Avenida Central.\nSe vir alguém sem boas maneiras, chame a atenção.\nSe a pessoa não ouvir, pode usar a força.
+3105	O cliente é o Master. Ele está na ~cffd700ff[MOGRA]~cffffffff.\n\nEle quer que você patrulhe a Avenida Central.\nSe vir alguém sem boas maneiras, chame a atenção.\nSe a pessoa não ouvir, pode usar a força.
 3106	O cliente é o presidente da Associação de Turismo.\nEle está perto da casa de curry, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nEle quer melhorar o atendimento aos turistas de Akihabara.\nNa prática, tirar fotos dos turistas.\nPara detalhes, vá falar com o cliente.
-3107	O cliente é um funcionário de escritório na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nOs Vendalien abordam pessoas na rua para vender quadros.\nO pedido é de um rapaz enganado, que comprou um quadro caro.\nO dinheiro não volta, mas ele quer que você pelo menos\ncale a boca desses Vendalien de lábia afiada.
+3107	O cliente é um funcionário de escritório na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nOs Artlienígenas abordam pessoas na rua para vender quadros.\nO pedido é de um rapaz enganado, que comprou um quadro caro.\nO dinheiro não volta, mas ele quer que você pelo menos\ncale a boca desses Artlienígenas de lábia afiada.
 3108	O cliente é um otaku. Ele está em frente à\n~cffd700ff[NEWNEYS]~cffffffff, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nAgora é o grupo de Kansai daquele grupo de idols famoso\nque está fazendo protesto.\nO fã cansado da confusão pede de novo:\nquer que você acalme o protesto mais uma vez.
 3109	A cliente é a Magi, de novo. Ela está na\n~cffd700ff[Saída Avenida Showa]~cffffffff da estação.\n\nEla quer que você reúna materiais de pesquisa.\nDesta vez também é um item raríssimo,\nentão vai precisar de informação.\nPara detalhes, vá falar com a cliente.
 3110	A cliente é a Magi, de novo. Ela está na\n~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nEla quer que você reúna materiais de pesquisa.\nDesta vez também é um item raríssimo,\nentão vai precisar de informação.\nPara detalhes, vá falar com a cliente.
@@ -80,11 +80,11 @@
 3112	Pedido da sua irmã.\n\nEla quer que você compre o bolo vendido num\nmaid café de Akiba que anda dando o que falar.\nPara detalhes, vá falar com ela.
 3113	Pedido da sua irmã.\n\nParece que ela quer fazer um tal de "amuleto da sorte".\nPara fazer, precisa de vários materiais,\ne ela quer que você junte tudo, mas...\nPara detalhes, vá falar com ela.
 3114	Pedido da sua irmã.\n\nParece que um autor de doujinshi que ela adora\ndesapareceu,\ne ela quer que você o encontre.\nPara detalhes, vá falar com ela.
-3115	O cliente é o Master.\n\nParece ser algo sobre a sua irmã,\ne ele quer conversar pessoalmente.\nVá ao ~cffd700ff[MOGRA]~cffffffff e ouça o que o Master tem a dizer.
+3115	O cliente é o Master.\n\nParece ser algo sobre a sua irmã,\ne ele quer conversar pessoalmente.\nVá à ~cffd700ff[MOGRA]~cffffffff e ouça o que o Master tem a dizer.
 3116	Pedido da sua irmã.\n\nEla vai fazer compras e quer\nque você seja o guarda-costas dela.\n\nPara detalhes, vá falar com ela.
-3117	O cliente é um funcionário da Acquire. Ele está em\nfrente à lanchonete, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nVai ter um torneio de strip valendo uma página\nna próxima edição da Akitsu.\nO pedido é vencer o torneio e garantir a página.
+3117	O cliente é um funcionário da ACQUIRE. Ele está em\nfrente à lanchonete, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nVai ter um torneio de strip valendo uma página\nna próxima edição da Akitsu.\nO pedido é vencer o torneio e garantir a página.
 3118	O cliente é da Associação Antecrime de Akiba.\nEle está na ~cffd700ff[Av. Central Sudeste]~cffffffff.\n\nUltimamente têm aumentado os grupos sem boas maneiras.\nPara que turistas passeiem com segurança e diversão,\nele quer que você enquadre os infratores, nem que seja à força.
-3119	A cliente é a Kati. Ela está no ~cffd700ff[MOGRA]~cffffffff.\n\nEla quer que você compre a edição mais recente\nda Shougeki PonyStation.\nPrimeiro, vá ouvir os detalhes.
+3119	A cliente é a Kati. Ela está na ~cffd700ff[MOGRA]~cffffffff.\n\nEla quer que você compre a edição mais recente\nda Shougeki PonyStation.\nPrimeiro, vá ouvir os detalhes.
 3120	O cliente é um ex-agente.\nEle está na ~cffd700ff[Rua Junk]~cffffffff.\n\nUltimamente os Magaimono têm aumentado pela cidade,\ne ele quer que você os extermine.
 3121	O cliente é o "Freeman", um espírito livre\nque mora na ~cffd700ff[Rua dos Fundos]~cffffffff.\n\nEle quer ver os painéis de comida espalhados por Akihabara,\nmas tem preguiça de sair, então quer que você\ntire fotos e mostre para ele.
 3122	A cliente é uma funcionária de escritório. Ela está\nperto do sushi de esteira, na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nEla sempre sonhou com roupas gothic lolita\ne finalmente decidiu usar uma.\nEla quer que você consiga uma roupa gothic lolita e entregue.

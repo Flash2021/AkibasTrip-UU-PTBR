@@ -10,15 +10,15 @@
 3159	[Ouvir Músicas]
 3160	[Modo Fácil]
 3161	[Tentar de Novo]
-3162	[Deixar Akihabara]
+3162	[Sair de Akihabara]
 3163	[Jogar de Novo]
 3164	[Criação de Personagem]
 3165	[AR]
 3166	[TOYBOX MODE]
 3167	[Editor Visual]
 3168	[Pegar Itens]\nInimigos derrotados às vezes deixam armas ou itens.\nArmas pegas vão para "Trocar Roupa",\ne itens vão para "Itens".
-3169	[Sobre a Parceira]\nVocê pode andar por Akihabara\njunto com uma parceira.\nQuando começa uma luta,\na parceira luta junto com você.
-3170	[Trocar de Parceira]\nFale com uma garota no MOGRA\npara trocar de parceira.\nChame aquela que te interessa.\nQuando quiser avançar a história,\nande com a parceira adequada.
+3169	[Sobre as Parceiras]\nVocê pode andar por Akihabara\njunto com uma parceira.\nQuando começa uma luta,\na parceira luta junto com você.
+3170	[Trocar de Parceira]\nFale com uma garota na MOGRA\npara trocar de parceira.\nChame aquela que te interessa.\nQuando quiser avançar a história,\nande com a parceira adequada.
 3171	[Como Usar o Smartphone]\nNo smartphone você gerencia os dados do jogo\ne acessa a ajuda e as opções.\nQuase tudo o que dá para fazer no jogo\nestá reunido no smartphone.
 3172	[Como Usar o TODO]\nMostra o conteúdo das missões e os destinos.\nSe não souber o que fazer,\nabra a tela de TODO.
 3173	[Potsuri.]\nO Potsuri. é uma rede de postagens curtas\nonde circula todo tipo de informação.\nPode ter coisa útil no meio,\nentão dê uma olhada de vez em quando.
@@ -28,10 +28,10 @@
 3177	[Trocar Roupa]\nAqui você troca as armas\ne as roupas que conseguiu.\nAnde por Akihabara com\no seu visual favorito!
 3178	[Registros]\nVeja todo tipo de registro até agora.
 3179	[Status]\nVeja os parâmetros do jogador,\no equipamento e as habilidades de strip.\nCom a habilidade de strip em 100%, você\nconsegue a roupa correspondente sem rasgar.
-3180	[Aceitar Missões Secundárias]\nResolver os problemas de Akihabara\né o papel dos Guardiões.\nVocê pode aceitar missões secundárias\ne fazer até 3 ao mesmo tempo.
+3180	[Contratos de Missões Secundárias]\nResolver os problemas de Akihabara\né o papel dos Guardiões.\nVocê pode aceitar missões secundárias\ne fazer até 3 ao mesmo tempo.
 3181	[Salvar e Carregar]\nSalvando e carregando,\nvocê continua o jogo de onde parou.\nTirando algumas situações, dá para salvar\ne carregar em qualquer lugar.
 3182	[Opções]\nTela de configurações de câmera, som,\nexibição da tela e afins.\nDá para trocar o papel de parede e ativar extras.
-3183	[Mapa de Akiba]\nNo Mapa de Akiba você vai rapidinho\npara onde quiser.\n\nVá até a borda da área\nou use a ~c05d30aff⑫ tecla~cffffffff para se mover.
+3183	[Mapa de Akiba]\nNo Mapa de Akiba você vai rapidinho\npara onde quiser.\n\nVá até a borda da área\nou use a ~c05d30afftecla ⑫~cffffffff para se mover.
 3184	[Missões Principais]\nSão as missões que movem a história.\nCumprindo as missões principais,\na verdade da história vai aparecendo.\nConfira o "TODO" no smartphone!
 3185	[Missões Secundárias]\nNão têm ligação direta com a história,\nmas ao concluí-las você ganha\ndinheiro e itens.\nÓtimas para juntar grana.
 3186	[Reforçar Armas]\nFundindo armas umas com as outras,\nelas ficam mais fortes.\nArmas do mesmo tipo dão bônus.\nPara fundir, precisa de uma mesada.
@@ -41,8 +41,8 @@
 3190	[Roupas que Rasgam ao Despir]\nPara ficar com a roupa que você tirou,\né preciso ter a habilidade de strip dela.\nSem habilidade de strip suficiente,\nela rasga em vez de sair inteira.
 3191	[Defesa]\nSegurando <defkey>, você desvia\nautomaticamente dos ataques inimigos.\nAlto, médio ou baixo, tanto faz:\nisso sozinho desvia de tudo.
 3192	[Ataques Indefensáveis]\nContra a Defesa, que desvia de tudo,\nexistem os ataques indefensáveis.\nUse ⑩ para trás + ataque.
-3193	[Recuperar Durabilidade]\nRoupas bagunçadas, quase saindo,\npodem ser ajeitadas segurando <waitkey>.\nMas nessa hora você fica todo aberto,\nentão é bom se afastar um pouco antes.
-3194	[Como Tirar Roupas]\nPara tirar a roupa de um inimigo, primeiro\nbaixe a durabilidade dela com ataques.\nContinuando a atacar com durabilidade 0,\nvocê pode até rasgar a roupa daquela parte.
+3193	[Recuperar a Durabilidade]\nRoupas bagunçadas, quase saindo,\npodem ser ajeitadas segurando <waitkey>.\nMas nessa hora você fica todo aberto,\nentão é bom se afastar um pouco antes.
+3194	[Como Despir]\nPara tirar a roupa de um inimigo, primeiro\nbaixe a durabilidade dela com ataques.\nContinuando a atacar com durabilidade 0,\nvocê pode até rasgar a roupa daquela parte.
 3195	[Strip Forçado]\nMesmo com durabilidade sobrando,\ndá para tirar a roupa à força.\nNo cabo de guerra, aperte sem parar qualquer\nbotão de ataque para baixar a barra.\nZerando a barra, o strip acontece.\nMesmo falhando, a durabilidade cai.
 3196	[Unison Strip]\nCom a barra de Unison cheia,\nvocê pode fazer um Unison Strip.\nAperte o direcional para cima para ativar.
 3197	[Strip em Cadeia]\nQuando um strip dá certo, se houver\noutras roupas com a durabilidade baixa,\né a chance de um Strip em Cadeia.\nApertando os botões que aparecem,\nvocê emenda vários strips seguidos.
@@ -62,7 +62,7 @@
 3211	[Ouvir Músicas]\nNos karaokês de Akihabara\ndá para ouvir as músicas do jogo.\nQuando der vontade, passe por lá.
 3212	[Modo Fácil]\nUm modo com combate mais simples.\nNo Modo Fácil, diferente da regra normal,\nnão existe ataque alto, médio e baixo.\nSe não confia na sua habilidade, comece por aqui!
 3213	[Tentar de Novo]\nMesmo se morrer, você continua do estado\nde antes de entrar naquele mapa.\nNão tem nenhuma penalidade,\nentão tente de novo à vontade.
-3214	[Deixar Akihabara]\nVocê pode deixar Akihabara.\nAssim, a história recomeça do início.\nParte dos dados se perde, mas você joga\nlevando dados como armas e roupas.
+3214	[Sair de Akihabara]\nVocê pode deixar Akihabara.\nAssim, a história recomeça do início.\nParte dos dados se perde, mas você joga\nlevando dados como armas e roupas.
 3215	[Jogar de Novo]\nCarregando os dados de jogo zerado,\nvocê começa do início levando\nparte dos dados.\nAlguns bônus de conclusão também são liberados.
 3216	[Criação de Personagem]\n- Digite o nome do personagem\n- Escolha a aparência do protagonista\n- Finalize em "Pronto"
 3217	[AR / Realidade Aumentada]\nNeste modo, usando os cartões especiais "AR MARKER",\nas heroínas fofíssimas deste jogo aparecem no mundo real!\nE, veja só, você pode fazer o que quiser com elas!\n(Não nos responsabilizamos.)\n\nSe você não tem os cartões AR (ou comprou o jogo digital),\nbaixe as imagens dos cartões no nosso site oficial (~cffd700ffakibastrip.com~cffffffff).\nQualquer tamanho serve, colorido ou preto e branco.\n\nEntão, divirta-se!\n...Só não se divirta demais, hein!
@@ -70,7 +70,7 @@
 3219	[Editor Visual]\nCustomize a aparência\ndo jogo inteiro.\nCurta uma Akihabara diferente do normal!
 3220	A versão de avaliação termina aqui.\nPara viver tudo o que Akiba tem,\ncompre a versão completa!\n\nPara sair do jogo,\nvá em "Save/Load" na tela do smartphone\ne escolha "Exit Game".
 3221	[Unison Strip]\nCom a barra de Unison cheia,\nvocê pode fazer um Unison Strip.\nAperte o botão para cima para ativar.
-3222	[Mapa de Akiba]\nNo Mapa de Akiba você vai rapidinho\npara onde quiser.\n\nVá até a borda da área\nou use o ~c05d30aff⑫ botão~cffffffff para se mover.
+3222	[Mapa de Akiba]\nNo Mapa de Akiba você vai rapidinho\npara onde quiser.\n\nVá até a borda da área\nou use o ~c05d30affbotão ⑫~cffffffff para se mover.
 3223	Karaokê é divertido, né.
 3224	Queria que tivesse um onde estou hospedada...
 3225	Da próxima vez, quero vir com a Rin também.
@@ -97,13 +97,13 @@
 3246	O Homem que Queria Fotos de Striprism
 3247	Mão Única para a Queda
 3248	Não Tenho Asas nas Costas, Mas...
-3249	Consiga os itens abaixo e entregue à cliente:\n- Blusa Gothic Lolita Preta\n- Saia Lolita Preta\n- Headdress Negro
+3249	Consiga os itens abaixo e entregue à cliente:\n- Blusa Gothic Lolita Preta\n- Saia Lolita Preta\n- Headdress Negra
 3250	Tingida de Preto
 3251	A cliente foi embora inquieta e envergonhada.
 3252	A Demanda por Manuais
 3253	O cliente é um rapaz comum. Ele deve estar na\n~cffd700ff[Saída Cidade Elétrica]~cffffffff da estação.\n\nEle não pode dizer o motivo, mas quer um manual.
 3254	Pra Que Ele Vai Usar Isso?
-3255	Consiga um ~cffd700ff[Manual de Saia (Normal)]~cffffffff e entregue ao cliente.\nVendem na ~cffd700ff[march-rabbit Loja Nº 3]~cffffffff, na ~cffd700ff[Rua Junk]~cffffffff,\nou na ~cffd700ff[KOTOBUKIYA]~cffffffff, na ~cffd700ff[Rua dos Fundos]~cffffffff.
+3255	Consiga um ~cffd700ff[Manual: Saia (Normal)]~cffffffff e entregue ao cliente.\nVendem na ~cffd700ff[march-rabbit Loja Nº 3]~cffffffff, na ~cffd700ff[Rua Junk]~cffffffff,\nou na ~cffd700ff[KOTOBUKIYA]~cffffffff, na ~cffd700ff[Rua dos Fundos]~cffffffff.
 3256	Não Vá Despir Quem Passa na Rua
 3257	O pedido do cliente foi concluído.\nPode ter sido má ideia, mas agora não é mais problema seu!
 3258	Começa a Operação Limpeza de Akihabara
@@ -113,11 +113,11 @@
 3262	Operação Limpeza de Akihabara Concluída
 3263	Você enquadrou os infratores.\nVá relatar ao cliente.
 3264	A cliente é a Julieta. Ela está ao lado da escada,\nna ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nUma moça que não consegue ver o namorado:\nas famílias dos dois se odeiam e não deixam.\nEla pediu ajuda decidida a vê-lo custe o que custar.
-3265	O Romio está preso no ~cffd700ff[UD+]~cffffffff.\nÉ preciso eliminar todos os que\nimpedem o encontro dos dois.
-3266	Os guarda-costas das famílias Montéquio e Capulóteo estão brigando.\nSem derrotá-los, não dá para chegar ao ~cffd700ff[UD+]~cffffffff.
-3267	Você encontrou o Romio preso.\nResgate o Romio.
-3268	Derrote os guarda-costas da família Montéquio.
-3269	Finalmente, o Romio foi resgatado.
+3265	O Lolimeu está preso no ~cffd700ff[UD+]~cffffffff.\nÉ preciso eliminar todos os que\nimpedem o encontro dos dois.
+3266	Os guarda-costas das famílias Mondéquio e Capiletto estão brigando.\nSem derrotá-los, não dá para chegar ao ~cffd700ff[UD+]~cffffffff.
+3267	Você encontrou o Lolimeu preso.\nResgate o Lolimeu.
+3268	Derrote os guarda-costas da família Mondéquio.
+3269	Finalmente, o Lolimeu foi resgatado.
 3270	Os dois foram embora, felizes.
 3271	O cliente é um otaku. Ele está em frente à\n~cffd700ff[NEWNEYS]~cffffffff, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nUm grupo de idols famoso está fazendo protesto.\nO pedido vem de um fã que se cansou da confusão\ne quer que você acalme o protesto.
 3272	O grupo de idols "AKW" está protestando em frente ao\n~cffd700ff[AKW Café]~cffffffff, na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.

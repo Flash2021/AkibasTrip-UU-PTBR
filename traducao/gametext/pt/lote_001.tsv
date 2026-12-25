@@ -1,15 +1,15 @@
 150	Ver Papel de Parede ⑧
 151	Mudar Tamanho dos Personagens
 152	Dica de Mudança de Afinidade
-153	O cliente é um otaku das antigas. Ele está esperando em frente\nà ~cffd700ff[NEWNEYS]~cffffffff, nos ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nO grupo de Kansai daquelas idols famosas começou\na fazer protesto agora, e um fã cansado da bagunça\nquer que você acabe com isso de novo.
+153	O cliente é um otaku das antigas. Ele está esperando em frente\nà ~cffd700ff[NEWNEYS]~cffffffff, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nO grupo de Kansai daquelas idols famosas começou\na fazer protesto agora, e um fã cansado da bagunça\nquer que você acabe com isso de novo.
 154	O grupo de idols NMW está protestando em frente ao\n~cffd700ff[AKW Café]~cffffffff, na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.
 155	Elas não estavam nem um pouco a fim de conversa.\nO jeito é derrotar todas as integrantes do NMW.
-156	Relate o resultado ao cliente otaku.\n\nEle está em frente à ~cffd700ff[NEWNEYS]~cffffffff,\nnos ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
-157	O cliente otaku ainda está esperando em frente à ~cffd700ff[NEWNEYS]~cffffffff,\nnos ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nO grupo de Kansai continua protestando,\ne ele ainda quer que você dê um jeito nisso.
+156	Relate o resultado ao cliente otaku.\n\nEle está em frente à ~cffd700ff[NEWNEYS]~cffffffff,\nna ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
+157	O cliente otaku ainda está esperando em frente à ~cffd700ff[NEWNEYS]~cffffffff,\nna ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nO grupo de Kansai continua protestando,\ne ele ainda quer que você dê um jeito nisso.
 158	O pedido do cliente foi concluído... eu acho.
-159	A cliente é uma colegial. Ela está esperando em frente ao\nfliperama, nos ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nUns caras que vivem passando cantada nas garotas\napareceram agora perto da Yodobashi Camera.\nEla quer que você dê uma lição neles para que\nnunca mais voltem a Akiba.
+159	A cliente é uma colegial. Ela está esperando em frente ao\nfliperama, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nUns caras que vivem passando cantada nas garotas\napareceram agora perto da Yodobashi Camera.\nEla quer que você dê uma lição neles para que\nnunca mais voltem a Akiba.
 160	Segundo a garota, os paqueradores ficam em frente à\n~cffd700ff[YODOBASHI AKIBA]~cffffffff.\n\nEles só dão bola para mulheres, então\no importante é parecer uma.
-161	Relate o resultado à cliente colegial. Ela está em frente ao\nfliperama, nos ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
+161	Relate o resultado à cliente colegial. Ela está em frente ao\nfliperama, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
 162	Policial
 163	Policial
 164	Segurança
@@ -73,7 +73,7 @@
 222	Tia
 223	Garota Comprometida
 224	Policial
-225	Vendalien
+225	Artlienígena
 226	Arrecadador de Doações
 227	Modelo Promocional
 228	Atendente
@@ -84,10 +84,10 @@
 233	Temporário
 234	Cliente
 235	Paquerador
-236	Romio
+236	Lolimeu
 237	Jurie
-238	Homem da Família Capuretto
-239	Homem da Família Montokyu
+238	Homem da Família Capiletto
+239	Homem da Família Mondéquio
 240	Koji
 241	Akira
 242	Tetsuya
@@ -138,7 +138,7 @@
 287	Você aceitou uma missão da <sister>.
 288	Vá comprar um bolo no maid café ~cffd700ff[Granvania]~cffffffff,\nna ~cffd700ff[Av. Central Sudeste]~cffffffff.
 289	Você conseguiu o bolo da Granvania!\nLeve para a sua irmã sem chacoalhar muito.
-290	Vá comprar um bolo no maid café ~cffd700ff[maidreamin]~cffffffff,\nnos ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
+290	Vá comprar um bolo no maid café ~cffd700ff[maidreamin]~cffffffff,\nna ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
 291	Você conseguiu o bolo do maidreamin!\nLeve para a sua irmã sem chacoalhar muito.
 292	Vá comprar um bolo no maid café ~cffd700ff[PINAFORE]~cffffffff,\nna ~cffd700ff[Rua Junk]~cffffffff.
 293	Você conseguiu o bolo do PINAFORE!\nLeve para a sua irmã sem chacoalhar muito.
@@ -147,4 +147,4 @@
 296	Você conseguiu o pendrive!\nLeve para a sua irmã.
 297	Compre uma lata de oden. Dizem que tem uma máquina\nque vende oden em lata em algum lugar\nda ~cffd700ff[Rua dos Fundos]~cffffffff.
 298	Você conseguiu a lata de oden.\nLeve para a sua irmã.
-299	Compre uma válvula termiônica. Dizem que uma loja\nnos ~cffd700ff[Área da Rádio Kaikan]~cffffffff vende.
+299	Compre uma válvula termiônica. Dizem que uma loja\nna ~cffd700ff[Área da Rádio Kaikan]~cffffffff vende.

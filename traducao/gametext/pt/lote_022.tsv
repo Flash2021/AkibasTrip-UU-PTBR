@@ -28,28 +28,28 @@
 3327	Você espantou os marginais.\nPeça ao cliente para explicar.
 3328	O cliente foi embora com uma cara de satisfação.
 3329	O cliente é o Toshiya. Ele espera na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nEle quer ajuda para se declarar a uma moça.\nQuer conselhos sobre a roupa e afins.
-3330	O cliente espera em frente à ~cffd700ff[Loja de Moda Masculina]~cffffffff,\nna ~cffd700ff[Av. Central Sudeste]~cffffffff.\nEscolha uma roupa que ajude a declaração a dar certo.
+3330	O cliente espera em frente à ~cffd700ff[Loja de Ternos]~cffffffff,\nna ~cffd700ff[Av. Central Sudeste]~cffffffff.\nEscolha uma roupa que ajude a declaração a dar certo.
 3331	O cliente espera no ~cffd700ff[UD+]~cffffffff.\nAjude-o a se declarar para ela.
 3332	O cliente saiu correndo com uma cara tão feliz\nque dava vontade de mandar ele explodir.
 3333	Não foi de propósito...\nO cliente voltou para casa sozinho e tristonho.
 3334	A cliente é a Magi. Ela está na ~cffd700ff[Rua Junk]~cffffffff.\n\nEla quer materiais para uma pesquisa ultrassecreta.\nParece que quer um material bem raro.
-3335	Pior que não tem nem uma pista.\nSe não me engano, o Yuto entende de computador.\nVá ao ~cffd700ff[MOGRA]~cffffffff.
+3335	Pior que não tem nem uma pista.\nSe não me engano, o Yuto entende de computador.\nVá à ~cffd700ff[MOGRA]~cffffffff.
 3336	Segundo o Yuto, um tiozinho espírito livre\nque aparece na ~cffd700ff[Av. Central Nordeste]~cffffffff\ntem a informação.\n\nVá até a ~cffd700ff[Av. Central Nordeste]~cffffffff.
 3337	Segundo o que você descobriu vencendo no jokenpô,\num ex-agente na ~cffd700ff[Rua dos Fundos]~cffffffff\ntem alguma informação.\n\nA senha que o tiozinho ensinou é "Kageyashi".\nCorra para a ~cffd700ff[Rua dos Fundos]~cffffffff.
 3338	Finalmente você conseguiu a ~cffd700ff[Fonte Amaldiçoada]~cffffffff.\nEsse troço passa uma sensação sinistra.\nEntregue logo para a cliente.\nEla deve estar esperando na ~cffd700ff[Rua Junk]~cffffffff.
 3339	O pedido da cliente foi concluído.\nAgora é melhor manter distância dela, vai saber.
 3340	O cliente é o Master.\n\nComo bons Guardiões, farão uma campanha de moral em Akihabara.\nOuça do Master os detalhes da campanha.
 3341	Chame a atenção dos sem-modos!\n\nPatrulhe a Av. Central Noroeste, Nordeste, Sudoeste\ne Sudeste e faça a campanha de moral!
-3342	Campanha de moral concluída!\nVolte ao ~cffd700ff[MOGRA]~cffffffff, onde está o cliente.
+3342	Campanha de moral concluída!\nVolte à ~cffd700ff[MOGRA]~cffffffff, onde está o cliente.
 3343	O pedido do Master foi concluído.
 3344	O cliente é o presidente da Associação de Turismo.\nEle está perto da casa de curry, na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.\n\nPedido da Associação de Turismo de Akihabara.\nComo parte de uma campanha de gentileza,\nele quer que você tire fotos dos turistas.
 3345	Passeie por Akihabara e ajude os turistas com fotos.\n\nOs lugares para rodar com mais atenção são:\n- ~cffd700ff[Praça Cidade Elétrica]~cffffffff\n- ~cffd700ff[Rua dos Fundos]~cffffffff\n- ~cffd700ff[Rua Junk]~cffffffff\n- ~cffd700ff[Parque de Akihabara]~cffffffff\n- ~cffd700ff[Área da Rádio Kaikan]~cffffffff\n\nDepois de tirar fotos o bastante, volte ao cliente\nna ~cffd700ff[Área da Rádio Kaikan]~cffffffff e relate.
 3346	O presidente da Associação de Turismo\nespera você aceitar o pedido.
 3347	O pedido do cliente foi concluído.\nEle foi embora com uma cara de pura satisfação.
 3348	O cliente é um funcionário de escritório. Ele espera\nna ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nEle foi enganado na venda de quadros "de luxo" na rua.\nFicou com raiva e quer que você dê uma lição nela.\nDizem que ela tem uma lábia temível.
-3349	Encontre a Vendalien e dê uma lição nela.\nEla costuma aparecer na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
+3349	Encontre a Artlienígena e dê uma lição nela.\nEla costuma aparecer na ~cffd700ff[Área da Rádio Kaikan]~cffffffff.
 3350	Volte para relatar ao cliente.\nEle está na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.
-3351	Você caiu na lábia sobrenatural da Vendalien.\nCom o coração partido, vá relatar ao cliente.
+3351	Você caiu na lábia sobrenatural da Artlienígena.\nCom o coração partido, vá relatar ao cliente.
 3352	O pedido do cliente foi concluído.
 3353	O cliente é o Wang. Ele espera na ~cffd700ff[Praça Cidade Elétrica]~cffffffff.\n\nEle quer fazer compras em Akihabara, mas fica\ninseguro sozinho e quer você de guarda-costas.
 3354	Leve o cliente até a ~cffd700ff[YODOBASHI AKIBA]~cffffffff,\nna ~cffd700ff[Área da Yodobashi Camera]~cffffffff.
@@ -94,7 +94,7 @@
 3393	O pedido da Kati foi concluído.
 3394	Definir como Título ④
 3395	Depois disso, ninguém mais viu <player>...
-3396	Voltar à Tela-Título
+3396	Voltar à Tela de Título
 3397	Destino: "Rádio Kaikan" / Parceira: "Kasugai-san"
 3398	Destino: "Área da Rádio Kaikan" / Parceira: "Sozinho"
 3399	"Aceitar Missões Secundárias"
