@@ -49,12 +49,15 @@ Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
 
 ## Como gerar a tradução a partir do código
 
-Requer Python 3.12 e o jogo instalado.
+Requer Python 3.12 com Pillow, numpy, scipy, opencv-python-headless e quicktex, o .NET Framework 4 (csc), Inno Setup 6 e o jogo da Steam instalado. Execute na pasta do repositório.
 
-1. `build_gametext.py`, `build_cenas.py`, `build_tasktext.py` (em `ferramentas/`) — geram os textos em `build/patch`.
-2. `build_texturas.py` — gera as texturas (Pillow, numpy, scipy, opencv-python-headless, quicktex).
-3. Copie `prologo_video/prologo_ptbr.mp4` para `instalador/payload/`.
-4. `build_instalador.py "<pasta do jogo>\volume.dat"`, compile `instalador/patcher/AkibaPTBR.cs` (csc do .NET 4) e `instalador/AkibaTrip_PTBR.iss` no Inno Setup 6.
+1. `python ferramentas/copia_originais.py "<pasta do jogo>"` — guarda o índice original do `volume.dat` em `backup/`, extrai para `extraido/` os 4.790 arquivos originais que as ferramentas leem e exporta as texturas de interface para `analise/texturas_png`, conferindo o SHA-1 de tudo. Funciona também com o jogo já traduzido (usa o índice guardado em `PTBR_Traducao`).
+2. `python ferramentas/build_gametext.py`, `python ferramentas/build_tasktext.py` e `python ferramentas/build_cenas.py extraido traducao/cenas/pt build/patch` — geram os textos em `build/patch`.
+3. `python ferramentas/build_texturas.py` — gera as texturas em `build/patch`.
+4. Copie `prologo_video/prologo_ptbr.mp4` para `instalador/payload/`.
+5. `python ferramentas/build_instalador.py "<pasta do jogo>/volume.dat"` — gera `instalador/payload/payload.bin`. Compile `instalador/patcher/AkibaPTBR.cs` (csc do .NET 4) e `instalador/AkibaTrip_PTBR.iss` no Inno Setup 6.
+
+Seguindo esses passos, os 545 arquivos e o `payload.bin` saem iguais aos do instalador publicado.
 
 ## Aviso
 

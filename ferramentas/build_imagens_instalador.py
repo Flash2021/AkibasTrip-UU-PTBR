@@ -26,5 +26,5 @@ peq = Image.new('RGBA', (lado, lado), (255, 255, 255, 255))
 lg = logo.resize((lado - 10, round(logo.height * (lado - 10) / logo.width)), Image.LANCZOS)
 peq.alpha_composite(lg, (5, (lado - lg.height) // 2))
 peq.convert('RGB').resize((138, 138), Image.LANCZOS).save(os.path.join(D, 'wizard_pequena.bmp'))
-shutil.copyfile(r'C:\Users\Luiz\Documents\CavernOfDreams_PTBR\instalador\imagens\creditos.bmp', os.path.join(D, 'creditos.bmp'))
+# creditos.bmp (faixa de créditos comum a todos os projetos) já fica em instalador/imagens
 print('ok')

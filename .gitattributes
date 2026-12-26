@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.mp4 binary
+*.png binary
+*.jpg binary
+*.bmp binary
+*.ico binary
+*.phyre binary
+*.bin binary
+*.ttf binary
+*.otf binary

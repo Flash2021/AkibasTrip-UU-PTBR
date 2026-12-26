@@ -1,2 +1,12 @@
+backup/
+build/
+extraido/
+analise/
+teste/
+venv/
+instalador/payload/
+instalador/saida/
+instalador/patcher/*.exe
+comparar_texturas/
 __pycache__/
 *.pyc
